@@ -1,0 +1,52 @@
+.categories {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.categories legend {
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.category {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.category:has(input:checked) {
+  border-color: var(--gold);
+  background: var(--surface-2);
+}
+
+.category:has(input:focus-visible) {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.category input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--gold);
+}
+
+.category span {
+  flex: 1;
+}
+
+.category small {
+  color: var(--muted);
+}
+
+p.error {
+  color: var(--error);
+}

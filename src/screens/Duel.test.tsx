@@ -1,0 +1,55 @@
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import type { Item } from '../game/engine';
+import { Duel } from './Duel';
+
+const deck: Item[] = ['pies', 'żółw', 'krowa'].map((answer) => ({
+  answer,
+  synonyms: [],
+  image: `obrazek ${answer}`,
+}));
+
+const noop = () => {};
+const wait = (ms: number) => act(() => vi.advanceTimersByTime(ms));
+const tap = (name: string) => fireEvent.click(screen.getByRole('button', { name }));
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  render(<Duel deck={deck} flipped={false} onRematch={noop} onExit={noop} />);
+});
+
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+});
+
+test('Zalicz pokazuje następny obrazek', () => {
+  tap('Zalicz');
+  expect(screen.getByText('Dobrze: pies')).toBeTruthy();
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
+});
+
+test('podwójne dotknięcie zalicza tylko jeden obrazek', () => {
+  tap('Zalicz');
+  tap('Zalicz');
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
+});
+
+test('Pas pokazuje odpowiedź, a po karze nowy obrazek', () => {
+  tap('Pas (3 s)');
+  expect(screen.getByText('pies')).toBeTruthy();
+  wait(3_200);
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
+});
+
+test('koniec czasu pokazuje zwycięzcę', () => {
+  wait(46_000);
+  expect(screen.getByRole('heading', { name: 'Wygrywa wyzwany' })).toBeTruthy();
+});
+
+test('pauza zatrzymuje zegar', () => {
+  tap('Pauza');
+  wait(60_000);
+  tap('Wznów');
+  expect(screen.getAllByText('45')).toHaveLength(2);
+});

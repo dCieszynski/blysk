@@ -1,22 +1,28 @@
-import styles from './App.module.css';
+import { useState } from 'react';
+import type { Item } from './game/engine';
+import { Duel } from './screens/Duel';
+import { Setup } from './screens/Setup';
+import { shuffle } from './shared/shuffle';
 
-const hasSpeech = () => 'SpeechRecognition' in window || 'webkitSpeechRecognition' in window;
+interface Match {
+  deck: Item[];
+  round: number;
+}
 
 export function App() {
+  const [match, setMatch] = useState<Match | null>(null);
+
+  if (!match) {
+    return <Setup onStart={({ items }) => setMatch({ deck: shuffle(items), round: 0 })} />;
+  }
+  // Nowy key buduje cały stan pojedynku od zera.
   return (
-    <main className={styles.start}>
-      <svg className={styles.spark} viewBox="0 0 40 40" aria-hidden="true">
-        <path d="M20 0L24.8 15.2L40 20L24.8 24.8L20 40L15.2 24.8L0 20L15.2 15.2Z" />
-      </svg>
-      <h1>Błysk</h1>
-      <p>Szkielet działa. Pojedynek dojdzie w kolejnych krokach.</p>
-      {/* Tymczasowa kontrola telefonu, zniknie razem z ekranem wyboru kategorii. */}
-      <dl className={styles.checks}>
-        <dt>Bezpieczne połączenie</dt>
-        <dd>{window.isSecureContext ? 'tak' : 'nie'}</dd>
-        <dt>Rozpoznawanie mowy</dt>
-        <dd>{hasSpeech() ? 'dostępne' : 'niedostępne'}</dd>
-      </dl>
-    </main>
+    <Duel
+      key={match.round}
+      deck={match.deck}
+      flipped={match.round % 2 === 1}
+      onRematch={() => setMatch({ deck: shuffle(match.deck), round: match.round + 1 })}
+      onExit={() => setMatch(null)}
+    />
   );
 }

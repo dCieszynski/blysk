@@ -1,0 +1,71 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100dvh;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.screen h1 {
+  margin: 0;
+  font-size: 48px;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.screen p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.centered {
+  justify-content: center;
+  text-align: center;
+}
+
+.spark {
+  width: 56px;
+  height: 56px;
+  fill: var(--gold);
+}
+
+.centered .spark {
+  align-self: center;
+}
+
+.primary,
+.secondary {
+  min-height: 56px;
+  padding: 0 20px;
+  border-radius: 28px;
+  font: inherit;
+  font-weight: 700;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.primary {
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--on-gold);
+}
+
+.secondary {
+  border: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+}
+
+.primary:disabled,
+.secondary:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.primary:focus-visible,
+.secondary:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
