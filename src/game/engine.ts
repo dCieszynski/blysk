@@ -1,0 +1,76 @@
+export type Player = 0 | 1; // 0 = wyzywający, 1 = wyzwany
+export type Phase = 'waitingForMic' | 'answering' | 'penalty' | 'paused' | 'finished';
+
+export interface Item {
+  answer: string;
+  synonyms: string[];
+  image: string;
+}
+
+export interface GameState {
+  deck: readonly Item[]; // potasowana przed startem
+  index: number;
+  active: Player;
+  remainingMs: readonly [number, number];
+  phase: Phase;
+  penaltyMs: number;
+}
+
+export type GameEvent =
+  | { type: 'START' }
+  | { type: 'TICK'; elapsedMs: number }
+  | { type: 'ACCEPT'; index: number }
+  | { type: 'PASS' }
+  | { type: 'PAUSE' }
+  | { type: 'RESUME' };
+
+export const PLAYER_TIME_MS = 45_000;
+export const PENALTY_MS = 3_000;
+
+export const createGame = (deck: readonly Item[]): GameState => ({
+  deck,
+  index: 0,
+  active: 0,
+  remainingMs: [PLAYER_TIME_MS, PLAYER_TIME_MS],
+  phase: 'waitingForMic',
+  penaltyMs: 0,
+});
+
+export const currentItem = (s: GameState): Item => s.deck[s.index % s.deck.length]!;
+export const other = (p: Player): Player => (p === 0 ? 1 : 0);
+
+export function reduce(s: GameState, e: GameEvent): GameState {
+  switch (e.type) {
+    case 'START':
+      if (s.phase !== 'waitingForMic') return s;
+      return { ...s, phase: s.penaltyMs > 0 ? 'penalty' : 'answering' };
+
+    case 'PAUSE':
+      return s.phase === 'finished' ? s : { ...s, phase: 'paused' };
+
+    case 'RESUME':
+      return s.phase === 'paused' ? { ...s, phase: 'waitingForMic' } : s;
+
+    case 'ACCEPT':
+      // index chroni przed spóźnionym wynikiem dla poprzedniego zdjęcia
+      if (s.phase !== 'answering' || e.index !== s.index) return s;
+      return { ...s, index: s.index + 1, active: other(s.active) };
+
+    case 'PASS':
+      return s.phase === 'answering' ? { ...s, phase: 'penalty', penaltyMs: PENALTY_MS } : s;
+
+    case 'TICK': {
+      if (s.phase !== 'answering' && s.phase !== 'penalty') return s;
+      const left = Math.max(0, s.remainingMs[s.active] - e.elapsedMs);
+      const remainingMs: [number, number] =
+        s.active === 0 ? [left, s.remainingMs[1]] : [s.remainingMs[0], left];
+      if (left === 0) return { ...s, remainingMs, phase: 'finished' };
+      if (s.phase === 'answering') return { ...s, remainingMs };
+
+      const penaltyMs = Math.max(0, s.penaltyMs - e.elapsedMs);
+      return penaltyMs > 0
+        ? { ...s, remainingMs, penaltyMs }
+        : { ...s, remainingMs, penaltyMs, phase: 'answering', index: s.index + 1 };
+    }
+  }
+}

@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1530;
+  --surface: #16244a;
+  --surface-2: #22356a;
+  --line: #6f86c4;
+  --text: #f4f1e6;
+  --muted: #b4c0de;
+  --gold: #e9b949;
+  --on-gold: #0b1530;
+  --error: #ff9c8f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    18px/1.45 system-ui,
+    sans-serif;
+}
