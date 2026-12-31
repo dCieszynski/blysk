@@ -1,0 +1,787 @@
+{
+  "id": "kwiaty-drzewa",
+  "name": "Kwiaty i drzewa",
+  "items": [
+    {
+      "answer": "róża",
+      "synonyms": [
+        "róże"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/b7e087b66d26.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosa_%27Ambiente%27,_Bad_W%C3%B6rishofen,_Alemania,_2019-06-20,_DD_25.jpg"
+      }
+    },
+    {
+      "answer": "tulipan",
+      "synonyms": [
+        "tulipany"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/30b8501aa492.webp",
+      "credit": {
+        "author": "John O'Neill",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tulipa_suaveolens_floriade_to_Canberra.jpg"
+      }
+    },
+    {
+      "answer": "słonecznik",
+      "synonyms": [
+        "słoneczniki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/a282b65ef17e.webp",
+      "credit": {
+        "author": "Michael Hoelzl",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:2010_sonnenblume_(Helianthus_annuus).JPG"
+      }
+    },
+    {
+      "answer": "stokrotka",
+      "synonyms": [
+        "stokrotki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/66737ce7c10a.webp",
+      "credit": {
+        "author": "m.dolores paderne sanchez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Belis_peremnis_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "mak",
+      "synonyms": [
+        "maki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/e2d7d88b5cc8.webp",
+      "credit": {
+        "author": "Kieran Roy Powell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg"
+      }
+    },
+    {
+      "answer": "mniszek lekarski",
+      "synonyms": [
+        "mlecz",
+        "dmuchawiec",
+        "mniszek"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/453b58ed8090.webp",
+      "credit": {
+        "author": "Greg Hume",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg"
+      }
+    },
+    {
+      "answer": "żonkil",
+      "synonyms": [
+        "żonkile",
+        "narcyz",
+        "narcyzy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/989387072f46.webp",
+      "credit": {
+        "author": "John O'Neill",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow_daffodils_-_floriade_canberra.jpg"
+      }
+    },
+    {
+      "answer": "krokus",
+      "synonyms": [
+        "krokusy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/a60c28327be4.webp",
+      "credit": {
+        "author": "Meneerke bloem",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Crocus_longiflorus5.jpg"
+      }
+    },
+    {
+      "answer": "przebiśnieg",
+      "synonyms": [
+        "przebiśniegi"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/637c27ff3a7f.webp",
+      "credit": {
+        "author": "Tim Green",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowdrops_in_Lothersdale_Churchyard.jpg"
+      }
+    },
+    {
+      "answer": "hiacynt",
+      "synonyms": [
+        "hiacynty"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/8e6aee6c295a.webp",
+      "credit": {
+        "author": "The wub",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyacinth_-_Anglesey_Abbey.jpg"
+      }
+    },
+    {
+      "answer": "konwalia",
+      "synonyms": [
+        "konwalie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/3c5f4560ea1f.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg"
+      }
+    },
+    {
+      "answer": "lilia",
+      "synonyms": [
+        "lilie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/f6a6ab0a0807.webp",
+      "credit": {
+        "author": "Stan Shebs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilium_candidum_1.jpg"
+      }
+    },
+    {
+      "answer": "storczyk",
+      "synonyms": [
+        "storczyki",
+        "orchidea"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/eed3c747c496.webp",
+      "credit": {
+        "author": "Lycogalaepidendrum",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Murovec_habitus.JPG"
+      }
+    },
+    {
+      "answer": "goździk",
+      "synonyms": [
+        "goździki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/9caeb3a58115.webp",
+      "credit": {
+        "author": "Noordzee23",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus.JPG"
+      }
+    },
+    {
+      "answer": "piwonia",
+      "synonyms": [
+        "piwonie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/349dec22d040.webp",
+      "credit": {
+        "author": "Gil-Estel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paeonia_suffruticosa_Shichifukujin_JdP_2013-04-28.jpg"
+      }
+    },
+    {
+      "answer": "irys",
+      "synonyms": [
+        "irysy",
+        "kosaciec"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/d567b48717c8.webp",
+      "credit": {
+        "author": "Za",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Iris_germanica_001.jpg"
+      }
+    },
+    {
+      "answer": "chaber",
+      "synonyms": [
+        "chabry",
+        "bławatek"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/6f7a653c1dce.webp",
+      "credit": {
+        "author": "TeunSpaans",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:CentaureaCyanus-bloem-kl.jpg"
+      }
+    },
+    {
+      "answer": "fiołek",
+      "synonyms": [
+        "fiołki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/aeca92b74df1.webp",
+      "credit": {
+        "author": "Jörg Hempel",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Viola_odorata_02.jpg"
+      }
+    },
+    {
+      "answer": "bratek",
+      "synonyms": [
+        "bratki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/3da38dd834e2.webp",
+      "credit": {
+        "author": "Hugo.arg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:ViolaWittrockiana001.JPG"
+      }
+    },
+    {
+      "answer": "niezapominajka",
+      "synonyms": [
+        "niezapominajki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/7a505ddca269.webp",
+      "credit": {
+        "author": "David Monniaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Myosotis_victoria_dsc00894.jpg"
+      }
+    },
+    {
+      "answer": "lawenda",
+      "synonyms": [
+        "lawendy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/16dcc0148936.webp",
+      "credit": {
+        "author": "Laitche",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lavandula_multifida.jpg"
+      }
+    },
+    {
+      "answer": "hortensja",
+      "synonyms": [
+        "hortensje"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/3352ca307e3b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:HydrangeaMacrophylla2.jpg"
+      }
+    },
+    {
+      "answer": "chryzantema",
+      "synonyms": [
+        "chryzantemy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/1fa3eba7620a.webp",
+      "credit": {
+        "author": "Satdeep gill",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Chrysanthemum.JPG"
+      }
+    },
+    {
+      "answer": "dalia",
+      "synonyms": [
+        "dalie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/8cbdbbb61f5b.webp",
+      "credit": {
+        "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dahlia_pinnata_(Dahlia_commun)_-_118.jpg"
+      }
+    },
+    {
+      "answer": "pelargonia",
+      "synonyms": [
+        "pelargonie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/c4de3053ecd3.webp",
+      "credit": {
+        "author": "Gabriel Collares",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ger%C3%A2nio.jpg"
+      }
+    },
+    {
+      "answer": "petunia",
+      "synonyms": [
+        "petunie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/02c3954be100.webp",
+      "credit": {
+        "author": "Joonas Suominen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Petunia_Surfinia_purple.jpg"
+      }
+    },
+    {
+      "answer": "bez",
+      "synonyms": [
+        "bzy",
+        "lilak"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/399786386532.webp",
+      "credit": {
+        "author": "Nedelin",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Syringa_vulgaris_Bulgaria_6.jpg"
+      }
+    },
+    {
+      "answer": "magnolia",
+      "synonyms": [
+        "magnolie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/565285cc3a4f.webp",
+      "credit": {
+        "author": "William (Ned) Friedman",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Magnolia_sieboldii_flower_1.jpg"
+      }
+    },
+    {
+      "answer": "różanecznik",
+      "synonyms": [
+        "rododendron",
+        "rododendrony",
+        "azalia"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/4f87d9634943.webp",
+      "credit": {
+        "author": "Tomasz Bienias",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rozanecznik_katawbijski.JPG"
+      }
+    },
+    {
+      "answer": "nenufar",
+      "synonyms": [
+        "nenufary",
+        "lilia wodna",
+        "grzybień"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/ec1de9f1ab96.webp",
+      "credit": {
+        "author": "Krzysztof Ziarnek, Kenraiz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nymphaea_alba_kz12.jpg"
+      }
+    },
+    {
+      "answer": "lotos",
+      "synonyms": [
+        "lotosy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/92b0b2dcf606.webp",
+      "credit": {
+        "author": "T.Voekler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg"
+      }
+    },
+    {
+      "answer": "kaktus",
+      "synonyms": [
+        "kaktusy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/08480ec63f58.webp",
+      "credit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferocactus_stainesii_01.jpg"
+      }
+    },
+    {
+      "answer": "aloes",
+      "synonyms": [
+        "aloesy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/8b2ab2010d0a.webp",
+      "credit": {
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg"
+      }
+    },
+    {
+      "answer": "gwiazda betlejemska",
+      "synonyms": [
+        "poinsecja"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/79cae1cf322c.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Poinsettia_2.jpg"
+      }
+    },
+    {
+      "answer": "muchołówka",
+      "synonyms": [
+        "muchołówki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/8f20e973cfa1.webp",
+      "credit": {
+        "author": "Len Worthington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Venus_Flytrap_Dionaea_muscipula_(26455092815).jpg"
+      }
+    },
+    {
+      "answer": "wrzos",
+      "synonyms": [
+        "wrzosy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/8ac3b741ab72.webp",
+      "credit": {
+        "author": "Foxypar4",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Heather_(Highlands).jpg"
+      }
+    },
+    {
+      "answer": "koniczyna",
+      "synonyms": [
+        "koniczyny",
+        "czterolistna koniczyna"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/2bce4c0ffd40.webp",
+      "credit": {
+        "author": "AnRo0002",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:20160822Trifolium_repens2.jpg"
+      }
+    },
+    {
+      "answer": "bluszcz",
+      "synonyms": [
+        "bluszcze"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/f668bbe52a75.webp",
+      "credit": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg"
+      }
+    },
+    {
+      "answer": "paproć",
+      "synonyms": [
+        "paprocie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/707b24834c9e.webp",
+      "credit": {
+        "author": "No machine-readable author provided. MPF assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Athyrium_filix-femina0.jpg"
+      }
+    },
+    {
+      "answer": "mech",
+      "synonyms": [
+        "mchy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/ed1f6a7f0fe8.webp",
+      "credit": {
+        "author": "Knowledge and philosophy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tree_with_moss.jpg"
+      }
+    },
+    {
+      "answer": "trawa",
+      "synonyms": [
+        "trawy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/1e09d4febfac.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Majorica assumed (based on copyright claims).",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_lawn.jpg"
+      }
+    },
+    {
+      "answer": "pokrzywa",
+      "synonyms": [
+        "pokrzywy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/59552cfc54e0.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brennnessel_1.JPG"
+      }
+    },
+    {
+      "answer": "bambus",
+      "synonyms": [
+        "bambusy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/bd56f0e7873b.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bambusoideae_in_Summer.JPG"
+      }
+    },
+    {
+      "answer": "dąb",
+      "synonyms": [
+        "dęby"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/7d1411efb0ca.webp",
+      "credit": {
+        "author": "François GOGLINS",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lalande-FR-89-balles_rondes_de_foin-04.jpg"
+      }
+    },
+    {
+      "answer": "brzoza",
+      "synonyms": [
+        "brzozy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/f4a3961be345.webp",
+      "credit": {
+        "author": "Willow",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Betula_pendula_001.jpg"
+      }
+    },
+    {
+      "answer": "sosna",
+      "synonyms": [
+        "sosny"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/1101de783b3b.webp",
+      "credit": {
+        "author": "Crusier",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_Beskid_%C5%BBywiecki.JPG"
+      }
+    },
+    {
+      "answer": "świerk",
+      "synonyms": [
+        "świerki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/6e6785261a41.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 3.0 ee",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg"
+      }
+    },
+    {
+      "answer": "wierzba",
+      "synonyms": [
+        "wierzby",
+        "wierzba płacząca"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/400477cef076.webp",
+      "credit": {
+        "author": "Willow",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Salix_caprea_032.jpg"
+      }
+    },
+    {
+      "answer": "kasztanowiec",
+      "synonyms": [
+        "kasztanowce",
+        "kasztan",
+        "kasztany"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/d647b215327e.webp",
+      "credit": {
+        "author": "Andrey Butko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_flowers.jpg"
+      }
+    },
+    {
+      "answer": "klon",
+      "synonyms": [
+        "klony"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/fe35f909c5f3.webp",
+      "credit": {
+        "author": "Willow",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_002.jpg"
+      }
+    },
+    {
+      "answer": "lipa",
+      "synonyms": [
+        "lipy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/f6ad4c59304d.webp",
+      "credit": {
+        "author": "Daderot",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lasdon_Arboretum_-_Tilia_tomentosa_-_IMG_1525.jpg"
+      }
+    },
+    {
+      "answer": "topola",
+      "synonyms": [
+        "topole"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/2b8769aba901.webp",
+      "credit": {
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Populier_Populus_canadensis.jpg"
+      }
+    },
+    {
+      "answer": "palma",
+      "synonyms": [
+        "palmy"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/189adaecd36c.webp",
+      "credit": {
+        "author": "Pavelsteidl",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Una_playa_en_Luquillo.JPG"
+      }
+    },
+    {
+      "answer": "baobab",
+      "synonyms": [
+        "baobaby"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/ae5bcb024fe6.webp",
+      "credit": {
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri04.jpg"
+      }
+    },
+    {
+      "answer": "jarzębina",
+      "synonyms": [
+        "jarząb"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/ff4046680446.webp",
+      "credit": {
+        "author": "Giallopolenta",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sorbus-aucuparia.JPG"
+      }
+    },
+    {
+      "answer": "żołądź",
+      "synonyms": [
+        "żołędzie"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/4cc46f6bb91f.webp",
+      "credit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Quercus_robur_003.JPG"
+      }
+    },
+    {
+      "answer": "szyszka",
+      "synonyms": [
+        "szyszki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/63a5e7f8528f.webp",
+      "credit": {
+        "author": "Tosycyzkiewicy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Szyszka.jpg"
+      }
+    },
+    {
+      "answer": "choinka",
+      "synonyms": [
+        "choinki"
+      ],
+      "image": "zdjecia/kwiaty-drzewa/08a2ee0d7cfc.webp",
+      "credit": {
+        "author": "William Warby",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg"
+      }
+    },
+    {
+      "answer": "bonsai",
+      "synonyms": [],
+      "image": "zdjecia/kwiaty-drzewa/b3cfc5ca1cb6.webp",
+      "credit": {
+        "author": "Ragesoss",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_Black_Pine,_1936-2007.jpg"
+      }
+    }
+  ]
+}

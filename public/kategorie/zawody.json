@@ -1,0 +1,673 @@
+{
+  "id": "zawody",
+  "name": "Zawody",
+  "items": [
+    {
+      "answer": "strażak",
+      "synonyms": [
+        "strażacy"
+      ],
+      "image": "zdjecia/zawody/e2bbe1105d89.webp",
+      "credit": {
+        "author": "U.S. Navy photo by Mass Communication Seaman Barry Riley",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_080730-N-5277R-003_A_Commander,_Naval_Forces_Japan_firefighter_douses_a_fire_on_a_dummy_aircraft_during_the_annual_off-station_mishap_drill_at_Naval_Support_Facility_Kamiseya.jpg"
+      }
+    },
+    {
+      "answer": "policjant",
+      "synonyms": [
+        "policjanci",
+        "policjantka"
+      ],
+      "image": "zdjecia/zawody/7382a1acdcbb.webp",
+      "credit": {
+        "author": "Ollie Harding from London, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Policewoman_in_the_UK_(5304887200).jpg"
+      }
+    },
+    {
+      "answer": "lekarz",
+      "synonyms": [
+        "lekarze",
+        "lekarka",
+        "doktor"
+      ],
+      "image": "zdjecia/zawody/9bd3fa3e1646.webp",
+      "credit": {
+        "author": "Wesley Carter, U.S. Air Force",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Auscultation_of_a_women.jpg"
+      }
+    },
+    {
+      "answer": "pielęgniarka",
+      "synonyms": [
+        "pielęgniarki",
+        "pielęgniarz"
+      ],
+      "image": "zdjecia/zawody/179b0e6b2a01.webp",
+      "credit": {
+        "author": "Linda Bartlett (Photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg"
+      }
+    },
+    {
+      "answer": "dentysta",
+      "synonyms": [
+        "dentyści",
+        "dentystka",
+        "stomatolog"
+      ],
+      "image": "zdjecia/zawody/158736b8651f.webp",
+      "credit": {
+        "author": "U.S. Navy Photo by Tom Watanabe",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040227-N-0000W-057_Navy_Dental_Officer_Lt._Raul_Barrientos,_right,_a_native_of_El_Salvador,_provides_care_to_a_patient_at_U.S._Naval_Dental_Center_(USNDC)_Far_East.jpg"
+      }
+    },
+    {
+      "answer": "chirurg",
+      "synonyms": [
+        "chirurdzy"
+      ],
+      "image": "zdjecia/zawody/f17b6824489d.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Surgeon_operating,_Fitzsimons_Army_Medical_Center,_circa_1990.JPEG"
+      }
+    },
+    {
+      "answer": "weterynarz",
+      "synonyms": [
+        "weterynarze"
+      ],
+      "image": "zdjecia/zawody/be1cd9dd2a50.webp",
+      "credit": {
+        "author": "Otwarte Klatki",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fot_Andrew_Skowron_(48753514982).jpg"
+      }
+    },
+    {
+      "answer": "nauczyciel",
+      "synonyms": [
+        "nauczyciele",
+        "nauczycielka"
+      ],
+      "image": "zdjecia/zawody/cb869062468e.webp",
+      "credit": {
+        "author": "Tungsten",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg"
+      }
+    },
+    {
+      "answer": "kucharz",
+      "synonyms": [
+        "kucharze",
+        "kucharka",
+        "szef kuchni"
+      ],
+      "image": "zdjecia/zawody/465530a9d42c.webp",
+      "credit": {
+        "author": "MercyAsiima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chef_Tom_Wandera_at_work.jpg"
+      }
+    },
+    {
+      "answer": "kelner",
+      "synonyms": [
+        "kelnerzy",
+        "kelnerka"
+      ],
+      "image": "zdjecia/zawody/7edfa062798b.webp",
+      "credit": {
+        "author": "Aristidek5maya",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Serveuse.jpg"
+      }
+    },
+    {
+      "answer": "barman",
+      "synonyms": [
+        "barmani",
+        "barmanka"
+      ],
+      "image": "zdjecia/zawody/fb7f0961e98d.webp",
+      "credit": {
+        "author": "Achim Schleuning",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barkeeper_Shaking.jpg"
+      }
+    },
+    {
+      "answer": "barista",
+      "synonyms": [
+        "baristka"
+      ],
+      "image": "zdjecia/zawody/cedfeb254216.webp",
+      "credit": {
+        "author": "James Hoffmann",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WBC-pouring_split.jpg"
+      }
+    },
+    {
+      "answer": "piekarz",
+      "synonyms": [
+        "piekarze"
+      ],
+      "image": "zdjecia/zawody/2e1fb4890bfa.webp",
+      "credit": {
+        "author": "Petty Officer 3rd Class Paul J. Perkins, U.S. Navy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:USS_John_C._Stennis_baker.jpg"
+      }
+    },
+    {
+      "answer": "rzeźnik",
+      "synonyms": [
+        "rzeźnicy"
+      ],
+      "image": "zdjecia/zawody/7322e331f4d2.webp",
+      "credit": {
+        "author": "Fridolin Freudenfett",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_Loves_Mett_P1020898.JPG"
+      }
+    },
+    {
+      "answer": "fryzjer",
+      "synonyms": [
+        "fryzjerzy",
+        "fryzjerka"
+      ],
+      "image": "zdjecia/zawody/9f8f9675d048.webp",
+      "credit": {
+        "author": "Sérgio Savarese",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amanda_Fran%C3%A7ozo_10.jpg"
+      }
+    },
+    {
+      "answer": "krawiec",
+      "synonyms": [
+        "krawcy",
+        "krawcowa"
+      ],
+      "image": "zdjecia/zawody/61c282d07300.webp",
+      "credit": {
+        "author": "photo taken by flickr user Kent Wang",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tailor_at_work.jpg"
+      }
+    },
+    {
+      "answer": "szewc",
+      "synonyms": [
+        "szewcy"
+      ],
+      "image": "zdjecia/zawody/96111278a18d.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Capri_-_7224.jpg"
+      }
+    },
+    {
+      "answer": "kowal",
+      "synonyms": [
+        "kowale"
+      ],
+      "image": "zdjecia/zawody/5f1cf5a0bfed.webp",
+      "credit": {
+        "author": "Moose Jaw Times Herald",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_blacksmith_at_work.jpg"
+      }
+    },
+    {
+      "answer": "stolarz",
+      "synonyms": [
+        "stolarze"
+      ],
+      "image": "zdjecia/zawody/84c91dd92326.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_2566.jpg"
+      }
+    },
+    {
+      "answer": "hydraulik",
+      "synonyms": [
+        "hydraulicy"
+      ],
+      "image": "zdjecia/zawody/c8b9500749e6.webp",
+      "credit": {
+        "author": "photo taken by flickr user rick",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plumber_at_work_(retouched).jpg"
+      }
+    },
+    {
+      "answer": "elektryk",
+      "synonyms": [
+        "elektrycy"
+      ],
+      "image": "zdjecia/zawody/730c97d03607.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:TVA_Linemen.jpg"
+      }
+    },
+    {
+      "answer": "murarz",
+      "synonyms": [
+        "murarze"
+      ],
+      "image": "zdjecia/zawody/63ee1d63bdde.webp",
+      "credit": {
+        "author": "Nicoleon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ma%C3%A7on_en_Alsace.jpg"
+      }
+    },
+    {
+      "answer": "budowlaniec",
+      "synonyms": [
+        "budowlańcy",
+        "robotnik"
+      ],
+      "image": "zdjecia/zawody/7e6397905140.webp",
+      "credit": {
+        "author": "Oregon Department of Transportation",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Viaduct_construction_(8683442563).jpg"
+      }
+    },
+    {
+      "answer": "malarz pokojowy",
+      "synonyms": [
+        "malarz",
+        "malarze"
+      ],
+      "image": "zdjecia/zawody/2a0fd9540322.webp",
+      "credit": {
+        "author": "Adrian Pingstone ( Arpingstone )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Painter_paints_a_room_arp.jpg"
+      }
+    },
+    {
+      "answer": "spawacz",
+      "synonyms": [
+        "spawacze"
+      ],
+      "image": "zdjecia/zawody/449ca40b21e3.webp",
+      "credit": {
+        "author": "Mostafa ali 96",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Welder_in_Egypt.jpg"
+      }
+    },
+    {
+      "answer": "mechanik",
+      "synonyms": [
+        "mechanicy"
+      ],
+      "image": "zdjecia/zawody/0bc0cb88cb28.webp",
+      "credit": {
+        "author": "Obsuser",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D0%BD%D0%B8%D1%86%D0%B0_20190815_141943.jpg"
+      }
+    },
+    {
+      "answer": "górnik",
+      "synonyms": [
+        "górnicy"
+      ],
+      "image": "zdjecia/zawody/9d6ec6b726a1.webp",
+      "credit": {
+        "author": "Fabio Walser",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trepca_Miners_(24876825).jpeg"
+      }
+    },
+    {
+      "answer": "rolnik",
+      "synonyms": [
+        "rolnicy",
+        "gospodarz"
+      ],
+      "image": "zdjecia/zawody/2c2a031d4647.webp",
+      "credit": {
+        "author": "Hinrich",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ueberladewagen.jpg"
+      }
+    },
+    {
+      "answer": "ogrodnik",
+      "synonyms": [
+        "ogrodnicy",
+        "ogrodniczka"
+      ],
+      "image": "zdjecia/zawody/a7616c314af3.webp",
+      "credit": {
+        "author": "Mariegriffiths at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Gardening.jpg"
+      }
+    },
+    {
+      "answer": "rybak",
+      "synonyms": [
+        "rybacy"
+      ],
+      "image": "zdjecia/zawody/5d182148d8fd.webp",
+      "credit": {
+        "author": "svajcr",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:051027_Rybolov_Jesenice_0010.JPG"
+      }
+    },
+    {
+      "answer": "leśnik",
+      "synonyms": [
+        "leśnicy"
+      ],
+      "image": "zdjecia/zawody/d16d53fca834.webp",
+      "credit": {
+        "author": "U.S. Army Corps of Engineers Norfolk District",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Norfolk_District_foresters_manage_unique_Army_program.jpg"
+      }
+    },
+    {
+      "answer": "pszczelarz",
+      "synonyms": [
+        "pszczelarze"
+      ],
+      "image": "zdjecia/zawody/c4b7ce9dc4e3.webp",
+      "credit": {
+        "author": "Michael Gäbler",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beekeeper_keeping_bees.jpg"
+      }
+    },
+    {
+      "answer": "pilot",
+      "synonyms": [
+        "piloci",
+        "pilotka"
+      ],
+      "image": "zdjecia/zawody/19a538a98e60.webp",
+      "credit": {
+        "author": "Master Sgt. Lance Cheung, U.S. Air Force",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_060803-F-2907C-107.jpg"
+      }
+    },
+    {
+      "answer": "stewardesa",
+      "synonyms": [
+        "stewardesy",
+        "steward"
+      ],
+      "image": "zdjecia/zawody/0496027af372.webp",
+      "credit": {
+        "author": "Austrian Airlines",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:An_Austrian_Airlines_flight_attendant_serving_refreshments_to_passengers.jpg"
+      }
+    },
+    {
+      "answer": "kierowca autobusu",
+      "synonyms": [
+        "kierowca",
+        "kierowcy"
+      ],
+      "image": "zdjecia/zawody/5968a2ce528f.webp",
+      "credit": {
+        "author": "NPS Photo / Emily Mesner",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Denali_transit_bus_driver_Gary_at_the_Teklanika_Rest_Stop_on_Aug._29,_2019._(b80fe622-4d79-447e-8e36-1b647ef074e9).JPG"
+      }
+    },
+    {
+      "answer": "maszynista",
+      "synonyms": [
+        "maszyniści"
+      ],
+      "image": "zdjecia/zawody/8190507b9840.webp",
+      "credit": {
+        "author": "Raaberbahn AG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lokf%C3%BChrer_im_F%C3%BChrerstand.jpg"
+      }
+    },
+    {
+      "answer": "marynarz",
+      "synonyms": [
+        "marynarze"
+      ],
+      "image": "zdjecia/zawody/016ac8ba6ddb.webp",
+      "credit": {
+        "author": "U.S. Navy photo by Photographer's Mate 1st Class Michael Moriatis",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Five_US_Navy_petty_officers_in_uniform.jpg"
+      }
+    },
+    {
+      "answer": "astronauta",
+      "synonyms": [
+        "astronauci",
+        "kosmonauta",
+        "kosmonauci"
+      ],
+      "image": "zdjecia/zawody/a4201c06beb1.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg"
+      }
+    },
+    {
+      "answer": "żołnierz",
+      "synonyms": [
+        "żołnierze"
+      ],
+      "image": "zdjecia/zawody/5299f82e47f4.webp",
+      "credit": {
+        "author": "Argentina.gob.ar (Government of Argentina)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exposici%C3%B3n_militar_argentina-1.jpg"
+      }
+    },
+    {
+      "answer": "sędzia",
+      "synonyms": [
+        "sędziowie",
+        "sędzina"
+      ],
+      "image": "zdjecia/zawody/9e81befe4022.webp",
+      "credit": {
+        "author": "photo taken by flickr user maveric2003",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Miles_Ehrlich,_judge.jpg"
+      }
+    },
+    {
+      "answer": "fotograf",
+      "synonyms": [
+        "fotografowie",
+        "fotografka"
+      ],
+      "image": "zdjecia/zawody/a9769bd0a92a.webp",
+      "credit": {
+        "author": "Stromcarlson",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Photographer_in_Calgary.jpg"
+      }
+    },
+    {
+      "answer": "dziennikarz",
+      "synonyms": [
+        "dziennikarze",
+        "dziennikarka",
+        "reporter"
+      ],
+      "image": "zdjecia/zawody/bd12611333e3.webp",
+      "credit": {
+        "author": "Jonut",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reporter_from_CN8_at_the_Petco_gas_explosion_20050304.jpg"
+      }
+    },
+    {
+      "answer": "naukowiec",
+      "synonyms": [
+        "naukowcy",
+        "chemik"
+      ],
+      "image": "zdjecia/zawody/a754fb7ec1e2.webp",
+      "credit": {
+        "author": "Rhoda Baer (Photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Researchers_in_laboratory.jpg"
+      }
+    },
+    {
+      "answer": "archeolog",
+      "synonyms": [
+        "archeolodzy"
+      ],
+      "image": "zdjecia/zawody/22d70be528a6.webp",
+      "credit": {
+        "author": "Santabiblia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clavo_de_fundaci%C3%B3n.JPG"
+      }
+    },
+    {
+      "answer": "listonosz",
+      "synonyms": [
+        "listonosze",
+        "listonoszka"
+      ],
+      "image": "zdjecia/zawody/2379adacbf6f.webp",
+      "credit": {
+        "author": "Benno Rothenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meitar_Collection_(997008136723305171).jpg"
+      }
+    },
+    {
+      "answer": "kominiarz",
+      "synonyms": [
+        "kominiarze"
+      ],
+      "image": "zdjecia/zawody/5e9a4c35b892.webp",
+      "credit": {
+        "author": "Pilekjaer",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Chimney_sweep.JPG"
+      }
+    },
+    {
+      "answer": "garncarz",
+      "synonyms": [
+        "garncarze"
+      ],
+      "image": "zdjecia/zawody/77b2bf640c59.webp",
+      "credit": {
+        "author": "Oriel",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pottenbakkersschijf.JPG"
+      }
+    },
+    {
+      "answer": "ratownik",
+      "synonyms": [
+        "ratownicy",
+        "ratownik wodny"
+      ],
+      "image": "zdjecia/zawody/12e17f5c979d.webp",
+      "credit": {
+        "author": "Maria Moreno from Figueres, Girona",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barcelona%27s_lifeguard.jpg"
+      }
+    },
+    {
+      "answer": "klaun",
+      "synonyms": [
+        "klauni",
+        "clown"
+      ],
+      "image": "zdjecia/zawody/af01143b2fba.webp",
+      "credit": {
+        "author": "WMC2207",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Clown_costume.jpg"
+      }
+    }
+  ]
+}

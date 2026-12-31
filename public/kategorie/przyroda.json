@@ -1,0 +1,766 @@
+{
+  "id": "przyroda",
+  "name": "Przyroda i pogoda",
+  "items": [
+    {
+      "answer": "tęcza",
+      "synonyms": [
+        "tęcze"
+      ],
+      "image": "zdjecia/przyroda/ef7b6b91c800.webp",
+      "credit": {
+        "author": "Wing-Chi Poon",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:WhereRainbowRises.jpg"
+      }
+    },
+    {
+      "answer": "błyskawica",
+      "synonyms": [
+        "błyskawice",
+        "piorun",
+        "pioruny",
+        "burza"
+      ],
+      "image": "zdjecia/przyroda/371244e1b267.webp",
+      "credit": {
+        "author": "Ziemor at Polish Wikipedia",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C5%82yskawica.jpg"
+      }
+    },
+    {
+      "answer": "tornado",
+      "synonyms": [
+        "trąba powietrzna"
+      ],
+      "image": "zdjecia/przyroda/8b9f704e1ba5.webp",
+      "credit": {
+        "author": "Justin Hobson ( Justin1569 at English Wikipedia )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg"
+      }
+    },
+    {
+      "answer": "huragan",
+      "synonyms": [
+        "huragany",
+        "cyklon"
+      ],
+      "image": "zdjecia/przyroda/0eb0054cc5fc.webp",
+      "credit": {
+        "author": "Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm lens, and is provided by the Earth Observations Laboratory, Johnson Space Center.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG"
+      }
+    },
+    {
+      "answer": "chmura",
+      "synonyms": [
+        "chmury"
+      ],
+      "image": "zdjecia/przyroda/a1d45bc9e72c.webp",
+      "credit": {
+        "author": "Gianfranco",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuvola503.jpg"
+      }
+    },
+    {
+      "answer": "mgła",
+      "synonyms": [
+        "mgły"
+      ],
+      "image": "zdjecia/przyroda/10650ef4ebe4.webp",
+      "credit": {
+        "author": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:07_Driving_in_fog_-_car_in_low_visibility_dangerous_weather_conditions.jpg"
+      }
+    },
+    {
+      "answer": "deszcz",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/d0fa804d976a.webp",
+      "credit": {
+        "author": "Sillerkiil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vihmavarjuga_jalak%C3%A4ija_Sossi_m%C3%A4el_Tallinnas._2016._aasta_aprill..jpg"
+      }
+    },
+    {
+      "answer": "śnieg",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/0f18500e0af6.webp",
+      "credit": {
+        "author": "Psy guy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snow_Scene_at_Shipka_Pass_1.JPG"
+      }
+    },
+    {
+      "answer": "płatek śniegu",
+      "synonyms": [
+        "śnieżynka",
+        "płatki śniegu"
+      ],
+      "image": "zdjecia/przyroda/16316a88dfa3.webp",
+      "credit": {
+        "author": "Michael from U.S.A.",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowflake_-_Microphotograph_by_artgeek.jpg"
+      }
+    },
+    {
+      "answer": "grad",
+      "synonyms": [
+        "gradobicie"
+      ],
+      "image": "zdjecia/przyroda/8fbe056989a4.webp",
+      "credit": {
+        "author": "Kevain25460",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gr%C3%AAle.jpg"
+      }
+    },
+    {
+      "answer": "szron",
+      "synonyms": [
+        "szadź"
+      ],
+      "image": "zdjecia/przyroda/daa798addb02.webp",
+      "credit": {
+        "author": "Przykuta",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoar_frost_456.jpg"
+      }
+    },
+    {
+      "answer": "sopel",
+      "synonyms": [
+        "sople",
+        "sopel lodu"
+      ],
+      "image": "zdjecia/przyroda/20e0044c9d95.webp",
+      "credit": {
+        "author": "W.carter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ice_formations_2.jpg"
+      }
+    },
+    {
+      "answer": "zorza polarna",
+      "synonyms": [
+        "zorza"
+      ],
+      "image": "zdjecia/przyroda/90a943708927.webp",
+      "credit": {
+        "author": "Flickr user: Gunnar Hildonen https://www.flickr.com/people/48746111@N04/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Northern_lights_in_Tromsoe.jpg"
+      }
+    },
+    {
+      "answer": "zachód słońca",
+      "synonyms": [
+        "wschód słońca"
+      ],
+      "image": "zdjecia/przyroda/0817a66a0801.webp",
+      "credit": {
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunset_2007-1.jpg"
+      }
+    },
+    {
+      "answer": "słońce",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/c0dd67ef3df9.webp",
+      "credit": {
+        "author": "NASA/SDO (AIA)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+      }
+    },
+    {
+      "answer": "księżyc",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/845224ed4da1.webp",
+      "credit": {
+        "author": "Gregory H. Revera",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+      }
+    },
+    {
+      "answer": "zaćmienie słońca",
+      "synonyms": [
+        "zaćmienie"
+      ],
+      "image": "zdjecia/przyroda/22c50fb12752.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg"
+      }
+    },
+    {
+      "answer": "kometa",
+      "synonyms": [
+        "komety"
+      ],
+      "image": "zdjecia/przyroda/d6638c9d7202.webp",
+      "credit": {
+        "author": "Philipp Salzgeber",
+        "license": "CC BY-SA 2.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg"
+      }
+    },
+    {
+      "answer": "droga mleczna",
+      "synonyms": [
+        "galaktyka"
+      ],
+      "image": "zdjecia/przyroda/b69f891ae8e3.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_infrared.jpg"
+      }
+    },
+    {
+      "answer": "wulkan",
+      "synonyms": [
+        "wulkany"
+      ],
+      "image": "zdjecia/przyroda/18d4492bdb9c.webp",
+      "credit": {
+        "author": "Cyrus Read Geophysicist USGS, Alaska Volcano Observatory cread@usgs.gov",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg"
+      }
+    },
+    {
+      "answer": "lawa",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/11bc9a8ddb07.webp",
+      "credit": {
+        "author": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:001_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Photo_by_Giles_Laurent.jpg"
+      }
+    },
+    {
+      "answer": "gejzer",
+      "synonyms": [
+        "gejzery"
+      ],
+      "image": "zdjecia/przyroda/347d64900c7f.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_1555_Pohutu_Geyser_in_Whakarewarewa_(Whaka),_New_Zealand.jpg"
+      }
+    },
+    {
+      "answer": "góry",
+      "synonyms": [
+        "góra",
+        "szczyt"
+      ],
+      "image": "zdjecia/przyroda/1749ac0f8b99.webp",
+      "credit": {
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg"
+      }
+    },
+    {
+      "answer": "jaskinia",
+      "synonyms": [
+        "jaskinie",
+        "grota"
+      ],
+      "image": "zdjecia/przyroda/f009d3ac0893.webp",
+      "credit": {
+        "author": "Dave Bunnell / Under Earth Images",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_lava_tube.jpg"
+      }
+    },
+    {
+      "answer": "stalaktyt",
+      "synonyms": [
+        "stalaktyty",
+        "stalagmity",
+        "stalagmit"
+      ],
+      "image": "zdjecia/przyroda/c4471d0eb0d8.webp",
+      "credit": {
+        "author": "ARBAY",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stalactites_at_blue_john_images_2006.JPG"
+      }
+    },
+    {
+      "answer": "kanion",
+      "synonyms": [
+        "kaniony",
+        "wąwóz"
+      ],
+      "image": "zdjecia/przyroda/de6fb7a29ec9.webp",
+      "credit": {
+        "author": "Workman",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_canyons.jpg"
+      }
+    },
+    {
+      "answer": "klif",
+      "synonyms": [
+        "klify"
+      ],
+      "image": "zdjecia/przyroda/ff97285c5915.webp",
+      "credit": {
+        "author": "R Torres",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Isla_de_Mona,_Puerto_Rico.jpg"
+      }
+    },
+    {
+      "answer": "wodospad",
+      "synonyms": [
+        "wodospady"
+      ],
+      "image": "zdjecia/przyroda/2e3ff426ade1.webp",
+      "credit": {
+        "author": "PortalVeneza.com.br",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cachoeira_do_Bianchini_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "rzeka",
+      "synonyms": [
+        "rzeki"
+      ],
+      "image": "zdjecia/przyroda/ab7f90f1e46b.webp",
+      "credit": {
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_golden_hour_between_Don_Det_and_Don_Khon_Laos.jpg"
+      }
+    },
+    {
+      "answer": "jezioro",
+      "synonyms": [
+        "jeziora"
+      ],
+      "image": "zdjecia/przyroda/a3ac6ae1f239.webp",
+      "credit": {
+        "author": "Myrabella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gentau_Pic_du_Midi_Ossau.jpg"
+      }
+    },
+    {
+      "answer": "morze",
+      "synonyms": [
+        "ocean"
+      ],
+      "image": "zdjecia/przyroda/f5daffeb4a50.webp",
+      "credit": {
+        "author": "Brocken Inaglory",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocean_beach_at_low_tide_against_the_sun.jpg"
+      }
+    },
+    {
+      "answer": "fala",
+      "synonyms": [
+        "fale"
+      ],
+      "image": "zdjecia/przyroda/b04e59fbc66d.webp",
+      "credit": {
+        "author": "Jon Sullivan",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wellenreiten.jpg"
+      }
+    },
+    {
+      "answer": "plaża",
+      "synonyms": [
+        "plaże"
+      ],
+      "image": "zdjecia/przyroda/7a4d0699088b.webp",
+      "credit": {
+        "author": "Dave Naithani",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyams_Beach,_Jervis_Bay,_Australia.jpg"
+      }
+    },
+    {
+      "answer": "wyspa",
+      "synonyms": [
+        "wyspy"
+      ],
+      "image": "zdjecia/przyroda/ad3e01e0b40a.webp",
+      "credit": {
+        "author": "Earth Sciences and Image Analysis, NASA-Johnson Space Center",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Oahu.jpg"
+      }
+    },
+    {
+      "answer": "rafa koralowa",
+      "synonyms": [
+        "rafa",
+        "koralowiec",
+        "rafy koralowe"
+      ],
+      "image": "zdjecia/przyroda/d27fb5f8b244.webp",
+      "credit": {
+        "author": "Toby Hudson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg"
+      }
+    },
+    {
+      "answer": "góra lodowa",
+      "synonyms": [
+        "góry lodowe"
+      ],
+      "image": "zdjecia/przyroda/3c61d08ed03d.webp",
+      "credit": {
+        "author": "AWeith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg"
+      }
+    },
+    {
+      "answer": "lodowiec",
+      "synonyms": [
+        "lodowce"
+      ],
+      "image": "zdjecia/przyroda/cc9ebdf20b08.webp",
+      "credit": {
+        "author": "Luca Galuzzi ( Lucag )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+      }
+    },
+    {
+      "answer": "pustynia",
+      "synonyms": [
+        "pustynie"
+      ],
+      "image": "zdjecia/przyroda/c4312e04ed5c.webp",
+      "credit": {
+        "author": "giomodica",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Deserto_libico_-_Driving_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "wydma",
+      "synonyms": [
+        "wydmy"
+      ],
+      "image": "zdjecia/przyroda/d1553ac283f9.webp",
+      "credit": {
+        "author": "Gilmour82",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sahara_tunisino.jpg"
+      }
+    },
+    {
+      "answer": "oaza",
+      "synonyms": [
+        "oazy"
+      ],
+      "image": "zdjecia/przyroda/cea2e80aa919.webp",
+      "credit": {
+        "author": "Sfivat",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg"
+      }
+    },
+    {
+      "answer": "las",
+      "synonyms": [
+        "lasy"
+      ],
+      "image": "zdjecia/przyroda/db4c36b4290c.webp",
+      "credit": {
+        "author": "H2OMy at de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Herbstwald_bei_H%C3%BClshof_Gem._Bad_Endbach.jpg"
+      }
+    },
+    {
+      "answer": "dżungla",
+      "synonyms": [
+        "las tropikalny",
+        "dżungle"
+      ],
+      "image": "zdjecia/przyroda/4fc9203e8638.webp",
+      "credit": {
+        "author": "Sascha Grabow www.saschagrabow.com",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:South_American_jungle_photograph.jpg"
+      }
+    },
+    {
+      "answer": "bagno",
+      "synonyms": [
+        "bagna",
+        "mokradła"
+      ],
+      "image": "zdjecia/przyroda/82eadbf098d8.webp",
+      "credit": {
+        "author": "Bernd Schade",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Briesetal_bei_Briese.JPG"
+      }
+    },
+    {
+      "answer": "łąka",
+      "synonyms": [
+        "łąki"
+      ],
+      "image": "zdjecia/przyroda/d066ab8cbf35.webp",
+      "credit": {
+        "author": "Артём Полоз",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%83%D0%B3_%D0%B2_%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B53.JPG"
+      }
+    },
+    {
+      "answer": "sawanna",
+      "synonyms": [
+        "sawanny"
+      ],
+      "image": "zdjecia/przyroda/9501f243151b.webp",
+      "credit": {
+        "author": "ProfessorX",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarangire-Natpark800600.jpg"
+      }
+    },
+    {
+      "answer": "lawina",
+      "synonyms": [
+        "lawiny"
+      ],
+      "image": "zdjecia/przyroda/b83c404c1d0b.webp",
+      "credit": {
+        "author": "Jaan Künnap",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laviin_MAL-Pamir_85_02.jpg"
+      }
+    },
+    {
+      "answer": "powódź",
+      "synonyms": [
+        "powodzie"
+      ],
+      "image": "zdjecia/przyroda/e6be4ee47ae5.webp",
+      "credit": {
+        "author": "AP Photo/U.S. Coast Guard, Petty Officer 2nd Class Kyle Niemi",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:KatrinaNewOrleansFlooded_edit2.jpg"
+      }
+    },
+    {
+      "answer": "susza",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/8ebbccaa84ab.webp",
+      "credit": {
+        "author": "Pmau",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_de_l%27Entonnoir_-_img_49473.jpg"
+      }
+    },
+    {
+      "answer": "burza piaskowa",
+      "synonyms": [],
+      "image": "zdjecia/przyroda/54ab6a5c1676.webp",
+      "credit": {
+        "author": "Arya Barznji M. Baghdad, Iraqi National Republian Guard Corps.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandstorm_in_Al_Asad,_Iraq.jpg"
+      }
+    },
+    {
+      "answer": "pożar lasu",
+      "synonyms": [
+        "pożar"
+      ],
+      "image": "zdjecia/przyroda/0e29e2a0d538.webp",
+      "credit": {
+        "author": "U.S. Forest Service- Pacific Northwest Region",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lick_Fire_on_the_Umatilla_National_Forest_burning_at_night.jpg"
+      }
+    },
+    {
+      "answer": "muszla",
+      "synonyms": [
+        "muszle",
+        "muszelka"
+      ],
+      "image": "zdjecia/przyroda/824a524d5f7f.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Bricktop assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Cypraecassis_rufa_ventral_view.jpg"
+      }
+    },
+    {
+      "answer": "bursztyn",
+      "synonyms": [
+        "bursztyny"
+      ],
+      "image": "zdjecia/przyroda/4ab3a2c3add5.webp",
+      "credit": {
+        "author": "Didier Desouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ambre_Moustique.jpg"
+      }
+    },
+    {
+      "answer": "kryształ",
+      "synonyms": [
+        "kryształy",
+        "kwarc"
+      ],
+      "image": "zdjecia/przyroda/6e153e400e00.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg"
+      }
+    },
+    {
+      "answer": "diament",
+      "synonyms": [
+        "diamenty",
+        "brylant"
+      ],
+      "image": "zdjecia/przyroda/3da285ecda60.webp",
+      "credit": {
+        "author": "Géry PARENT",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Diamond_1.jpg"
+      }
+    },
+    {
+      "answer": "skamieniałość",
+      "synonyms": [
+        "skamieniałości",
+        "amonit"
+      ],
+      "image": "zdjecia/przyroda/b0ef4b8bdf60.webp",
+      "credit": {
+        "author": "Hectonichus",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arietitidae_-_Asteroceras_obtusum.JPG"
+      }
+    },
+    {
+      "answer": "pajęczyna",
+      "synonyms": [
+        "pajęczyny"
+      ],
+      "image": "zdjecia/przyroda/3c6e3a1bf372.webp",
+      "credit": {
+        "author": "Stephencdickson",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_classic_circular_form_spider%27s_web.jpg"
+      }
+    },
+    {
+      "answer": "gniazdo",
+      "synonyms": [
+        "gniazda"
+      ],
+      "image": "zdjecia/przyroda/fb3e4e2f8637.webp",
+      "credit": {
+        "author": "Ryan Hodnett",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bird_Nest_-_Guelph.jpg"
+      }
+    },
+    {
+      "answer": "mrowisko",
+      "synonyms": [
+        "mrowiska",
+        "kopiec"
+      ],
+      "image": "zdjecia/przyroda/6869949ffa1e.webp",
+      "credit": {
+        "author": "Adam Hauner at Czech Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mravenist%C4%9B,_Hlineck%C3%BD_les,_H%C5%99e%C5%A1ihlavsk%C3%A1.jpg"
+      }
+    }
+  ]
+}

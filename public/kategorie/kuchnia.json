@@ -1,0 +1,733 @@
+{
+  "id": "kuchnia",
+  "name": "W kuchni",
+  "items": [
+    {
+      "answer": "lodówka",
+      "synonyms": [
+        "lodówki"
+      ],
+      "image": "zdjecia/kuchnia/411f6867a742.webp",
+      "credit": {
+        "author": "LGEPR",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90,_%E2%80%98%EC%98%AC%ED%95%B4%EC%9D%98_%EB%85%B9%EC%83%89%EC%83%81%ED%92%88%E2%80%99_%EC%97%85%EA%B3%84_%EC%B5%9C%EB%8B%A4_%EC%88%98%EC%83%81.jpg"
+      }
+    },
+    {
+      "answer": "zmywarka",
+      "synonyms": [
+        "zmywarki"
+      ],
+      "image": "zdjecia/kuchnia/be5203d0ce14.webp",
+      "credit": {
+        "author": "The original uploader was Tim Simms at German Wikipedia .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Geschirrspuelmaschine.JPG"
+      }
+    },
+    {
+      "answer": "piekarnik",
+      "synonyms": [
+        "piekarniki",
+        "piec"
+      ],
+      "image": "zdjecia/kuchnia/5df88cb6f0f2.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Reunificaci%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_28.JPG"
+      }
+    },
+    {
+      "answer": "kuchenka mikrofalowa",
+      "synonyms": [
+        "mikrofalówka",
+        "mikrofala",
+        "mikrofalówki"
+      ],
+      "image": "zdjecia/kuchnia/bbf0a3f79a73.webp",
+      "credit": {
+        "author": "Mrbeastmodeallday",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg"
+      }
+    },
+    {
+      "answer": "kuchenka gazowa",
+      "synonyms": [
+        "kuchenka",
+        "kuchenki",
+        "płyta gazowa"
+      ],
+      "image": "zdjecia/kuchnia/e54adc11da4d.webp",
+      "credit": {
+        "author": "Ivan Radic",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gas_stove_flame.jpg"
+      }
+    },
+    {
+      "answer": "czajnik",
+      "synonyms": [
+        "czajniki"
+      ],
+      "image": "zdjecia/kuchnia/4d37ee3caa56.webp",
+      "credit": {
+        "author": "Julo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Czajnik.z.gwizdkiem.na.kuchni.gazowej.JPG"
+      }
+    },
+    {
+      "answer": "czajniczek",
+      "synonyms": [
+        "czajniczki",
+        "imbryk",
+        "dzbanek do herbaty"
+      ],
+      "image": "zdjecia/kuchnia/e4b5c132b4eb.webp",
+      "credit": {
+        "author": "CARLOS TEIXIDOR CADENAS",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tetera_marroqu%C3%AD_met%C3%A1lica,_para_servir_t%C3%A9_verde.JPG"
+      }
+    },
+    {
+      "answer": "ekspres do kawy",
+      "synonyms": [
+        "ekspres",
+        "ekspresy"
+      ],
+      "image": "zdjecia/kuchnia/2977d22e6934.webp",
+      "credit": {
+        "author": "Galletta",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_coule.jpg"
+      }
+    },
+    {
+      "answer": "kawiarka",
+      "synonyms": [
+        "kawiarki"
+      ],
+      "image": "zdjecia/kuchnia/9b9b1f5beb17.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moka_KILT._01.jpg"
+      }
+    },
+    {
+      "answer": "toster",
+      "synonyms": [
+        "tostery",
+        "opiekacz"
+      ],
+      "image": "zdjecia/kuchnia/2ca5cbd6d0ae.webp",
+      "credit": {
+        "author": "MichalPL",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:OK._Toaster.jpg"
+      }
+    },
+    {
+      "answer": "gofrownica",
+      "synonyms": [
+        "gofrownice"
+      ],
+      "image": "zdjecia/kuchnia/33ff008c66d0.webp",
+      "credit": {
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg"
+      }
+    },
+    {
+      "answer": "blender",
+      "synonyms": [
+        "blendery"
+      ],
+      "image": "zdjecia/kuchnia/ff1109e6766d.webp",
+      "credit": {
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WMF_Kult_X_Standmixer-4157.jpg"
+      }
+    },
+    {
+      "answer": "mikser",
+      "synonyms": [
+        "miksery"
+      ],
+      "image": "zdjecia/kuchnia/4dbbd442ca0b.webp",
+      "credit": {
+        "author": "Donovan Govan.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Handheld_Electric_Beater.jpg"
+      }
+    },
+    {
+      "answer": "patelnia",
+      "synonyms": [
+        "patelnie"
+      ],
+      "image": "zdjecia/kuchnia/304ef6ff5fbc.webp",
+      "credit": {
+        "author": "Michiel1972 at Dutch Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Koekenpan.jpg"
+      }
+    },
+    {
+      "answer": "wok",
+      "synonyms": [
+        "woki"
+      ],
+      "image": "zdjecia/kuchnia/622b88d409c6.webp",
+      "credit": {
+        "author": "The Pocket from Nanjin , China",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wok_cooking_and_the_heat_source_by_The_Pocket_in_Nanjing.jpg"
+      }
+    },
+    {
+      "answer": "garnek",
+      "synonyms": [
+        "garnki"
+      ],
+      "image": "zdjecia/kuchnia/2d812c9bcd93.webp",
+      "credit": {
+        "author": "Photograph: Frank C. Müller , Baden-Baden",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Toepfe_(fcm).jpg"
+      }
+    },
+    {
+      "answer": "szybkowar",
+      "synonyms": [
+        "szybkowary"
+      ],
+      "image": "zdjecia/kuchnia/0711810014b0.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Super_Cocotte_decor_SEB-MGR_Lyon-IMG_9918.jpg"
+      }
+    },
+    {
+      "answer": "talerz",
+      "synonyms": [
+        "talerze"
+      ],
+      "image": "zdjecia/kuchnia/b5002e131c94.webp",
+      "credit": {
+        "author": "Egan Snow",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Unglazed_plates.jpg"
+      }
+    },
+    {
+      "answer": "miska",
+      "synonyms": [
+        "miski"
+      ],
+      "image": "zdjecia/kuchnia/8d656d619e64.webp",
+      "credit": {
+        "author": "Bertramz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gdah1.jpg"
+      }
+    },
+    {
+      "answer": "filiżanka",
+      "synonyms": [
+        "filiżanki"
+      ],
+      "image": "zdjecia/kuchnia/137771cd6766.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Ceramika_boles%C5%82awiecka_(3).jpg"
+      }
+    },
+    {
+      "answer": "kubek",
+      "synonyms": [
+        "kubki"
+      ],
+      "image": "zdjecia/kuchnia/d59aefb43048.webp",
+      "credit": {
+        "author": "Tamás Mészöly",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_gifts_5.jpg"
+      }
+    },
+    {
+      "answer": "kieliszek",
+      "synonyms": [
+        "kieliszki",
+        "kieliszek do wina"
+      ],
+      "image": "zdjecia/kuchnia/8ac0322312bb.webp",
+      "credit": {
+        "author": "Davide Restivo from Lenzburg, Aarau, Switzerland",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_glass_of_red_wine.jpg"
+      }
+    },
+    {
+      "answer": "kufel",
+      "synonyms": [
+        "kufle"
+      ],
+      "image": "zdjecia/kuchnia/164a9a0042b3.webp",
+      "credit": {
+        "author": "Jaypee",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pot_%C3%A0_bi%C3%A8re_allemand_1895_adieux_%C3%A0_la_soubrette.jpg"
+      }
+    },
+    {
+      "answer": "dzbanek",
+      "synonyms": [
+        "dzbanki",
+        "dzban"
+      ],
+      "image": "zdjecia/kuchnia/e07d5eae9123.webp",
+      "credit": {
+        "author": "r Goldi64",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KrugSteinzeug.jpg"
+      }
+    },
+    {
+      "answer": "butelka",
+      "synonyms": [
+        "butelki"
+      ],
+      "image": "zdjecia/kuchnia/7f713fd42973.webp",
+      "credit": {
+        "author": "Aurélien Mole",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bouteille.jpg"
+      }
+    },
+    {
+      "answer": "słoik",
+      "synonyms": [
+        "słoiki"
+      ],
+      "image": "zdjecia/kuchnia/38bb923b0d94.webp",
+      "credit": {
+        "author": "Dwight Burdette",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mason_Jar_with_Screw_Top.JPG"
+      }
+    },
+    {
+      "answer": "termos",
+      "synonyms": [
+        "termosy"
+      ],
+      "image": "zdjecia/kuchnia/d3f48cadf1eb.webp",
+      "credit": {
+        "author": "Denae Bedard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thermos.JPG"
+      }
+    },
+    {
+      "answer": "widelec",
+      "synonyms": [
+        "widelce"
+      ],
+      "image": "zdjecia/kuchnia/fafd8ed173b0.webp",
+      "credit": {
+        "author": "Andrés Nieto Porras from Palma de Mallorca, España",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tenedor_(5227350230).jpg"
+      }
+    },
+    {
+      "answer": "łyżka",
+      "synonyms": [
+        "łyżki",
+        "łyżeczka"
+      ],
+      "image": "zdjecia/kuchnia/c934e63d3eb7.webp",
+      "credit": {
+        "author": "Akwugo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngaji.jpg"
+      }
+    },
+    {
+      "answer": "chochla",
+      "synonyms": [
+        "chochle",
+        "nabierka"
+      ],
+      "image": "zdjecia/kuchnia/f779a4601cb1.webp",
+      "credit": {
+        "author": "self",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ladel_aluminium_18j07.JPG"
+      }
+    },
+    {
+      "answer": "nóż kuchenny",
+      "synonyms": [
+        "nóż",
+        "noże"
+      ],
+      "image": "zdjecia/kuchnia/f184993da8dd.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_No%C5%BCe_kuchenne_Gerlach.jpg"
+      }
+    },
+    {
+      "answer": "tasak",
+      "synonyms": [
+        "tasaki"
+      ],
+      "image": "zdjecia/kuchnia/671ebd201ec8.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Couperet_%C3%A0_d%C3%A9biter_les_lapins_04.jpg"
+      }
+    },
+    {
+      "answer": "pałeczki",
+      "synonyms": [
+        "pałeczka"
+      ],
+      "image": "zdjecia/kuchnia/737cec7b9a01.webp",
+      "credit": {
+        "author": "Magohurion",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Comment_tenir_des_baguettes_-_Troisi%C3%A8me_%C3%A9tape.JPG"
+      }
+    },
+    {
+      "answer": "łopatka",
+      "synonyms": [
+        "łopatki"
+      ],
+      "image": "zdjecia/kuchnia/8abcb1d1288e.webp",
+      "credit": {
+        "author": "Cjp24",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Spatulas-lab.jpg"
+      }
+    },
+    {
+      "answer": "trzepaczka",
+      "synonyms": [
+        "trzepaczki",
+        "rózga"
+      ],
+      "image": "zdjecia/kuchnia/b7d9e93d3ff0.webp",
+      "credit": {
+        "author": "Darekm135",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trzepaczka_kuchenna.jpg"
+      }
+    },
+    {
+      "answer": "wałek do ciasta",
+      "synonyms": [
+        "wałek",
+        "wałki"
+      ],
+      "image": "zdjecia/kuchnia/bbfb043a8dfc.webp",
+      "credit": {
+        "author": "NorskPower",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krumkake_rolling_1.jpg"
+      }
+    },
+    {
+      "answer": "tarka",
+      "synonyms": [
+        "tarki"
+      ],
+      "image": "zdjecia/kuchnia/78441151057b.webp",
+      "credit": {
+        "author": "Superbass",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCchenreibe_1.jpg"
+      }
+    },
+    {
+      "answer": "obieraczka",
+      "synonyms": [
+        "obieraczki"
+      ],
+      "image": "zdjecia/kuchnia/6c94200c1d31.webp",
+      "credit": {
+        "author": "Pengo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peeler_01_Pengo.jpg"
+      }
+    },
+    {
+      "answer": "deska do krojenia",
+      "synonyms": [
+        "deski do krojenia",
+        "deska"
+      ],
+      "image": "zdjecia/kuchnia/2ccdfe10b769.webp",
+      "credit": {
+        "author": "Bedinek",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Prk%C3%A9nko.jpg"
+      }
+    },
+    {
+      "answer": "durszlak",
+      "synonyms": [
+        "durszlaki",
+        "cedzak"
+      ],
+      "image": "zdjecia/kuchnia/ececf7b254cb.webp",
+      "credit": {
+        "author": "Hustvedt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plastic_Colander.jpg"
+      }
+    },
+    {
+      "answer": "sitko",
+      "synonyms": [
+        "sitka",
+        "sito"
+      ],
+      "image": "zdjecia/kuchnia/848009380a18.webp",
+      "credit": {
+        "author": "User:BMK",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laboratory_sieves_BMK.jpg"
+      }
+    },
+    {
+      "answer": "korkociąg",
+      "synonyms": [
+        "korkociągi"
+      ],
+      "image": "zdjecia/kuchnia/bc4d42dc4414.webp",
+      "credit": {
+        "author": "David Monniaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Corkscrew_P1150886.jpg"
+      }
+    },
+    {
+      "answer": "otwieracz do konserw",
+      "synonyms": [
+        "otwieracz",
+        "otwieracze"
+      ],
+      "image": "zdjecia/kuchnia/d47231bb25b6.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg"
+      }
+    },
+    {
+      "answer": "dziadek do orzechów",
+      "synonyms": [
+        "dziadki do orzechów"
+      ],
+      "image": "zdjecia/kuchnia/1b2321cbacc6.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Casse-noix_inox_03.jpg"
+      }
+    },
+    {
+      "answer": "praska do czosnku",
+      "synonyms": [
+        "praska",
+        "wyciskarka do czosnku"
+      ],
+      "image": "zdjecia/kuchnia/2334796e5a9c.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Presse-ail_ik%C3%A9a_koncis_01.jpg"
+      }
+    },
+    {
+      "answer": "moździerz",
+      "synonyms": [
+        "moździerze"
+      ],
+      "image": "zdjecia/kuchnia/e78afca6b79f.webp",
+      "credit": {
+        "author": "Dvortygirl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_peppercorns_with_mortar_and_pestle.jpg"
+      }
+    },
+    {
+      "answer": "waga kuchenna",
+      "synonyms": [
+        "waga",
+        "wagi"
+      ],
+      "image": "zdjecia/kuchnia/188cc2378389.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Elektroniczna_waga_kuchenna.jpg"
+      }
+    },
+    {
+      "answer": "solniczka",
+      "synonyms": [
+        "solniczki"
+      ],
+      "image": "zdjecia/kuchnia/12fbf012c7e0.webp",
+      "credit": {
+        "author": "Paul Goyette",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salt,_sugar_and_pepper_shakers.jpg"
+      }
+    },
+    {
+      "answer": "taca",
+      "synonyms": [
+        "tace"
+      ],
+      "image": "zdjecia/kuchnia/9c3344d9242a.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tray.agr.jpg"
+      }
+    },
+    {
+      "answer": "folia aluminiowa",
+      "synonyms": [
+        "folia",
+        "sreberko"
+      ],
+      "image": "zdjecia/kuchnia/c8c96f2e8634.webp",
+      "credit": {
+        "author": "MdeVicente",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Aluminio.jpg"
+      }
+    },
+    {
+      "answer": "serwetka",
+      "synonyms": [
+        "serwetki"
+      ],
+      "image": "zdjecia/kuchnia/e66d74bbdb6a.webp",
+      "credit": {
+        "author": "Pecalux at Luxembourgish Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mongr_Serv_01.jpg"
+      }
+    },
+    {
+      "answer": "gąbka",
+      "synonyms": [
+        "gąbki"
+      ],
+      "image": "zdjecia/kuchnia/6985252fe692.webp",
+      "credit": {
+        "author": "Jiří Sedláček",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_yellow_green_sponge.jpg"
+      }
+    },
+    {
+      "answer": "kosz na śmieci",
+      "synonyms": [
+        "kosz",
+        "śmietnik",
+        "kosze"
+      ],
+      "image": "zdjecia/kuchnia/ce6da7c9d208.webp",
+      "credit": {
+        "author": "Mattes",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Madeira_Samsung_(48).jpg"
+      }
+    },
+    {
+      "answer": "grill",
+      "synonyms": [
+        "grille"
+      ],
+      "image": "zdjecia/kuchnia/a418a2067cee.webp",
+      "credit": {
+        "author": "Owen Kelly, aka Lightfusegetaway at en.wikipedia",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Propane_Gas_Grill.jpg"
+      }
+    }
+  ]
+}

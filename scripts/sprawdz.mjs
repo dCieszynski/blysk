@@ -1,13 +1,9 @@
 // Zatrzymuje publikację, gdy dane kategorii są niepełne albo sprzeczne.
 import { stat } from 'node:fs/promises';
-import { matches, toKey, words } from '../src/game/matcher.ts';
+import { matches, toKey } from '../src/game/matcher.ts';
 import { FOLDER, readJson } from './wspolne.mjs';
 
 const MAX_KB = 300;
-
-// "tenis stołowy" zawiera całe słowo "tenis". To nie pomyłka, bo nikt nie powie tak o tenisie.
-const contains = (name, names) =>
-  names.some((short) => ` ${words(name).join(' ')} `.includes(` ${words(short).join(' ')} `));
 
 const problems = [];
 const index = await readJson(`${FOLDER.categories}/index.json`);
@@ -26,7 +22,8 @@ for (const { id, count } of index) {
       owner.set(toKey(name), answer);
     }
     for (const [j, names] of all.entries()) {
-      const wrong = j !== i && names.find((name) => !contains(name, all[i]) && matches(name, all[i], others));
+      // Porównujemy całe nazwy: na widok kuchenki nikt nie powie „nóż kuchenny”.
+      const wrong = j !== i && names.find((name) => matches(toKey(name), all[i], others));
       if (wrong) problem(answer, `gra zaliczy też "${wrong}"`);
     }
     if (!image.endsWith('.webp')) continue; // emoji z prototypu

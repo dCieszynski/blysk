@@ -1,0 +1,624 @@
+{
+  "id": "zabytki",
+  "name": "Zabytki świata",
+  "items": [
+    {
+      "answer": "wieża eiffla",
+      "synonyms": [
+        "eiffla"
+      ],
+      "image": "zdjecia/zabytki/4b16b0325d5e.webp",
+      "credit": {
+        "author": "Benh LIEU SONG",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+      }
+    },
+    {
+      "answer": "łuk triumfalny",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/6624c4df9eab.webp",
+      "credit": {
+        "author": "ZeusUpsistos",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+      }
+    },
+    {
+      "answer": "katedra notre-dame",
+      "synonyms": [
+        "notre dame"
+      ],
+      "image": "zdjecia/zabytki/ba68f2db4ba2.webp",
+      "credit": {
+        "author": "P e z i",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg"
+      }
+    },
+    {
+      "answer": "wersal",
+      "synonyms": [
+        "pałac w wersalu"
+      ],
+      "image": "zdjecia/zabytki/9b9bc5bfe895.webp",
+      "credit": {
+        "author": "ToucanWings",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_073.jpg"
+      }
+    },
+    {
+      "answer": "luwr",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/193ff9bfe7e6.webp",
+      "credit": {
+        "author": "Benh LIEU SONG ( Flickr )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
+      }
+    },
+    {
+      "answer": "koloseum",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/c614d17b674a.webp",
+      "credit": {
+        "author": "FeaturedPics",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      }
+    },
+    {
+      "answer": "krzywa wieża w pizie",
+      "synonyms": [
+        "krzywa wieża",
+        "wieża w pizie"
+      ],
+      "image": "zdjecia/zabytki/6c5933972e91.webp",
+      "credit": {
+        "author": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Campanile_D%C3%B4me_-_Pise_(IT52)_-_2022-08-31_-_20.jpg"
+      }
+    },
+    {
+      "answer": "fontanna di trevi",
+      "synonyms": [
+        "di trevi"
+      ],
+      "image": "zdjecia/zabytki/71d295d71ad3.webp",
+      "credit": {
+        "author": "NikonZ7II",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg"
+      }
+    },
+    {
+      "answer": "panteon",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/1383e002bc61.webp",
+      "credit": {
+        "author": "NikonZ7II",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+      }
+    },
+    {
+      "answer": "bazylika świętego piotra",
+      "synonyms": [
+        "watykan"
+      ],
+      "image": "zdjecia/zabytki/96ec2564771f.webp",
+      "credit": {
+        "author": "Jebulon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_facade,_Rome,_Italy.jpg"
+      }
+    },
+    {
+      "answer": "big ben",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/0bc726875cb9.webp",
+      "credit": {
+        "author": "Christian David",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+      }
+    },
+    {
+      "answer": "tower bridge",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/06e5c4c75680.webp",
+      "credit": {
+        "author": "Barcex",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:London_-_London_Tower_Bridge_-_140806_171049.jpg"
+      }
+    },
+    {
+      "answer": "stonehenge",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/9bf0f1b3b253.webp",
+      "credit": {
+        "author": "garethwiscombe",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+      }
+    },
+    {
+      "answer": "zamek windsor",
+      "synonyms": [
+        "windsor"
+      ],
+      "image": "zdjecia/zabytki/e70526d068a6.webp",
+      "credit": {
+        "author": "Mike McBey",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_(39968064392).jpg"
+      }
+    },
+    {
+      "answer": "pałac buckingham",
+      "synonyms": [
+        "buckingham"
+      ],
+      "image": "zdjecia/zabytki/02ef9873fd1d.webp",
+      "credit": {
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg"
+      }
+    },
+    {
+      "answer": "brama brandenburska",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/060dd9f62c82.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+      }
+    },
+    {
+      "answer": "zamek neuschwanstein",
+      "synonyms": [
+        "neuschwanstein"
+      ],
+      "image": "zdjecia/zabytki/4cd99790d565.webp",
+      "credit": {
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+      }
+    },
+    {
+      "answer": "katedra w kolonii",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/e945014289e0.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg"
+      }
+    },
+    {
+      "answer": "sagrada familia",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/35992e6bc7ee.webp",
+      "credit": {
+        "author": "Canaan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg"
+      }
+    },
+    {
+      "answer": "alhambra",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/755552a491b7.webp",
+      "credit": {
+        "author": "Jebulon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg"
+      }
+    },
+    {
+      "answer": "akropol",
+      "synonyms": [
+        "partenon"
+      ],
+      "image": "zdjecia/zabytki/e74c2b0a4f3f.webp",
+      "credit": {
+        "author": "Steve Swayne",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+      }
+    },
+    {
+      "answer": "statua wolności",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/a2da3bde1c5c.webp",
+      "credit": {
+        "author": "Christian David",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_a_sightseeing_boat,_Liberty_Island,_New_York.jpg"
+      }
+    },
+    {
+      "answer": "most golden gate",
+      "synonyms": [
+        "golden gate"
+      ],
+      "image": "zdjecia/zabytki/3540a0dc001f.webp",
+      "credit": {
+        "author": "Rich Niewiroski Jr.",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg"
+      }
+    },
+    {
+      "answer": "góra rushmore",
+      "synonyms": [
+        "mount rushmore"
+      ],
+      "image": "zdjecia/zabytki/46c25cd6a742.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg"
+      }
+    },
+    {
+      "answer": "biały dom",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/54d84cae4f67.webp",
+      "credit": {
+        "author": "Martin Falbisoner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_House_north_side.JPG"
+      }
+    },
+    {
+      "answer": "empire state building",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/47a3661ee8d0.webp",
+      "credit": {
+        "author": "Domenico Convertini from Zurich, Schweiz",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_from_Rockefeller_Center_(51197886181)_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "machu picchu",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/bbe034c138d4.webp",
+      "credit": {
+        "author": "Draceane",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+      }
+    },
+    {
+      "answer": "chichén itzá",
+      "synonyms": [
+        "chichen itza"
+      ],
+      "image": "zdjecia/zabytki/47173dd9027d.webp",
+      "credit": {
+        "author": "Daniel Schwen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+      }
+    },
+    {
+      "answer": "posągi z wyspy wielkanocnej",
+      "synonyms": [
+        "moai",
+        "wyspa wielkanocna"
+      ],
+      "image": "zdjecia/zabytki/c8148bdaf4fd.webp",
+      "credit": {
+        "author": "Rivi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"
+      }
+    },
+    {
+      "answer": "piramidy w gizie",
+      "synonyms": [
+        "piramidy",
+        "piramida cheopsa",
+        "piramida"
+      ],
+      "image": "zdjecia/zabytki/4d539d687283.webp",
+      "credit": {
+        "author": "Douwe C. van der Zee",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+      }
+    },
+    {
+      "answer": "sfinks",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/2969176f0ede.webp",
+      "credit": {
+        "author": "MusikAnimal",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_May_2015.JPG"
+      }
+    },
+    {
+      "answer": "petra",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/81560fe28a31.webp",
+      "credit": {
+        "author": "David Bjorgen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Petra_Treasury.jpg"
+      }
+    },
+    {
+      "answer": "tadż mahal",
+      "synonyms": [
+        "taj mahal"
+      ],
+      "image": "zdjecia/zabytki/264c2401b4c9.webp",
+      "credit": {
+        "author": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg"
+      }
+    },
+    {
+      "answer": "wielki mur chiński",
+      "synonyms": [
+        "mur chiński",
+        "chiński mur"
+      ],
+      "image": "zdjecia/zabytki/945837d6ab09.webp",
+      "credit": {
+        "author": "Severin.stalder",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+      }
+    },
+    {
+      "answer": "zakazane miasto",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/b024e38ddd93.webp",
+      "credit": {
+        "author": "Han Zheng",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD_(20315852831)-_cropped.jpg"
+      }
+    },
+    {
+      "answer": "terakotowa armia",
+      "synonyms": [
+        "armia terakotowa"
+      ],
+      "image": "zdjecia/zabytki/197c927751e2.webp",
+      "credit": {
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg"
+      }
+    },
+    {
+      "answer": "angkor wat",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/622f03a5a871.webp",
+      "credit": {
+        "author": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+      }
+    },
+    {
+      "answer": "hagia sophia",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/6fcf4ead2ac1.webp",
+      "credit": {
+        "author": "Adli Wahid",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+      }
+    },
+    {
+      "answer": "sobór wasyla błogosławionego",
+      "synonyms": [
+        "cerkiew wasyla błogosławionego",
+        "bazyl"
+      ],
+      "image": "zdjecia/zabytki/e81240770c0e.webp",
+      "credit": {
+        "author": "A.Savin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_StBasilCathedral.jpg"
+      }
+    },
+    {
+      "answer": "kreml",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/3bb3c44c634b.webp",
+      "credit": {
+        "author": "Pavel Kazachkov from Moscow, Russia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg"
+      }
+    },
+    {
+      "answer": "opera w sydney",
+      "synonyms": [
+        "opera"
+      ],
+      "image": "zdjecia/zabytki/a7f0e6d5336b.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg"
+      }
+    },
+    {
+      "answer": "wawel",
+      "synonyms": [
+        "zamek na wawelu"
+      ],
+      "image": "zdjecia/zabytki/5d82a9f937da.webp",
+      "credit": {
+        "author": "Monika Towiańska",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg"
+      }
+    },
+    {
+      "answer": "sukiennice",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/238c4afad717.webp",
+      "credit": {
+        "author": "Tomasz Lewandowski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20190218_075039_TL.jpg"
+      }
+    },
+    {
+      "answer": "kościół mariacki",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/6b6b918c23e5.webp",
+      "credit": {
+        "author": "Zygmunt Put",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven,_5_Mariacki_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+      }
+    },
+    {
+      "answer": "zamek w malborku",
+      "synonyms": [
+        "malbork",
+        "zamek krzyżacki"
+      ],
+      "image": "zdjecia/zabytki/f056d8002de5.webp",
+      "credit": {
+        "author": "DerHexer ; derivate work: Carschten",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Malbork_Castle,_part_4.jpg"
+      }
+    },
+    {
+      "answer": "zamek królewski w warszawie",
+      "synonyms": [
+        "zamek królewski"
+      ],
+      "image": "zdjecia/zabytki/6df65c6b6c51.webp",
+      "credit": {
+        "author": "Alina Zienowicz Ala z",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:POL_Warsaw_Royal_Castle_2008_(3).JPG"
+      }
+    },
+    {
+      "answer": "pałac kultury i nauki",
+      "synonyms": [
+        "pałac kultury"
+      ],
+      "image": "zdjecia/zabytki/bda6365eaaaf.webp",
+      "credit": {
+        "author": "Nnb",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PKiN_widziany_z_WFC.jpg"
+      }
+    },
+    {
+      "answer": "pałac w wilanowie",
+      "synonyms": [
+        "wilanów"
+      ],
+      "image": "zdjecia/zabytki/cd8fa63307df.webp",
+      "credit": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_facade_of_the_Wilan%C3%B3w_Palace,_2019,_02.jpg"
+      }
+    },
+    {
+      "answer": "kolumna zygmunta",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/c11f48155e2b.webp",
+      "credit": {
+        "author": "Voyager747",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy,Warszawa.jpg"
+      }
+    },
+    {
+      "answer": "most karola",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/241c49f4dcbe.webp",
+      "credit": {
+        "author": "David Sedlecký",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_z_Kampy.JPG"
+      }
+    },
+    {
+      "answer": "schody hiszpańskie",
+      "synonyms": [],
+      "image": "zdjecia/zabytki/d3bc432a41db.webp",
+      "credit": {
+        "author": "Hugo DK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scalinata_della_Trinit%C3%A0_dei_Monti.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "id": "ubrania",
+  "name": "Ubrania i dodatki",
+  "items": [
+    {
+      "answer": "koszula",
+      "synonyms": [
+        "koszule"
+      ],
+      "image": "zdjecia/ubrania/5b339c4797ab.webp",
+      "credit": {
+        "author": "Manhattan",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shirt,_men%27s_(AM_2015.44.1-1).jpg"
+      }
+    },
+    {
+      "answer": "koszulka",
+      "synonyms": [
+        "koszulki",
+        "podkoszulek",
+        "t-shirt"
+      ],
+      "image": "zdjecia/ubrania/be023d214861.webp",
+      "credit": {
+        "author": "B&C / Mart van Ginkel Textielbedrukking",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:T-shirt,_zwart,_ronde_hals_met_korte_mouwen_en_opdruk_%E2%80%9C5314%E2%80%9D,_objectnr_86891.JPG"
+      }
+    },
+    {
+      "answer": "sweter",
+      "synonyms": [
+        "swetry"
+      ],
+      "image": "zdjecia/ubrania/f85d9850121f.webp",
+      "credit": {
+        "author": "Nils R. Barth",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Selburose-sweater.jpg"
+      }
+    },
+    {
+      "answer": "bluza",
+      "synonyms": [
+        "bluzy"
+      ],
+      "image": "zdjecia/ubrania/1cab9169c508.webp",
+      "credit": {
+        "author": "Mart van Ginkel Textielbedrukking",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trui,_wit_met_grijs_gem%C3%AAleerd,_met_capuchon,_lange_mouwen,_opdruk_%E2%80%9CTUIGCOMMISSIE%E2%80%9D,_objectnr_86849.JPG"
+      }
+    },
+    {
+      "answer": "kurtka",
+      "synonyms": [
+        "kurtki"
+      ],
+      "image": "zdjecia/ubrania/27806e7118b8.webp",
+      "credit": {
+        "author": "Stone Island",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lange_zwarte_jas_met_capuchon,_merk_Stone_Island,_met_karakteristiek_logo_op_de_linkerarm,_objectnr_86860-1(1).JPG"
+      }
+    },
+    {
+      "answer": "płaszcz",
+      "synonyms": [
+        "płaszcze"
+      ],
+      "image": "zdjecia/ubrania/5e2181a4f261.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mens_Coats_1872_Fashion_Plate.jpg"
+      }
+    },
+    {
+      "answer": "kamizelka",
+      "synonyms": [
+        "kamizelki"
+      ],
+      "image": "zdjecia/ubrania/5b58e6a0a206.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Court_presentation_suit_MET_C.I.69.33.16c_F.jpg"
+      }
+    },
+    {
+      "answer": "garnitur",
+      "synonyms": [
+        "garnitury"
+      ],
+      "image": "zdjecia/ubrania/0020ff7ca725.webp",
+      "credit": {
+        "author": "Aaron Shikler",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:John_F_Kennedy_Official_Portrait.jpg"
+      }
+    },
+    {
+      "answer": "smoking",
+      "synonyms": [
+        "smokingi"
+      ],
+      "image": "zdjecia/ubrania/41ba0057c7da.webp",
+      "credit": {
+        "author": "KoeppiK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_wearing_black_tie.jpg"
+      }
+    },
+    {
+      "answer": "spodnie",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/9a34d5816c62.webp",
+      "credit": {
+        "author": "Dressed_for_summer.jpg : Ed Yourdon derivative work: Themightyquill ( talk )",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trousers-colourisolated.jpg"
+      }
+    },
+    {
+      "answer": "dżinsy",
+      "synonyms": [
+        "jeansy"
+      ],
+      "image": "zdjecia/ubrania/d1a37c5058d3.webp",
+      "credit": {
+        "author": "Michael Carian",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Levi%27s_501_raw_jeans.jpg"
+      }
+    },
+    {
+      "answer": "szorty",
+      "synonyms": [
+        "krótkie spodenki",
+        "spodenki"
+      ],
+      "image": "zdjecia/ubrania/4af0fb716626.webp",
+      "credit": {
+        "author": "Javierlayus",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MARIANA_DE_MELO.JPG"
+      }
+    },
+    {
+      "answer": "spódnica",
+      "synonyms": [
+        "spódnice",
+        "spódniczka"
+      ],
+      "image": "zdjecia/ubrania/6d8ff3969c91.webp",
+      "credit": {
+        "author": "Beryl_snw",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:A_girl_wearing_white_shoes_and_skirt;_April_2016_(05).jpg"
+      }
+    },
+    {
+      "answer": "sukienka",
+      "synonyms": [
+        "sukienki",
+        "suknia"
+      ],
+      "image": "zdjecia/ubrania/5a2e996087e3.webp",
+      "credit": {
+        "author": "Museum Rotterdam",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Knielange_wijduitlopende_jurk_van_blauw_katoen,_objectnr_64283-1-2(1).JPG"
+      }
+    },
+    {
+      "answer": "suknia ślubna",
+      "synonyms": [
+        "suknie ślubne"
+      ],
+      "image": "zdjecia/ubrania/47f44beb48a7.webp",
+      "credit": {
+        "author": "David Ball",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:White-wedding-dress.jpg"
+      }
+    },
+    {
+      "answer": "piżama",
+      "synonyms": [
+        "piżamy"
+      ],
+      "image": "zdjecia/ubrania/ffa55eb67aab.webp",
+      "credit": {
+        "author": "Rydale Clothing",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Couple_sat_on_stairs_wearing_country_pyjamas_(48356494481).jpg"
+      }
+    },
+    {
+      "answer": "szlafrok",
+      "synonyms": [
+        "szlafroki"
+      ],
+      "image": "zdjecia/ubrania/d8708d3498b7.webp",
+      "credit": {
+        "author": "lastminute.com",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lastminute.com_hotel_room_photo_shoot_-_51_Buckingham_Gate,_London.jpg"
+      }
+    },
+    {
+      "answer": "fartuch",
+      "synonyms": [
+        "fartuchy",
+        "fartuszek"
+      ],
+      "image": "zdjecia/ubrania/ef1780886a28.webp",
+      "credit": {
+        "author": "Museum Rotterdam",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wit_katoenen_schort,_objectnr_73114.JPG"
+      }
+    },
+    {
+      "answer": "kimono",
+      "synonyms": [
+        "kimona"
+      ],
+      "image": "zdjecia/ubrania/8f75b52de998.webp",
+      "credit": {
+        "author": "Takaaki Kawai",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_young_maiko_in_Seirai-in_Temple_02.jpg"
+      }
+    },
+    {
+      "answer": "kilt",
+      "synonyms": [
+        "kilty"
+      ],
+      "image": "zdjecia/ubrania/cef343741137.webp",
+      "credit": {
+        "author": "Draceane",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MDF_Strakonice,_2018,_02_Skotsko_01.jpg"
+      }
+    },
+    {
+      "answer": "poncho",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/4d42bf613975.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Chilean_Man_Chile_Chamanto_Poncho.JPG"
+      }
+    },
+    {
+      "answer": "ogrodniczki",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/56cbb7ecf205.webp",
+      "credit": {
+        "author": "Osh Kosh",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blauwe_denim_tuinbroek,_objectnr_73048.JPG"
+      }
+    },
+    {
+      "answer": "płaszcz przeciwdeszczowy",
+      "synonyms": [
+        "peleryna",
+        "pelerynka"
+      ],
+      "image": "zdjecia/ubrania/7542f2b217e9.webp",
+      "credit": {
+        "author": "Donni Schoenemond",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Julian_Kirchner_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "skarpetki",
+      "synonyms": [
+        "skarpety",
+        "skarpetka"
+      ],
+      "image": "zdjecia/ubrania/3210ba695f67.webp",
+      "credit": {
+        "author": "Scott Bauer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Socken_farbig.jpeg"
+      }
+    },
+    {
+      "answer": "rajstopy",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/aefb2011a66e.webp",
+      "credit": {
+        "author": "Tobias ToMar Maier",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Opaque_Tights_with_visually_separated_panty_section_in_limoges_blue_-_80_Denier_-_typical_sales_presentation.jpg"
+      }
+    },
+    {
+      "answer": "rękawiczki",
+      "synonyms": [
+        "rękawiczka",
+        "rękawice"
+      ],
+      "image": "zdjecia/ubrania/0425545ceafb.webp",
+      "credit": {
+        "author": "Toxophilus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Randers_Handsker_i_lammeskind.JPG"
+      }
+    },
+    {
+      "answer": "szalik",
+      "synonyms": [
+        "szaliki",
+        "szal"
+      ],
+      "image": "zdjecia/ubrania/2ba0191d2dc0.webp",
+      "credit": {
+        "author": "Cassiopeia sweet",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cashmere_muffler.jpg"
+      }
+    },
+    {
+      "answer": "czapka z daszkiem",
+      "synonyms": [
+        "bejsbolówka",
+        "czapka",
+        "czapki"
+      ],
+      "image": "zdjecia/ubrania/20ef9b0f08f2.webp",
+      "credit": {
+        "author": "Greg Keene",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Danny_Langsdorf_2006-byGregKeene.jpg"
+      }
+    },
+    {
+      "answer": "beret",
+      "synonyms": [
+        "berety"
+      ],
+      "image": "zdjecia/ubrania/b7d342ad0aba.webp",
+      "credit": {
+        "author": "Fa. Vero, vh van Veen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zwarte_ronde_alpino_voor_dames_,_objectnr_20719.JPG"
+      }
+    },
+    {
+      "answer": "kapelusz",
+      "synonyms": [
+        "kapelusze"
+      ],
+      "image": "zdjecia/ubrania/be6abdbb1645.webp",
+      "credit": {
+        "author": "Photograph: Frank C. Müller , Baden-Baden; Bearbeiter: Rainer Zenz",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Herrenhut_breitkrempig_03_(fcm).jpg"
+      }
+    },
+    {
+      "answer": "cylinder",
+      "synonyms": [
+        "cylindry"
+      ],
+      "image": "zdjecia/ubrania/77bb09b88fb1.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Collapsible_top_hat_IMGP9692.jpg"
+      }
+    },
+    {
+      "answer": "sombrero",
+      "synonyms": [
+        "sombrera"
+      ],
+      "image": "zdjecia/ubrania/307ade3ffdd0.webp",
+      "credit": {
+        "author": "AlejandroLinaresGarcia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CharroHatsMAPDF.JPG"
+      }
+    },
+    {
+      "answer": "turban",
+      "synonyms": [
+        "turbany"
+      ],
+      "image": "zdjecia/ubrania/737223fba088.webp",
+      "credit": {
+        "author": "Suyash.dwivedi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tribe_of_Madhya_Pradesh_wearing_Turban_01.jpg"
+      }
+    },
+    {
+      "answer": "krawat",
+      "synonyms": [
+        "krawaty"
+      ],
+      "image": "zdjecia/ubrania/85f92622b79c.webp",
+      "credit": {
+        "author": "not researched",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tie_(AM_740909-1).jpg"
+      }
+    },
+    {
+      "answer": "muszka",
+      "synonyms": [
+        "muszki"
+      ],
+      "image": "zdjecia/ubrania/0df371acdd49.webp",
+      "credit": {
+        "author": "Slav4onok",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Pre-Tied_Bow_Tie.jpg"
+      }
+    },
+    {
+      "answer": "pasek",
+      "synonyms": [
+        "paski",
+        "pas"
+      ],
+      "image": "zdjecia/ubrania/16817de8b333.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Belt-clothing.jpg"
+      }
+    },
+    {
+      "answer": "szelki",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/654869c47bbf.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Braces_(AM_1979.59-1).jpg"
+      }
+    },
+    {
+      "answer": "buty sportowe",
+      "synonyms": [
+        "adidasy",
+        "trampki",
+        "buty",
+        "tenisówki"
+      ],
+      "image": "zdjecia/ubrania/82967a83c022.webp",
+      "credit": {
+        "author": "Brooke Fishwick",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Converse_sneakers.JPG"
+      }
+    },
+    {
+      "answer": "szpilki",
+      "synonyms": [
+        "obcasy",
+        "buty na obcasie"
+      ],
+      "image": "zdjecia/ubrania/9019916dd3ff.webp",
+      "credit": {
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_round_toe_high-heel_shoes_(20190529142616).jpg"
+      }
+    },
+    {
+      "answer": "sandały",
+      "synonyms": [
+        "sandał"
+      ],
+      "image": "zdjecia/ubrania/fdbfee39ef3f.webp",
+      "credit": {
+        "author": "Geoffreyrabbit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leather_sandal_for_man_in_summer1.jpg"
+      }
+    },
+    {
+      "answer": "klapki",
+      "synonyms": [
+        "japonki",
+        "klapek"
+      ],
+      "image": "zdjecia/ubrania/4087b701fdc7.webp",
+      "credit": {
+        "author": "FLACHCED69",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BOW001-004P.jpg"
+      }
+    },
+    {
+      "answer": "kalosze",
+      "synonyms": [
+        "gumowce",
+        "gumiaki"
+      ],
+      "image": "zdjecia/ubrania/858b6569af77.webp",
+      "credit": {
+        "author": "Abc10",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sievi_Boots_(2).jpg"
+      }
+    },
+    {
+      "answer": "kozaki",
+      "synonyms": [
+        "botki",
+        "kozak"
+      ],
+      "image": "zdjecia/ubrania/4238295cbc41.webp",
+      "credit": {
+        "author": "Ealdgyth",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blackcowboyboots.jpg"
+      }
+    },
+    {
+      "answer": "kapcie",
+      "synonyms": [
+        "pantofle",
+        "kapeć"
+      ],
+      "image": "zdjecia/ubrania/3925b0e977c0.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Kapcie.jpg"
+      }
+    },
+    {
+      "answer": "drewniaki",
+      "synonyms": [
+        "chodaki"
+      ],
+      "image": "zdjecia/ubrania/4a98606bbda0.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clog.jpg"
+      }
+    },
+    {
+      "answer": "okulary",
+      "synonyms": [],
+      "image": "zdjecia/ubrania/cc9171c3ad12.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg"
+      }
+    },
+    {
+      "answer": "okulary przeciwsłoneczne",
+      "synonyms": [
+        "przeciwsłoneczne"
+      ],
+      "image": "zdjecia/ubrania/4e716bfaa118.webp",
+      "credit": {
+        "author": "Rich Niewiroski Jr.",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg"
+      }
+    },
+    {
+      "answer": "zegarek",
+      "synonyms": [
+        "zegarki"
+      ],
+      "image": "zdjecia/ubrania/0e1be6c99957.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Roger McLassus 1951 assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pocket_watch_with_chain.jpg"
+      }
+    },
+    {
+      "answer": "pierścionek",
+      "synonyms": [
+        "pierścionki",
+        "pierścień",
+        "obrączka"
+      ],
+      "image": "zdjecia/ubrania/acc60afae225.webp",
+      "credit": {
+        "author": "ネックレス (A necklace)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ring_Ruby.jpg"
+      }
+    },
+    {
+      "answer": "naszyjnik",
+      "synonyms": [
+        "naszyjniki",
+        "wisiorek"
+      ],
+      "image": "zdjecia/ubrania/5de7b3bf1a59.webp",
+      "credit": {
+        "author": "Mercury Jane",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosaline_Pearl_Necklace.jpg"
+      }
+    },
+    {
+      "answer": "kolczyki",
+      "synonyms": [
+        "kolczyk"
+      ],
+      "image": "zdjecia/ubrania/18c01c9eeab8.webp",
+      "credit": {
+        "author": "Anonymous ( Tashkent ) Unknown author",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Tashkent_Panchpoya_earrings.jpg"
+      }
+    },
+    {
+      "answer": "bransoletka",
+      "synonyms": [
+        "bransoletki",
+        "bransoleta"
+      ],
+      "image": "zdjecia/ubrania/4d4cbb9398ce.webp",
+      "credit": {
+        "author": "Marie-Lan Nguyen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bracelet_Amrit_Louvre_Bj2238b.jpg"
+      }
+    },
+    {
+      "answer": "korona",
+      "synonyms": [
+        "korony"
+      ],
+      "image": "zdjecia/ubrania/d1fa0d74a69b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Reichskrone_Schatzkammer.jpg"
+      }
+    },
+    {
+      "answer": "torebka",
+      "synonyms": [
+        "torebki",
+        "torba"
+      ],
+      "image": "zdjecia/ubrania/edf4f343e894.webp",
+      "credit": {
+        "author": "ALHASSAN MOHAMED NURIDEEN",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_handbag.jpg"
+      }
+    },
+    {
+      "answer": "plecak",
+      "synonyms": [
+        "plecaki"
+      ],
+      "image": "zdjecia/ubrania/23b9839543f9.webp",
+      "credit": {
+        "author": "WrS.tm.pl",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg"
+      }
+    },
+    {
+      "answer": "parasol",
+      "synonyms": [
+        "parasole",
+        "parasolka",
+        "parasolki"
+      ],
+      "image": "zdjecia/ubrania/8f2ac87ca299.webp",
+      "credit": {
+        "author": "കാക്കര",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:An_inside_view_of_an_Umbrella,_%E0%B4%95%E0%B5%81%E0%B4%9F%E0%B4%AF%E0%B5%81%E0%B4%9F%E0%B5%86_%E0%B4%89%E0%B5%BE%E0%B4%B5%E0%B4%B6%E0%B4%82.JPG"
+      }
+    },
+    {
+      "answer": "portfel",
+      "synonyms": [
+        "portfele"
+      ],
+      "image": "zdjecia/ubrania/195b31e4a398.webp",
+      "credit": {
+        "author": "The original uploader was TheArmadillo at English Wikipedia .. Uploaded to Commons by Körnerbrötchen .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:WalletMpegMan.jpg"
+      }
+    }
+  ]
+}

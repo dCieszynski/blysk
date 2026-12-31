@@ -6,6 +6,21 @@ import sharp from 'sharp';
 import { categoryFromArgs, FOLDER, get, readJson, writeJson } from './wspolne.mjs';
 
 const MIN_ITEMS = 10;
+const MAX_BYTES = 290 * 1024; // sprawdz.mjs przepuszcza do 300 KB
+
+// Zdjęcia pełne drobnych szczegółów wychodzą za ciężkie, więc obniżamy im jakość, aż się zmieszczą.
+async function compress(original) {
+  const resized = sharp(original)
+    .rotate()
+    .resize({ width: 960, height: 960, fit: 'inside', withoutEnlargement: true });
+  let image;
+  for (let quality = 75; quality >= 35; quality -= 10) {
+    image = await resized.clone().webp({ quality }).toBuffer();
+    if (image.length <= MAX_BYTES) break;
+  }
+  return image;
+}
+
 const id = categoryFromArgs();
 const proposals = await readJson(`${FOLDER.work}/${id}.propozycje.json`);
 const choices = await readJson(`${FOLDER.work}/${id}.wybor.json`, {});
@@ -33,11 +48,7 @@ for (const [index, { answer, synonyms, photo }] of chosen.entries()) {
   if (!name || !existing.has(name)) {
     console.log(`${index + 1}/${chosen.length} ${answer}`);
     const original = Buffer.from(await (await get(photo.url)).arrayBuffer());
-    const image = await sharp(original)
-      .rotate()
-      .resize({ width: 960, height: 960, fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: 75 })
-      .toBuffer();
+    const image = await compress(original);
     // Skrót zawartości: nie zdradza hasła i zmienia się razem ze zdjęciem.
     name = `${createHash('sha256').update(image).digest('hex').slice(0, 12)}.webp`;
     await writeFile(path.join(folder, name), image);

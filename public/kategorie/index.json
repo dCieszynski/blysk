@@ -33,5 +33,40 @@
     "id": "sporty",
     "name": "Sporty",
     "count": 60
+  },
+  {
+    "id": "zawody",
+    "name": "Zawody",
+    "count": 49
+  },
+  {
+    "id": "ubrania",
+    "name": "Ubrania i dodatki",
+    "count": 57
+  },
+  {
+    "id": "dom",
+    "name": "Dom i meble",
+    "count": 54
+  },
+  {
+    "id": "kuchnia",
+    "name": "W kuchni",
+    "count": 54
+  },
+  {
+    "id": "zabytki",
+    "name": "Zabytki świata",
+    "count": 51
+  },
+  {
+    "id": "przyroda",
+    "name": "Przyroda i pogoda",
+    "count": 58
+  },
+  {
+    "id": "kwiaty-drzewa",
+    "name": "Kwiaty i drzewa",
+    "count": 59
   }
 ]
