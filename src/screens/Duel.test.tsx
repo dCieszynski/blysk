@@ -36,8 +36,8 @@ test('podwójne dotknięcie zalicza tylko jeden obrazek', () => {
   expect(screen.getByText('obrazek żółw')).toBeTruthy();
 });
 
-test('Pas pokazuje odpowiedź, a po karze nowy obrazek', () => {
-  tap('Pas (3 s)');
+test('Dalej pokazuje odpowiedź, a po karze nowy obrazek', () => {
+  tap('Dalej (3 s)');
   expect(screen.getByText('pies')).toBeTruthy();
   wait(3_200);
   expect(screen.getByText('obrazek żółw')).toBeTruthy();
@@ -61,7 +61,7 @@ test('rogi mrugają na zielono po dobrej odpowiedzi i na czerwono po pasie', () 
   expect(flash('good')).toBeNull();
   tap('Zalicz');
   expect(flash('good')).toBeTruthy();
-  tap('Pas (3 s)');
+  tap('Dalej (3 s)');
   expect(flash('bad')).toBeTruthy();
   expect(flash('good')).toBeNull();
 });

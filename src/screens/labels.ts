@@ -9,7 +9,7 @@ export const toSeconds = (ms: number): number => Math.ceil(ms / 1000);
 export const MIC_MESSAGE: Record<MicStatus, string> = {
   off: 'Mikrofon wyłączony. Używaj przycisku Zalicz.',
   starting: 'Włączam mikrofon',
-  listening: 'Słucham',
+  listening: 'Słucham. Nie wiesz? Powiedz „dalej”.',
   offline: 'Brak połączenia z rozpoznawaniem mowy. Używaj przycisku Zalicz.',
   blocked: 'Mikrofon zablokowany. Używaj przycisku Zalicz.',
   unsupported: 'Ta przeglądarka nie rozpoznaje mowy. Używaj przycisku Zalicz.',

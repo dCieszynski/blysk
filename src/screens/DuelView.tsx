@@ -67,7 +67,7 @@ export function DuelView(props: Props) {
       )}
       <div className={styles.actions}>
         <button type="button" className={ui.secondary} disabled={penalty} onClick={onPass}>
-          Pas (3 s)
+          Dalej (3 s)
         </button>
         <button type="button" className={ui.primary} disabled={penalty} onClick={onAccept}>
           Zalicz

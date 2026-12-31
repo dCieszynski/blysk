@@ -108,3 +108,20 @@ test('słowa z odliczania się nie liczą', () => {
   say('pies pies');
   expect(screen.getByText('obrazek żółw')).toBeTruthy();
 });
+
+test('słowo „dalej” pokazuje odpowiedź, a potem nowy obrazek', () => {
+  startMic();
+  say('nie wiem dalej');
+  expect(screen.getByText('pies')).toBeTruthy();
+  act(() => vi.advanceTimersByTime(3_200));
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
+  say('nie wiem dalej');
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
+  expect(screen.queryByText('żółw')).toBeNull();
+});
+
+test('dobra odpowiedź wygrywa ze słowem „dalej”', () => {
+  startMic();
+  say('pies dalej');
+  expect(screen.getByText('Dobrze: pies')).toBeTruthy();
+});

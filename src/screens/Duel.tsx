@@ -10,7 +10,7 @@ import {
   type Player,
 } from '../game/engine';
 import { freshWords } from '../game/freshWords';
-import { matches, toKey } from '../game/matcher';
+import { matches, toKey, words } from '../game/matcher';
 import { useGameClock } from '../hooks/useGameClock';
 import { useSpeech, type Heard } from '../hooks/useSpeech';
 import { useWakeLock } from '../hooks/useWakeLock';
@@ -31,6 +31,9 @@ const PRELOADED = 4;
 
 /** Podwójne dotknięcie nie może zaliczyć także zdjęcia rywala. */
 const TAP_GAP_MS = 400;
+
+/** Pas na głos. Żadna odpowiedź nie może zawierać tego słowa ani się od niego zaczynać. */
+const PASS_WORD = 'dalej';
 
 interface Props {
   deck: readonly Item[];
@@ -82,13 +85,25 @@ export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch
     dispatch({ type: 'ACCEPT', index: game.index });
   };
 
+  const pass = () => {
+    setLastCorrect(null);
+    setFlash({ kind: 'bad', index: game.index });
+    vibrate([40, 60, 40]);
+    dispatch({ type: 'PASS' });
+  };
+
   const mic = useSpeech(micWanted && (running || game.phase === 'waitingForMic'), (now) => {
     latestHeard.current = now;
     if (game.phase !== 'answering') return;
     const before = heardBefore.current.utterance === now.utterance ? heardBefore.current.texts : [];
     const texts = now.texts.map((text) => freshWords(text, before));
     setHeard({ index: game.index, text: before.length > 0 ? texts[0]! : now.texts[0]!.trim() });
-    if (texts.some((text) => matches(text, acceptedFor(item), otherKeys))) accept();
+    if (texts.some((text) => matches(text, acceptedFor(item), otherKeys))) {
+      accept();
+    } else if (words(texts[0]!).includes(PASS_WORD)) {
+      // Tylko najpewniejszy wariant, bo pomyłka kosztuje 3 sekundy.
+      pass();
+    }
   });
 
   // Od nowego zdjęcia i od końca odliczania liczą się tylko nowe słowa.
@@ -123,13 +138,6 @@ export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch
 
   const tapAccept = () => {
     if (performance.now() - lastTap.current >= TAP_GAP_MS) accept();
-  };
-
-  const pass = () => {
-    setLastCorrect(null);
-    setFlash({ kind: 'bad', index: game.index });
-    vibrate([40, 60, 40]);
-    dispatch({ type: 'PASS' });
   };
 
   if (finished) {
