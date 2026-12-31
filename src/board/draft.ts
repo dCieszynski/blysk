@@ -1,7 +1,8 @@
-import { TILES } from './layout';
+import { MAX_TILES } from './layout';
 
 export const EXTRA_OFFERS = 3;
-export const MIN_CATEGORIES = TILES + EXTRA_OFFERS; // 28
+/** Tyle kategorii wystarcza na największą planszę: 28. */
+export const MIN_CATEGORIES = MAX_TILES + EXTRA_OFFERS;
 
 export interface Tile {
   owner: number;
@@ -17,8 +18,9 @@ export interface Draft {
 
 export function createDraft(shuffledIds: readonly string[], layout: readonly number[]): Draft {
   const pool = [...new Set(shuffledIds)];
-  if (pool.length < MIN_CATEGORIES) {
-    throw new Error(`Plansza wymaga co najmniej ${MIN_CATEGORIES} kategorii`);
+  const needed = layout.length + EXTRA_OFFERS;
+  if (pool.length < needed) {
+    throw new Error(`Plansza wymaga co najmniej ${needed} kategorii`);
   }
   const quotas = Array.from(
     { length: Math.max(...layout) + 1 },

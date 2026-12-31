@@ -22,7 +22,8 @@ function chooseDuel() {
   const { game } = loadBoard()!;
   if (game.stage !== 'playing') throw new Error('Plansza jeszcze nie gotowa');
   const own = game.tiles.findIndex((tile) => tile.owner === game.queue[0]);
-  const target = own % 5 < 4 ? own + 1 : own - 1;
+  const side = Math.sqrt(game.tiles.length);
+  const target = own % side < side - 1 ? own + 1 : own - 1;
   const tiles = screen.getAllByRole('button', { name: /^Rząd/ });
   fireEvent.click(tiles[own]!);
   fireEvent.click(tiles[target]!);
@@ -69,4 +70,19 @@ test('zapisana gra wraca do nierozegranego pojedynku', () => {
   const saved = loadBoard()!;
   render(<BoardMode {...saved} initial={saved.game} hasSaved onExit={() => {}} />);
   expect(screen.getByRole('button', { name: 'Zacznij pojedynek' })).toBeTruthy();
+});
+
+test('mała plansza i krótszy zegar', async () => {
+  render(<BoardMode categories={categories} initial={null} hasSaved={false} onExit={() => {}} />);
+  fireEvent.click(screen.getByRole('radio', { name: '4 × 4' }));
+  fireEvent.click(screen.getByRole('radio', { name: '30 s' }));
+  tap('Losuj planszę');
+  pickAll(2);
+  expect(screen.getAllByRole('button', { name: /^Rząd/ })).toHaveLength(16);
+  chooseDuel();
+  tap('Zacznij pojedynek');
+  await act(async () => {
+    await vi.advanceTimersByTimeAsync(10);
+  });
+  expect(screen.getAllByText('30')).toHaveLength(2);
 });

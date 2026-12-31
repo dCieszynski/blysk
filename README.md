@@ -35,7 +35,7 @@ Nowa kategoria to nowy plik w `scripts/kategorie`. Numer `wikidata` to identyfik
 
 ## Plansza
 
-Tryb dla 2–5 graczy wymaga 28 kategorii. Dopóki jest ich mniej, gra powiela kategorie.
+Tryb dla 2–5 graczy wymaga 28 kategorii na planszę 5 × 5 i 19 na 4 × 4. Dopóki jest ich mniej, gra powiela kategorie.
 Długie nazwy kategorii potrzebują w `scripts/kategorie` pola `shortName` do 10 znaków, żeby zmieściły się na kafelku.
 
 ## Publikacja

@@ -27,6 +27,8 @@ interface Props {
   deck: readonly Item[];
   /** W co drugim rewanżu zegary zamieniają się stronami. */
   flipped: boolean;
+  /** Czas każdego gracza. Bez niego obowiązuje domyślne 45 sekund. */
+  seconds?: number;
   /** Podpisy zegarów. Bez nich zegary pokazują role. */
   names?: Record<Player, string>;
   /** Podane, gdy wynik pokazuje rodzic, np. plansza. Wtedy pojedynek nie ma rewanżu. */
@@ -35,8 +37,10 @@ interface Props {
   onExit: () => void;
 }
 
-export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit }: Props) {
-  const [game, dispatch] = useReducer(reduce, deck, createGame);
+export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch, onExit }: Props) {
+  const [game, dispatch] = useReducer(reduce, deck, (items) =>
+    createGame(items, seconds && seconds * 1000),
+  );
   const [lastCorrect, setLastCorrect] = useState<string | null>(null);
   const [flash, setFlash] = useState<{ kind: FlashKind; index: number } | null>(null);
   const [micWanted, setMicWanted] = useState(true);

@@ -1,6 +1,6 @@
 import { shuffle, type Random } from '../shared/shuffle';
 import type { Tile } from './draft';
-import { SIZE } from './layout';
+import { sideOf } from './layout';
 
 /** Kategorie wyzywającego i wyzwanego. Kategoria jest niepowtarzalna, więc wskazuje całe pole. */
 export interface Move {
@@ -20,14 +20,15 @@ export function boardWinner(tiles: readonly Tile[]): number | null {
 
 /** Pary stykających się bokami pól: własne i rywala. */
 export function legalMoves(tiles: readonly Tile[], player: number): Move[] {
+  const side = sideOf(tiles);
   const moves = new Map<string, Move>();
   const add = (a: Tile, b: Tile) => {
     if (a.owner !== player || b.owner === player) return;
     moves.set(`${a.categoryId}|${b.categoryId}`, { from: a.categoryId, to: b.categoryId });
   };
   tiles.forEach((tile, i) => {
-    const east = i % SIZE < SIZE - 1 ? tiles[i + 1] : undefined;
-    const south = tiles[i + SIZE];
+    const east = i % side < side - 1 ? tiles[i + 1] : undefined;
+    const south = tiles[i + side];
     for (const next of [east, south]) {
       if (!next) continue;
       add(tile, next);

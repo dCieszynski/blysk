@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import type { Tile } from '../../board/draft';
-import { SIZE } from '../../board/layout';
+import { sideOf } from '../../board/layout';
 
 const GAP = 4; // tyle samo co gap w .grid
 const RADIUS = 10;
@@ -8,13 +8,14 @@ const RADIUS = 10;
 /** Łączy kafelki jednego pola: cień zakrywa odstęp, a wspólne rogi tracą zaokrąglenie. */
 export function tileStyle(tiles: readonly Tile[], index: number, color: string): CSSProperties {
   const { categoryId } = tiles[index]!;
-  const row = Math.floor(index / SIZE);
-  const column = index % SIZE;
+  const side = sideOf(tiles);
+  const row = Math.floor(index / side);
+  const column = index % side;
   const joined = (dRow: number, dColumn: number): boolean => {
     const r = row + dRow;
     const c = column + dColumn;
-    if (r < 0 || c < 0 || r >= SIZE || c >= SIZE) return false;
-    return tiles[r * SIZE + c]!.categoryId === categoryId;
+    if (r < 0 || c < 0 || r >= side || c >= side) return false;
+    return tiles[r * side + c]!.categoryId === categoryId;
   };
   const north = joined(-1, 0);
   const south = joined(1, 0);

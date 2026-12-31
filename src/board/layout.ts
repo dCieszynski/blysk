@@ -1,26 +1,30 @@
 import { shuffle, type Random } from '../shared/shuffle';
 
-export const SIZE = 5;
-export const TILES = SIZE * SIZE;
+export const SIZES = [4, 5] as const; // długość boku planszy
+export const MAX_TILES = 25;
 export const PLAYER_COUNTS = [2, 3, 4, 5] as const;
 
-/** Podział kafelków, np. dla 3 graczy: [9, 8, 8]. */
-export const quotas = (players: number): number[] =>
+/** Plansza jest kwadratem, więc jej bok wynika z liczby kafelków. */
+export const sideOf = (tiles: readonly unknown[]): number => Math.sqrt(tiles.length);
+
+/** Podział kafelków, np. 25 dla 3 graczy: [9, 8, 8]. */
+export const quotas = (players: number, tiles: number): number[] =>
   Array.from(
     { length: players },
-    (_, i) => Math.floor(TILES / players) + (i < TILES % players ? 1 : 0),
+    (_, i) => Math.floor(tiles / players) + (i < tiles % players ? 1 : 0),
   );
 
-/** Zwraca 25 numerów graczy, wierszami. Sąsiedzi z boku i z góry są zawsze różni. */
-export function createLayout(players: number, random: Random): number[] {
+/** Zwraca numery graczy, wierszami. Sąsiedzi z boku i z góry są zawsze różni. */
+export function createLayout(players: number, size: number, random: Random): number[] {
+  const tiles = size * size;
   // Dodatkowy kafelek trafia do losowego gracza.
-  const left = shuffle(quotas(players), random);
+  const left = shuffle(quotas(players, tiles), random);
   const owners: number[] = [];
 
   const place = (tile: number): boolean => {
-    if (tile === TILES) return true;
-    const west = tile % SIZE > 0 ? owners[tile - 1] : undefined;
-    const north = owners[tile - SIZE];
+    if (tile === tiles) return true;
+    const west = tile % size > 0 ? owners[tile - 1] : undefined;
+    const north = owners[tile - size];
     // Najpierw gracze z największą liczbą wolnych kafelków, remisy losowo.
     const options = shuffle([...left.keys()], random)
       .filter((p) => left[p]! > 0 && p !== west && p !== north)

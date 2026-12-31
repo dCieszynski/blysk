@@ -5,17 +5,18 @@ import {
   createBoardGame,
   fieldOf,
   finishDuel,
+  maxDuels,
   pickCategories,
   type BoardGame,
   type Playing,
 } from './game';
-import { PLAYER_COUNTS } from './layout';
+import { PLAYER_COUNTS, SIZES } from './layout';
 import { activePlayers, boardWinner, legalMoves } from './rules';
 
 const ids = Array.from({ length: MIN_CATEGORIES }, (_, i) => `k${i}`);
 
-function startPlaying(players: number): Playing {
-  let game: BoardGame = createBoardGame(players, ids, Math.random);
+function startPlaying(players: number, size = 5): Playing {
+  let game: BoardGame = createBoardGame({ players, size, seconds: 30 }, ids, Math.random);
   while (game.stage === 'drafting') {
     const { draft } = game;
     game = pickCategories(game, currentOffer(draft).slice(0, currentQuota(draft)), Math.random);
@@ -59,20 +60,23 @@ test('w rundzie każdy wyzywa raz', () => {
   expect(round.sort()).toEqual([0, 1, 2, 3]);
 });
 
-test('200 losowych gier dla każdej liczby graczy kończy się najpóźniej po 24 pojedynkach', () => {
-  for (const players of PLAYER_COUNTS) {
-    for (let n = 0; n < 200; n++) {
-      let game = startPlaying(players);
-      while (boardWinner(game.tiles) === null) {
-        // Nikt nie zostaje bez ruchu.
-        for (const player of activePlayers(game.tiles)) {
-          expect(legalMoves(game.tiles, player).length > 0).toBe(true);
+for (const size of SIZES) {
+  test(`200 losowych gier ${size} × ${size} dla każdej liczby graczy zawsze się kończy`, () => {
+    for (const players of PLAYER_COUNTS) {
+      for (let n = 0; n < 200; n++) {
+        let game = startPlaying(players, size);
+        while (boardWinner(game.tiles) === null) {
+          // Nikt nie zostaje bez ruchu.
+          for (const player of activePlayers(game.tiles)) {
+            expect(legalMoves(game.tiles, player).length > 0).toBe(true);
+          }
+          const move = pickAny(legalMoves(game.tiles, game.queue[0]!));
+          game = finishDuel(chooseMove(game, move), Math.random() < 0.5, '', Math.random);
+          expect(fieldOf(game.tiles, move.to)).toHaveLength(0);
         }
-        const move = pickAny(legalMoves(game.tiles, game.queue[0]!));
-        game = finishDuel(chooseMove(game, move), Math.random() < 0.5, '', Math.random);
-        expect(fieldOf(game.tiles, move.to)).toHaveLength(0);
+        expect(game.duels <= maxDuels(size)).toBe(true);
+        expect(game.seconds).toBe(30);
       }
-      expect(game.duels <= 24).toBe(true);
     }
-  }
-});
+  });
+}

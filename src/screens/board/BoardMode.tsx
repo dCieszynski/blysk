@@ -18,7 +18,7 @@ import { BoardView } from './BoardView';
 import { DraftView } from './DraftView';
 import { DuelIntro } from './DuelIntro';
 import { OutcomeView } from './OutcomeView';
-import { PlayerCount } from './PlayerCount';
+import { NewBoard } from './NewBoard';
 import { playerName } from './players';
 
 interface Props {
@@ -45,9 +45,9 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
   if (!game) {
     const ids = categories.map(({ id }) => id);
     return (
-      <PlayerCount
+      <NewBoard
         replacesSaved={hasSaved}
-        onStart={(players) => setGame(createBoardGame(players, ids, Math.random))}
+        onStart={(settings) => setGame(createBoardGame(settings, ids, Math.random))}
         onExit={onExit}
       />
     );
@@ -75,6 +75,7 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
         <Duel
           deck={deck}
           flipped={false}
+          seconds={game.seconds}
           names={{ 0: playerName(challenger), 1: playerName(challenged) }}
           onFinish={(winner, lastAnswer) => {
             setDeck(null);

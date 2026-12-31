@@ -14,13 +14,27 @@ export interface Outcome {
   lastAnswer: string;
 }
 
+export interface BoardSettings {
+  players: number;
+  size: number;
+  seconds: number; // czas każdego gracza w jednym pojedynku
+}
+
+/** Do wyboru przed grą. */
+export const DUEL_SECONDS = [30, 45] as const;
+
+/** Każdy pojedynek łączy dwa pola, więc pojedynków jest najwyżej o jeden mniej niż kafelków. */
+export const maxDuels = (size: number): number => size * size - 1;
+
 export interface Drafting {
   stage: 'drafting';
+  seconds: number;
   draft: Draft;
 }
 
 export interface Playing {
   stage: 'playing';
+  seconds: number;
   tiles: readonly Tile[];
   queue: readonly number[]; // pierwszy gracz teraz wyzywa
   move: Move | null; // wybrany, ale nierozegrany pojedynek
@@ -31,12 +45,13 @@ export interface Playing {
 export type BoardGame = Drafting | Playing;
 
 export const createBoardGame = (
-  players: number,
+  { players, size, seconds }: BoardSettings,
   categoryIds: readonly string[],
   random: Random,
 ): Drafting => ({
   stage: 'drafting',
-  draft: createDraft(shuffle(categoryIds, random), createLayout(players, random)),
+  seconds,
+  draft: createDraft(shuffle(categoryIds, random), createLayout(players, size, random)),
 });
 
 export function pickCategories(
@@ -45,10 +60,11 @@ export function pickCategories(
   random: Random,
 ): BoardGame {
   const draft = confirmPicks(game.draft, chosen);
-  if (!isDone(draft)) return { stage: 'drafting', draft };
+  if (!isDone(draft)) return { ...game, draft };
   const tiles = buildBoard(draft);
   return {
     stage: 'playing',
+    seconds: game.seconds,
     tiles,
     queue: shuffle([...draft.quotas.keys()], random),
     move: null,
@@ -84,6 +100,7 @@ export function finishDuel(
   const tiles = resolveDuel(game.tiles, move, winner);
   return {
     stage: 'playing',
+    seconds: game.seconds,
     tiles,
     queue: nextQueue(game.queue, tiles, random),
     move: null,

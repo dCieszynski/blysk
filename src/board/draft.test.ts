@@ -11,7 +11,7 @@ import {
 import { createLayout, PLAYER_COUNTS } from './layout';
 
 const ids = Array.from({ length: MIN_CATEGORIES }, (_, i) => `k${i}`);
-const start = (players: number) => createDraft(ids, createLayout(players, Math.random));
+const start = (players: number) => createDraft(ids, createLayout(players, 5, Math.random));
 
 test('28 kategorii wystarcza na planszę z 25 różnymi', () => {
   for (const players of PLAYER_COUNTS) {
@@ -36,5 +36,6 @@ test('niepełny, powtórzony lub obcy wybór niczego nie zmienia', () => {
 });
 
 test('za mało kategorii', () => {
-  expect(() => createDraft(ids.slice(1), createLayout(2, Math.random))).toThrow();
+  expect(() => createDraft(ids.slice(1), createLayout(2, 5, Math.random))).toThrow();
+  expect(createDraft(ids.slice(0, 19), createLayout(2, 4, Math.random)).pool).toHaveLength(19);
 });

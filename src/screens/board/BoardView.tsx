@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { fieldOf, type Playing } from '../../board/game';
-import { SIZE } from '../../board/layout';
+import { sideOf } from '../../board/layout';
 import { activePlayers, legalMoves, type Move } from '../../board/rules';
 import type { CategoryInfo } from '../../data/categories';
 import ui from '../../shared/ui.module.css';
@@ -22,6 +22,7 @@ export function BoardView({ game, infoOf, onChallenge, onExit }: Props) {
   const [to, setTo] = useState<string | null>(null);
   const [touched, setTouched] = useState<string | null>(null);
   const { tiles } = game;
+  const side = sideOf(tiles);
   const player = game.queue[0]!;
   const moves = legalMoves(tiles, player);
 
@@ -62,7 +63,7 @@ export function BoardView({ game, infoOf, onChallenge, onExit }: Props) {
           Wyjdź
         </button>
       </div>
-      <div className={styles.grid}>
+      <div className={styles.grid} style={{ '--side': side } as CSSProperties}>
         {tiles.map(({ owner, categoryId }, i) => {
           const info = infoOf(categoryId);
           const selected = categoryId === from || categoryId === to;
@@ -76,7 +77,7 @@ export function BoardView({ game, infoOf, onChallenge, onExit }: Props) {
               className={bright ? styles.tile : styles.dimTile}
               style={tileStyle(tiles, i, selected ? 'var(--gold)' : color)}
               aria-pressed={selected}
-              aria-label={`Rząd ${Math.floor(i / SIZE) + 1}, kolumna ${(i % SIZE) + 1}, ${info.name}, gracz ${owner + 1}`}
+              aria-label={`Rząd ${Math.floor(i / side) + 1}, kolumna ${(i % side) + 1}, ${info.name}, gracz ${owner + 1}`}
               onClick={() => tap(categoryId)}
             >
               {first && (

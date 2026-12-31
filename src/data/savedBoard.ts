@@ -8,7 +8,7 @@ export interface SavedBoard {
 
 const KEY = 'blysk-plansza';
 /** Zwiększ po każdej zmianie kształtu BoardGame, żeby gra nie wczytała starego zapisu. */
-const VERSION = 1;
+const VERSION = 2;
 
 export function saveBoard(board: SavedBoard): void {
   try {

@@ -12,7 +12,7 @@ const categories = Array.from({ length: 28 }, (_, i) => ({
 const board: SavedBoard = {
   categories,
   game: createBoardGame(
-    3,
+    { players: 3, size: 4, seconds: 30 },
     categories.map(({ id }) => id),
     Math.random,
   ),

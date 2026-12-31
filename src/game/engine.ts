@@ -36,11 +36,11 @@ export type GameEvent =
 export const PLAYER_TIME_MS = 45_000;
 export const PENALTY_MS = 3_000;
 
-export const createGame = (deck: readonly Item[]): GameState => ({
+export const createGame = (deck: readonly Item[], timeMs = PLAYER_TIME_MS): GameState => ({
   deck,
   index: 0,
   active: 0,
-  remainingMs: [PLAYER_TIME_MS, PLAYER_TIME_MS],
+  remainingMs: [timeMs, timeMs],
   phase: 'waitingForMic',
   penaltyMs: 0,
 });
