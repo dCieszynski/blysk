@@ -2,35 +2,806 @@
   "id": "jedzenie",
   "name": "Jedzenie",
   "items": [
-    { "answer": "jabłko", "synonyms": [], "image": "🍎" },
-    { "answer": "banan", "synonyms": [], "image": "🍌" },
-    { "answer": "truskawka", "synonyms": [], "image": "🍓" },
-    { "answer": "winogrona", "synonyms": ["winogrono"], "image": "🍇" },
-    { "answer": "arbuz", "synonyms": [], "image": "🍉" },
-    { "answer": "ananas", "synonyms": [], "image": "🍍" },
-    { "answer": "wiśnie", "synonyms": ["czereśnie", "wiśnia", "czereśnia"], "image": "🍒" },
-    { "answer": "brzoskwinia", "synonyms": [], "image": "🍑" },
-    { "answer": "cytryna", "synonyms": [], "image": "🍋" },
-    { "answer": "kiwi", "synonyms": [], "image": "🥝" },
-    { "answer": "pomidor", "synonyms": [], "image": "🍅" },
-    { "answer": "marchewka", "synonyms": ["marchew"], "image": "🥕" },
-    { "answer": "ziemniak", "synonyms": ["kartofel", "pyra"], "image": "🥔" },
-    { "answer": "bakłażan", "synonyms": ["oberżyna"], "image": "🍆" },
-    { "answer": "ogórek", "synonyms": [], "image": "🥒" },
-    { "answer": "kukurydza", "synonyms": [], "image": "🌽" },
-    { "answer": "brokuł", "synonyms": ["brokuły"], "image": "🥦" },
-    { "answer": "awokado", "synonyms": [], "image": "🥑" },
-    { "answer": "grzyb", "synonyms": ["muchomor"], "image": "🍄" },
-    { "answer": "chleb", "synonyms": ["bochenek"], "image": "🍞" },
-    { "answer": "rogalik", "synonyms": ["croissant", "rogal"], "image": "🥐" },
-    { "answer": "ser", "synonyms": ["żółty ser"], "image": "🧀" },
-    { "answer": "pizza", "synonyms": [], "image": "🍕" },
-    { "answer": "hamburger", "synonyms": ["burger"], "image": "🍔" },
-    { "answer": "frytki", "synonyms": [], "image": "🍟" },
-    { "answer": "hot dog", "synonyms": [], "image": "🌭" },
-    { "answer": "naleśniki", "synonyms": ["pankejki", "placki"], "image": "🥞" },
-    { "answer": "lody", "synonyms": ["lód"], "image": "🍦" },
-    { "answer": "pączek", "synonyms": ["donut"], "image": "🍩" },
-    { "answer": "miód", "synonyms": [], "image": "🍯" }
+    {
+      "answer": "jabłko",
+      "synonyms": [
+        "jabłka"
+      ],
+      "image": "zdjecia/jedzenie/3a877fea795b.webp",
+      "credit": {
+        "author": "Abhijit Tembhekar from Mumbai, India",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+      }
+    },
+    {
+      "answer": "banan",
+      "synonyms": [
+        "banany"
+      ],
+      "image": "zdjecia/jedzenie/4ae487942ef4.webp",
+      "credit": {
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg"
+      }
+    },
+    {
+      "answer": "truskawka",
+      "synonyms": [
+        "truskawki"
+      ],
+      "image": "zdjecia/jedzenie/df03dd15799c.webp",
+      "credit": {
+        "author": "Rick888chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dahu_Township_Strawberry_1.jpg"
+      }
+    },
+    {
+      "answer": "winogrona",
+      "synonyms": [
+        "winogrono"
+      ],
+      "image": "zdjecia/jedzenie/1d3c3d716ef0.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Dry_Creek_Valley-7705.jpg"
+      }
+    },
+    {
+      "answer": "arbuz",
+      "synonyms": [
+        "arbuzy"
+      ],
+      "image": "zdjecia/jedzenie/be81639079cf.webp",
+      "credit": {
+        "author": "Len Worthington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citrullus_lanatus_(Thunb.)_Cucurbitaceae_(7174523558).jpg"
+      }
+    },
+    {
+      "answer": "ananas",
+      "synonyms": [
+        "ananasy"
+      ],
+      "image": "zdjecia/jedzenie/4c4a3fb4788e.webp",
+      "credit": {
+        "author": "MANOJTV at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pineapple1.JPG"
+      }
+    },
+    {
+      "answer": "wiśnie",
+      "synonyms": [
+        "wiśnia",
+        "czereśnie",
+        "czereśnia"
+      ],
+      "image": "zdjecia/jedzenie/7abcc97e670c.webp",
+      "credit": {
+        "author": "Peggy Greb, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg"
+      }
+    },
+    {
+      "answer": "brzoskwinia",
+      "synonyms": [
+        "brzoskwinie"
+      ],
+      "image": "zdjecia/jedzenie/950a6d8da060.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Flameprince_peaches.jpg"
+      }
+    },
+    {
+      "answer": "cytryna",
+      "synonyms": [
+        "cytryny"
+      ],
+      "image": "zdjecia/jedzenie/edfc5bcccd11.webp",
+      "credit": {
+        "author": "Elena Chochkova",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG"
+      }
+    },
+    {
+      "answer": "pomarańcza",
+      "synonyms": [
+        "pomarańcze",
+        "mandarynka",
+        "mandarynki"
+      ],
+      "image": "zdjecia/jedzenie/49a768133d87.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+      }
+    },
+    {
+      "answer": "kiwi",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/2646d5e4051c.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "answer": "gruszka",
+      "synonyms": [
+        "gruszki"
+      ],
+      "image": "zdjecia/jedzenie/3b4d64d7a56b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Illustration_Pyrus_communis0.jpg"
+      }
+    },
+    {
+      "answer": "śliwka",
+      "synonyms": [
+        "śliwki"
+      ],
+      "image": "zdjecia/jedzenie/9dedd7df6e0b.webp",
+      "credit": {
+        "author": "Stanislas PERRIN",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Koogan_2002-08-14-160556.JPG"
+      }
+    },
+    {
+      "answer": "malina",
+      "synonyms": [
+        "maliny"
+      ],
+      "image": "zdjecia/jedzenie/ebbdf9093db9.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg"
+      }
+    },
+    {
+      "answer": "borówka",
+      "synonyms": [
+        "borówki",
+        "jagody",
+        "jagoda"
+      ],
+      "image": "zdjecia/jedzenie/26c09757186d.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Blueberries-In-Pack.jpg"
+      }
+    },
+    {
+      "answer": "mango",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/7a4591606002.webp",
+      "credit": {
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_071024-0216_Mangifera_indica.jpg"
+      }
+    },
+    {
+      "answer": "granat",
+      "synonyms": [
+        "granaty"
+      ],
+      "image": "zdjecia/jedzenie/d86b07e8f900.webp",
+      "credit": {
+        "author": "Augustus Binu : flickr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+      }
+    },
+    {
+      "answer": "kokos",
+      "synonyms": [
+        "kokosowy",
+        "kokosy"
+      ],
+      "image": "zdjecia/jedzenie/35e43d1d244e.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg"
+      }
+    },
+    {
+      "answer": "awokado",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/39ca854c2d73.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg"
+      }
+    },
+    {
+      "answer": "pomidor",
+      "synonyms": [
+        "pomidory"
+      ],
+      "image": "zdjecia/jedzenie/fb0ce174b191.webp",
+      "credit": {
+        "author": "User:Luigi Chiesa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomodorini_sulla_pianta.jpg"
+      }
+    },
+    {
+      "answer": "ziemniak",
+      "synonyms": [
+        "ziemniaki",
+        "kartofel",
+        "kartofle",
+        "pyra"
+      ],
+      "image": "zdjecia/jedzenie/dcb80a09ae31.webp",
+      "credit": {
+        "author": "Scott Bauer, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+      }
+    },
+    {
+      "answer": "kukurydza",
+      "synonyms": [
+        "kukurydze",
+        "kolba"
+      ],
+      "image": "zdjecia/jedzenie/1df03b8d55a2.webp",
+      "credit": {
+        "author": "4028mdk09",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reifer_Maiskolben.JPG"
+      }
+    },
+    {
+      "answer": "kalafior",
+      "synonyms": [
+        "kalafiory"
+      ],
+      "image": "zdjecia/jedzenie/4ad231dad760.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg"
+      }
+    },
+    {
+      "answer": "kapusta",
+      "synonyms": [
+        "kapusty"
+      ],
+      "image": "zdjecia/jedzenie/63c95c2cfbab.webp",
+      "credit": {
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kalkar_-_Wei%C3%9Fkohl_01_ies.jpg"
+      }
+    },
+    {
+      "answer": "papryka",
+      "synonyms": [
+        "papryki"
+      ],
+      "image": "zdjecia/jedzenie/5b82262c0235.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+      }
+    },
+    {
+      "answer": "cebula",
+      "synonyms": [
+        "cebule"
+      ],
+      "image": "zdjecia/jedzenie/5ad9a10a926b.webp",
+      "credit": {
+        "author": "Stephen Ausmus, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:ARS_red_onion.jpg"
+      }
+    },
+    {
+      "answer": "czosnek",
+      "synonyms": [
+        "czosnki"
+      ],
+      "image": "zdjecia/jedzenie/17ebbbffaef2.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+      }
+    },
+    {
+      "answer": "dynia",
+      "synonyms": [
+        "dynie"
+      ],
+      "image": "zdjecia/jedzenie/e0efc8032f08.webp",
+      "credit": {
+        "author": "Juliancolton",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:High-quality_C._pepo_fruit_specimen.JPG"
+      }
+    },
+    {
+      "answer": "burak",
+      "synonyms": [
+        "buraki"
+      ],
+      "image": "zdjecia/jedzenie/793eecf3b55f.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Beets-Bundle.jpg"
+      }
+    },
+    {
+      "answer": "rzodkiewka",
+      "synonyms": [
+        "rzodkiewki"
+      ],
+      "image": "zdjecia/jedzenie/5bdbe276a560.webp",
+      "credit": {
+        "author": "GT1976",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018-06-01_(132)_Raphanus_sativus_(Radish)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg"
+      }
+    },
+    {
+      "answer": "sałata",
+      "synonyms": [
+        "sałaty"
+      ],
+      "image": "zdjecia/jedzenie/278aff8ddf01.webp",
+      "credit": {
+        "author": "Rasbak 13:13, 20 May 2007 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_(IJssla_krop).jpg"
+      }
+    },
+    {
+      "answer": "groszek",
+      "synonyms": [
+        "groch"
+      ],
+      "image": "zdjecia/jedzenie/83c011a6885b.webp",
+      "credit": {
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg"
+      }
+    },
+    {
+      "answer": "pieczarka",
+      "synonyms": [
+        "pieczarki",
+        "grzyb",
+        "grzyby"
+      ],
+      "image": "zdjecia/jedzenie/68d8342b6e49.webp",
+      "credit": {
+        "author": "Мыць Денис",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bisporus_mushroom.jpg"
+      }
+    },
+    {
+      "answer": "chleb",
+      "synonyms": [
+        "bochenek",
+        "chleby",
+        "bochenki"
+      ],
+      "image": "zdjecia/jedzenie/443803220004.webp",
+      "credit": {
+        "author": "Dmitry Makeev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bread_%D1%85%D0%BB%D0%B5%D0%B1_05.jpg"
+      }
+    },
+    {
+      "answer": "bułka",
+      "synonyms": [
+        "bułki",
+        "kajzerka"
+      ],
+      "image": "zdjecia/jedzenie/3225d66c82f7.webp",
+      "credit": {
+        "author": "3268zauber",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG"
+      }
+    },
+    {
+      "answer": "rogalik",
+      "synonyms": [
+        "croissant",
+        "rogal",
+        "rogaliki",
+        "croissanty",
+        "rogale"
+      ],
+      "image": "zdjecia/jedzenie/0024f1de31e8.webp",
+      "credit": {
+        "author": "Petr Kratochvil",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg"
+      }
+    },
+    {
+      "answer": "bagietka",
+      "synonyms": [
+        "bagietki"
+      ],
+      "image": "zdjecia/jedzenie/73dce8959933.webp",
+      "credit": {
+        "author": "jules / stonesoup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"
+      }
+    },
+    {
+      "answer": "precel",
+      "synonyms": [
+        "precle"
+      ],
+      "image": "zdjecia/jedzenie/b5767cf69e58.webp",
+      "credit": {
+        "author": "A.Savin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pretzel_01-14.jpg"
+      }
+    },
+    {
+      "answer": "ser",
+      "synonyms": [
+        "żółty ser",
+        "sery",
+        "żółte sery"
+      ],
+      "image": "zdjecia/jedzenie/728225c4466c.webp",
+      "credit": {
+        "author": "Maria from Washington, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Various_cheeses.jpg"
+      }
+    },
+    {
+      "answer": "jajko",
+      "synonyms": [
+        "jajka",
+        "jajo"
+      ],
+      "image": "zdjecia/jedzenie/7e794f1c8bae.webp",
+      "credit": {
+        "author": "Silver Spoon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eierdoos.jpg"
+      }
+    },
+    {
+      "answer": "masło",
+      "synonyms": [
+        "kostka masła"
+      ],
+      "image": "zdjecia/jedzenie/e735c0f33569.webp",
+      "credit": {
+        "author": "Julikalucky",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Butter_and_Knive_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "pizza",
+      "synonyms": [
+        "pizze"
+      ],
+      "image": "zdjecia/jedzenie/64192c25a0c3.webp",
+      "credit": {
+        "author": "stu_spivack",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pizza_Margherita_stu_spivack.jpg"
+      }
+    },
+    {
+      "answer": "hamburger",
+      "synonyms": [
+        "burger",
+        "hamburgery",
+        "burgery"
+      ],
+      "image": "zdjecia/jedzenie/765085258709.webp",
+      "credit": {
+        "author": "Luke",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Burger_King_double_cheeseburger.jpg"
+      }
+    },
+    {
+      "answer": "frytki",
+      "synonyms": [
+        "frytka"
+      ],
+      "image": "zdjecia/jedzenie/1308467e5399.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fries_2.jpg"
+      }
+    },
+    {
+      "answer": "hot dog",
+      "synonyms": [
+        "hot dogi"
+      ],
+      "image": "zdjecia/jedzenie/2388dd16f71c.webp",
+      "credit": {
+        "author": "Arnaud 25",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Hot_dog_allemand.jpg"
+      }
+    },
+    {
+      "answer": "naleśniki",
+      "synonyms": [
+        "naleśnik",
+        "pankejki"
+      ],
+      "image": "zdjecia/jedzenie/5dc2bdd68e7e.webp",
+      "credit": {
+        "author": "Brandon Martin-Anderson",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banana_on_pancake.jpg"
+      }
+    },
+    {
+      "answer": "pierogi",
+      "synonyms": [
+        "pieróg",
+        "pierożki"
+      ],
+      "image": "zdjecia/jedzenie/ad76a8403eb6.webp",
+      "credit": {
+        "author": "File:Pierogi 07-01.JPG : Piotrus File:Pierogarnia Stary Młyn9.jpg : Kinga1989 derivative work (merge): SpiderMum",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pierogi_01.jpg"
+      }
+    },
+    {
+      "answer": "sushi",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/0fd7d7eca7b7.webp",
+      "credit": {
+        "author": "chidorian from Japan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg"
+      }
+    },
+    {
+      "answer": "kebab",
+      "synonyms": [
+        "kebaby"
+      ],
+      "image": "zdjecia/jedzenie/6f8143a09a0a.webp",
+      "credit": {
+        "author": "AleGranholm",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab,_Berlin,_2010_(01).jpg"
+      }
+    },
+    {
+      "answer": "kiełbasa",
+      "synonyms": [
+        "kiełbasy",
+        "kiełbaski"
+      ],
+      "image": "zdjecia/jedzenie/3f762f8e4a99.webp",
+      "credit": {
+        "author": "Mariuszjbie",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kielbasa7.jpg"
+      }
+    },
+    {
+      "answer": "szynka",
+      "synonyms": [
+        "szynki"
+      ],
+      "image": "zdjecia/jedzenie/a40d6d8b235f.webp",
+      "credit": {
+        "author": "Renee Comet (Photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ham_(4).jpg"
+      }
+    },
+    {
+      "answer": "kanapka",
+      "synonyms": [
+        "kanapki"
+      ],
+      "image": "zdjecia/jedzenie/54553e812332.webp",
+      "credit": {
+        "author": "leigh wolf",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salami_sandwich.jpg"
+      }
+    },
+    {
+      "answer": "popcorn",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/ca2b42b10f03.webp",
+      "credit": {
+        "author": "Tony Webster from Minneapolis, Minnesota, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Air-Popped_Popcorn_(45813595124).jpg"
+      }
+    },
+    {
+      "answer": "lody",
+      "synonyms": [
+        "lód"
+      ],
+      "image": "zdjecia/jedzenie/8e08bb20eb5c.webp",
+      "credit": {
+        "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ice_Cream_dessert_02.jpg"
+      }
+    },
+    {
+      "answer": "pączek",
+      "synonyms": [
+        "pączki",
+        "donut",
+        "donuty"
+      ],
+      "image": "zdjecia/jedzenie/dbd354907d50.webp",
+      "credit": {
+        "author": "Weetjesman",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Donuts_with_chocolate_banana_and_strawberry.jpg"
+      }
+    },
+    {
+      "answer": "czekolada",
+      "synonyms": [
+        "czekolady"
+      ],
+      "image": "zdjecia/jedzenie/da6284e86fa2.webp",
+      "credit": {
+        "author": "SKopp",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blocks_of_Couverture_chocolate.jpg"
+      }
+    },
+    {
+      "answer": "miód",
+      "synonyms": [],
+      "image": "zdjecia/jedzenie/4eea6d70f24d.webp",
+      "credit": {
+        "author": "Scott Bauer, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
+      }
+    },
+    {
+      "answer": "sernik",
+      "synonyms": [
+        "serniki"
+      ],
+      "image": "zdjecia/jedzenie/369467af9beb.webp",
+      "credit": {
+        "author": "zingyyellow",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+      }
+    },
+    {
+      "answer": "gofry",
+      "synonyms": [
+        "gofr"
+      ],
+      "image": "zdjecia/jedzenie/5c40816cc0a7.webp",
+      "credit": {
+        "author": "Parkerman & Christie from San Diego, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg"
+      }
+    },
+    {
+      "answer": "orzechy włoskie",
+      "synonyms": [
+        "orzech włoski",
+        "orzechy",
+        "orzech",
+        "orzechów włoskich"
+      ],
+      "image": "zdjecia/jedzenie/61c9513c1114.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg"
+      }
+    }
   ]
 }

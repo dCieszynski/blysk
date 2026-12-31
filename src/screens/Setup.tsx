@@ -10,7 +10,12 @@ import { Spark } from '../shared/Spark';
 import ui from '../shared/ui.module.css';
 import styles from './Setup.module.css';
 
-export function Setup({ onStart }: { onStart: (category: Category) => void }) {
+interface Props {
+  onStart: (category: Category) => void;
+  onCredits: () => void;
+}
+
+export function Setup({ onStart, onCredits }: Props) {
   const [categories, setCategories] = useState<CategoryInfo[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -101,6 +106,9 @@ export function Setup({ onStart }: { onStart: (category: Category) => void }) {
           ? 'Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.'
           : 'Ta przeglądarka nie rozpoznaje mowy. Aby grać głosem, otwórz stronę w Chrome. Tutaj zagrasz przyciskiem Zalicz.'}
       </p>
+      <button type="button" className={styles.link} onClick={onCredits}>
+        Autorzy zdjęć
+      </button>
     </main>
   );
 }

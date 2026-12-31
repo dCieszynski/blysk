@@ -20,3 +20,14 @@ async function getJson<T>(file: string): Promise<T> {
 
 export const loadCategoryList = () => getJson<CategoryInfo[]>('index.json');
 export const loadCategory = (id: string) => getJson<Category>(`${id}.json`);
+
+/** Do czasu importu zdjęć pole image może zawierać emoji. */
+export const isPhoto = (image: string): boolean => image.endsWith('.webp');
+export const photoUrl = (image: string): string => `${import.meta.env.BASE_URL}${image}`;
+
+/** Wczytuje zdjęcia z wyprzedzeniem, żeby gracz nie tracił czasu na wolnym internecie. */
+export function preload(images: readonly string[]): void {
+  for (const image of images) {
+    if (isPhoto(image)) new Image().src = photoUrl(image);
+  }
+}

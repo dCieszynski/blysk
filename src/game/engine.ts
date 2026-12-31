@@ -1,10 +1,19 @@
 export type Player = 0 | 1; // 0 = wyzywający, 1 = wyzwany
 export type Phase = 'waitingForMic' | 'answering' | 'penalty' | 'paused' | 'finished';
 
+/** Autor i licencja zdjęcia, pokazywane na ekranie autorów. */
+export interface Credit {
+  author: string;
+  license: string;
+  licenseUrl: string;
+  source: string;
+}
+
 export interface Item {
   answer: string;
   synonyms: string[];
   image: string;
+  credit?: Credit;
 }
 
 export interface GameState {

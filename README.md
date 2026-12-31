@@ -22,6 +22,17 @@ npm.cmd run dev
 | `npm run format` | formatuje pliki                  |
 | `npm run build`  | sprawdza typy i buduje do `dist` |
 
+## Zdjęcia
+
+Wymagany Node.js 22.18 lub nowszy. Każdy krok uruchamia się osobno dla jednej kategorii, np. `zwierzeta`.
+
+1. `npm run zdjecia:szukaj zwierzeta` zbiera propozycje z Wikimedia Commons, tylko na wolnych licencjach.
+2. `npm run zdjecia:wybierz zwierzeta` otwiera stronę do wyboru zdjęć: http://localhost:4174
+3. `npm run zdjecia:pobierz zwierzeta` pobiera wybrane zdjęcia i zapisuje kategorię dla gry.
+4. `npm run zdjecia:sprawdz` szuka braków i sprzecznych haseł. Uruchamia się też przed każdym budowaniem.
+
+Nowa kategoria to nowy plik w `scripts/kategorie`. Numer `wikidata` to identyfikator z https://www.wikidata.org.
+
 ## Publikacja
 
 1. Utwórz repozytorium na GitHubie i wyślij do niego gałąź `main` razem z `package-lock.json`.

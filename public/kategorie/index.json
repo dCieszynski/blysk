@@ -1,4 +1,12 @@
 [
-  { "id": "zwierzeta", "name": "Zwierzęta", "count": 30 },
-  { "id": "jedzenie", "name": "Jedzenie", "count": 30 }
+  {
+    "id": "zwierzeta",
+    "name": "Zwierzęta",
+    "count": 64
+  },
+  {
+    "id": "jedzenie",
+    "name": "Jedzenie",
+    "count": 60
+  }
 ]

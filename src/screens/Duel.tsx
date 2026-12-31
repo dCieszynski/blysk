@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import { preload } from '../data/categories';
 import { createGame, currentItem, reduce, type Item } from '../game/engine';
 import { freshWords } from '../game/freshWords';
 import { matches, toKey } from '../game/matcher';
@@ -11,6 +12,9 @@ import { Result } from './Result';
 
 const NOTHING: Heard = { utterance: '', texts: [] };
 const acceptedFor = (item: Item) => [item.answer, ...item.synonyms];
+
+/** Bieżące zdjęcie i trzy następne. */
+const PRELOADED = 4;
 
 /** Podwójne dotknięcie nie może zaliczyć także zdjęcia rywala. */
 const TAP_GAP_MS = 400;
@@ -66,6 +70,11 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
   useEffect(() => {
     heardBefore.current = latestHeard.current;
   }, [game.index]);
+
+  useEffect(() => {
+    const next = Array.from({ length: PRELOADED }, (_, i) => deck[(game.index + i) % deck.length]!);
+    preload(next.map(({ image }) => image));
+  }, [deck, game.index]);
 
   // Zegar rusza, gdy mikrofon działa albo wiadomo, że nie zadziała.
   const micDecided = !micWanted || (mic !== 'off' && mic !== 'starting');

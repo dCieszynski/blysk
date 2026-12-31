@@ -2,35 +2,894 @@
   "id": "zwierzeta",
   "name": "Zwierzęta",
   "items": [
-    { "answer": "pies", "synonyms": ["piesek"], "image": "🐕" },
-    { "answer": "kot", "synonyms": ["kotek"], "image": "🐈" },
-    { "answer": "koń", "synonyms": ["konik"], "image": "🐎" },
-    { "answer": "krowa", "synonyms": [], "image": "🐄" },
-    { "answer": "świnia", "synonyms": ["świnka"], "image": "🐖" },
-    { "answer": "owca", "synonyms": ["owieczka"], "image": "🐑" },
-    { "answer": "koza", "synonyms": ["kózka"], "image": "🐐" },
-    { "answer": "kogut", "synonyms": ["kura"], "image": "🐓" },
-    { "answer": "kaczka", "synonyms": [], "image": "🦆" },
-    { "answer": "sowa", "synonyms": [], "image": "🦉" },
-    { "answer": "orzeł", "synonyms": [], "image": "🦅" },
-    { "answer": "pingwin", "synonyms": [], "image": "🐧" },
-    { "answer": "słoń", "synonyms": [], "image": "🐘" },
-    { "answer": "żyrafa", "synonyms": [], "image": "🦒" },
-    { "answer": "zebra", "synonyms": [], "image": "🦓" },
-    { "answer": "nosorożec", "synonyms": [], "image": "🦏" },
-    { "answer": "krokodyl", "synonyms": ["aligator"], "image": "🐊" },
-    { "answer": "żółw", "synonyms": [], "image": "🐢" },
-    { "answer": "wąż", "synonyms": ["żmija"], "image": "🐍" },
-    { "answer": "żaba", "synonyms": ["żabka"], "image": "🐸" },
-    { "answer": "lis", "synonyms": ["lisek"], "image": "🦊" },
-    { "answer": "wilk", "synonyms": [], "image": "🐺" },
-    { "answer": "niedźwiedź", "synonyms": ["miś"], "image": "🐻" },
-    { "answer": "wiewiórka", "synonyms": [], "image": "🐿️" },
-    { "answer": "jeż", "synonyms": ["jeżyk"], "image": "🦔" },
-    { "answer": "królik", "synonyms": ["zając"], "image": "🐇" },
-    { "answer": "nietoperz", "synonyms": [], "image": "🦇" },
-    { "answer": "motyl", "synonyms": ["motylek"], "image": "🦋" },
-    { "answer": "pszczoła", "synonyms": ["osa"], "image": "🐝" },
-    { "answer": "ośmiornica", "synonyms": [], "image": "🐙" }
+    {
+      "answer": "pies",
+      "synonyms": [
+        "piesek",
+        "psy",
+        "pieski"
+      ],
+      "image": "zdjecia/zwierzeta/cf0eda38b3e8.webp",
+      "credit": {
+        "author": "Crkuberan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg"
+      }
+    },
+    {
+      "answer": "kot",
+      "synonyms": [
+        "kotek",
+        "koty",
+        "kotki"
+      ],
+      "image": "zdjecia/zwierzeta/8d932aca7cc6.webp",
+      "credit": {
+        "author": "Karin Langner-Bahmann , upload von Martin Bahmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+      }
+    },
+    {
+      "answer": "koń",
+      "synonyms": [
+        "konik",
+        "konie",
+        "koniki"
+      ],
+      "image": "zdjecia/zwierzeta/d743c68065c5.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Pbicalho assumed (based on copyright claims).",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg"
+      }
+    },
+    {
+      "answer": "krowa",
+      "synonyms": [
+        "krowy"
+      ],
+      "image": "zdjecia/zwierzeta/72d201637c20.webp",
+      "credit": {
+        "author": "Keith Weller/USDA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg"
+      }
+    },
+    {
+      "answer": "świnia",
+      "synonyms": [
+        "świnka",
+        "prosiak",
+        "świnie",
+        "świnki",
+        "prosiaki"
+      ],
+      "image": "zdjecia/zwierzeta/14fac0a2f7e0.webp",
+      "credit": {
+        "author": "Steven Lek",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pig_8907.JPG"
+      }
+    },
+    {
+      "answer": "owca",
+      "synonyms": [
+        "owieczka",
+        "baran",
+        "owce",
+        "owieczki",
+        "barany"
+      ],
+      "image": "zdjecia/zwierzeta/41dea39f5ea3.webp",
+      "credit": {
+        "author": "Keith Weller",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg"
+      }
+    },
+    {
+      "answer": "koza",
+      "synonyms": [
+        "kózka",
+        "kozy",
+        "kózki"
+      ],
+      "image": "zdjecia/zwierzeta/6b1175a51735.webp",
+      "credit": {
+        "author": "Kuebi = Armin Kübelbeck",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg"
+      }
+    },
+    {
+      "answer": "kura",
+      "synonyms": [
+        "kogut",
+        "kurczak",
+        "kury",
+        "koguty",
+        "kurczaki"
+      ],
+      "image": "zdjecia/zwierzeta/3dbe2f6865b5.webp",
+      "credit": {
+        "author": "Svklimkin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chicken_family.jpg"
+      }
+    },
+    {
+      "answer": "kaczka",
+      "synonyms": [
+        "kaczki"
+      ],
+      "image": "zdjecia/zwierzeta/09adb31a2f42.webp",
+      "credit": {
+        "author": "Calibas (edit by Aqwis )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_mallard3.jpg"
+      }
+    },
+    {
+      "answer": "gęś",
+      "synonyms": [
+        "gąska",
+        "gęsi",
+        "gąski"
+      ],
+      "image": "zdjecia/zwierzeta/839079cc9e05.webp",
+      "credit": {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Rheinaue,_Graugans_--_2021_--_9143.jpg"
+      }
+    },
+    {
+      "answer": "indyk",
+      "synonyms": [
+        "indyki"
+      ],
+      "image": "zdjecia/zwierzeta/699b9df7f247.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg"
+      }
+    },
+    {
+      "answer": "królik",
+      "synonyms": [
+        "króliczek",
+        "króliki",
+        "króliczki"
+      ],
+      "image": "zdjecia/zwierzeta/3173f74e951a.webp",
+      "credit": {
+        "author": "JJ Harrison",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Tasmania_2_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "osioł",
+      "synonyms": [
+        "osiołek",
+        "osły",
+        "osiołki"
+      ],
+      "image": "zdjecia/zwierzeta/b6a2187b456d.webp",
+      "credit": {
+        "author": "Amada44",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Poitou_Donkey_2851.jpg"
+      }
+    },
+    {
+      "answer": "lew",
+      "synonyms": [
+        "lwy"
+      ],
+      "image": "zdjecia/zwierzeta/f60ad596a6f4.webp",
+      "credit": {
+        "author": "Ankit Gita from Mumbai, Maharashtra, India, India",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lion,_Serengeti_National_Park_(48788336273).jpg"
+      }
+    },
+    {
+      "answer": "tygrys",
+      "synonyms": [
+        "tygrysy"
+      ],
+      "image": "zdjecia/zwierzeta/32c98fe227d5.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Walking_tiger_female.jpg"
+      }
+    },
+    {
+      "answer": "słoń",
+      "synonyms": [
+        "słonie"
+      ],
+      "image": "zdjecia/zwierzeta/59d030141231.webp",
+      "credit": {
+        "author": "The author is nickandmel2006 on flickr",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_near_ndutu.jpg"
+      }
+    },
+    {
+      "answer": "żyrafa",
+      "synonyms": [
+        "żyrafy"
+      ],
+      "image": "zdjecia/zwierzeta/fdad9c70127f.webp",
+      "credit": {
+        "author": "John Walker",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Giraffen.jpg"
+      }
+    },
+    {
+      "answer": "zebra",
+      "synonyms": [
+        "zebry"
+      ],
+      "image": "zdjecia/zwierzeta/bb8373d80ac9.webp",
+      "credit": {
+        "author": "Flickr user Rui Ornelas",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Burchell%27s_Zebra_(Etosha).jpg"
+      }
+    },
+    {
+      "answer": "nosorożec",
+      "synonyms": [
+        "nosorożce"
+      ],
+      "image": "zdjecia/zwierzeta/98164edfa8e1.webp",
+      "credit": {
+        "author": "Komencanto , modified by ArtMechanic",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhinoceros_in_South_Africa_adjusted.jpg"
+      }
+    },
+    {
+      "answer": "hipopotam",
+      "synonyms": [
+        "hipcio",
+        "hipopotamy"
+      ],
+      "image": "zdjecia/zwierzeta/8ffc0042e7cc.webp",
+      "credit": {
+        "author": "Muhammad Mahdi Karim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
+      }
+    },
+    {
+      "answer": "krokodyl",
+      "synonyms": [
+        "aligator",
+        "krokodyle",
+        "aligatory"
+      ],
+      "image": "zdjecia/zwierzeta/313658b1246e.webp",
+      "credit": {
+        "author": "Marco Schmidt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bazoule_sacred_crocodiles_MS_6709cropped.JPG"
+      }
+    },
+    {
+      "answer": "żółw",
+      "synonyms": [
+        "żółwie"
+      ],
+      "image": "zdjecia/zwierzeta/93f6a02fe4fc.webp",
+      "credit": {
+        "author": "Brocken Inaglory",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hawaii_turtle_2.JPG"
+      }
+    },
+    {
+      "answer": "wąż",
+      "synonyms": [
+        "żmija",
+        "węże",
+        "żmije"
+      ],
+      "image": "zdjecia/zwierzeta/94edfc1e730c.webp",
+      "credit": {
+        "author": "Rushenb",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trimeresurus_sabahi_fucatus,_Banded_pit_viper_-_Takua_Pa_District,_Phang-nga_Province_(46710893582).jpg"
+      }
+    },
+    {
+      "answer": "żaba",
+      "synonyms": [
+        "żabka",
+        "żaby",
+        "żabki"
+      ],
+      "image": "zdjecia/zwierzeta/9003a738efbd.webp",
+      "credit": {
+        "author": "Richard Bartz , Munich aka Makro Freak Image:MFB.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg"
+      }
+    },
+    {
+      "answer": "lis",
+      "synonyms": [
+        "lisek",
+        "lisy",
+        "liski"
+      ],
+      "image": "zdjecia/zwierzeta/36fd7ee18592.webp",
+      "credit": {
+        "author": "Joanne Redwood",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_ssp_fulvus_6568074.jpg"
+      }
+    },
+    {
+      "answer": "wilk",
+      "synonyms": [
+        "wilki"
+      ],
+      "image": "zdjecia/zwierzeta/aeb992185dde.webp",
+      "credit": {
+        "author": "User:Mas3cf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+      }
+    },
+    {
+      "answer": "niedźwiedź",
+      "synonyms": [
+        "miś",
+        "niedźwiedzie",
+        "misie"
+      ],
+      "image": "zdjecia/zwierzeta/f05fd3190133.webp",
+      "credit": {
+        "author": "Robert F. Tobler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg"
+      }
+    },
+    {
+      "answer": "wiewiórka",
+      "synonyms": [
+        "wiewiórki"
+      ],
+      "image": "zdjecia/zwierzeta/f8115f5f3f30.webp",
+      "credit": {
+        "author": "Mareckr Marek Rykiel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Squirrel_by_mareckr.jpg"
+      }
+    },
+    {
+      "answer": "jeż",
+      "synonyms": [
+        "jeżyk",
+        "jeże",
+        "jeżyki"
+      ],
+      "image": "zdjecia/zwierzeta/a1698e393e5a.webp",
+      "credit": {
+        "author": "Michael Gäbler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_(Linnaeus,_1758).jpg"
+      }
+    },
+    {
+      "answer": "zając",
+      "synonyms": [
+        "zajączek",
+        "zające"
+      ],
+      "image": "zdjecia/zwierzeta/8ef041b18c5e.webp",
+      "credit": {
+        "author": "caroline legg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:European_Brown_Hare_(50341079472).jpg"
+      }
+    },
+    {
+      "answer": "sarna",
+      "synonyms": [
+        "sarenka",
+        "sarny",
+        "sarenki"
+      ],
+      "image": "zdjecia/zwierzeta/3ace0001d3e3.webp",
+      "credit": {
+        "author": "Sylvouille at French Wikipedia",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chevreuil(brocard)-HAYE_sylvain.jpg"
+      }
+    },
+    {
+      "answer": "jeleń",
+      "synonyms": [
+        "jelenie"
+      ],
+      "image": "zdjecia/zwierzeta/b6892d746ae9.webp",
+      "credit": {
+        "author": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:014_Wild_Red_Deer_Switzerland_Photo_by_Giles_Laurent.jpg"
+      }
+    },
+    {
+      "answer": "łoś",
+      "synonyms": [
+        "łosie"
+      ],
+      "image": "zdjecia/zwierzeta/8a86e8c9af2f.webp",
+      "credit": {
+        "author": "Paxson Woelber",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg"
+      }
+    },
+    {
+      "answer": "dzik",
+      "synonyms": [
+        "dziki"
+      ],
+      "image": "zdjecia/zwierzeta/646ada52d5e7.webp",
+      "credit": {
+        "author": "Valentin Panzirsch",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "bóbr",
+      "synonyms": [
+        "bobry"
+      ],
+      "image": "zdjecia/zwierzeta/a09e5fdff2a9.webp",
+      "credit": {
+        "author": "Dion Art",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B1%D0%BE%D0%B1%D1%80_(Castor_fiber),_%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5-%D0%A1%D1%82%D1%80%D0%B5%D1%88%D0%BD%D0%B5%D0%B2%D0%BE.jpg"
+      }
+    },
+    {
+      "answer": "borsuk",
+      "synonyms": [
+        "borsuki"
+      ],
+      "image": "zdjecia/zwierzeta/b15ca915193f.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg"
+      }
+    },
+    {
+      "answer": "nietoperz",
+      "synonyms": [
+        "nietoperze"
+      ],
+      "image": "zdjecia/zwierzeta/a1f9d1f7f24b.webp",
+      "credit": {
+        "author": "U.S. Fish and Wildlife Service Headquarters",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Leptonycteris_curasoae.jpg"
+      }
+    },
+    {
+      "answer": "mysz",
+      "synonyms": [
+        "myszka",
+        "myszy",
+        "myszki"
+      ],
+      "image": "zdjecia/zwierzeta/b0619e2373ee.webp",
+      "credit": {
+        "author": "George Shuklin ( talk )",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_3.jpg"
+      }
+    },
+    {
+      "answer": "szczur",
+      "synonyms": [
+        "szczury"
+      ],
+      "image": "zdjecia/zwierzeta/f84699914554.webp",
+      "credit": {
+        "author": "Michael Palmer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_river_rat.jpg"
+      }
+    },
+    {
+      "answer": "chomik",
+      "synonyms": [
+        "chomiki"
+      ],
+      "image": "zdjecia/zwierzeta/af0428428ac3.webp",
+      "credit": {
+        "author": "Tortinoo",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Goldenhamster123.jpg"
+      }
+    },
+    {
+      "answer": "szympans",
+      "synonyms": [
+        "małpa",
+        "szympansy",
+        "małpy"
+      ],
+      "image": "zdjecia/zwierzeta/a77123110471.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pan_troglodytes_(male).jpg"
+      }
+    },
+    {
+      "answer": "goryl",
+      "synonyms": [
+        "goryle"
+      ],
+      "image": "zdjecia/zwierzeta/9c85f7541ae7.webp",
+      "credit": {
+        "author": "Thurundir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg"
+      }
+    },
+    {
+      "answer": "koala",
+      "synonyms": [
+        "koale"
+      ],
+      "image": "zdjecia/zwierzeta/1fba28bd6c3e.webp",
+      "credit": {
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+      }
+    },
+    {
+      "answer": "panda",
+      "synonyms": [
+        "panda wielka",
+        "pandy"
+      ],
+      "image": "zdjecia/zwierzeta/128a3ea21e7b.webp",
+      "credit": {
+        "author": "江戸村のとくぞう",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ailuropoda_melanoleuca_Zhen_Zhen_220518e.jpg"
+      }
+    },
+    {
+      "answer": "wielbłąd",
+      "synonyms": [
+        "wielbłądy"
+      ],
+      "image": "zdjecia/zwierzeta/77469fb76828.webp",
+      "credit": {
+        "author": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Domestic_Dromedary_Merzouga.jpg"
+      }
+    },
+    {
+      "answer": "lama",
+      "synonyms": [
+        "lamy"
+      ],
+      "image": "zdjecia/zwierzeta/d7e77f924d13.webp",
+      "credit": {
+        "author": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atacama_(4716083815).jpg"
+      }
+    },
+    {
+      "answer": "delfin",
+      "synonyms": [
+        "delfiny"
+      ],
+      "image": "zdjecia/zwierzeta/7aeb72d81c85.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg"
+      }
+    },
+    {
+      "answer": "foka",
+      "synonyms": [
+        "foki"
+      ],
+      "image": "zdjecia/zwierzeta/aa63a825a574.webp",
+      "credit": {
+        "author": "Mateusz Włodarczyk",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Foka_szara_mateusz_wlodarczyk.jpg"
+      }
+    },
+    {
+      "answer": "pingwin",
+      "synonyms": [
+        "pingwiny"
+      ],
+      "image": "zdjecia/zwierzeta/a9a03eac1e1b.webp",
+      "credit": {
+        "author": "Dbush",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:EmperorPenguin_2005_2592.JPG"
+      }
+    },
+    {
+      "answer": "sowa",
+      "synonyms": [
+        "puchacz",
+        "sowy",
+        "puchacze"
+      ],
+      "image": "zdjecia/zwierzeta/8f025b7d11fa.webp",
+      "credit": {
+        "author": "Kamil. Corrections: Piotr_J",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_winter_1.jpg"
+      }
+    },
+    {
+      "answer": "orzeł",
+      "synonyms": [
+        "bielik",
+        "orły",
+        "bieliki"
+      ],
+      "image": "zdjecia/zwierzeta/5e233cac83c4.webp",
+      "credit": {
+        "author": "Bengt Nyman from Vaxholm, Sweden",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NZ7_5265_(52812350718).jpg"
+      }
+    },
+    {
+      "answer": "bocian",
+      "synonyms": [
+        "bociany"
+      ],
+      "image": "zdjecia/zwierzeta/8c08836f465f.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+      }
+    },
+    {
+      "answer": "łabędź",
+      "synonyms": [
+        "łabędzie"
+      ],
+      "image": "zdjecia/zwierzeta/284c884eba9b.webp",
+      "credit": {
+        "author": "Geni",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG"
+      }
+    },
+    {
+      "answer": "paw",
+      "synonyms": [
+        "pawie"
+      ],
+      "image": "zdjecia/zwierzeta/900f0326bf24.webp",
+      "credit": {
+        "author": "BlessPL",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus_L.jpg"
+      }
+    },
+    {
+      "answer": "papuga",
+      "synonyms": [
+        "ara",
+        "papugi",
+        "ary"
+      ],
+      "image": "zdjecia/zwierzeta/8e2fda227b4b.webp",
+      "credit": {
+        "author": "Dr. Thomas Liptak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scharlachara_(Ara_macao).jpg"
+      }
+    },
+    {
+      "answer": "flaming",
+      "synonyms": [
+        "flamingi"
+      ],
+      "image": "zdjecia/zwierzeta/5c8ab76bde93.webp",
+      "credit": {
+        "author": "Yathin S Krishnappa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_(Walvis_bay).jpg"
+      }
+    },
+    {
+      "answer": "struś",
+      "synonyms": [
+        "strusie"
+      ],
+      "image": "zdjecia/zwierzeta/45aca3444d64.webp",
+      "credit": {
+        "author": "Knowledge and philosophy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ostrich_in_a_garden.jpg"
+      }
+    },
+    {
+      "answer": "motyl",
+      "synonyms": [
+        "motylek",
+        "motyle",
+        "motylki"
+      ],
+      "image": "zdjecia/zwierzeta/9c79fb769dc5.webp",
+      "credit": {
+        "author": "Korall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Inachis_io_Lill-Jansskogen.JPG"
+      }
+    },
+    {
+      "answer": "pszczoła",
+      "synonyms": [
+        "pszczółka",
+        "pszczoły",
+        "pszczółki"
+      ],
+      "image": "zdjecia/zwierzeta/5cff33cf4d46.webp",
+      "credit": {
+        "author": "Richard Bartz, Munich Makro Freak & Beemaster Hubert Seibring, Munich which gave me advice and a protection suite ;) My dog caught 6 bee-stings on the nose, i caught 4.",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_carnica_worker_hive_entrance_3.jpg"
+      }
+    },
+    {
+      "answer": "biedronka",
+      "synonyms": [
+        "biedronki"
+      ],
+      "image": "zdjecia/zwierzeta/14f7c3c10d1e.webp",
+      "credit": {
+        "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
+      }
+    },
+    {
+      "answer": "ślimak",
+      "synonyms": [
+        "ślimaki"
+      ],
+      "image": "zdjecia/zwierzeta/8ef9259e6fbf.webp",
+      "credit": {
+        "author": "Waugsberg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg"
+      }
+    },
+    {
+      "answer": "pająk",
+      "synonyms": [
+        "pająki"
+      ],
+      "image": "zdjecia/zwierzeta/c057e3d697e3.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg"
+      }
+    },
+    {
+      "answer": "ośmiornica",
+      "synonyms": [
+        "ośmiornice"
+      ],
+      "image": "zdjecia/zwierzeta/16a5106a5530.webp",
+      "credit": {
+        "author": "albert kok",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+      }
+    },
+    {
+      "answer": "rekin",
+      "synonyms": [
+        "rekiny"
+      ],
+      "image": "zdjecia/zwierzeta/a00c5e8f7447.webp",
+      "credit": {
+        "author": "Elias Levy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730820387).jpg"
+      }
+    }
   ]
 }

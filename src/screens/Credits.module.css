@@ -1,0 +1,20 @@
+.category h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.category ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.category li {
+  padding: 8px 0;
+  border-top: 1px solid var(--surface-2);
+  overflow-wrap: anywhere;
+}
+
+.category a {
+  color: var(--gold);
+}
