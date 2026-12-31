@@ -11,6 +11,7 @@
     "lint": "oxlint",
     "format": "prettier --write .",
     "zdjecia:szukaj": "node scripts/szukaj.mjs",
+    "zdjecia:podglad": "node scripts/podglad.mjs",
     "zdjecia:wybierz": "node scripts/wybierz.mjs",
     "zdjecia:pobierz": "node scripts/pobierz.mjs",
     "zdjecia:sprawdz": "node scripts/sprawdz.mjs"

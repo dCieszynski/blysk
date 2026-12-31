@@ -1,0 +1,748 @@
+{
+  "id": "elektronika",
+  "name": "Elektronika",
+  "items": [
+    {
+      "answer": "laptop",
+      "synonyms": [
+        "laptopy",
+        "komputer przenośny"
+      ],
+      "image": "zdjecia/elektronika/ab1248dc722c.webp",
+      "credit": {
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lenovo_G500s_laptop-2905.jpg"
+      }
+    },
+    {
+      "answer": "komputer",
+      "synonyms": [
+        "komputery",
+        "pecet",
+        "komputer stacjonarny"
+      ],
+      "image": "zdjecia/elektronika/0766c3d8a010.webp",
+      "credit": {
+        "author": "Michael Movchin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IFA_2012_IMG_5728.JPG"
+      }
+    },
+    {
+      "answer": "monitor",
+      "synonyms": [
+        "monitory"
+      ],
+      "image": "zdjecia/elektronika/eb322ecdd241.webp",
+      "credit": {
+        "author": "florisla from Mechelen, Belgium",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LG_L194WT-SF_LCD_monitor.jpg"
+      }
+    },
+    {
+      "answer": "klawiatura",
+      "synonyms": [
+        "klawiatury"
+      ],
+      "image": "zdjecia/elektronika/dd10563b8da6.webp",
+      "credit": {
+        "author": "Friedrich Haag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Die_Regeln_brechen_004_2022_12_15.jpg"
+      }
+    },
+    {
+      "answer": "myszka",
+      "synonyms": [
+        "myszki",
+        "mysz",
+        "mysz komputerowa"
+      ],
+      "image": "zdjecia/elektronika/1760850fe4ea.webp",
+      "credit": {
+        "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:ComputerMouseCloseup3.jpg"
+      }
+    },
+    {
+      "answer": "drukarka",
+      "synonyms": [
+        "drukarki"
+      ],
+      "image": "zdjecia/elektronika/83c6d8016bfe.webp",
+      "credit": {
+        "author": "Qurren",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_PIXUS_560i_expand.jpg"
+      }
+    },
+    {
+      "answer": "drukarka 3d",
+      "synonyms": [
+        "drukarki 3d"
+      ],
+      "image": "zdjecia/elektronika/05150cbd94f4.webp",
+      "credit": {
+        "author": "John Abella",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prusa_i3_-_RepRap_3D_printer_printing.jpg"
+      }
+    },
+    {
+      "answer": "skaner",
+      "synonyms": [
+        "skanery"
+      ],
+      "image": "zdjecia/elektronika/a4aed657c875.webp",
+      "credit": {
+        "author": "Santeri Viinamäki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Epson_V850_scanner_open_20230920.jpg"
+      }
+    },
+    {
+      "answer": "pendrive",
+      "synonyms": [
+        "pendrajw",
+        "pamięć usb",
+        "pendrivy"
+      ],
+      "image": "zdjecia/elektronika/f733454fe8e1.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg"
+      }
+    },
+    {
+      "answer": "karta pamięci",
+      "synonyms": [
+        "karty pamięci"
+      ],
+      "image": "zdjecia/elektronika/5513ac8b4eb5.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 2.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Flash_memory_cards_size.jpg"
+      }
+    },
+    {
+      "answer": "dyskietka",
+      "synonyms": [
+        "dyskietki"
+      ],
+      "image": "zdjecia/elektronika/6cb72065861e.webp",
+      "credit": {
+        "author": "Floppy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Waaier_3%C2%BD-inch_diskettes.JPG"
+      }
+    },
+    {
+      "answer": "dysk twardy",
+      "synonyms": [
+        "dyski twarde"
+      ],
+      "image": "zdjecia/elektronika/faee347f6253.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Rozebrane_dyski_twarde.jpg"
+      }
+    },
+    {
+      "answer": "procesor",
+      "synonyms": [
+        "procesory"
+      ],
+      "image": "zdjecia/elektronika/30f8007ea86f.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Intel_Core_i7_12700KF_(3).jpg"
+      }
+    },
+    {
+      "answer": "płyta główna",
+      "synonyms": [
+        "płyty główne"
+      ],
+      "image": "zdjecia/elektronika/876b116848c7.webp",
+      "credit": {
+        "author": "Darkone ( talk · contribs )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:ASRock_K7VT4A_Pro_Mainboard.jpg"
+      }
+    },
+    {
+      "answer": "karta graficzna",
+      "synonyms": [
+        "karty graficzne"
+      ],
+      "image": "zdjecia/elektronika/87dcb1a6bfcd.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg"
+      }
+    },
+    {
+      "answer": "router",
+      "synonyms": [
+        "routery",
+        "ruter"
+      ],
+      "image": "zdjecia/elektronika/acca99d44023.webp",
+      "credit": {
+        "author": "Weihao Chiu @ Chinese Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:D-Link_DI-524.jpg"
+      }
+    },
+    {
+      "answer": "smartfon",
+      "synonyms": [
+        "smartfony",
+        "telefon",
+        "komórka"
+      ],
+      "image": "zdjecia/elektronika/d2f57f9f75d1.webp",
+      "credit": {
+        "author": "We have moved! Please visit /highwaysengland",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HA0478-006_(6011470974).jpg"
+      }
+    },
+    {
+      "answer": "telefon stacjonarny",
+      "synonyms": [
+        "telefon tarczowy",
+        "stary telefon"
+      ],
+      "image": "zdjecia/elektronika/d71a4e9244e9.webp",
+      "credit": {
+        "author": "Holger Ellgaard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ericsson_bakelittelefon_1931.jpg"
+      }
+    },
+    {
+      "answer": "budka telefoniczna",
+      "synonyms": [
+        "budki telefoniczne"
+      ],
+      "image": "zdjecia/elektronika/34ef99ec0c71.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_3351_Telephone_booths_in_New_Zealand.jpg"
+      }
+    },
+    {
+      "answer": "tablet",
+      "synonyms": [
+        "tablety"
+      ],
+      "image": "zdjecia/elektronika/5e3bbcdb65c7.webp",
+      "credit": {
+        "author": "Bin im Garten",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IFA_2010_Internationale_Funkausstellung_Berlin_18.JPG"
+      }
+    },
+    {
+      "answer": "czytnik ebooków",
+      "synonyms": [
+        "czytniki",
+        "czytnik",
+        "czytnik książek"
+      ],
+      "image": "zdjecia/elektronika/94a8d6428df7.webp",
+      "credit": {
+        "author": "NotFromUtrecht",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amazon_Kindle_3.JPG"
+      }
+    },
+    {
+      "answer": "smartwatch",
+      "synonyms": [
+        "smart zegarek",
+        "inteligentny zegarek"
+      ],
+      "image": "zdjecia/elektronika/c912fd702ccd.webp",
+      "credit": {
+        "author": "Ka Kit Pang",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Smartwatches.jpeg"
+      }
+    },
+    {
+      "answer": "słuchawki",
+      "synonyms": [
+        "słuchawka"
+      ],
+      "image": "zdjecia/elektronika/d20c510aea3d.webp",
+      "credit": {
+        "author": "http://muzyczny.pl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+      }
+    },
+    {
+      "answer": "głośnik",
+      "synonyms": [
+        "głośniki",
+        "kolumna"
+      ],
+      "image": "zdjecia/elektronika/ceebec4cdf79.webp",
+      "credit": {
+        "author": "Freediving-beava",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Proson_Blackbird_Sub_8.1.jpg"
+      }
+    },
+    {
+      "answer": "mikrofon",
+      "synonyms": [
+        "mikrofony"
+      ],
+      "image": "zdjecia/elektronika/d512a4b3a593.webp",
+      "credit": {
+        "author": "Holger.Ellgaard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg"
+      }
+    },
+    {
+      "answer": "radio",
+      "synonyms": [
+        "radia",
+        "radioodbiornik"
+      ],
+      "image": "zdjecia/elektronika/0bb03d3e346c.webp",
+      "credit": {
+        "author": "Raul654",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Truetone-Radio.jpg"
+      }
+    },
+    {
+      "answer": "płyta winylowa",
+      "synonyms": [
+        "winyl",
+        "winyle",
+        "płyty winylowe"
+      ],
+      "image": "zdjecia/elektronika/a764a90f17fc.webp",
+      "credit": {
+        "author": "Auckland Museum Collections from Auckland, Aotearoa New Zealand",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Record,_Sound_(%22Barnyard_Hop%22_Parlophone_Vinyl_Record)_(48708914632).jpg"
+      }
+    },
+    {
+      "answer": "kaseta magnetofonowa",
+      "synonyms": [
+        "kasety",
+        "kaseta"
+      ],
+      "image": "zdjecia/elektronika/aca8fd64e948.webp",
+      "credit": {
+        "author": "Thegreenj",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Compactcassette.jpg"
+      }
+    },
+    {
+      "answer": "walkman",
+      "synonyms": [
+        "walkmany"
+      ],
+      "image": "zdjecia/elektronika/0d2366acb8a9.webp",
+      "credit": {
+        "author": "Itsramon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sony_Walkman02.jpg"
+      }
+    },
+    {
+      "answer": "magnetowid",
+      "synonyms": [
+        "magnetowidy",
+        "wideo"
+      ],
+      "image": "zdjecia/elektronika/111527645ca6.webp",
+      "credit": {
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Medion_VCR_MD8910-4397.jpg"
+      }
+    },
+    {
+      "answer": "kamera",
+      "synonyms": [
+        "kamery"
+      ],
+      "image": "zdjecia/elektronika/062e2359e3c4.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Kamkorder_Samsung_VP-M50.jpg"
+      }
+    },
+    {
+      "answer": "aparat fotograficzny",
+      "synonyms": [
+        "aparaty",
+        "aparat"
+      ],
+      "image": "zdjecia/elektronika/df53cd9f0096.webp",
+      "credit": {
+        "author": "Motopark",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nikon_d3200.jpg"
+      }
+    },
+    {
+      "answer": "obiektyw",
+      "synonyms": [
+        "obiektywy"
+      ],
+      "image": "zdjecia/elektronika/2ea01941cd81.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Minolta-50mm-F17.jpg"
+      }
+    },
+    {
+      "answer": "kamerka internetowa",
+      "synonyms": [
+        "kamerki",
+        "kamerka"
+      ],
+      "image": "zdjecia/elektronika/42a5523aa4ce.webp",
+      "credit": {
+        "author": "WrS.tm.pl",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:USB_webcam_for_PC.jpg"
+      }
+    },
+    {
+      "answer": "monitoring",
+      "synonyms": [
+        "kamera przemysłowa",
+        "kamera monitoringu"
+      ],
+      "image": "zdjecia/elektronika/3a348bc9c356.webp",
+      "credit": {
+        "author": "Hustvedt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg"
+      }
+    },
+    {
+      "answer": "projektor",
+      "synonyms": [
+        "projektory",
+        "rzutnik"
+      ],
+      "image": "zdjecia/elektronika/f66f923cfdf0.webp",
+      "credit": {
+        "author": "Dave Pape",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:InFocus_IN34.jpg"
+      }
+    },
+    {
+      "answer": "pilot",
+      "synonyms": [
+        "piloty",
+        "pilot do telewizora"
+      ],
+      "image": "zdjecia/elektronika/a290a0d4f0a0.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuon-N2000-Remote-Control.jpg"
+      }
+    },
+    {
+      "answer": "bateria",
+      "synonyms": [
+        "baterie",
+        "paluszki"
+      ],
+      "image": "zdjecia/elektronika/f3d185d8fb2b.webp",
+      "credit": {
+        "author": "Onderwijsgek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Batterijen.JPG"
+      }
+    },
+    {
+      "answer": "ładowarka",
+      "synonyms": [
+        "ładowarki",
+        "powerbank"
+      ],
+      "image": "zdjecia/elektronika/bed714adc6e4.webp",
+      "credit": {
+        "author": "Medvedev",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ladeger%C3%A4t.jpg"
+      }
+    },
+    {
+      "answer": "gniazdko",
+      "synonyms": [
+        "gniazdka",
+        "wtyczka",
+        "kontakt"
+      ],
+      "image": "zdjecia/elektronika/8ff99f85c2ec.webp",
+      "credit": {
+        "author": "Etienne Rastoul ( User:FF7Sephiroth )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:French-power-socket.jpg"
+      }
+    },
+    {
+      "answer": "kabel usb",
+      "synonyms": [
+        "kable",
+        "kabel"
+      ],
+      "image": "zdjecia/elektronika/b0c834a9e702.webp",
+      "credit": {
+        "author": "DoogeTom",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Usb_micro.jpg"
+      }
+    },
+    {
+      "answer": "dioda",
+      "synonyms": [
+        "diody",
+        "led"
+      ],
+      "image": "zdjecia/elektronika/d19282bfadbd.webp",
+      "credit": {
+        "author": "Afrank99",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Verschiedene_LEDs.jpg"
+      }
+    },
+    {
+      "answer": "panel słoneczny",
+      "synonyms": [
+        "panele słoneczne",
+        "fotowoltaika"
+      ],
+      "image": "zdjecia/elektronika/092535ebcc74.webp",
+      "credit": {
+        "author": "Lance Cpl. Christopher Johns",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Energy_assurance_only_a_microgrid_away_140113-M-OB827-007.jpg"
+      }
+    },
+    {
+      "answer": "wiatrak prądotwórczy",
+      "synonyms": [
+        "turbina wiatrowa",
+        "wiatraki",
+        "wiatrak"
+      ],
+      "image": "zdjecia/elektronika/5d47ce1ba3c8.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg"
+      }
+    },
+    {
+      "answer": "antena satelitarna",
+      "synonyms": [
+        "anteny",
+        "talerz satelitarny",
+        "antena"
+      ],
+      "image": "zdjecia/elektronika/a30f141fcbf4.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Satellite_dish_in_Austria.JPG"
+      }
+    },
+    {
+      "answer": "dron",
+      "synonyms": [
+        "drony"
+      ],
+      "image": "zdjecia/elektronika/d05bfd9b9f6f.webp",
+      "credit": {
+        "author": "Sinky",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI_Mavic_Pro.jpg"
+      }
+    },
+    {
+      "answer": "robot",
+      "synonyms": [
+        "roboty"
+      ],
+      "image": "zdjecia/elektronika/5d4dd1037e25.webp",
+      "credit": {
+        "author": "NASA/Bill Stafford, James Blair, Regan Geeseman",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg"
+      }
+    },
+    {
+      "answer": "odkurzacz automatyczny",
+      "synonyms": [
+        "robot sprzątający",
+        "roomba"
+      ],
+      "image": "zdjecia/elektronika/6cfe6e42a572.webp",
+      "credit": {
+        "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:XiaomiMiRobotVacuumCleanerRobot.jpg"
+      }
+    },
+    {
+      "answer": "gogle vr",
+      "synonyms": [
+        "okulary vr",
+        "gogle"
+      ],
+      "image": "zdjecia/elektronika/46cd5954d286.webp",
+      "credit": {
+        "author": "Samwalton9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oculus_Consumer_Version_1.jpg"
+      }
+    },
+    {
+      "answer": "bankomat",
+      "synonyms": [
+        "bankomaty"
+      ],
+      "image": "zdjecia/elektronika/6a45fac35f49.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bankomaty_na_dworcu_Pozna%C5%84_G%C5%82%C3%B3wny_01.JPG"
+      }
+    },
+    {
+      "answer": "terminal płatniczy",
+      "synonyms": [
+        "terminale",
+        "terminal"
+      ],
+      "image": "zdjecia/elektronika/c6e645f5de84.webp",
+      "credit": {
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg"
+      }
+    },
+    {
+      "answer": "kod qr",
+      "synonyms": [
+        "kody qr"
+      ],
+      "image": "zdjecia/elektronika/8ddd82ce6d46.webp",
+      "credit": {
+        "author": "Nicolas1981",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Japan-qr-code-billboard.jpg"
+      }
+    },
+    {
+      "answer": "maszyna do pisania",
+      "synonyms": [
+        "maszyny do pisania"
+      ],
+      "image": "zdjecia/elektronika/31a51ae4290a.webp",
+      "credit": {
+        "author": "GodeNehler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg"
+      }
+    },
+    {
+      "answer": "robot przemysłowy",
+      "synonyms": [
+        "roboty przemysłowe",
+        "ramię robota"
+      ],
+      "image": "zdjecia/elektronika/31214a91fabc.webp",
+      "credit": {
+        "author": "Phasmatisnox",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "id": "napoje",
+  "name": "Napoje",
+  "items": [
+    {
+      "answer": "kawa",
+      "synonyms": [
+        "kawy",
+        "filiżanka kawy"
+      ],
+      "image": "zdjecia/napoje/e3cb35f0c443.webp",
+      "credit": {
+        "author": "Julius Schorzman",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
+      }
+    },
+    {
+      "answer": "espresso",
+      "synonyms": [
+        "ekspreso"
+      ],
+      "image": "zdjecia/napoje/683300d95476.webp",
+      "credit": {
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg"
+      }
+    },
+    {
+      "answer": "cappuccino",
+      "synonyms": [
+        "kapuczino"
+      ],
+      "image": "zdjecia/napoje/ad7578471474.webp",
+      "credit": {
+        "author": "Vee Satayamas",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg"
+      }
+    },
+    {
+      "answer": "latte",
+      "synonyms": [
+        "kawa latte",
+        "latte macchiato"
+      ],
+      "image": "zdjecia/napoje/8d256df0cf24.webp",
+      "credit": {
+        "author": "Jonatan Svensson Glad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Coffee_Latte_with_Pastry_(1).jpg"
+      }
+    },
+    {
+      "answer": "kawa mrożona",
+      "synonyms": [
+        "mrożona kawa"
+      ],
+      "image": "zdjecia/napoje/50b4032b68ad.webp",
+      "credit": {
+        "author": "Usien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eiskaffee_auf_gruenem_Hintergrund.JPG"
+      }
+    },
+    {
+      "answer": "kawa po turecku",
+      "synonyms": [
+        "turecka kawa"
+      ],
+      "image": "zdjecia/napoje/c06cc95b72ff.webp",
+      "credit": {
+        "author": "Eaeeae",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bak%C4%B1rcezve-fincan.jpg"
+      }
+    },
+    {
+      "answer": "zielona herbata",
+      "synonyms": [
+        "herbata zielona"
+      ],
+      "image": "zdjecia/napoje/56aad92265f3.webp",
+      "credit": {
+        "author": "Wikimol",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tea_leaves_steeping_in_a_zhong_%C4%8Daj_05.jpg"
+      }
+    },
+    {
+      "answer": "mrożona herbata",
+      "synonyms": [
+        "herbata mrożona",
+        "ice tea"
+      ],
+      "image": "zdjecia/napoje/b7b7e613e91c.webp",
+      "credit": {
+        "author": "Renee Comet (photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:NCI_iced_tea.jpg"
+      }
+    },
+    {
+      "answer": "matcha",
+      "synonyms": [
+        "macza"
+      ],
+      "image": "zdjecia/napoje/c6cbf14b98f1.webp",
+      "credit": {
+        "author": "Evanhoever",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg"
+      }
+    },
+    {
+      "answer": "yerba mate",
+      "synonyms": [
+        "jerba",
+        "mate",
+        "yerba"
+      ],
+      "image": "zdjecia/napoje/a41a016340ca.webp",
+      "credit": {
+        "author": "ChimaAddicted",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Erva_mate_chimarrao_in_big_cuia.jpg"
+      }
+    },
+    {
+      "answer": "bubble tea",
+      "synonyms": [
+        "herbata z kulkami"
+      ],
+      "image": "zdjecia/napoje/5413263737d3.webp",
+      "credit": {
+        "author": "Battlesnake1",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg"
+      }
+    },
+    {
+      "answer": "gorąca czekolada",
+      "synonyms": [
+        "czekolada na gorąco",
+        "kakao"
+      ],
+      "image": "zdjecia/napoje/b66fd7f69f2e.webp",
+      "credit": {
+        "author": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg"
+      }
+    },
+    {
+      "answer": "mleko",
+      "synonyms": [
+        "szklanka mleka"
+      ],
+      "image": "zdjecia/napoje/f6bba6884a92.webp",
+      "credit": {
+        "author": "NIAID",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg"
+      }
+    },
+    {
+      "answer": "koktajl mleczny",
+      "synonyms": [
+        "szejk",
+        "milkshake",
+        "shake"
+      ],
+      "image": "zdjecia/napoje/a51e7a018b4c.webp",
+      "credit": {
+        "author": "Renee Comet (Photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "smoothie",
+      "synonyms": [
+        "koktajl owocowy",
+        "smufi"
+      ],
+      "image": "zdjecia/napoje/05eec5f6641f.webp",
+      "credit": {
+        "author": "rawpixel.com",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg"
+      }
+    },
+    {
+      "answer": "sok pomarańczowy",
+      "synonyms": [
+        "sok z pomarańczy"
+      ],
+      "image": "zdjecia/napoje/52dc20be8f99.webp",
+      "credit": {
+        "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"
+      }
+    },
+    {
+      "answer": "sok jabłkowy",
+      "synonyms": [
+        "sok z jabłek"
+      ],
+      "image": "zdjecia/napoje/26f79fdf3baa.webp",
+      "credit": {
+        "author": "Metoc",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Apfelsaft.jpg"
+      }
+    },
+    {
+      "answer": "sok pomidorowy",
+      "synonyms": [
+        "sok z pomidorów"
+      ],
+      "image": "zdjecia/napoje/d7e7486a22b1.webp",
+      "credit": {
+        "author": "PublicDomainPictures-14",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomato_juice_316744.jpg"
+      }
+    },
+    {
+      "answer": "sok marchewkowy",
+      "synonyms": [
+        "sok z marchewki"
+      ],
+      "image": "zdjecia/napoje/66562c68c64b.webp",
+      "credit": {
+        "author": "Salix",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:GlassOfJuice_and_carrots.JPG"
+      }
+    },
+    {
+      "answer": "woda kokosowa",
+      "synonyms": [
+        "sok z kokosa"
+      ],
+      "image": "zdjecia/napoje/ae33dff44b84.webp",
+      "credit": {
+        "author": "Crisco 1492",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coconut_Drink,_Pangandaran.JPG"
+      }
+    },
+    {
+      "answer": "lemoniada",
+      "synonyms": [
+        "lemoniady"
+      ],
+      "image": "zdjecia/napoje/5d9b19a149a5.webp",
+      "credit": {
+        "author": "Adryan R. Villanueva",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mug_of_Lemonade.jpg"
+      }
+    },
+    {
+      "answer": "cola",
+      "synonyms": [
+        "kola"
+      ],
+      "image": "zdjecia/napoje/9722c1c37ec3.webp",
+      "credit": {
+        "author": "pic_p_ter",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_cola.jpg"
+      }
+    },
+    {
+      "answer": "tonik",
+      "synonyms": [
+        "toniki",
+        "tonic"
+      ],
+      "image": "zdjecia/napoje/576f2b8a09e9.webp",
+      "credit": {
+        "author": "Alarroca",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%B3nica_Schweppes.jpg"
+      }
+    },
+    {
+      "answer": "piwo",
+      "synonyms": [
+        "piwa",
+        "kufel piwa"
+      ],
+      "image": "zdjecia/napoje/774071a117c8.webp",
+      "credit": {
+        "author": "Len Rizzi (photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Beer.jpg"
+      }
+    },
+    {
+      "answer": "grzaniec",
+      "synonyms": [
+        "grzane wino",
+        "grzańce"
+      ],
+      "image": "zdjecia/napoje/0e050920a586.webp",
+      "credit": {
+        "author": "Basotxerri",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG"
+      }
+    },
+    {
+      "answer": "szampan",
+      "synonyms": [
+        "szampany"
+      ],
+      "image": "zdjecia/napoje/9866cbce1a06.webp",
+      "credit": {
+        "author": "Susanne Nilsson",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:All_those_bubbles_(37489417650).jpg"
+      }
+    },
+    {
+      "answer": "wódka",
+      "synonyms": [
+        "wódki"
+      ],
+      "image": "zdjecia/napoje/0b8316f97fce.webp",
+      "credit": {
+        "author": "Ashley Pomeroy",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Smirnoff_Red_Label_8213.jpg"
+      }
+    },
+    {
+      "answer": "whisky",
+      "synonyms": [
+        "łyski"
+      ],
+      "image": "zdjecia/napoje/985e489d74bb.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Ballantine%27s_Finest.jpg"
+      }
+    },
+    {
+      "answer": "koniak",
+      "synonyms": [
+        "koniaki",
+        "brandy"
+      ],
+      "image": "zdjecia/napoje/994cc52d9096.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Hennessy_V.S._Cognac.jpg"
+      }
+    },
+    {
+      "answer": "rum",
+      "synonyms": [
+        "rumy"
+      ],
+      "image": "zdjecia/napoje/9c17d386540d.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Havana_Club_A%C3%B1ejo_7_A%C3%B1os_(3).jpg"
+      }
+    },
+    {
+      "answer": "tequila",
+      "synonyms": [
+        "tekila"
+      ],
+      "image": "zdjecia/napoje/3e25db44d552.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0244.jpg"
+      }
+    },
+    {
+      "answer": "sake",
+      "synonyms": [
+        "japońskie sake"
+      ],
+      "image": "zdjecia/napoje/d3aad26f84b9.webp",
+      "credit": {
+        "author": "森正洋デザイン研究所 (Mori Masahiro Design Studio, LLC.)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1968_NejiriUme-Syuki_Masahiro-Mori.jpg"
+      }
+    },
+    {
+      "answer": "likier jajeczny",
+      "synonyms": [
+        "adwokat",
+        "ajerkoniak"
+      ],
+      "image": "zdjecia/napoje/3c2508011e57.webp",
+      "credit": {
+        "author": "Sebastian Koppehel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Advocaat_bottle_with_glass.jpg"
+      }
+    },
+    {
+      "answer": "mojito",
+      "synonyms": [
+        "mohito"
+      ],
+      "image": "zdjecia/napoje/f8c27af7f96c.webp",
+      "credit": {
+        "author": "Arnaud 25",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mojito_004.jpg"
+      }
+    },
+    {
+      "answer": "martini",
+      "synonyms": [
+        "kieliszek martini"
+      ],
+      "image": "zdjecia/napoje/c3ca9f2c3716.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0084.jpg"
+      }
+    },
+    {
+      "answer": "margarita",
+      "synonyms": [
+        "margerita"
+      ],
+      "image": "zdjecia/napoje/3e633c38ee41.webp",
+      "credit": {
+        "author": "Akke Monasso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MargaritaReal.jpg"
+      }
+    },
+    {
+      "answer": "piña colada",
+      "synonyms": [
+        "pina colada",
+        "pinakolada"
+      ],
+      "image": "zdjecia/napoje/3b473df0bcb1.webp",
+      "credit": {
+        "author": "Martin Asche",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pina_Colada_(2).jpg"
+      }
+    },
+    {
+      "answer": "krwawa mary",
+      "synonyms": [
+        "bloody mary"
+      ],
+      "image": "zdjecia/napoje/86c9e8a8f199.webp",
+      "credit": {
+        "author": "goblinbox_(queen_of_ad_hoc_bento) from Minneapolis, MN, US",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bloody_Mary_2.jpg"
+      }
+    },
+    {
+      "answer": "aperol spritz",
+      "synonyms": [
+        "aperol",
+        "spritz"
+      ],
+      "image": "zdjecia/napoje/26810255c328.webp",
+      "credit": {
+        "author": "Geolina163",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aperol_Spritz_2014a.jpg"
+      }
+    },
+    {
+      "answer": "sangria",
+      "synonyms": [
+        "sangrija"
+      ],
+      "image": "zdjecia/napoje/0a9075353005.webp",
+      "credit": {
+        "author": "Tamorlan",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dos_Jarras_de_Sangr%C3%ADa-2009.jpg"
+      }
+    }
+  ]
+}

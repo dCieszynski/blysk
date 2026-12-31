@@ -1,0 +1,741 @@
+{
+  "id": "sztuka",
+  "name": "Słynne dzieła sztuki",
+  "items": [
+    {
+      "answer": "mona lisa",
+      "synonyms": [
+        "gioconda",
+        "dżokonda"
+      ],
+      "image": "zdjecia/sztuka/67adbba1e1b7.webp",
+      "credit": {
+        "author": "Leonardo da Vinci",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre,_Paris).jpg"
+      }
+    },
+    {
+      "answer": "dama z gronostajem",
+      "synonyms": [
+        "dama z łasiczką"
+      ],
+      "image": "zdjecia/sztuka/b8e46cb67e5f.webp",
+      "credit": {
+        "author": "Leonardo da Vinci",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg"
+      }
+    },
+    {
+      "answer": "ostatnia wieczerza",
+      "synonyms": [
+        "wieczerza"
+      ],
+      "image": "zdjecia/sztuka/addbb0738349.webp",
+      "credit": {
+        "author": "Paris Orlando",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Last_Supper_by_Leonardo_da_Vinci.jpg"
+      }
+    },
+    {
+      "answer": "człowiek witruwiański",
+      "synonyms": [
+        "witruwiański"
+      ],
+      "image": "zdjecia/sztuka/2046272144ad.webp",
+      "credit": {
+        "author": "Paris Orlando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vitruvian_Man_by_Leonardo_da_Vinci.jpg"
+      }
+    },
+    {
+      "answer": "stworzenie adama",
+      "synonyms": [
+        "stworzenie człowieka"
+      ],
+      "image": "zdjecia/sztuka/ec63e25ecfd5.webp",
+      "credit": {
+        "author": "Michelangelo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "kaplica sykstyńska",
+      "synonyms": [
+        "sklepienie kaplicy sykstyńskiej"
+      ],
+      "image": "zdjecia/sztuka/fce1dc19d1f0.webp",
+      "credit": {
+        "author": "Antoine Taveneaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling_02_(brightened).jpg"
+      }
+    },
+    {
+      "answer": "dawid",
+      "synonyms": [
+        "dawid michała anioła"
+      ],
+      "image": "zdjecia/sztuka/76a49d73a1be.webp",
+      "credit": {
+        "author": "Jörg Bittner Unna",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg"
+      }
+    },
+    {
+      "answer": "pieta",
+      "synonyms": [
+        "pietà"
+      ],
+      "image": "zdjecia/sztuka/035610b8e0bd.webp",
+      "credit": {
+        "author": "Stanislav Traykov",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Pieta_5450_cropncleaned_edit.jpg"
+      }
+    },
+    {
+      "answer": "narodziny wenus",
+      "synonyms": [
+        "narodziny wenery"
+      ],
+      "image": "zdjecia/sztuka/1f2dda1d7526.webp",
+      "credit": {
+        "author": "Sandro Botticelli",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+      }
+    },
+    {
+      "answer": "primavera",
+      "synonyms": [
+        "wiosna",
+        "wiosna botticellego"
+      ],
+      "image": "zdjecia/sztuka/792d2c20999c.webp",
+      "credit": {
+        "author": "Sandro Botticelli",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+      }
+    },
+    {
+      "answer": "wenus z milo",
+      "synonyms": [
+        "wenera z milo"
+      ],
+      "image": "zdjecia/sztuka/3357d5c7f3b7.webp",
+      "credit": {
+        "author": "Shonagon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_;_N_527_;_Ma_399.jpg"
+      }
+    },
+    {
+      "answer": "nike z samotraki",
+      "synonyms": [
+        "nike",
+        "nike samotracka"
+      ],
+      "image": "zdjecia/sztuka/c4ca48a4c13d.webp",
+      "credit": {
+        "author": "Shonagon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg"
+      }
+    },
+    {
+      "answer": "grupa laokoona",
+      "synonyms": [
+        "laokoon"
+      ],
+      "image": "zdjecia/sztuka/d001969311dd.webp",
+      "credit": {
+        "author": "Hagesandros, Athenedoros, and Polydoros",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+      }
+    },
+    {
+      "answer": "dyskobol",
+      "synonyms": [
+        "dyskobole",
+        "rzut dyskiem"
+      ],
+      "image": "zdjecia/sztuka/7458878eb1a5.webp",
+      "credit": {
+        "author": "Livioandronico2013",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG"
+      }
+    },
+    {
+      "answer": "myśliciel",
+      "synonyms": [
+        "myśliciel rodina"
+      ],
+      "image": "zdjecia/sztuka/81b4c4cac370.webp",
+      "credit": {
+        "author": "AndrewHorne ( talk )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Thinker,_Rodin.jpg"
+      }
+    },
+    {
+      "answer": "pocałunek rodina",
+      "synonyms": [
+        "rzeźba pocałunek"
+      ],
+      "image": "zdjecia/sztuka/4b82a5510bdf.webp",
+      "credit": {
+        "author": "Tylwyth Eldar",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rodin_-_Le_Baiser_06.jpg"
+      }
+    },
+    {
+      "answer": "popiersie nefertiti",
+      "synonyms": [
+        "nefertiti",
+        "nefretete"
+      ],
+      "image": "zdjecia/sztuka/00ce62d2d084.webp",
+      "credit": {
+        "author": "Philip Pikart",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg"
+      }
+    },
+    {
+      "answer": "gwiaździsta noc",
+      "synonyms": [
+        "gwieździsta noc"
+      ],
+      "image": "zdjecia/sztuka/894a33b8bbc2.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+      }
+    },
+    {
+      "answer": "słoneczniki",
+      "synonyms": [
+        "słoneczniki van gogha"
+      ],
+      "image": "zdjecia/sztuka/506dcf6f86f1.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg"
+      }
+    },
+    {
+      "answer": "autoportret van gogha",
+      "synonyms": [
+        "van gogh",
+        "wincent van gogh"
+      ],
+      "image": "zdjecia/sztuka/add710e7a99e.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:VanGogh_1887_Selbstbildnis.jpg"
+      }
+    },
+    {
+      "answer": "jedzący kartofle",
+      "synonyms": [
+        "zjadacze kartofli"
+      ],
+      "image": "zdjecia/sztuka/af1492364979.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "taras kawiarni w nocy",
+      "synonyms": [
+        "nocna kawiarnia",
+        "kawiarnia w nocy"
+      ],
+      "image": "zdjecia/sztuka/7f5a689b469d.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg"
+      }
+    },
+    {
+      "answer": "sypialnia van gogha",
+      "synonyms": [
+        "pokój van gogha",
+        "sypialnia w arles"
+      ],
+      "image": "zdjecia/sztuka/06355a2ac522.webp",
+      "credit": {
+        "author": "Vincent van Gogh",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_137.jpg"
+      }
+    },
+    {
+      "answer": "krzyk",
+      "synonyms": [
+        "krzyk muncha"
+      ],
+      "image": "zdjecia/sztuka/29672e3fbadf.webp",
+      "credit": {
+        "author": "Edvard Munch",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Scream.jpg"
+      }
+    },
+    {
+      "answer": "dziewczyna z perłą",
+      "synonyms": [
+        "dziewczyna z perłowym kolczykiem"
+      ],
+      "image": "zdjecia/sztuka/b07f50fa297e.webp",
+      "credit": {
+        "author": "Johannes Vermeer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Meisje_met_de_parel.jpg"
+      }
+    },
+    {
+      "answer": "mleczarka",
+      "synonyms": [
+        "mleczarka vermeera"
+      ],
+      "image": "zdjecia/sztuka/9c3eb2c8cfc4.webp",
+      "credit": {
+        "author": "Johannes Vermeer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "straż nocna",
+      "synonyms": [
+        "nocna straż",
+        "wymarsz strzelców"
+      ],
+      "image": "zdjecia/sztuka/9ac748d670db.webp",
+      "credit": {
+        "author": "Rembrandt",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg"
+      }
+    },
+    {
+      "answer": "lekcja anatomii",
+      "synonyms": [
+        "lekcja anatomii doktora tulpa"
+      ],
+      "image": "zdjecia/sztuka/f692e60f76a6.webp",
+      "credit": {
+        "author": "Rembrandt",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg"
+      }
+    },
+    {
+      "answer": "wielka fala w kanagawie",
+      "synonyms": [
+        "wielka fala",
+        "fala"
+      ],
+      "image": "zdjecia/sztuka/4bcfb943053d.webp",
+      "credit": {
+        "author": "Katsushika Hokusai",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+      }
+    },
+    {
+      "answer": "impresja wschód słońca",
+      "synonyms": [
+        "wschód słońca moneta",
+        "impresja"
+      ],
+      "image": "zdjecia/sztuka/29f4f6e81cca.webp",
+      "credit": {
+        "author": "Claude Monet",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg"
+      }
+    },
+    {
+      "answer": "nenufary",
+      "synonyms": [
+        "lilie wodne",
+        "nenufary moneta"
+      ],
+      "image": "zdjecia/sztuka/86a37dba5908.webp",
+      "credit": {
+        "author": "Rufus46",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_Seerosen_um_1915_Neue_Pinakothek-4.jpg"
+      }
+    },
+    {
+      "answer": "pocałunek klimta",
+      "synonyms": [
+        "pocałunek",
+        "klimt"
+      ],
+      "image": "zdjecia/sztuka/1b495ad1ef65.webp",
+      "credit": {
+        "author": "Gustav Klimt",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+      }
+    },
+    {
+      "answer": "wolność wiodąca lud na barykady",
+      "synonyms": [
+        "wolność prowadząca lud"
+      ],
+      "image": "zdjecia/sztuka/6147a84bb3dd.webp",
+      "credit": {
+        "author": "Eugène Delacroix",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+      }
+    },
+    {
+      "answer": "napoleon przekraczający alpy",
+      "synonyms": [
+        "napoleon na koniu",
+        "napoleon"
+      ],
+      "image": "zdjecia/sztuka/6849b98174e1.webp",
+      "credit": {
+        "author": "Jacques-Louis David / Formerly attributed to Jérôme-Martin Langlois",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard,_20_mai_1800_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "śmierć marata",
+      "synonyms": [
+        "marat"
+      ],
+      "image": "zdjecia/sztuka/9c8492776cd6.webp",
+      "credit": {
+        "author": "Jacques-Louis David",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:DAVID_Jacques-Louis_(Atelier_de)_La_Mort_de_Marat_Huile_sur_toile.jpg"
+      }
+    },
+    {
+      "answer": "tratwa meduzy",
+      "synonyms": [
+        "tratwa"
+      ],
+      "image": "zdjecia/sztuka/b7fdfb7f8b90.webp",
+      "credit": {
+        "author": "Théodore Géricault",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+      }
+    },
+    {
+      "answer": "huśtawka",
+      "synonyms": [
+        "huśtawka fragonarda"
+      ],
+      "image": "zdjecia/sztuka/0813930021b0.webp",
+      "credit": {
+        "author": "Jean-Honoré Fragonard",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg"
+      }
+    },
+    {
+      "answer": "śniadanie na trawie",
+      "synonyms": [
+        "śniadanie na trawie maneta"
+      ],
+      "image": "zdjecia/sztuka/2085bbe90ae7.webp",
+      "credit": {
+        "author": "Édouard Manet",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe.jpg"
+      }
+    },
+    {
+      "answer": "niedziela na wyspie grande jatte",
+      "synonyms": [
+        "grande jatte",
+        "niedzielne popołudnie"
+      ],
+      "image": "zdjecia/sztuka/5830abfa680f.webp",
+      "credit": {
+        "author": "Georges Seurat",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_apr%C3%A8s-midi_%C3%A0_l%27%C3%AEle_de_la_Grande_Jatte.jpg"
+      }
+    },
+    {
+      "answer": "amerykański gotyk",
+      "synonyms": [
+        "american gothic"
+      ],
+      "image": "zdjecia/sztuka/1e07bfc98746.webp",
+      "credit": {
+        "author": "Grant Wood",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Grant_DeVolson_Wood_-_American_Gothic.jpg"
+      }
+    },
+    {
+      "answer": "matka whistlera",
+      "synonyms": [
+        "portret matki whistlera"
+      ],
+      "image": "zdjecia/sztuka/2587894ef5f2.webp",
+      "credit": {
+        "author": "James McNeill Whistler",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+      }
+    },
+    {
+      "answer": "wędrowiec nad morzem mgły",
+      "synonyms": [
+        "wędrowiec"
+      ],
+      "image": "zdjecia/sztuka/2fb18182448d.webp",
+      "credit": {
+        "author": "Caspar David Friedrich",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg"
+      }
+    },
+    {
+      "answer": "kobiety zbierające kłosy",
+      "synonyms": [
+        "zbierające kłosy",
+        "kłosy"
+      ],
+      "image": "zdjecia/sztuka/a218f37a1a52.webp",
+      "credit": {
+        "author": "Jean-François Millet",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Des_glaneuses.jpg"
+      }
+    },
+    {
+      "answer": "małżeństwo arnolfinich",
+      "synonyms": [
+        "portret arnolfinich",
+        "arnolfini"
+      ],
+      "image": "zdjecia/sztuka/2c30196fad03.webp",
+      "credit": {
+        "author": "Jan van Eyck",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg"
+      }
+    },
+    {
+      "answer": "ogród rozkoszy ziemskich",
+      "synonyms": [
+        "ogród ziemskich rozkoszy",
+        "bosch"
+      ],
+      "image": "zdjecia/sztuka/f13efbb28035.webp",
+      "credit": {
+        "author": "Hieronymus Bosch",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg"
+      }
+    },
+    {
+      "answer": "wieża babel",
+      "synonyms": [
+        "wieża babel bruegla"
+      ],
+      "image": "zdjecia/sztuka/a80f08842123.webp",
+      "credit": {
+        "author": "Pieter Bruegel the Elder",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg"
+      }
+    },
+    {
+      "answer": "myśliwi na śniegu",
+      "synonyms": [
+        "powrót myśliwych"
+      ],
+      "image": "zdjecia/sztuka/dc098dc87d63.webp",
+      "credit": {
+        "author": "Pieter Bruegel the Elder",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "szkoła ateńska",
+      "synonyms": [
+        "szkoła aten"
+      ],
+      "image": "zdjecia/sztuka/9b89305f0107.webp",
+      "credit": {
+        "author": "Raphael",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:La_scuola_di_Atene.jpg"
+      }
+    },
+    {
+      "answer": "panny dworskie",
+      "synonyms": [
+        "las meninas",
+        "meniny"
+      ],
+      "image": "zdjecia/sztuka/173bbd0d86a0.webp",
+      "credit": {
+        "author": "Diego Velázquez",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+      }
+    },
+    {
+      "answer": "saturn pożerający własne dzieci",
+      "synonyms": [
+        "saturn"
+      ],
+      "image": "zdjecia/sztuka/218cbe4863da.webp",
+      "credit": {
+        "author": "Francisco Goya",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg"
+      }
+    },
+    {
+      "answer": "bitwa pod grunwaldem",
+      "synonyms": [
+        "grunwald",
+        "bitwa pod grunwaldem matejki"
+      ],
+      "image": "zdjecia/sztuka/1dcb1a43b45e.webp",
+      "credit": {
+        "author": "Jan Matejko",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg"
+      }
+    },
+    {
+      "answer": "stańczyk",
+      "synonyms": [
+        "stańczyk matejki"
+      ],
+      "image": "zdjecia/sztuka/99a7e06b8478.webp",
+      "credit": {
+        "author": "Jan Matejko",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Sta%C5%84czyk.jpg"
+      }
+    },
+    {
+      "answer": "szał uniesień",
+      "synonyms": [
+        "szał"
+      ],
+      "image": "zdjecia/sztuka/36e39da89124.webp",
+      "credit": {
+        "author": "Władysław Podkowiński",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Podkowinski_-_Ecstasy_-_MNK_II-b-887_(143955).jpg"
+      }
+    },
+    {
+      "answer": "karciarze",
+      "synonyms": [
+        "gracze w karty"
+      ],
+      "image": "zdjecia/sztuka/219eba26d69f.webp",
+      "credit": {
+        "author": "Paul Cézanne",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg"
+      }
+    },
+    {
+      "answer": "tkanina z bayeux",
+      "synonyms": [
+        "gobelin z bayeux"
+      ],
+      "image": "zdjecia/sztuka/956c52cef4a4.webp",
+      "credit": {
+        "author": "Myrabella",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene1_EDWARD_REX.jpg"
+      }
+    }
+  ]
+}

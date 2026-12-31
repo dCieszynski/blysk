@@ -76,5 +76,87 @@
     "name": "Kwiaty i drzewa",
     "shortName": "Kwiaty",
     "count": 59
+  },
+  {
+    "id": "ptaki",
+    "name": "Ptaki",
+    "count": 54
+  },
+  {
+    "id": "morze",
+    "name": "Morskie stworzenia",
+    "shortName": "Morze",
+    "count": 53
+  },
+  {
+    "id": "psy",
+    "name": "Rasy psów",
+    "shortName": "Psy",
+    "count": 49
+  },
+  {
+    "id": "slodycze",
+    "name": "Słodycze i desery",
+    "shortName": "Słodycze",
+    "count": 49
+  },
+  {
+    "id": "napoje",
+    "name": "Napoje",
+    "count": 40
+  },
+  {
+    "id": "zabawki",
+    "name": "Zabawki i gry",
+    "shortName": "Zabawki",
+    "count": 50
+  },
+  {
+    "id": "szkola",
+    "name": "Szkoła i biuro",
+    "shortName": "Szkoła",
+    "count": 50
+  },
+  {
+    "id": "elektronika",
+    "name": "Elektronika",
+    "shortName": "Technika",
+    "count": 54
+  },
+  {
+    "id": "budynki",
+    "name": "Budynki i miejsca",
+    "shortName": "Miejsca",
+    "count": 59
+  },
+  {
+    "id": "basnie",
+    "name": "Baśnie i mity",
+    "shortName": "Baśnie",
+    "count": 44
+  },
+  {
+    "id": "historia",
+    "name": "Dawne czasy",
+    "shortName": "Historia",
+    "count": 47
+  },
+  {
+    "id": "wakacje",
+    "name": "Wakacje i podróże",
+    "shortName": "Wakacje",
+    "count": 50
+  },
+  {
+    "id": "zdrowie",
+    "name": "Zdrowie i uroda",
+    "shortName": "Zdrowie",
+    "count": 53
+  },
+  {
+    "id": "sztuka",
+    "name": "Słynne dzieła sztuki",
+    "shortName": "Sztuka",
+    "count": 55
   }
 ]

@@ -1,0 +1,724 @@
+{
+  "id": "zdrowie",
+  "name": "Zdrowie i uroda",
+  "items": [
+    {
+      "answer": "stetoskop",
+      "synonyms": [
+        "stetoskopy",
+        "słuchawki lekarskie"
+      ],
+      "image": "zdjecia/zdrowie/b4284b831d4b.webp",
+      "credit": {
+        "author": "ernstl",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stethoscope_1.jpg"
+      }
+    },
+    {
+      "answer": "termometr",
+      "synonyms": [
+        "termometry"
+      ],
+      "image": "zdjecia/zdrowie/b99bcf0458d1.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Elektroniczny_termometr_lekarski.jpg"
+      }
+    },
+    {
+      "answer": "strzykawka",
+      "synonyms": [
+        "strzykawki"
+      ],
+      "image": "zdjecia/zdrowie/51c122feadd0.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Biggishben~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Syringe2.jpg"
+      }
+    },
+    {
+      "answer": "tabletki",
+      "synonyms": [
+        "tabletka",
+        "pigułki",
+        "pigułka"
+      ],
+      "image": "zdjecia/zdrowie/c721150772a2.webp",
+      "credit": {
+        "author": "David Richfield",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg"
+      }
+    },
+    {
+      "answer": "kapsułki",
+      "synonyms": [
+        "kapsułka"
+      ],
+      "image": "zdjecia/zdrowie/8fe4c030e16d.webp",
+      "credit": {
+        "author": "Sage Ross",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_course_of_green_cefalexin_pills.jpg"
+      }
+    },
+    {
+      "answer": "krople do oczu",
+      "synonyms": [
+        "krople",
+        "kropelki"
+      ],
+      "image": "zdjecia/zdrowie/1919bfe1bb80.webp",
+      "credit": {
+        "author": "Bitjungle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ciclosporin_eye_drops_(in_water).jpg"
+      }
+    },
+    {
+      "answer": "inhalator",
+      "synonyms": [
+        "inhalatory"
+      ],
+      "image": "zdjecia/zdrowie/7f72c0ddfb4e.webp",
+      "credit": {
+        "author": "NIAID",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Adult_Using_an_Asthma_Inhaler_(29251369035).jpg"
+      }
+    },
+    {
+      "answer": "bandaż",
+      "synonyms": [
+        "bandaże"
+      ],
+      "image": "zdjecia/zdrowie/8d193d1d8522.webp",
+      "credit": {
+        "author": "Enter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anlage_Zinkleimverband.JPG"
+      }
+    },
+    {
+      "answer": "gips",
+      "synonyms": [
+        "gipsy"
+      ],
+      "image": "zdjecia/zdrowie/433e01e4a86d.webp",
+      "credit": {
+        "author": "M.Minderhoud",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hand_in_gips.jpg"
+      }
+    },
+    {
+      "answer": "kule ortopedyczne",
+      "synonyms": [
+        "kule"
+      ],
+      "image": "zdjecia/zdrowie/88c383a3469c.webp",
+      "credit": {
+        "author": "Pagemaker787",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_standing_with_forearm_crutches.jpg"
+      }
+    },
+    {
+      "answer": "wózek inwalidzki",
+      "synonyms": [
+        "wózki inwalidzkie"
+      ],
+      "image": "zdjecia/zdrowie/0c408e67f761.webp",
+      "credit": {
+        "author": "de:User:Bestrossi",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Standard_rollstuhl.jpg"
+      }
+    },
+    {
+      "answer": "balkonik",
+      "synonyms": [
+        "chodzik",
+        "balkoniki"
+      ],
+      "image": "zdjecia/zdrowie/7778b0e5ae54.webp",
+      "credit": {
+        "author": "The original uploader was High Plains Drifter at English Wikipedia .",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Walker._frame.jpg"
+      }
+    },
+    {
+      "answer": "nosze",
+      "synonyms": [
+        "noszy"
+      ],
+      "image": "zdjecia/zdrowie/6aad8b0f9825.webp",
+      "credit": {
+        "author": "U.S. Navy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:MS1_on_stretcher.jpg"
+      }
+    },
+    {
+      "answer": "karetka",
+      "synonyms": [
+        "karetki",
+        "ambulans"
+      ],
+      "image": "zdjecia/zdrowie/9089c224ace3.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Krankentransportwagen_in_Passau.JPG"
+      }
+    },
+    {
+      "answer": "apteczka",
+      "synonyms": [
+        "apteczki"
+      ],
+      "image": "zdjecia/zdrowie/648ea6a95d11.webp",
+      "credit": {
+        "author": "Tom Page from London, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Museu_carro_eletrico_MG_4524_(33056061448).jpg"
+      }
+    },
+    {
+      "answer": "maseczka chirurgiczna",
+      "synonyms": [
+        "maseczki",
+        "maseczka",
+        "maska chirurgiczna"
+      ],
+      "image": "zdjecia/zdrowie/12dcefbcb6ec.webp",
+      "credit": {
+        "author": "AlexChirkin",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:A_surgical_mask_(2017).jpg"
+      }
+    },
+    {
+      "answer": "rękawiczki lateksowe",
+      "synonyms": [
+        "rękawiczki",
+        "rękawiczka"
+      ],
+      "image": "zdjecia/zdrowie/7c84461aabef.webp",
+      "credit": {
+        "author": "Werneuchen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Disposable_gloves_09.JPG"
+      }
+    },
+    {
+      "answer": "ciśnieniomierz",
+      "synonyms": [
+        "ciśnieniomierze"
+      ],
+      "image": "zdjecia/zdrowie/855deef95571.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Sfigmomanometr_elektroniczny.jpg"
+      }
+    },
+    {
+      "answer": "zdjęcie rentgenowskie",
+      "synonyms": [
+        "rentgen",
+        "prześwietlenie"
+      ],
+      "image": "zdjecia/zdrowie/ed6dc34146b3.webp",
+      "credit": {
+        "author": "Nevit Dilmen ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_ABW02_nevit.jpg"
+      }
+    },
+    {
+      "answer": "rezonans magnetyczny",
+      "synonyms": [
+        "rezonans"
+      ],
+      "image": "zdjecia/zdrowie/262cb8559ef0.webp",
+      "credit": {
+        "author": "Tomáš Vendiš",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Petmr.jpg"
+      }
+    },
+    {
+      "answer": "ultrasonograf",
+      "synonyms": [
+        "usg"
+      ],
+      "image": "zdjecia/zdrowie/1740a53b5696.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Gengiskanhg assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:MedicalSonographicScanner.jpg"
+      }
+    },
+    {
+      "answer": "defibrylator",
+      "synonyms": [
+        "defibrylatory"
+      ],
+      "image": "zdjecia/zdrowie/7b5e2120fece.webp",
+      "credit": {
+        "author": "Tanja-Denise Schantz",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Defibrillator-809447_1920.jpg"
+      }
+    },
+    {
+      "answer": "aparat słuchowy",
+      "synonyms": [
+        "aparaty słuchowe"
+      ],
+      "image": "zdjecia/zdrowie/7ba95a4c2df2.webp",
+      "credit": {
+        "author": "Theo",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Digitale_hoorapparaten.jpg"
+      }
+    },
+    {
+      "answer": "aparat na zęby",
+      "synonyms": [
+        "aparat ortodontyczny"
+      ],
+      "image": "zdjecia/zdrowie/c016e40b1995.webp",
+      "credit": {
+        "author": "أرسان عادل البياتي at Arabic Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:006_fixed_orthodontic_appliance.JPG"
+      }
+    },
+    {
+      "answer": "proteza zębowa",
+      "synonyms": [
+        "sztuczna szczęka",
+        "protezy zębowe"
+      ],
+      "image": "zdjecia/zdrowie/3c3a66ceb2ac.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg"
+      }
+    },
+    {
+      "answer": "soczewki kontaktowe",
+      "synonyms": [
+        "soczewka",
+        "soczewki",
+        "szkła kontaktowe"
+      ],
+      "image": "zdjecia/zdrowie/ef6ae39b70cb.webp",
+      "credit": {
+        "author": "Bryan Tong Minh",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Contact_lens_1.jpg"
+      }
+    },
+    {
+      "answer": "proteza nogi",
+      "synonyms": [
+        "protezy",
+        "proteza"
+      ],
+      "image": "zdjecia/zdrowie/7facaf53b260.webp",
+      "credit": {
+        "author": "The U.S. Army",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg"
+      }
+    },
+    {
+      "answer": "szminka",
+      "synonyms": [
+        "szminki",
+        "pomadka"
+      ],
+      "image": "zdjecia/zdrowie/e49069defc49.webp",
+      "credit": {
+        "author": "Sjr",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:DiorLippenstift.jpg"
+      }
+    },
+    {
+      "answer": "tusz do rzęs",
+      "synonyms": [
+        "tusze do rzęs",
+        "maskara"
+      ],
+      "image": "zdjecia/zdrowie/b631df7c43bc.webp",
+      "credit": {
+        "author": "Jorge Barrios",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mascara_de_pesta%C3%B1as.jpg"
+      }
+    },
+    {
+      "answer": "cień do powiek",
+      "synonyms": [
+        "cienie do powiek",
+        "cienie"
+      ],
+      "image": "zdjecia/zdrowie/0118eb2c27bf.webp",
+      "credit": {
+        "author": "Anniina Rutanen",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colours_-_make_up.jpg"
+      }
+    },
+    {
+      "answer": "róż do policzków",
+      "synonyms": [
+        "róż",
+        "róże"
+      ],
+      "image": "zdjecia/zdrowie/ae7b598ea932.webp",
+      "credit": {
+        "author": "Liwe-photos Photography",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Rouge_mac.jpg"
+      }
+    },
+    {
+      "answer": "puder",
+      "synonyms": [
+        "pudry"
+      ],
+      "image": "zdjecia/zdrowie/a433cb2143a7.webp",
+      "credit": {
+        "author": "Evi Michailidou",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loose_powder_in_three_shades_-_%CE%95%CE%BB%CE%B5%CF%8D%CE%B8%CE%B5%CF%81%CE%B5%CF%82_%CF%80%CE%BF%CF%8D%CE%B4%CF%81%CE%B5%CF%82_%CF%83%CE%B5_%CF%84%CF%81%CE%B5%CE%B9%CF%82_%CE%B1%CF%80%CE%BF%CF%87%CF%81%CF%8E%CF%83%CE%B5%CE%B9%CF%82.JPG"
+      }
+    },
+    {
+      "answer": "lakier do paznokci",
+      "synonyms": [
+        "lakiery do paznokci",
+        "lakier"
+      ],
+      "image": "zdjecia/zdrowie/a4699ec52839.webp",
+      "credit": {
+        "author": "Köttbulleledaren",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Polished_purple_nails_with_nail_art_on.jpg"
+      }
+    },
+    {
+      "answer": "sztuczne paznokcie",
+      "synonyms": [
+        "tipsy"
+      ],
+      "image": "zdjecia/zdrowie/902f9fac5b00.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Tipsy_(02).jpg"
+      }
+    },
+    {
+      "answer": "cążki do paznokci",
+      "synonyms": [
+        "cążki",
+        "obcinacz do paznokci"
+      ],
+      "image": "zdjecia/zdrowie/11893b7ae514.webp",
+      "credit": {
+        "author": "M.Minderhoud",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nagelschaar.jpg"
+      }
+    },
+    {
+      "answer": "perfumy",
+      "synonyms": [
+        "perfum",
+        "flakon perfum"
+      ],
+      "image": "zdjecia/zdrowie/71a87f8b5c4e.webp",
+      "credit": {
+        "author": "Takkk",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Perfume_set_from_Sovjetunio_cca_1965.jpg"
+      }
+    },
+    {
+      "answer": "dezodorant",
+      "synonyms": [
+        "dezodoranty"
+      ],
+      "image": "zdjecia/zdrowie/2ab6eb1b6a20.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Dezodoranty.jpg"
+      }
+    },
+    {
+      "answer": "krem",
+      "synonyms": [
+        "kremy",
+        "krem do rąk"
+      ],
+      "image": "zdjecia/zdrowie/927e4ac3e867.webp",
+      "credit": {
+        "author": "stux",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cream_in_round_container.jpg"
+      }
+    },
+    {
+      "answer": "pasta do zębów",
+      "synonyms": [
+        "pasty do zębów"
+      ],
+      "image": "zdjecia/zdrowie/46c893901e13.webp",
+      "credit": {
+        "author": "Sergio Boscaino from Busseto, Italy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stripes_(27542155522).jpg"
+      }
+    },
+    {
+      "answer": "nić dentystyczna",
+      "synonyms": [
+        "nitka dentystyczna"
+      ],
+      "image": "zdjecia/zdrowie/e7c9d2f2ea1f.webp",
+      "credit": {
+        "author": "Onderwijsgek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oral-B_tandzijde_flosdraad.JPG"
+      }
+    },
+    {
+      "answer": "maszynka do golenia",
+      "synonyms": [
+        "maszynki do golenia",
+        "żyletka"
+      ],
+      "image": "zdjecia/zdrowie/e1cb4bf6a601.webp",
+      "credit": {
+        "author": "Simon A. Eugster",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parker-76R_Safety_Razor.jpg"
+      }
+    },
+    {
+      "answer": "golarka elektryczna",
+      "synonyms": [
+        "golarki",
+        "golarka"
+      ],
+      "image": "zdjecia/zdrowie/6b8ad2c7e4c3.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Golarka_Philips.jpg"
+      }
+    },
+    {
+      "answer": "brzytwa",
+      "synonyms": [
+        "brzytwy"
+      ],
+      "image": "zdjecia/zdrowie/7f07d1c0f7b7.webp",
+      "credit": {
+        "author": "Auckland Museum Collections from Auckland, Aotearoa New Zealand",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Razor_(51360071978).jpg"
+      }
+    },
+    {
+      "answer": "pędzel do golenia",
+      "synonyms": [
+        "pędzle do golenia"
+      ],
+      "image": "zdjecia/zdrowie/08650c6104c5.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaving-Brush.jpg"
+      }
+    },
+    {
+      "answer": "pęseta",
+      "synonyms": [
+        "pęsety"
+      ],
+      "image": "zdjecia/zdrowie/c6d2da33b261.webp",
+      "credit": {
+        "author": "Yapparina",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Tweezers_made_of_martensitic_stainless_steel_JIS_SUS410.jpg"
+      }
+    },
+    {
+      "answer": "szczotka do włosów",
+      "synonyms": [
+        "szczotki do włosów",
+        "szczotka"
+      ],
+      "image": "zdjecia/zdrowie/280188a51b00.webp",
+      "credit": {
+        "author": "en:User:Musical Linguist",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hairbrush_flat.JPG"
+      }
+    },
+    {
+      "answer": "wałki do włosów",
+      "synonyms": [
+        "lokówki",
+        "papiloty"
+      ],
+      "image": "zdjecia/zdrowie/d156f4a97cda.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Curler_2005.jpg"
+      }
+    },
+    {
+      "answer": "prostownica",
+      "synonyms": [
+        "prostownice",
+        "lokówka"
+      ],
+      "image": "zdjecia/zdrowie/0c8a174c3638.webp",
+      "credit": {
+        "author": "me",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:GHDhairiron1.JPG"
+      }
+    },
+    {
+      "answer": "patyczki do uszu",
+      "synonyms": [
+        "patyczek do uszu",
+        "patyczki"
+      ],
+      "image": "zdjecia/zdrowie/5cfee58f1005.webp",
+      "credit": {
+        "author": "Onderwijsgek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wattenstaafjes_in_doos.JPG"
+      }
+    },
+    {
+      "answer": "wata",
+      "synonyms": [
+        "waciki",
+        "wacik"
+      ],
+      "image": "zdjecia/zdrowie/956f43b93311.webp",
+      "credit": {
+        "author": "joho345",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Watte_Pad.jpg"
+      }
+    },
+    {
+      "answer": "tatuaż",
+      "synonyms": [
+        "tatuaże"
+      ],
+      "image": "zdjecia/zdrowie/bfc72bc36ee1.webp",
+      "credit": {
+        "author": "NTatuto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tatouage_d%27une_grue_dans_le_style_japonais_par_l%27artiste_tatoueur_Nico_Tatuto_bas%C3%A9_%C3%A0_Bordeaux.jpg"
+      }
+    },
+    {
+      "answer": "masaż",
+      "synonyms": [
+        "masaże"
+      ],
+      "image": "zdjecia/zdrowie/790092eee2b7.webp",
+      "credit": {
+        "author": "IQP",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spa_Picture_2.jpg"
+      }
+    },
+    {
+      "answer": "sauna",
+      "synonyms": [
+        "sauny"
+      ],
+      "image": "zdjecia/zdrowie/a80874853492.webp",
+      "credit": {
+        "author": "Sillerkiil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sauna_keris_ja_lava.jpg"
+      }
+    }
+  ]
+}

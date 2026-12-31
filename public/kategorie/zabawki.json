@@ -1,0 +1,685 @@
+{
+  "id": "zabawki",
+  "name": "Zabawki i gry",
+  "items": [
+    {
+      "answer": "miś",
+      "synonyms": [
+        "pluszowy miś",
+        "misie",
+        "miś pluszowy",
+        "pluszak"
+      ],
+      "image": "zdjecia/zabawki/79d42fbf1232.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Pluszowy_mi%C5%9B.jpg"
+      }
+    },
+    {
+      "answer": "lalka",
+      "synonyms": [
+        "lalki"
+      ],
+      "image": "zdjecia/zabawki/541a6140c133.webp",
+      "credit": {
+        "author": "Somals",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolls_Budapest.JPG"
+      }
+    },
+    {
+      "answer": "domek dla lalek",
+      "synonyms": [
+        "domki dla lalek"
+      ],
+      "image": "zdjecia/zabawki/e7f60aeae2fa.webp",
+      "credit": {
+        "author": "Germanisches Nationalmuseum",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stromersches_Puppenhaus.jpg"
+      }
+    },
+    {
+      "answer": "klocki",
+      "synonyms": [
+        "klocek",
+        "klocki drewniane"
+      ],
+      "image": "zdjecia/zabawki/55639dbe6771.webp",
+      "credit": {
+        "author": "Alex1ruff",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dof_blocks_f22.jpg"
+      }
+    },
+    {
+      "answer": "puzzle",
+      "synonyms": [
+        "układanka"
+      ],
+      "image": "zdjecia/zabawki/9c611398fa53.webp",
+      "credit": {
+        "author": "Scouten",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg"
+      }
+    },
+    {
+      "answer": "bączek",
+      "synonyms": [
+        "bączki",
+        "bąk"
+      ],
+      "image": "zdjecia/zabawki/034481db76b3.webp",
+      "credit": {
+        "author": "David Earle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Snap_Top_and_Trompo.jpg"
+      }
+    },
+    {
+      "answer": "jojo",
+      "synonyms": [
+        "yoyo"
+      ],
+      "image": "zdjecia/zabawki/7989604309b4.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg"
+      }
+    },
+    {
+      "answer": "latawiec",
+      "synonyms": [
+        "latawce"
+      ],
+      "image": "zdjecia/zabawki/51123c6a329f.webp",
+      "credit": {
+        "author": "Christopher Michel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Go_fly_a_kite_(7511318416).jpg"
+      }
+    },
+    {
+      "answer": "wiatraczek",
+      "synonyms": [
+        "wiatraczki"
+      ],
+      "image": "zdjecia/zabawki/5a56ed5a0d81.webp",
+      "credit": {
+        "author": "Julo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiatraczek_czerwony.jpg"
+      }
+    },
+    {
+      "answer": "bańki mydlane",
+      "synonyms": [
+        "bańka mydlana",
+        "bańki"
+      ],
+      "image": "zdjecia/zabawki/becf27a2d251.webp",
+      "credit": {
+        "author": "Brocken Inaglory",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Soap_bubble_sky.jpg"
+      }
+    },
+    {
+      "answer": "balon",
+      "synonyms": [
+        "balony",
+        "baloniki",
+        "balonik"
+      ],
+      "image": "zdjecia/zabawki/8a0871a09774.webp",
+      "credit": {
+        "author": "Friedrich Haag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Balloon_on_a_children%27s_birthday_party.jpg"
+      }
+    },
+    {
+      "answer": "frisbee",
+      "synonyms": [
+        "latający dysk"
+      ],
+      "image": "zdjecia/zabawki/b88c21b5a535.webp",
+      "credit": {
+        "author": "Petey21",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Frisbee_090719.jpg"
+      }
+    },
+    {
+      "answer": "hula hop",
+      "synonyms": [
+        "hula-hoop"
+      ],
+      "image": "zdjecia/zabawki/5a794aa5da73.webp",
+      "credit": {
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fremont_Solstice_Parade_2007_-_hula_hoops_14-2.jpg"
+      }
+    },
+    {
+      "answer": "skakanka",
+      "synonyms": [
+        "skakanki"
+      ],
+      "image": "zdjecia/zabawki/3c965d073a3f.webp",
+      "credit": {
+        "author": "Kristy2906",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D0%BE%D1%80%D1%82_%D0%B2_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5.JPG"
+      }
+    },
+    {
+      "answer": "koń na biegunach",
+      "synonyms": [
+        "konie na biegunach",
+        "konik na biegunach"
+      ],
+      "image": "zdjecia/zabawki/7f6d13750e6f.webp",
+      "credit": {
+        "author": "MgA. Alžběta Kumstátová",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NM_-_Houpac%C3%AD_k%C5%AF%C5%88.jpg"
+      }
+    },
+    {
+      "answer": "huśtawka",
+      "synonyms": [
+        "huśtawki"
+      ],
+      "image": "zdjecia/zabawki/157f9f658244.webp",
+      "credit": {
+        "author": "Mschel",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Swing_seat.jpg"
+      }
+    },
+    {
+      "answer": "zjeżdżalnia",
+      "synonyms": [
+        "zjeżdżalnie",
+        "ślizgawka"
+      ],
+      "image": "zdjecia/zabawki/4ccb8310b6f5.webp",
+      "credit": {
+        "author": "Fotoblog Rare from VLC, SP",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Slide_in_Parque.jpg"
+      }
+    },
+    {
+      "answer": "karuzela",
+      "synonyms": [
+        "karuzele"
+      ],
+      "image": "zdjecia/zabawki/d5376b978d72.webp",
+      "credit": {
+        "author": "Jebulon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Man%C3%A8geLR1.jpg"
+      }
+    },
+    {
+      "answer": "trampolina",
+      "synonyms": [
+        "trampoliny"
+      ],
+      "image": "zdjecia/zabawki/05dc2674f6e4.webp",
+      "credit": {
+        "author": "Ludraman",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hometrampoline.jpg"
+      }
+    },
+    {
+      "answer": "piaskownica",
+      "synonyms": [
+        "piaskownice"
+      ],
+      "image": "zdjecia/zabawki/a057b77c92bb.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandpit.jpg"
+      }
+    },
+    {
+      "answer": "zamek z piasku",
+      "synonyms": [
+        "zamki z piasku",
+        "babka z piasku"
+      ],
+      "image": "zdjecia/zabawki/b6b1bdf01155.webp",
+      "credit": {
+        "author": "Sandcastlelessons",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Castleboomy08.jpg"
+      }
+    },
+    {
+      "answer": "dmuchany zamek",
+      "synonyms": [
+        "dmuchaniec",
+        "dmuchane zamki"
+      ],
+      "image": "zdjecia/zabawki/fc272c76ea23.webp",
+      "credit": {
+        "author": "Peter Gugerell",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Luftburg_Prater_01.jpg"
+      }
+    },
+    {
+      "answer": "kolejka elektryczna",
+      "synonyms": [
+        "kolejka",
+        "kolejki",
+        "pociąg zabawka"
+      ],
+      "image": "zdjecia/zabawki/902ec12444dc.webp",
+      "credit": {
+        "author": "AlfvanBeem",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Made_in_Germany_Tin_clockwork_toy_train_from_around_1900_pic-016.JPG"
+      }
+    },
+    {
+      "answer": "resorak",
+      "synonyms": [
+        "samochodzik",
+        "resoraki",
+        "autko"
+      ],
+      "image": "zdjecia/zabawki/30ff50f58f0f.webp",
+      "credit": {
+        "author": "Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GTO,_CMC-Model_1-18_(vorn_links_2017-03-23).JPG"
+      }
+    },
+    {
+      "answer": "żołnierzyki",
+      "synonyms": [
+        "żołnierzyk",
+        "ołowiany żołnierzyk"
+      ],
+      "image": "zdjecia/zabawki/b2d780cb4d98.webp",
+      "credit": {
+        "author": "Jcbutler at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Toy_Soldiers_British_Coldstream_Guards.jpg"
+      }
+    },
+    {
+      "answer": "matrioszka",
+      "synonyms": [
+        "matrioszki",
+        "lalka rosyjska"
+      ],
+      "image": "zdjecia/zabawki/eff1d4743bb0.webp",
+      "credit": {
+        "author": "Original photo: User:Fanghong Derivative work: User:Gnomz007",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka_no_bg.jpg"
+      }
+    },
+    {
+      "answer": "marionetka",
+      "synonyms": [
+        "marionetki"
+      ],
+      "image": "zdjecia/zabawki/fef40ad49df4.webp",
+      "credit": {
+        "author": "Jürgen Howaldt",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:PloenMarionetten_1.jpg"
+      }
+    },
+    {
+      "answer": "pacynka",
+      "synonyms": [
+        "pacynki"
+      ],
+      "image": "zdjecia/zabawki/759475917c97.webp",
+      "credit": {
+        "author": "Luigi Chiesa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gioppino.jpg"
+      }
+    },
+    {
+      "answer": "proca",
+      "synonyms": [
+        "proce"
+      ],
+      "image": "zdjecia/zabawki/5862ae0b9f4c.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Proca_neurobalistyczna.jpg"
+      }
+    },
+    {
+      "answer": "pistolet na wodę",
+      "synonyms": [
+        "pistolety na wodę"
+      ],
+      "image": "zdjecia/zabawki/7fdc45a53ca7.webp",
+      "credit": {
+        "author": "Jan Hagelskamp1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wasserspritzpistole.jpg"
+      }
+    },
+    {
+      "answer": "kalejdoskop",
+      "synonyms": [
+        "kalejdoskopy"
+      ],
+      "image": "zdjecia/zabawki/b4bd6bea601d.webp",
+      "credit": {
+        "author": "Ashilah Nurzakiyah",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gambar_kaleidoskop_warna-warni.jpg"
+      }
+    },
+    {
+      "answer": "plastelina",
+      "synonyms": [
+        "ciastolina",
+        "modelina"
+      ],
+      "image": "zdjecia/zabawki/661511564986.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Matriochka~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%A2te_%C3%A0_modeler.JPG"
+      }
+    },
+    {
+      "answer": "szkiełka",
+      "synonyms": [
+        "kulki",
+        "szklane kulki",
+        "marble"
+      ],
+      "image": "zdjecia/zabawki/a1ae819e891b.webp",
+      "credit": {
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JM_marbles_01.jpg"
+      }
+    },
+    {
+      "answer": "domino",
+      "synonyms": [
+        "kostki domina"
+      ],
+      "image": "zdjecia/zabawki/90be9e393e4c.webp",
+      "credit": {
+        "author": "Roland Scheicher at German Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Domino.JPG"
+      }
+    },
+    {
+      "answer": "szachy",
+      "synonyms": [
+        "szachownica",
+        "figury szachowe"
+      ],
+      "image": "zdjecia/zabawki/7c66cba9f857.webp",
+      "credit": {
+        "author": "Bubba73 (talk) , Jud McCranie",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ChessStartingPosition.jpg"
+      }
+    },
+    {
+      "answer": "warcaby",
+      "synonyms": [
+        "warcabnica"
+      ],
+      "image": "zdjecia/zabawki/a9b6223e744e.webp",
+      "credit": {
+        "author": "User:Jatroce",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Damiera_cropped_mirrored.JPG"
+      }
+    },
+    {
+      "answer": "karty do gry",
+      "synonyms": [
+        "karty"
+      ],
+      "image": "zdjecia/zabawki/7e2c4ce465b2.webp",
+      "credit": {
+        "author": "Ron Maijen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AcetoFive.JPG"
+      }
+    },
+    {
+      "answer": "kostka do gry",
+      "synonyms": [
+        "kości do gry",
+        "kostki do gry",
+        "kości"
+      ],
+      "image": "zdjecia/zabawki/30cd34357087.webp",
+      "credit": {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfel_--_2021_--_4262.jpg"
+      }
+    },
+    {
+      "answer": "bierki",
+      "synonyms": [
+        "bierka",
+        "pałeczki bierki"
+      ],
+      "image": "zdjecia/zabawki/be7cad8a32b1.webp",
+      "credit": {
+        "author": "Olos88",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bierki.JPG"
+      }
+    },
+    {
+      "answer": "tryktrak",
+      "synonyms": [
+        "backgammon"
+      ],
+      "image": "zdjecia/zabawki/f4b5d8dc5100.webp",
+      "credit": {
+        "author": "Ptkfgs",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Backgammon_lg.jpg"
+      }
+    },
+    {
+      "answer": "ruletka",
+      "synonyms": [
+        "koło ruletki"
+      ],
+      "image": "zdjecia/zabawki/146efd7cb3a4.webp",
+      "credit": {
+        "author": "Maximo Betman",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mesa-de-ruleta-casino-ciudad-de-mexico25-04-2023.jpg"
+      }
+    },
+    {
+      "answer": "bingo",
+      "synonyms": [
+        "kupon bingo"
+      ],
+      "image": "zdjecia/zabawki/72a28a62e46a.webp",
+      "credit": {
+        "author": "Abbey Hendrickson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bingo_card_-_B%26W.jpg"
+      }
+    },
+    {
+      "answer": "piłkarzyki",
+      "synonyms": [
+        "stół do piłkarzyków"
+      ],
+      "image": "zdjecia/zabawki/150d0ba24763.webp",
+      "credit": {
+        "author": "No machine-readable author provided. PoprocksCk~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:FAS_Foosball_table_1.jpg"
+      }
+    },
+    {
+      "answer": "rzutki",
+      "synonyms": [
+        "lotki",
+        "dart",
+        "tarcza do rzutek"
+      ],
+      "image": "zdjecia/zabawki/f0ce8cb84432.webp",
+      "credit": {
+        "author": "PeterPan23",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg"
+      }
+    },
+    {
+      "answer": "flipper",
+      "synonyms": [
+        "flipery",
+        "pinball"
+      ],
+      "image": "zdjecia/zabawki/2a06cacd3c7c.webp",
+      "credit": {
+        "author": "Wayne Patrick Finn",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg"
+      }
+    },
+    {
+      "answer": "automat do gier",
+      "synonyms": [
+        "automaty do gier"
+      ],
+      "image": "zdjecia/zabawki/cfbdf566d685.webp",
+      "credit": {
+        "author": "Andrevruas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fliperama.jpg"
+      }
+    },
+    {
+      "answer": "pad",
+      "synonyms": [
+        "gamepad",
+        "kontroler do gier"
+      ],
+      "image": "zdjecia/zabawki/6ce0292f7ae7.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:DualShock_4.jpg"
+      }
+    },
+    {
+      "answer": "origami",
+      "synonyms": [
+        "żuraw origami"
+      ],
+      "image": "zdjecia/zabawki/911c8a802c19.webp",
+      "credit": {
+        "author": "Andreas Bauer Origami-Kunst",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Origami-crane.jpg"
+      }
+    },
+    {
+      "answer": "deskorolka",
+      "synonyms": [
+        "deskorolki"
+      ],
+      "image": "zdjecia/zabawki/4ab35dd315eb.webp",
+      "credit": {
+        "author": "Cekay",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Globe_Skateboard.jpg"
+      }
+    },
+    {
+      "answer": "hulajnoga",
+      "synonyms": [
+        "hulajnogi"
+      ],
+      "image": "zdjecia/zabawki/170b9a60ad84.webp",
+      "credit": {
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Une_trottinette_contre_un_mur_(mars_2022).jpg"
+      }
+    }
+  ]
+}

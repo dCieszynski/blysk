@@ -1,0 +1,594 @@
+{
+  "id": "basnie",
+  "name": "Baśnie i mity",
+  "items": [
+    {
+      "answer": "smok",
+      "synonyms": [
+        "smoki"
+      ],
+      "image": "zdjecia/basnie/270268a54a2a.webp",
+      "credit": {
+        "author": "Friedrich-Johann-Justin-Bertuch",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedrich-Johann-Justin-Bertuch_Mythical-Creature-Dragon_1806.jpg"
+      }
+    },
+    {
+      "answer": "syrena",
+      "synonyms": [
+        "syreny",
+        "syrenka"
+      ],
+      "image": "zdjecia/basnie/823e45bc22ba.webp",
+      "credit": {
+        "author": "Mehgan Heaney-Grier",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MehganTheMermaid.jpg"
+      }
+    },
+    {
+      "answer": "jednorożec",
+      "synonyms": [
+        "jednorożce"
+      ],
+      "image": "zdjecia/basnie/38837b02ba68.webp",
+      "credit": {
+        "author": "self",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:HamptonCourtUnicorn.jpg"
+      }
+    },
+    {
+      "answer": "pegaz",
+      "synonyms": [
+        "pegazy"
+      ],
+      "image": "zdjecia/basnie/467ee8527acb.webp",
+      "credit": {
+        "author": "Johann Bayer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pegasus_-_Johann_Bayer.jpg"
+      }
+    },
+    {
+      "answer": "centaur",
+      "synonyms": [
+        "centaury"
+      ],
+      "image": "zdjecia/basnie/8ecc14569322.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:(Rabastens)_%27Centaure_%C3%A0_la_massue%27_par_Giovanni_Leonardi.jpg"
+      }
+    },
+    {
+      "answer": "minotaur",
+      "synonyms": [
+        "minotaury"
+      ],
+      "image": "zdjecia/basnie/337a60e27c59.webp",
+      "credit": {
+        "author": "Painter of London E 4",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Tondo_Minotaur_London_E4_MAN.jpg"
+      }
+    },
+    {
+      "answer": "cyklop",
+      "synonyms": [
+        "cyklopy"
+      ],
+      "image": "zdjecia/basnie/0171d2512f50.webp",
+      "credit": {
+        "author": "Odilon Redon",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg"
+      }
+    },
+    {
+      "answer": "meduza",
+      "synonyms": [
+        "gorgona",
+        "głowa meduzy"
+      ],
+      "image": "zdjecia/basnie/a90b98db2888.webp",
+      "credit": {
+        "author": "Unknown (Greek original by Phidias)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rondanini_Medusa_Glyptothek_Munich_252_n1.jpg"
+      }
+    },
+    {
+      "answer": "hydra",
+      "synonyms": [
+        "hydra lernejska"
+      ],
+      "image": "zdjecia/basnie/5a8f0656b5c8.webp",
+      "credit": {
+        "author": "Following Hadrian",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carole_Raddato_(12930137013).jpg"
+      }
+    },
+    {
+      "answer": "cerber",
+      "synonyms": [
+        "cerbery"
+      ],
+      "image": "zdjecia/basnie/d31278d87d21.webp",
+      "credit": {
+        "author": "William Blake",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cerberus-Blake.jpeg"
+      }
+    },
+    {
+      "answer": "feniks",
+      "synonyms": [
+        "feniksy"
+      ],
+      "image": "zdjecia/basnie/d1f42d007710.webp",
+      "credit": {
+        "author": "Bertuch-fabelwesen.JPG : Friedrich Johann Justin Bertuch (1747–1822) derivative work: Tsaag Valren ( talk )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Phoenix-Fabelwesen.jpg"
+      }
+    },
+    {
+      "answer": "gryf",
+      "synonyms": [
+        "gryfy"
+      ],
+      "image": "zdjecia/basnie/af208433c907.webp",
+      "credit": {
+        "author": "User:Nino Barbieri",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Venice_-_Statue_of_a_griffin.jpg"
+      }
+    },
+    {
+      "answer": "chimera",
+      "synonyms": [
+        "chimery"
+      ],
+      "image": "zdjecia/basnie/a7fc7e5e7175.webp",
+      "credit": {
+        "author": "Lucarelli",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Chimera_di_Arezzo.jpg"
+      }
+    },
+    {
+      "answer": "sfinks",
+      "synonyms": [
+        "sfinksy"
+      ],
+      "image": "zdjecia/basnie/9e335110901d.webp",
+      "credit": {
+        "author": "Ipipipourax",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sphinx_coloris%C3%A9.jpg"
+      }
+    },
+    {
+      "answer": "duch",
+      "synonyms": [
+        "duchy"
+      ],
+      "image": "zdjecia/basnie/bf92dfb5013f.webp",
+      "credit": {
+        "author": "The National Archives UK",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Image_of_a_ghost,_produced_by_double_exposure_in_1899.jpg"
+      }
+    },
+    {
+      "answer": "czarownica",
+      "synonyms": [
+        "czarownice",
+        "wiedźma",
+        "wiedźmy"
+      ],
+      "image": "zdjecia/basnie/50768e09a5b0.webp",
+      "credit": {
+        "author": "John William Waterhouse",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Magic_Circle.JPG"
+      }
+    },
+    {
+      "answer": "baba jaga",
+      "synonyms": [
+        "baby jagi"
+      ],
+      "image": "zdjecia/basnie/c1be2a7689c1.webp",
+      "credit": {
+        "author": "Ivan Bilibin",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bilibin._Baba_Yaga.jpg"
+      }
+    },
+    {
+      "answer": "wróżka",
+      "synonyms": [
+        "wróżki"
+      ],
+      "image": "zdjecia/basnie/bc22102d9ada.webp",
+      "credit": {
+        "author": "Author:",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Goble-Book_of_Fairy_Poetry062Fairy-revel.jpg"
+      }
+    },
+    {
+      "answer": "krasnal ogrodowy",
+      "synonyms": [
+        "krasnale ogrodowe",
+        "krasnal",
+        "krasnale",
+        "krasnoludek",
+        "krasnoludki",
+        "skrzat"
+      ],
+      "image": "zdjecia/basnie/4883f7d2e8dc.webp",
+      "credit": {
+        "author": "Colibri1968 at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:German_garden_gnome.jpg"
+      }
+    },
+    {
+      "answer": "troll",
+      "synonyms": [
+        "trolle"
+      ],
+      "image": "zdjecia/basnie/0b24818f835c.webp",
+      "credit": {
+        "author": "John Bauer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:John_Bauer_1915.jpg"
+      }
+    },
+    {
+      "answer": "kraken",
+      "synonyms": [
+        "krakeny"
+      ],
+      "image": "zdjecia/basnie/3f2518a29de9.webp",
+      "credit": {
+        "author": "Pierre Denys de Montfort (1766–1820) / Étienne Claude Voysard (1746–1812.)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_Poulpe_Colossal.jpg"
+      }
+    },
+    {
+      "answer": "gargulec",
+      "synonyms": [
+        "gargulce"
+      ],
+      "image": "zdjecia/basnie/96d6ab3dc28c.webp",
+      "credit": {
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Auberge_of_the_lingua_of_France_-_Gargoyle_01.jpg"
+      }
+    },
+    {
+      "answer": "śmierć",
+      "synonyms": [
+        "kostucha",
+        "śmierć z kosą",
+        "kościotrup z kosą"
+      ],
+      "image": "zdjecia/basnie/b799e0eb7348.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Kirtap assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%A9pultureCathelineau.JPG"
+      }
+    },
+    {
+      "answer": "diabeł",
+      "synonyms": [
+        "diabły",
+        "czart"
+      ],
+      "image": "zdjecia/basnie/666770a23523.webp",
+      "credit": {
+        "author": "User:Grotefend",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Devil_at_Basel_Fastnacht.jpg"
+      }
+    },
+    {
+      "answer": "anioł",
+      "synonyms": [
+        "anioły",
+        "aniołek"
+      ],
+      "image": "zdjecia/basnie/58d528096c2c.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Angel_of_the_Annunciation_MET_DP167921.jpg"
+      }
+    },
+    {
+      "answer": "kupidyn",
+      "synonyms": [
+        "amor",
+        "amorek"
+      ],
+      "image": "zdjecia/basnie/d781618c2699.webp",
+      "credit": {
+        "author": "Bertel Thorvaldsen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bertel_Thorvaldsen_-_Cupid.jpg"
+      }
+    },
+    {
+      "answer": "święty mikołaj",
+      "synonyms": [
+        "mikołaj"
+      ],
+      "image": "zdjecia/basnie/6bf2fca2b47e.webp",
+      "credit": {
+        "author": "Jonathan Meath",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Jonathan_G_Meath_portrays_Santa_Claus.jpg"
+      }
+    },
+    {
+      "answer": "czerwony kapturek",
+      "synonyms": [
+        "kapturek"
+      ],
+      "image": "zdjecia/basnie/d89b39064b21.webp",
+      "credit": {
+        "author": "Jessie Willcox Smith (1863 – 1935)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_-_J._W._Smith.jpg"
+      }
+    },
+    {
+      "answer": "królewna śnieżka",
+      "synonyms": [
+        "śnieżka",
+        "królewna śnieżka i krasnoludki"
+      ],
+      "image": "zdjecia/basnie/ad375b4a7704.webp",
+      "credit": {
+        "author": "Offterdinger , photo by Harke",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Offterdinger_Schneewitchen_(2).jpg"
+      }
+    },
+    {
+      "answer": "kopciuszek",
+      "synonyms": [
+        "kopciuszki"
+      ],
+      "image": "zdjecia/basnie/3ed90592e99e.webp",
+      "credit": {
+        "author": "Elena Ringo",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinderella_by_Elena_Ringo.jpg"
+      }
+    },
+    {
+      "answer": "śpiąca królewna",
+      "synonyms": [
+        "śpiąca królewna w zamku"
+      ],
+      "image": "zdjecia/basnie/06a9afd1e6d9.webp",
+      "credit": {
+        "author": "Leutemann or Offterdinger , photo by Harke",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Dornroschen_(2).jpg"
+      }
+    },
+    {
+      "answer": "jaś i małgosia",
+      "synonyms": [
+        "jaś",
+        "małgosia"
+      ],
+      "image": "zdjecia/basnie/91df8fcad3a2.webp",
+      "credit": {
+        "author": "Alexander Zick",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:H%C3%A4nsel_und_Gretel2.jpg"
+      }
+    },
+    {
+      "answer": "kot w butach",
+      "synonyms": [
+        "koty w butach"
+      ],
+      "image": "zdjecia/basnie/0a2426c23a9c.webp",
+      "credit": {
+        "author": "Carl Offterdinger",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Offterdinger_Der_gestiefelte_Kater_(1).jpg"
+      }
+    },
+    {
+      "answer": "trzy świnki",
+      "synonyms": [
+        "świnki"
+      ],
+      "image": "zdjecia/basnie/c8b7251dca8f.webp",
+      "credit": {
+        "author": "Leonard Leslie Brooke (1862-1940)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Three_little_pigs_-_third_pig_builds_a_house_-_Project_Gutenberg_eText_15661.jpg"
+      }
+    },
+    {
+      "answer": "latający dywan",
+      "synonyms": [
+        "latające dywany"
+      ],
+      "image": "zdjecia/basnie/188682b9465a.webp",
+      "credit": {
+        "author": "Viktor Vasnetsov",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_samolet.jpg"
+      }
+    },
+    {
+      "answer": "zeus",
+      "synonyms": [
+        "dzeus"
+      ],
+      "image": "zdjecia/basnie/efb5da20d07e.webp",
+      "credit": {
+        "author": "Unknown artist Unknown artist",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg"
+      }
+    },
+    {
+      "answer": "posejdon",
+      "synonyms": [
+        "neptun"
+      ],
+      "image": "zdjecia/basnie/366620902a65.webp",
+      "credit": {
+        "author": "— DerHexer (Talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Poseidon_NAMA_235_(DerHexer),_part_2.JPG"
+      }
+    },
+    {
+      "answer": "atena",
+      "synonyms": [
+        "boginia atena"
+      ],
+      "image": "zdjecia/basnie/c5fcba135a83.webp",
+      "credit": {
+        "author": "Unknown (Greek original by Kresilas)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bust_Athena_Velletri_Glyptothek_Munich_213.jpg"
+      }
+    },
+    {
+      "answer": "herkules",
+      "synonyms": [
+        "herakles"
+      ],
+      "image": "zdjecia/basnie/f8bde0dd8c3e.webp",
+      "credit": {
+        "author": "Antonio del Pollaiuolo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Antonio_del_Pollaiolo_-_Ercole_e_l%27Idra_e_Ercole_e_Anteo_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "ikar",
+      "synonyms": [
+        "dedal i ikar"
+      ],
+      "image": "zdjecia/basnie/4c35a8abd242.webp",
+      "credit": {
+        "author": "Anthony van Dyck",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "koń trojański",
+      "synonyms": [
+        "konie trojańskie"
+      ],
+      "image": "zdjecia/basnie/0f09e4e0fbdc.webp",
+      "credit": {
+        "author": "Giovanni Domenico Tiepolo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg"
+      }
+    },
+    {
+      "answer": "thor",
+      "synonyms": [
+        "młot thora"
+      ],
+      "image": "zdjecia/basnie/614e3a84cf56.webp",
+      "credit": {
+        "author": "Mårten Eskil Winge",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Thor%27s_Battle_Against_the_J%C3%B6tnar_(1872)_by_M%C3%A5rten_Eskil_Winge.jpg"
+      }
+    },
+    {
+      "answer": "don kichot",
+      "synonyms": [
+        "don kiszot"
+      ],
+      "image": "zdjecia/basnie/7cc14dad9fbc.webp",
+      "credit": {
+        "author": "רנדום",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bronze_statues_of_Don_Quixote_and_Sancho_Panza.jpg"
+      }
+    },
+    {
+      "answer": "robin hood",
+      "synonyms": [
+        "robin hud"
+      ],
+      "image": "zdjecia/basnie/521f073e4f32.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Olaf1541 assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Robin_Hood_Memorial.jpg"
+      }
+    }
+  ]
+}

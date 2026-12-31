@@ -1,0 +1,626 @@
+{
+  "id": "historia",
+  "name": "Dawne czasy",
+  "items": [
+    {
+      "answer": "rycerz",
+      "synonyms": [
+        "rycerze"
+      ],
+      "image": "zdjecia/historia/68f8e29517a4.webp",
+      "credit": {
+        "author": "Convenevole da Prato (Carmina regina)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Miniatura_dei_Carmina_regia_02.jpg"
+      }
+    },
+    {
+      "answer": "zbroja",
+      "synonyms": [
+        "zbroje"
+      ],
+      "image": "zdjecia/historia/6f6e3475bbf7.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Late_medieval_armour_complete_(gothic_plate_armour).jpg"
+      }
+    },
+    {
+      "answer": "kolczuga",
+      "synonyms": [
+        "kolczugi"
+      ],
+      "image": "zdjecia/historia/192399203e81.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mail_Shirt_MET_DP147153.jpg"
+      }
+    },
+    {
+      "answer": "tarcza",
+      "synonyms": [
+        "tarcze"
+      ],
+      "image": "zdjecia/historia/47f5f909e529.webp",
+      "credit": {
+        "author": "Bullenwächter",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thorsberg_Shields_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "miecz",
+      "synonyms": [
+        "miecze"
+      ],
+      "image": "zdjecia/historia/11555e5b1d68.webp",
+      "credit": {
+        "author": "MathKnight",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-Sword-14226124129-v06.jpg"
+      }
+    },
+    {
+      "answer": "szabla",
+      "synonyms": [
+        "szable"
+      ],
+      "image": "zdjecia/historia/b7dc319b0aac.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 3.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:MuseeMarine-sabreOfficer-p1000451.jpg"
+      }
+    },
+    {
+      "answer": "katana",
+      "synonyms": [
+        "katany"
+      ],
+      "image": "zdjecia/historia/658636f8aad1.webp",
+      "credit": {
+        "author": "SLIMHANNYA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Daisho_Uesugi_clan_2.jpg"
+      }
+    },
+    {
+      "answer": "sztylet",
+      "synonyms": [
+        "sztylety"
+      ],
+      "image": "zdjecia/historia/053fa377d422.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Dagger_MET_sf26-145-43s1.jpg"
+      }
+    },
+    {
+      "answer": "halabarda",
+      "synonyms": [
+        "halabardy"
+      ],
+      "image": "zdjecia/historia/17a0089ca5fb.webp",
+      "credit": {
+        "author": "Bairuilong",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hillebard_Tyskland.JPG"
+      }
+    },
+    {
+      "answer": "łuk",
+      "synonyms": [
+        "łuki"
+      ],
+      "image": "zdjecia/historia/f51bc908ebc7.webp",
+      "credit": {
+        "author": "Hitchhiker89 at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Englishlongbow.jpg"
+      }
+    },
+    {
+      "answer": "kusza",
+      "synonyms": [
+        "kusze"
+      ],
+      "image": "zdjecia/historia/2c47822f10af.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Arbalette-p1000546.jpg"
+      }
+    },
+    {
+      "answer": "armata",
+      "synonyms": [
+        "armaty",
+        "działo"
+      ],
+      "image": "zdjecia/historia/aaa91d85376e.webp",
+      "credit": {
+        "author": "Mobilus In Mobili",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:French_Trench_Overlook_Yorktown_(16969445747).jpg"
+      }
+    },
+    {
+      "answer": "muszkiet",
+      "synonyms": [
+        "muszkiety"
+      ],
+      "image": "zdjecia/historia/0b872dce4015.webp",
+      "credit": {
+        "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Turk(36).jpg"
+      }
+    },
+    {
+      "answer": "samuraj",
+      "synonyms": [
+        "samurajowie"
+      ],
+      "image": "zdjecia/historia/468e672fec22.webp",
+      "credit": {
+        "author": "Felice Beato",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Samurai_with_sword.jpg"
+      }
+    },
+    {
+      "answer": "gladiator",
+      "synonyms": [
+        "gladiatorzy"
+      ],
+      "image": "zdjecia/historia/2301cfe246e5.webp",
+      "credit": {
+        "author": "Jean-Léon Gérôme",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg"
+      }
+    },
+    {
+      "answer": "husarz",
+      "synonyms": [
+        "husarze",
+        "husaria"
+      ],
+      "image": "zdjecia/historia/629c9a976161.webp",
+      "credit": {
+        "author": "Produced by Warszawa Salon Kulikowskiego",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Straz_hetmanska.JPG"
+      }
+    },
+    {
+      "answer": "faraon",
+      "synonyms": [
+        "faraonowie",
+        "maska faraona"
+      ],
+      "image": "zdjecia/historia/2e1d1d8f4932.webp",
+      "credit": {
+        "author": "Wael Mostafa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Funerary_mask_of_Tutankhamun_-_2015.jpg"
+      }
+    },
+    {
+      "answer": "sarkofag",
+      "synonyms": [
+        "sarkofagi"
+      ],
+      "image": "zdjecia/historia/67039c29bed6.webp",
+      "credit": {
+        "author": "Sanjay ach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_Egyptian_Sarcophagus_lid.jpg"
+      }
+    },
+    {
+      "answer": "hieroglify",
+      "synonyms": [
+        "hieroglif"
+      ],
+      "image": "zdjecia/historia/faf83cb742e9.webp",
+      "credit": {
+        "author": "Anonymous",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Minnakht_01.JPG"
+      }
+    },
+    {
+      "answer": "papirus",
+      "synonyms": [
+        "papirusy"
+      ],
+      "image": "zdjecia/historia/ea3fb75e6ee0.webp",
+      "credit": {
+        "author": "Manfred Werner - Tsui",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sesostris%27_boook_of_the_dead,_Papyrusmuseum_Wien.jpg"
+      }
+    },
+    {
+      "answer": "amfora",
+      "synonyms": [
+        "amfory"
+      ],
+      "image": "zdjecia/historia/1304d65eac8a.webp",
+      "credit": {
+        "author": "Painter of Munich Atalante (name vase)",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Peleus_Atalante_Staatliche_Antikensammlungen_1541.jpg"
+      }
+    },
+    {
+      "answer": "rydwan",
+      "synonyms": [
+        "rydwany"
+      ],
+      "image": "zdjecia/historia/e2c38e39695f.webp",
+      "credit": {
+        "author": "Álvaro Pérez Vilariño",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Biga._Festa_do_esquecemento._Xinzo_de_Limia,_Ourense,_Galicia.jpg"
+      }
+    },
+    {
+      "answer": "kareta",
+      "synonyms": [
+        "karety",
+        "powóz"
+      ],
+      "image": "zdjecia/historia/f8f7e313aa55.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:.00_4705_Coup%C3%A9-Pferdekutsche.jpg"
+      }
+    },
+    {
+      "answer": "dyliżans",
+      "synonyms": [
+        "dyliżanse"
+      ],
+      "image": "zdjecia/historia/0269260f35cd.webp",
+      "credit": {
+        "author": "Captain-tucker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Concord_Coach_no._251.jpg"
+      }
+    },
+    {
+      "answer": "drakkar",
+      "synonyms": [
+        "drakkary",
+        "łódź wikingów"
+      ],
+      "image": "zdjecia/historia/fb0b450bdbca.webp",
+      "credit": {
+        "author": "Ben Salter from Wales",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_square_sail_(4912615962)_(2).jpg"
+      }
+    },
+    {
+      "answer": "galera",
+      "synonyms": [
+        "galery"
+      ],
+      "image": "zdjecia/historia/da148b81ce7f.webp",
+      "credit": {
+        "author": "Myriam Thyes",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Galley-knightshospitaller.jpg"
+      }
+    },
+    {
+      "answer": "galeon",
+      "synonyms": [
+        "galeony"
+      ],
+      "image": "zdjecia/historia/558159588b1d.webp",
+      "credit": {
+        "author": "Myriam Thyes",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Venedig-galeone-16jh.jpg"
+      }
+    },
+    {
+      "answer": "parowóz",
+      "synonyms": [
+        "parowozy",
+        "lokomotywa parowa"
+      ],
+      "image": "zdjecia/historia/8eac0a76e168.webp",
+      "credit": {
+        "author": "User:Malcolm Best",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:3511_-_Hartswater_240481.jpg"
+      }
+    },
+    {
+      "answer": "sterowiec",
+      "synonyms": [
+        "sterowce"
+      ],
+      "image": "zdjecia/historia/375211cc7ea6.webp",
+      "credit": {
+        "author": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zeppellin_NT_amk.JPG"
+      }
+    },
+    {
+      "answer": "bicykl",
+      "synonyms": [
+        "bicykle"
+      ],
+      "image": "zdjecia/historia/457f25c03a86.webp",
+      "credit": {
+        "author": "Mike deMille",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ariel_50_inch_High_Wheel_Bike.jpg"
+      }
+    },
+    {
+      "answer": "maszyna parowa",
+      "synonyms": [
+        "maszyny parowe"
+      ],
+      "image": "zdjecia/historia/58ccb646826a.webp",
+      "credit": {
+        "author": "Florival fr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mulhouse,_Electropolis.JPG"
+      }
+    },
+    {
+      "answer": "kołowrotek",
+      "synonyms": [
+        "kołowrotki"
+      ],
+      "image": "zdjecia/historia/c27851f16d7d.webp",
+      "credit": {
+        "author": "Pekarkalic",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kolovr%C3%A1tek.JPG"
+      }
+    },
+    {
+      "answer": "krosno",
+      "synonyms": [
+        "krosna"
+      ],
+      "image": "zdjecia/historia/99e6a3400557.webp",
+      "credit": {
+        "author": "User:Javier Carro",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Webmaschine_in_Tirolervolkskunstmuseum.JPG"
+      }
+    },
+    {
+      "answer": "lampa naftowa",
+      "synonyms": [
+        "lampy naftowe"
+      ],
+      "image": "zdjecia/historia/00b784b31cd2.webp",
+      "credit": {
+        "author": "Gnangarra",
+        "license": "CC BY 2.5 au",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Tranby_house_49_gnangarra.jpg"
+      }
+    },
+    {
+      "answer": "gęsie pióro",
+      "synonyms": [
+        "pióro gęsie"
+      ],
+      "image": "zdjecia/historia/dfd2bfca30f7.webp",
+      "credit": {
+        "author": "Mushki Brichta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%9C%D7%A3,_%D7%A0%D7%95%D7%A6%D7%94_%D7%95%D7%93%D7%99%D7%95.jpg"
+      }
+    },
+    {
+      "answer": "berło",
+      "synonyms": [
+        "berła"
+      ],
+      "image": "zdjecia/historia/b14b93b00c28.webp",
+      "credit": {
+        "author": "Jean-Auguste-Dominique Ingres",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ingres,_Napoleon_on_his_Imperial_throne_crop.jpg"
+      }
+    },
+    {
+      "answer": "tron",
+      "synonyms": [
+        "trony"
+      ],
+      "image": "zdjecia/historia/08837080af0b.webp",
+      "credit": {
+        "author": "Andys",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RSLB_K%C3%B6nigsstuhl.jpg"
+      }
+    },
+    {
+      "answer": "krynolina",
+      "synonyms": [
+        "krynoliny"
+      ],
+      "image": "zdjecia/historia/ea8b5a7bf043.webp",
+      "credit": {
+        "author": "A. Hunæus",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Princess_Dagmar_of_Denmark_with_her_dog.jpg"
+      }
+    },
+    {
+      "answer": "gorset",
+      "synonyms": [
+        "gorsety"
+      ],
+      "image": "zdjecia/historia/e3a040906047.webp",
+      "credit": {
+        "author": "Creator:Maison Léoty",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Corset_MET_DT200606.jpg"
+      }
+    },
+    {
+      "answer": "peruka",
+      "synonyms": [
+        "peruki"
+      ],
+      "image": "zdjecia/historia/7a56d4c28725.webp",
+      "credit": {
+        "author": "Museum Rotterdam",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pruik_met_lange_zwarte_lokken,_basis_van_zwart_netvormig_textiel,_objectnr_78264.JPG"
+      }
+    },
+    {
+      "answer": "zegar słoneczny",
+      "synonyms": [
+        "zegary słoneczne"
+      ],
+      "image": "zdjecia/historia/039dc9ddc62e.webp",
+      "credit": {
+        "author": "JuergenG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BadLiebenzellSonnenuhr_P1120632.jpg"
+      }
+    },
+    {
+      "answer": "astrolabium",
+      "synonyms": [
+        "astrolabia"
+      ],
+      "image": "zdjecia/historia/5fb75f23545b.webp",
+      "credit": {
+        "author": "Andrew Dunn",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Astrolabe-Persian-18C.jpg"
+      }
+    },
+    {
+      "answer": "gilotyna",
+      "synonyms": [
+        "gilotyny"
+      ],
+      "image": "zdjecia/historia/06f195c17eb7.webp",
+      "credit": {
+        "author": "Sylvain Larue",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:090306entiere.jpg"
+      }
+    },
+    {
+      "answer": "totem",
+      "synonyms": [
+        "totemy",
+        "słup totemiczny"
+      ],
+      "image": "zdjecia/historia/88f9a33c0983.webp",
+      "credit": {
+        "author": "Hans-Peter Eckhardt 16:14, 21. Jun. 2007 (CEST)",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Totempf%C3%A4hle_im_Stanley_Park_P5270309.JPG"
+      }
+    },
+    {
+      "answer": "malowidła naskalne",
+      "synonyms": [
+        "malowidło naskalne",
+        "rysunki naskalne"
+      ],
+      "image": "zdjecia/historia/a141d3380c8a.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhinos_Chauvet_Cave.jpg"
+      }
+    },
+    {
+      "answer": "dinozaur",
+      "synonyms": [
+        "dinozaury",
+        "tyranozaur"
+      ],
+      "image": "zdjecia/historia/bd349e54d89a.webp",
+      "credit": {
+        "author": "Nobu Tamura",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg"
+      }
+    },
+    {
+      "answer": "mamut",
+      "synonyms": [
+        "mamuty"
+      ],
+      "image": "zdjecia/historia/59aaa25bfa72.webp",
+      "credit": {
+        "author": "Thomas Quine",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg"
+      }
+    }
+  ]
+}

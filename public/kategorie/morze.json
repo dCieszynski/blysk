@@ -1,0 +1,728 @@
+{
+  "id": "morze",
+  "name": "Morskie stworzenia",
+  "items": [
+    {
+      "answer": "rekin",
+      "synonyms": [
+        "rekiny",
+        "żarłacz"
+      ],
+      "image": "zdjecia/morze/1f6bc900c58b.webp",
+      "credit": {
+        "author": "Sharkdiver.com",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg"
+      }
+    },
+    {
+      "answer": "rekin młot",
+      "synonyms": [
+        "rekiny młoty",
+        "głowomłot"
+      ],
+      "image": "zdjecia/morze/fbb5dc4170a6.webp",
+      "credit": {
+        "author": "Xvic",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hammer_Head.jpg"
+      }
+    },
+    {
+      "answer": "delfin",
+      "synonyms": [
+        "delfiny"
+      ],
+      "image": "zdjecia/morze/43bd84ebcbd0.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg"
+      }
+    },
+    {
+      "answer": "orka",
+      "synonyms": [
+        "orki"
+      ],
+      "image": "zdjecia/morze/49c0c87d1633.webp",
+      "credit": {
+        "author": "Robert Pittman",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+      }
+    },
+    {
+      "answer": "wieloryb",
+      "synonyms": [
+        "wieloryby",
+        "humbak",
+        "humbaki"
+      ],
+      "image": "zdjecia/morze/227958179d97.webp",
+      "credit": {
+        "author": "Juan Cruzado Cortés",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+      }
+    },
+    {
+      "answer": "kaszalot",
+      "synonyms": [
+        "kaszaloty"
+      ],
+      "image": "zdjecia/morze/5a483b51538b.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Physeter_macrocephalus1.jpg"
+      }
+    },
+    {
+      "answer": "narwal",
+      "synonyms": [
+        "narwale"
+      ],
+      "image": "zdjecia/morze/296cf17d9faa.webp",
+      "credit": {
+        "author": "пресс-служба ПАО \"Газпром нефть\"",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+      }
+    },
+    {
+      "answer": "białucha",
+      "synonyms": [
+        "białuchy",
+        "bieługa"
+      ],
+      "image": "zdjecia/morze/14a4695d5e5d.webp",
+      "credit": {
+        "author": "Carquinyol from Badalona, Catalunya",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg"
+      }
+    },
+    {
+      "answer": "foka",
+      "synonyms": [
+        "foki"
+      ],
+      "image": "zdjecia/morze/aba38e7cd2de.webp",
+      "credit": {
+        "author": "Greg Schechter from San Francisco, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Harbor_Seal,_Phoca_vitulina_-_Flickr_-_GregTheBusker.jpg"
+      }
+    },
+    {
+      "answer": "mors",
+      "synonyms": [
+        "morsy"
+      ],
+      "image": "zdjecia/morze/084adf161bbd.webp",
+      "credit": {
+        "author": "Captain Budd Christman, NOAA Corps",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Noaa-walrus22.jpg"
+      }
+    },
+    {
+      "answer": "uchatka",
+      "synonyms": [
+        "uchatki",
+        "lew morski",
+        "lwy morskie"
+      ],
+      "image": "zdjecia/morze/490186a2067b.webp",
+      "credit": {
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:California_sea_lions_in_La_Jolla_(70539).jpg"
+      }
+    },
+    {
+      "answer": "wydra morska",
+      "synonyms": [
+        "wydry morskie",
+        "wydra",
+        "kałan"
+      ],
+      "image": "zdjecia/morze/76ee63518024.webp",
+      "credit": {
+        "author": "Jami430",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Otter_in_Seward,_Alaska,_April_2017.jpg"
+      }
+    },
+    {
+      "answer": "manat",
+      "synonyms": [
+        "manaty",
+        "krowa morska"
+      ],
+      "image": "zdjecia/morze/18bf102a405b.webp",
+      "credit": {
+        "author": "Ramos Keith, U.S. Fish and Wildlife Service",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Underwater_photography_on_endangered_mammal_manatee.jpg"
+      }
+    },
+    {
+      "answer": "żółw morski",
+      "synonyms": [
+        "żółwie morskie",
+        "żółw"
+      ],
+      "image": "zdjecia/morze/1c9f3646ae78.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+      }
+    },
+    {
+      "answer": "ośmiornica",
+      "synonyms": [
+        "ośmiornice"
+      ],
+      "image": "zdjecia/morze/6f1886318fbc.webp",
+      "credit": {
+        "author": "Beckmannjan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris2.jpg"
+      }
+    },
+    {
+      "answer": "kałamarnica",
+      "synonyms": [
+        "kałamarnice",
+        "kalmar"
+      ],
+      "image": "zdjecia/morze/21ee28aaefdb.webp",
+      "credit": {
+        "author": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg"
+      }
+    },
+    {
+      "answer": "mątwa",
+      "synonyms": [
+        "mątwy",
+        "sepia"
+      ],
+      "image": "zdjecia/morze/c818e971bc6a.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sepia_officinalis_(aquarium).jpg"
+      }
+    },
+    {
+      "answer": "meduza",
+      "synonyms": [
+        "meduzy"
+      ],
+      "image": "zdjecia/morze/ec2a8e5e204c.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "answer": "łodzik",
+      "synonyms": [
+        "łodziki",
+        "nautilus"
+      ],
+      "image": "zdjecia/morze/cf98a4871fcb.webp",
+      "credit": {
+        "author": "Manuae",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nautilus_belauensis_from_Palau.jpg"
+      }
+    },
+    {
+      "answer": "krab",
+      "synonyms": [
+        "kraby"
+      ],
+      "image": "zdjecia/morze/87c81f44241b.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Liocarcinus_vernalis.jpg"
+      }
+    },
+    {
+      "answer": "krab pustelnik",
+      "synonyms": [
+        "kraby pustelniki",
+        "pustelnik"
+      ],
+      "image": "zdjecia/morze/6c14ee2391e8.webp",
+      "credit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Calliactis_and_Dardanus_001.JPG"
+      }
+    },
+    {
+      "answer": "homar",
+      "synonyms": [
+        "homary"
+      ],
+      "image": "zdjecia/morze/f16b82aa7138.webp",
+      "credit": {
+        "author": "Sven Kullander",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Homarus_americanus.jpg"
+      }
+    },
+    {
+      "answer": "langusta",
+      "synonyms": [
+        "langusty"
+      ],
+      "image": "zdjecia/morze/f6ad93c7aeba.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lobster_300.jpg"
+      }
+    },
+    {
+      "answer": "krewetka",
+      "synonyms": [
+        "krewetki"
+      ],
+      "image": "zdjecia/morze/a4359b026f3e.webp",
+      "credit": {
+        "author": "Maksym Kozlenko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prawns_at_Sydney_Fish_Market_-_1.jpg"
+      }
+    },
+    {
+      "answer": "kryl",
+      "synonyms": [
+        "kryle"
+      ],
+      "image": "zdjecia/morze/c7ee9ea96a4d.webp",
+      "credit": {
+        "author": "Krill666.jpg : Uwe Kils I am willing to give the image in 1700 resolution to Wikipedia Uwe Kils",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg"
+      }
+    },
+    {
+      "answer": "pąkla",
+      "synonyms": [
+        "pąkle"
+      ],
+      "image": "zdjecia/morze/8f15be7fcda1.webp",
+      "credit": {
+        "author": "MichaelMaggs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chthamalus_stellatus.jpg"
+      }
+    },
+    {
+      "answer": "rozgwiazda",
+      "synonyms": [
+        "rozgwiazdy",
+        "gwiazda morska"
+      ],
+      "image": "zdjecia/morze/7a15badcaf27.webp",
+      "credit": {
+        "author": "TheMargue",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_starfish_(Astropecten_articulatus)_on_the_beach.jpg"
+      }
+    },
+    {
+      "answer": "jeżowiec",
+      "synonyms": [
+        "jeżowce"
+      ],
+      "image": "zdjecia/morze/5bf154aefa6f.webp",
+      "credit": {
+        "author": "Frédéric Ducarme",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paracentrotus_lividus_profil.JPG"
+      }
+    },
+    {
+      "answer": "strzykwa",
+      "synonyms": [
+        "strzykwy",
+        "ogórek morski"
+      ],
+      "image": "zdjecia/morze/8df813b52941.webp",
+      "credit": {
+        "author": "François Michonneau",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Actinopyga_echinites1.jpg"
+      }
+    },
+    {
+      "answer": "ukwiał",
+      "synonyms": [
+        "ukwiały",
+        "anemon"
+      ],
+      "image": "zdjecia/morze/f5841bbe50d2.webp",
+      "credit": {
+        "author": "MadRabbit",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Anemone_monterey_madrabbit.jpg"
+      }
+    },
+    {
+      "answer": "koral",
+      "synonyms": [
+        "korale",
+        "koralowiec",
+        "koralowce"
+      ],
+      "image": "zdjecia/morze/d27fb5f8b244.webp",
+      "credit": {
+        "author": "Toby Hudson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg"
+      }
+    },
+    {
+      "answer": "gąbka",
+      "synonyms": [
+        "gąbki"
+      ],
+      "image": "zdjecia/morze/f19268110c55.webp",
+      "credit": {
+        "author": "Twilight Zone Expedition Team 2007, NOAA-OE.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Reef3859_-_Flickr_-_NOAA_Photo_Library.jpg"
+      }
+    },
+    {
+      "answer": "małż",
+      "synonyms": [
+        "małże",
+        "omułek",
+        "omułki"
+      ],
+      "image": "zdjecia/morze/b0b005a1067c.webp",
+      "credit": {
+        "author": "Pallbo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_mussel_(Mytilus_edulis)_shell.jpg"
+      }
+    },
+    {
+      "answer": "ostryga",
+      "synonyms": [
+        "ostrygi"
+      ],
+      "image": "zdjecia/morze/670ca5b9e17f.webp",
+      "credit": {
+        "author": "User:Anthere",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Oyster(L).jpg"
+      }
+    },
+    {
+      "answer": "przegrzebek",
+      "synonyms": [
+        "przegrzebki"
+      ],
+      "image": "zdjecia/morze/10f6f0c58c8b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sint-jakobsschelp,_collectie_Raakvlak,_BR86-OO-1-1-2.jpg"
+      }
+    },
+    {
+      "answer": "konik morski",
+      "synonyms": [
+        "koniki morskie",
+        "pławikonik"
+      ],
+      "image": "zdjecia/morze/12a3c2a0ac3a.webp",
+      "credit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_barbouri_01.JPG"
+      }
+    },
+    {
+      "answer": "błazenek",
+      "synonyms": [
+        "błazenki",
+        "nemo"
+      ],
+      "image": "zdjecia/morze/1dacd3e9ed9b.webp",
+      "credit": {
+        "author": "Ritiks",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg"
+      }
+    },
+    {
+      "answer": "skrzydlica",
+      "synonyms": [
+        "skrzydlice"
+      ],
+      "image": "zdjecia/morze/8aa9420f74a8.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Feuerfisch_Pterois_antennata.jpg"
+      }
+    },
+    {
+      "answer": "rozdymka",
+      "synonyms": [
+        "rozdymki",
+        "ryba rozdymka",
+        "fugu"
+      ],
+      "image": "zdjecia/morze/e84d11e93607.webp",
+      "credit": {
+        "author": "Arpingstone",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-spotted.puffer.arp.jpg"
+      }
+    },
+    {
+      "answer": "płaszczka",
+      "synonyms": [
+        "płaszczki",
+        "ogończa"
+      ],
+      "image": "zdjecia/morze/73ed6591c3ff.webp",
+      "credit": {
+        "author": "Wrtiii3644 at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:SStringray.jpg"
+      }
+    },
+    {
+      "answer": "manta",
+      "synonyms": [
+        "manty",
+        "diabeł morski"
+      ],
+      "image": "zdjecia/morze/9721946599e7.webp",
+      "credit": {
+        "author": "Shiyam ElkCloner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG"
+      }
+    },
+    {
+      "answer": "murena",
+      "synonyms": [
+        "mureny"
+      ],
+      "image": "zdjecia/morze/082c9f9a1a7d.webp",
+      "credit": {
+        "author": "Albert kok",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:G.javanicus7.JPG"
+      }
+    },
+    {
+      "answer": "węgorz",
+      "synonyms": [
+        "węgorze"
+      ],
+      "image": "zdjecia/morze/848374f6f75e.webp",
+      "credit": {
+        "author": "mr_capgras",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_France_1.jpg"
+      }
+    },
+    {
+      "answer": "łosoś",
+      "synonyms": [
+        "łososie"
+      ],
+      "image": "zdjecia/morze/8a9ab96f53e9.webp",
+      "credit": {
+        "author": "Hans-Petter Fjeld",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG"
+      }
+    },
+    {
+      "answer": "tuńczyk",
+      "synonyms": [
+        "tuńczyki"
+      ],
+      "image": "zdjecia/morze/67aec479c755.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg"
+      }
+    },
+    {
+      "answer": "dorsz",
+      "synonyms": [
+        "dorsze"
+      ],
+      "image": "zdjecia/morze/314ed5f5f9bc.webp",
+      "credit": {
+        "author": "Wilhelm Thomas Fiege",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg"
+      }
+    },
+    {
+      "answer": "śledź",
+      "synonyms": [
+        "śledzie"
+      ],
+      "image": "zdjecia/morze/2fe1598b6811.webp",
+      "credit": {
+        "author": "savoieju",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Atlantic.jpg"
+      }
+    },
+    {
+      "answer": "makrela",
+      "synonyms": [
+        "makrele"
+      ],
+      "image": "zdjecia/morze/c4cb7ed3ac9a.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg"
+      }
+    },
+    {
+      "answer": "flądra",
+      "synonyms": [
+        "flądry",
+        "płastuga"
+      ],
+      "image": "zdjecia/morze/9cf125db8290.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Platichthys_flesus_1.jpg"
+      }
+    },
+    {
+      "answer": "miecznik",
+      "synonyms": [
+        "mieczniki",
+        "ryba miecz"
+      ],
+      "image": "zdjecia/morze/1516a05d7179.webp",
+      "credit": {
+        "author": "Werner",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius2.jpg"
+      }
+    },
+    {
+      "answer": "latająca ryba",
+      "synonyms": [
+        "latające ryby",
+        "ryba latająca",
+        "ptaszor"
+      ],
+      "image": "zdjecia/morze/a523f4ba6c7f.webp",
+      "credit": {
+        "author": "Gervais et Boulart",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Exocoetus_volitans.jpg"
+      }
+    },
+    {
+      "answer": "samogłów",
+      "synonyms": [
+        "samogłowy"
+      ],
+      "image": "zdjecia/morze/a7a4a9f4282b.webp",
+      "credit": {
+        "author": "Per-Ola Norman",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunfish2.jpg"
+      }
+    },
+    {
+      "answer": "żabnica",
+      "synonyms": [
+        "żabnice",
+        "diabeł głębinowy"
+      ],
+      "image": "zdjecia/morze/e0d8036fd8cb.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ceratias_holboelli.jpg"
+      }
+    }
+  ]
+}

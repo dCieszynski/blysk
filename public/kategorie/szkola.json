@@ -1,0 +1,677 @@
+{
+  "id": "szkola",
+  "name": "Szkoła i biuro",
+  "items": [
+    {
+      "answer": "ołówek",
+      "synonyms": [
+        "ołówki"
+      ],
+      "image": "zdjecia/szkola/507dd467bff1.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bleistift1.jpg"
+      }
+    },
+    {
+      "answer": "kredki",
+      "synonyms": [
+        "kredka"
+      ],
+      "image": "zdjecia/szkola/859cdca4b32f.webp",
+      "credit": {
+        "author": "Chevre",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Colored_pencils_chevre.jpg"
+      }
+    },
+    {
+      "answer": "kredki świecowe",
+      "synonyms": [
+        "kredka świecowa",
+        "świecówki"
+      ],
+      "image": "zdjecia/szkola/3775dffd9b2c.webp",
+      "credit": {
+        "author": "Ks.mini",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Crayons_with_colors.JPG"
+      }
+    },
+    {
+      "answer": "długopis",
+      "synonyms": [
+        "długopisy"
+      ],
+      "image": "zdjecia/szkola/a870af1fe71e.webp",
+      "credit": {
+        "author": "Trounce",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:03-BICcristal2008-03-26.jpg"
+      }
+    },
+    {
+      "answer": "pióro wieczne",
+      "synonyms": [
+        "pióra wieczne",
+        "pióro"
+      ],
+      "image": "zdjecia/szkola/3fb9e3262a80.webp",
+      "credit": {
+        "author": "Power_of_Words_by_Antonio_Litterio.jpg : Antonio Litterio derivative work: Inverse Hypercube",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg"
+      }
+    },
+    {
+      "answer": "flamaster",
+      "synonyms": [
+        "flamastry",
+        "mazak",
+        "pisak",
+        "marker"
+      ],
+      "image": "zdjecia/szkola/7e89d2dacb4b.webp",
+      "credit": {
+        "author": "Prosthetic Head",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Felt_Tip.jpg"
+      }
+    },
+    {
+      "answer": "zakreślacz",
+      "synonyms": [
+        "zakreślacze"
+      ],
+      "image": "zdjecia/szkola/9dd543c3e57e.webp",
+      "credit": {
+        "author": "Svdmolen",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Markeerstift-01_(xndr).jpg"
+      }
+    },
+    {
+      "answer": "gumka do ścierania",
+      "synonyms": [
+        "gumka",
+        "gumki",
+        "gumka do mazania"
+      ],
+      "image": "zdjecia/szkola/8368581e7a28.webp",
+      "credit": {
+        "author": "Stefan-Xp",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Radiergummi.jpg"
+      }
+    },
+    {
+      "answer": "temperówka",
+      "synonyms": [
+        "temperówki",
+        "ostrzynka"
+      ],
+      "image": "zdjecia/szkola/f7dd224f6cab.webp",
+      "credit": {
+        "author": "Kaldari",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_pencil_sharpener.jpg"
+      }
+    },
+    {
+      "answer": "piórnik",
+      "synonyms": [
+        "piórniki"
+      ],
+      "image": "zdjecia/szkola/460ad2b9f348.webp",
+      "credit": {
+        "author": "Honza Groh",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Skolni_penal.jpg"
+      }
+    },
+    {
+      "answer": "linijka",
+      "synonyms": [
+        "linijki"
+      ],
+      "image": "zdjecia/szkola/a15804088e17.webp",
+      "credit": {
+        "author": "Michiel1972 at Dutch Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lineaal.jpg"
+      }
+    },
+    {
+      "answer": "cyrkiel",
+      "synonyms": [
+        "cyrkle"
+      ],
+      "image": "zdjecia/szkola/2f3981aa7760.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cyrkiel_RB1.jpg"
+      }
+    },
+    {
+      "answer": "nożyczki",
+      "synonyms": [
+        "nożyce"
+      ],
+      "image": "zdjecia/szkola/e4de8bb7780b.webp",
+      "credit": {
+        "author": "Doggerelblogger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg"
+      }
+    },
+    {
+      "answer": "klej w sztyfcie",
+      "synonyms": [
+        "klej",
+        "kleje"
+      ],
+      "image": "zdjecia/szkola/3badd719d879.webp",
+      "credit": {
+        "author": "Elarkon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pritt_Sticks.JPG"
+      }
+    },
+    {
+      "answer": "taśma klejąca",
+      "synonyms": [
+        "taśma"
+      ],
+      "image": "zdjecia/szkola/5c02519440e4.webp",
+      "credit": {
+        "author": "BarberJP",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Adhesive_tapes_clear.JPG"
+      }
+    },
+    {
+      "answer": "zszywacz",
+      "synonyms": [
+        "zszywacze"
+      ],
+      "image": "zdjecia/szkola/bbca663cc69c.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg"
+      }
+    },
+    {
+      "answer": "zszywki",
+      "synonyms": [
+        "zszywka"
+      ],
+      "image": "zdjecia/szkola/6e78b1ac3147.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Zszywki.jpg"
+      }
+    },
+    {
+      "answer": "dziurkacz",
+      "synonyms": [
+        "dziurkacze"
+      ],
+      "image": "zdjecia/szkola/62140c79f806.webp",
+      "credit": {
+        "author": "Sosisda33",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB.jpg"
+      }
+    },
+    {
+      "answer": "spinacz",
+      "synonyms": [
+        "spinacze"
+      ],
+      "image": "zdjecia/szkola/8e4316d25d30.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Svdmolen assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Paperclip-01_(xndr).jpg"
+      }
+    },
+    {
+      "answer": "pinezka",
+      "synonyms": [
+        "pinezki",
+        "pineski"
+      ],
+      "image": "zdjecia/szkola/0ab10a591f74.webp",
+      "credit": {
+        "author": "Coldbolt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Drawing_pin_2.JPG"
+      }
+    },
+    {
+      "answer": "karteczki samoprzylepne",
+      "synonyms": [
+        "karteczka samoprzylepna",
+        "karteczki",
+        "post-it"
+      ],
+      "image": "zdjecia/szkola/b11f1d7b42c4.webp",
+      "credit": {
+        "author": "Polimerek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zlot_Zimowy_WMPL_sesja_strategiczna_karta_Rosewood.jpg"
+      }
+    },
+    {
+      "answer": "zeszyt",
+      "synonyms": [
+        "zeszyty",
+        "notes",
+        "notatnik"
+      ],
+      "image": "zdjecia/szkola/1904f0b0b51d.webp",
+      "credit": {
+        "author": "L.Marie",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Notebooks.jpg"
+      }
+    },
+    {
+      "answer": "książka",
+      "synonyms": [
+        "książki"
+      ],
+      "image": "zdjecia/szkola/94e4810ef929.webp",
+      "credit": {
+        "author": "Ealdgyth",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Americanstudbookvolume2open.jpg"
+      }
+    },
+    {
+      "answer": "encyklopedia",
+      "synonyms": [
+        "encyklopedie"
+      ],
+      "image": "zdjecia/szkola/693af91dea5b.webp",
+      "credit": {
+        "author": "Daniel Ullrich, Threedots",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bertelsmann_Lexikothek.jpg"
+      }
+    },
+    {
+      "answer": "gazeta",
+      "synonyms": [
+        "gazety"
+      ],
+      "image": "zdjecia/szkola/fb21dc88a2ea.webp",
+      "credit": {
+        "author": "Misaochan",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Australian_newspapers.jpg"
+      }
+    },
+    {
+      "answer": "segregator",
+      "synonyms": [
+        "segregatory"
+      ],
+      "image": "zdjecia/szkola/d5b889f9f1a9.webp",
+      "credit": {
+        "author": "Martink at Dutch Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordner_dicht_en_open.jpg"
+      }
+    },
+    {
+      "answer": "koperta",
+      "synonyms": [
+        "koperty"
+      ],
+      "image": "zdjecia/szkola/52918c8d3bc0.webp",
+      "credit": {
+        "author": "Photograph: Frank C. Müller , Baden-Baden",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Briefumschlag_(fcm).jpg"
+      }
+    },
+    {
+      "answer": "pieczątka",
+      "synonyms": [
+        "pieczątki",
+        "stempel"
+      ],
+      "image": "zdjecia/szkola/3a1826ead0b4.webp",
+      "credit": {
+        "author": "Piotr VaGla Waglowski, http://www.vagla.pl",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Censored_stamp.jpg"
+      }
+    },
+    {
+      "answer": "kalkulator",
+      "synonyms": [
+        "kalkulatory"
+      ],
+      "image": "zdjecia/szkola/79405509c62e.webp",
+      "credit": {
+        "author": "LoMit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citizen_SLD-100NR_calculator.jpg"
+      }
+    },
+    {
+      "answer": "liczydło",
+      "synonyms": [
+        "liczydła"
+      ],
+      "image": "zdjecia/szkola/ed77c5d0d0f9.webp",
+      "credit": {
+        "author": "Flominator",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Noe_abacus.jpg"
+      }
+    },
+    {
+      "answer": "globus",
+      "synonyms": [
+        "globusy"
+      ],
+      "image": "zdjecia/szkola/ebf2439ea4af.webp",
+      "credit": {
+        "author": "Forest, Joseph (1865-1942). Cartographe",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Globe_terrestre_-_Dress%C3%A9_par_J._Forest,_G%C3%A9ographe_-_btv1b10061789v_(01_of_14).jpg"
+      }
+    },
+    {
+      "answer": "mapa",
+      "synonyms": [
+        "mapy",
+        "mapa świata"
+      ],
+      "image": "zdjecia/szkola/049b5fba8ec7.webp",
+      "credit": {
+        "author": "Strebe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg"
+      }
+    },
+    {
+      "answer": "atlas",
+      "synonyms": [
+        "atlasy"
+      ],
+      "image": "zdjecia/szkola/0bb6cefaf447.webp",
+      "credit": {
+        "author": "Anastasia Prisunko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:World_Atlas.jpg"
+      }
+    },
+    {
+      "answer": "tablica",
+      "synonyms": [
+        "tablice",
+        "tablica szkolna"
+      ],
+      "image": "zdjecia/szkola/8bedf6916f9c.webp",
+      "credit": {
+        "author": "Schreibwaren-Upload",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aufgeklappte_Tafel_in_Seminarraum.jpg"
+      }
+    },
+    {
+      "answer": "kreda",
+      "synonyms": [
+        "kredy"
+      ],
+      "image": "zdjecia/szkola/14741e980a57.webp",
+      "credit": {
+        "author": "Jeremy from Sydney, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chalk_(25800474082).jpg"
+      }
+    },
+    {
+      "answer": "pędzel",
+      "synonyms": [
+        "pędzle"
+      ],
+      "image": "zdjecia/szkola/db3280b67d1b.webp",
+      "credit": {
+        "author": "Hans Bernhard ( Schnobby )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brushes_2.jpg"
+      }
+    },
+    {
+      "answer": "paleta malarska",
+      "synonyms": [
+        "paleta",
+        "palety"
+      ],
+      "image": "zdjecia/szkola/6ba18d43735d.webp",
+      "credit": {
+        "author": "Stonda",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Palette.jpg"
+      }
+    },
+    {
+      "answer": "sztaluga",
+      "synonyms": [
+        "sztalugi"
+      ],
+      "image": "zdjecia/szkola/5946c8c871c2.webp",
+      "credit": {
+        "author": "Julien Bertrand",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:De%C3%BBl_peint.JPG"
+      }
+    },
+    {
+      "answer": "mikroskop",
+      "synonyms": [
+        "mikroskopy"
+      ],
+      "image": "zdjecia/szkola/0447bec6bd8c.webp",
+      "credit": {
+        "author": "Ann 2000",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "lupa",
+      "synonyms": [
+        "lupy",
+        "szkło powiększające"
+      ],
+      "image": "zdjecia/szkola/04add91cb3cc.webp",
+      "credit": {
+        "author": "Tomomarusan",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Magnifying_glass.jpg"
+      }
+    },
+    {
+      "answer": "probówka",
+      "synonyms": [
+        "probówki"
+      ],
+      "image": "zdjecia/szkola/7de1fe3779b6.webp",
+      "credit": {
+        "author": "Jeffrey M. Vinocur",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Test_tubes.jpg"
+      }
+    },
+    {
+      "answer": "kolba",
+      "synonyms": [
+        "kolby"
+      ],
+      "image": "zdjecia/szkola/092d30d69227.webp",
+      "credit": {
+        "author": "Pilarbini",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg"
+      }
+    },
+    {
+      "answer": "palnik bunsena",
+      "synonyms": [
+        "palnik"
+      ],
+      "image": "zdjecia/szkola/79841e6b9d82.webp",
+      "credit": {
+        "author": "Amfeli",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mechero_Bunsen.jpg"
+      }
+    },
+    {
+      "answer": "magnes",
+      "synonyms": [
+        "magnesy"
+      ],
+      "image": "zdjecia/szkola/88d31e991785.webp",
+      "credit": {
+        "author": "File:Bar magnet.jpg : Photo taken by Aney / derivative work: MikeRun",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bar_magnet_crop.jpg"
+      }
+    },
+    {
+      "answer": "kompas",
+      "synonyms": [
+        "kompasy"
+      ],
+      "image": "zdjecia/szkola/293aa14fb4e6.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"
+      }
+    },
+    {
+      "answer": "klepsydra",
+      "synonyms": [
+        "klepsydry"
+      ],
+      "image": "zdjecia/szkola/1a1b6513d284.webp",
+      "credit": {
+        "author": "User:S Sepp",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg"
+      }
+    },
+    {
+      "answer": "biblioteka",
+      "synonyms": [
+        "biblioteki"
+      ],
+      "image": "zdjecia/szkola/7d60c35591c9.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Austria_-_G%C3%B6ttweig_Abbey_-_2015.jpg"
+      }
+    },
+    {
+      "answer": "sala lekcyjna",
+      "synonyms": [
+        "klasa",
+        "klasy"
+      ],
+      "image": "zdjecia/szkola/caf8ac7d057e.webp",
+      "credit": {
+        "author": "Liz",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg"
+      }
+    },
+    {
+      "answer": "dyplom",
+      "synonyms": [
+        "dyplomy"
+      ],
+      "image": "zdjecia/szkola/250515974517.webp",
+      "credit": {
+        "author": "Louis-Marcelin de Fontanes",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:DiplomedocteurSc1810.jpg"
+      }
+    },
+    {
+      "answer": "biret",
+      "synonyms": [
+        "birety",
+        "czapka absolwenta"
+      ],
+      "image": "zdjecia/szkola/62c56807c466.webp",
+      "credit": {
+        "author": "Mauriziogentilini",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B_A_G_S.jpg"
+      }
+    }
+  ]
+}

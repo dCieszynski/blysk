@@ -1,0 +1,799 @@
+{
+  "id": "budynki",
+  "name": "Budynki i miejsca",
+  "items": [
+    {
+      "answer": "zamek",
+      "synonyms": [
+        "zamki",
+        "warownia"
+      ],
+      "image": "zdjecia/budynki/05812cddf758.webp",
+      "credit": {
+        "author": "Antony McCallum",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg"
+      }
+    },
+    {
+      "answer": "kościół",
+      "synonyms": [
+        "kościoły"
+      ],
+      "image": "zdjecia/budynki/c4fc38d25af7.webp",
+      "credit": {
+        "author": "AnTeMi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:SanSalvadorValdedios-1.jpg"
+      }
+    },
+    {
+      "answer": "katedra",
+      "synonyms": [
+        "katedry"
+      ],
+      "image": "zdjecia/budynki/a6d8715df30e.webp",
+      "credit": {
+        "author": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5260.jpg"
+      }
+    },
+    {
+      "answer": "meczet",
+      "synonyms": [
+        "meczety"
+      ],
+      "image": "zdjecia/budynki/3a3cbcfd26df.webp",
+      "credit": {
+        "author": "Romero Maia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_front_picture.jpg"
+      }
+    },
+    {
+      "answer": "synagoga",
+      "synonyms": [
+        "synagogi"
+      ],
+      "image": "zdjecia/budynki/64fef357f085.webp",
+      "credit": {
+        "author": "Michael D Beckwith",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Princes_Road_Synagogue_Nave.jpg"
+      }
+    },
+    {
+      "answer": "pagoda",
+      "synonyms": [
+        "pagody"
+      ],
+      "image": "zdjecia/budynki/72ed15232756.webp",
+      "credit": {
+        "author": "663highland",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Horyu-ji09s3200.jpg"
+      }
+    },
+    {
+      "answer": "klasztor",
+      "synonyms": [
+        "klasztory"
+      ],
+      "image": "zdjecia/budynki/06dc8cf047f8.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Klasztor_Cysters%C3%B3w_w_Henrykowie_(08).jpg"
+      }
+    },
+    {
+      "answer": "cmentarz",
+      "synonyms": [
+        "cmentarze"
+      ],
+      "image": "zdjecia/budynki/dde3f4ffeaef.webp",
+      "credit": {
+        "author": "Myrabella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cimetiere_americain_Colleville-sur-Mer.jpg"
+      }
+    },
+    {
+      "answer": "latarnia morska",
+      "synonyms": [
+        "latarnie morskie"
+      ],
+      "image": "zdjecia/budynki/ca4613547c24.webp",
+      "credit": {
+        "author": "Marco Leiter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leuchtturm_in_Westerheversand_crop.jpg"
+      }
+    },
+    {
+      "answer": "młyn wodny",
+      "synonyms": [
+        "młyny wodne"
+      ],
+      "image": "zdjecia/budynki/a288c2baa201.webp",
+      "credit": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Argenstein_water_mill.jpg"
+      }
+    },
+    {
+      "answer": "wiatrak",
+      "synonyms": [
+        "wiatraki",
+        "młyn wietrzny"
+      ],
+      "image": "zdjecia/budynki/37b6c846b4b6.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amrumer_Windm%C3%BChle_(2018).jpg"
+      }
+    },
+    {
+      "answer": "wieżowiec",
+      "synonyms": [
+        "wieżowce",
+        "drapacz chmur",
+        "drapacze chmur"
+      ],
+      "image": "zdjecia/budynki/7e820ba9941a.webp",
+      "credit": {
+        "author": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk-EditMylius.jpg"
+      }
+    },
+    {
+      "answer": "domek jednorodzinny",
+      "synonyms": [
+        "dom",
+        "domy"
+      ],
+      "image": "zdjecia/budynki/02628f631dec.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Dom_nr_24a_w_Zab%C5%82ociu_1.jpg"
+      }
+    },
+    {
+      "answer": "chata z bali",
+      "synonyms": [
+        "chata",
+        "domek z drewna",
+        "chaty"
+      ],
+      "image": "zdjecia/budynki/950637f5d0ab.webp",
+      "credit": {
+        "author": "Rdsmith4",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Valley_Forge_cabin.jpg"
+      }
+    },
+    {
+      "answer": "domek na drzewie",
+      "synonyms": [
+        "domki na drzewie"
+      ],
+      "image": "zdjecia/budynki/af4673f801e7.webp",
+      "credit": {
+        "author": "https://flickr.com/photos/emdot/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tree_house.jpg"
+      }
+    },
+    {
+      "answer": "igloo",
+      "synonyms": [
+        "iglo"
+      ],
+      "image": "zdjecia/budynki/8d1c6b57ea81.webp",
+      "credit": {
+        "author": "Maurizio Ceol",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Un_igloo_ma_non_siamo_in_alaska_ma_nei_pressi_della_Pala_di_Santa_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "tipi",
+      "synonyms": [
+        "namiot indiański"
+      ],
+      "image": "zdjecia/budynki/90712eb9ea16.webp",
+      "credit": {
+        "author": "-- Immanuel Giel 10:37, 22 September 2005 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Karl_May_Museum_Tipi.jpg"
+      }
+    },
+    {
+      "answer": "jurta",
+      "synonyms": [
+        "jurty"
+      ],
+      "image": "zdjecia/budynki/fd7ad5c10482.webp",
+      "credit": {
+        "author": "P.Lechien",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mongolian_yurt_in_steppe.jpg"
+      }
+    },
+    {
+      "answer": "stodoła",
+      "synonyms": [
+        "stodoły"
+      ],
+      "image": "zdjecia/budynki/68e3ec89a027.webp",
+      "credit": {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_R%C3%B6dder,_M%C3%A4usescheune_--_2024_--_0110.jpg"
+      }
+    },
+    {
+      "answer": "szklarnia",
+      "synonyms": [
+        "szklarnie",
+        "cieplarnia"
+      ],
+      "image": "zdjecia/budynki/0c1e581ec090.webp",
+      "credit": {
+        "author": "User:Владимир Иванов",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg"
+      }
+    },
+    {
+      "answer": "wieża ciśnień",
+      "synonyms": [
+        "wieże ciśnień"
+      ],
+      "image": "zdjecia/budynki/651635f85449.webp",
+      "credit": {
+        "author": "Leonard J. DeFrancisci",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Water_Tower_(Florida)_1.jpg"
+      }
+    },
+    {
+      "answer": "elektrownia jądrowa",
+      "synonyms": [
+        "elektrownia atomowa",
+        "elektrownia"
+      ],
+      "image": "zdjecia/budynki/4ad0e940486b.webp",
+      "credit": {
+        "author": "Stefan Kühn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuclear_Power_Plant_Cattenom.jpg"
+      }
+    },
+    {
+      "answer": "fabryka",
+      "synonyms": [
+        "fabryki"
+      ],
+      "image": "zdjecia/budynki/34bf353084e4.webp",
+      "credit": {
+        "author": "AndreasPraefcke",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wolfsburg_VW-Werk.jpg"
+      }
+    },
+    {
+      "answer": "kopalnia",
+      "synonyms": [
+        "kopalnie",
+        "kopalnia odkrywkowa"
+      ],
+      "image": "zdjecia/budynki/3d43d28a1b3c.webp",
+      "credit": {
+        "author": "Calistemon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunrise_Dam_Gold_Mine_open_pit_11.jpg"
+      }
+    },
+    {
+      "answer": "zapora",
+      "synonyms": [
+        "zapory",
+        "tama",
+        "tamy"
+      ],
+      "image": "zdjecia/budynki/c969324b29b4.webp",
+      "credit": {
+        "author": "Wiki Commons users Qurren at https://commons.wikimedia.org/wiki/User:Qurren",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Takato_Dam.jpg"
+      }
+    },
+    {
+      "answer": "most wiszący",
+      "synonyms": [
+        "mosty",
+        "most"
+      ],
+      "image": "zdjecia/budynki/ad201d582653.webp",
+      "credit": {
+        "author": "Daryl Beggs (square by User:Juan Pablo Arancibia Medina )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ggb_(square).jpg"
+      }
+    },
+    {
+      "answer": "wiadukt",
+      "synonyms": [
+        "wiadukty"
+      ],
+      "image": "zdjecia/budynki/f3fea99d427a.webp",
+      "credit": {
+        "author": "Herbert Ortner , Vienna, Austria",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mariazellerbahn_04.jpg"
+      }
+    },
+    {
+      "answer": "akwedukt",
+      "synonyms": [
+        "akwedukty"
+      ],
+      "image": "zdjecia/budynki/28e60ff2a3c5.webp",
+      "credit": {
+        "author": "Ihiroalfonso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Acueducto,_Arcos_del_Sitio,_Tepotzotl%C3%A1n.jpg"
+      }
+    },
+    {
+      "answer": "tunel",
+      "synonyms": [
+        "tunele"
+      ],
+      "image": "zdjecia/budynki/2f41d4898ef0.webp",
+      "credit": {
+        "author": "Marc Mongenet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Signalisation_routi%C3%A8re_entr%C3%A9e_sud_tunnel_du_Galibier.jpg"
+      }
+    },
+    {
+      "answer": "rondo",
+      "synonyms": [
+        "ronda"
+      ],
+      "image": "zdjecia/budynki/4e40790d03b9.webp",
+      "credit": {
+        "author": "Arne Müseler",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fwalchen_kreisverkehr.jpg"
+      }
+    },
+    {
+      "answer": "autostrada",
+      "synonyms": [
+        "autostrady"
+      ],
+      "image": "zdjecia/budynki/6accebb1eba4.webp",
+      "credit": {
+        "author": "Kira Nerys at German Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A2ost.jpg"
+      }
+    },
+    {
+      "answer": "przejście dla pieszych",
+      "synonyms": [
+        "pasy",
+        "zebra"
+      ],
+      "image": "zdjecia/budynki/fd7b0f9d95c9.webp",
+      "credit": {
+        "author": "Misterweiss at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Abbey_Road_Zebra.jpg"
+      }
+    },
+    {
+      "answer": "sygnalizacja świetlna",
+      "synonyms": [
+        "światła",
+        "sygnalizator"
+      ],
+      "image": "zdjecia/budynki/8506ebbedb33.webp",
+      "credit": {
+        "author": "Unisouth",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg"
+      }
+    },
+    {
+      "answer": "parking",
+      "synonyms": [
+        "parkingi"
+      ],
+      "image": "zdjecia/budynki/9519382eb325.webp",
+      "credit": {
+        "author": "Dolev",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_parking_lot.jpg"
+      }
+    },
+    {
+      "answer": "stacja benzynowa",
+      "synonyms": [
+        "stacje benzynowe",
+        "cpn"
+      ],
+      "image": "zdjecia/budynki/0ee195fa6b78.webp",
+      "credit": {
+        "author": "Jan M",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chojna,_Poland_-_panoramio_(30).jpg"
+      }
+    },
+    {
+      "answer": "dworzec kolejowy",
+      "synonyms": [
+        "dworzec",
+        "dworce"
+      ],
+      "image": "zdjecia/budynki/8cb90fe0509f.webp",
+      "credit": {
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior,_Paris,_France_-_Diliff_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "stacja metra",
+      "synonyms": [
+        "metro",
+        "peron metra"
+      ],
+      "image": "zdjecia/budynki/fd7c7d7d97cf.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Stacja_metra_Wierzbno_2015.JPG"
+      }
+    },
+    {
+      "answer": "lotnisko",
+      "synonyms": [
+        "lotniska"
+      ],
+      "image": "zdjecia/budynki/a1311e777514.webp",
+      "credit": {
+        "author": "Panhard",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Heathrow_Airport_010.jpg"
+      }
+    },
+    {
+      "answer": "port",
+      "synonyms": [
+        "porty"
+      ],
+      "image": "zdjecia/budynki/47ed52c2eec7.webp",
+      "credit": {
+        "author": "X-Weinzar",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Dresden_Alberthafen_2.jpg"
+      }
+    },
+    {
+      "answer": "przystań",
+      "synonyms": [
+        "marina",
+        "przystań jachtowa"
+      ],
+      "image": "zdjecia/budynki/1297232c47a8.webp",
+      "credit": {
+        "author": "Uwe H. Friese, Vulkan , Bremerhaven",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yachthafen_Bremerhaven,_2003.jpg"
+      }
+    },
+    {
+      "answer": "molo",
+      "synonyms": [
+        "mola",
+        "pomost"
+      ],
+      "image": "zdjecia/budynki/f3505dee133f.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot,_Polonia,_2013-05-22,_DD_21.jpg"
+      }
+    },
+    {
+      "answer": "stadion",
+      "synonyms": [
+        "stadiony"
+      ],
+      "image": "zdjecia/budynki/13962c9ed2ff.webp",
+      "credit": {
+        "author": "Netol",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Camp_nou_before_F.C._Barcelona_-_Real_Madrid_league_match_of_2012.JPG"
+      }
+    },
+    {
+      "answer": "basen",
+      "synonyms": [
+        "baseny",
+        "pływalnia"
+      ],
+      "image": "zdjecia/budynki/f0c3258b6f0f.webp",
+      "credit": {
+        "author": "Laliv g",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Swimming_pool_Gan_Shmuel.jpg"
+      }
+    },
+    {
+      "answer": "kino",
+      "synonyms": [
+        "kina"
+      ],
+      "image": "zdjecia/budynki/252bd4f3f0bb.webp",
+      "credit": {
+        "author": "Jorge Simonet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sala_de_cine.jpg"
+      }
+    },
+    {
+      "answer": "teatr",
+      "synonyms": [
+        "teatry"
+      ],
+      "image": "zdjecia/budynki/fe3e254506ba.webp",
+      "credit": {
+        "author": "FHKE",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palais_Garnier._December_5,_2010.jpg"
+      }
+    },
+    {
+      "answer": "muzeum",
+      "synonyms": [
+        "muzea"
+      ],
+      "image": "zdjecia/budynki/5944ddbe4287.webp",
+      "credit": {
+        "author": "Richard Mortel from Riyadh, Saudi Arabia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hermitage_Museum,_St._Petersburg_(38)_(36791963890).jpg"
+      }
+    },
+    {
+      "answer": "zoo",
+      "synonyms": [
+        "ogród zoologiczny"
+      ],
+      "image": "zdjecia/budynki/bd75a86b726b.webp",
+      "credit": {
+        "author": "Jan Derk",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_taronga_zoo.jpg"
+      }
+    },
+    {
+      "answer": "plac zabaw",
+      "synonyms": [
+        "place zabaw"
+      ],
+      "image": "zdjecia/budynki/2f6e8a47548f.webp",
+      "credit": {
+        "author": "Neil Owen",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Healthy_outdoor_fun_-_geograph.org.uk_-_4336411.jpg"
+      }
+    },
+    {
+      "answer": "wesołe miasteczko",
+      "synonyms": [
+        "lunapark",
+        "park rozrywki"
+      ],
+      "image": "zdjecia/budynki/9b3618dd4649.webp",
+      "credit": {
+        "author": "Taken by the uploader, w:es:Usuario:Barcex",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Fiestas_de_San_Isidro_-_20070515-45.jpg"
+      }
+    },
+    {
+      "answer": "diabelski młyn",
+      "synonyms": [
+        "diabelskie młyny",
+        "koło młyńskie"
+      ],
+      "image": "zdjecia/budynki/4be78397e532.webp",
+      "credit": {
+        "author": "Bbb-Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MUC_OFest_RiesnradTags_2012.JPG"
+      }
+    },
+    {
+      "answer": "fontanna",
+      "synonyms": [
+        "fontanny"
+      ],
+      "image": "zdjecia/budynki/d785a9afae1b.webp",
+      "credit": {
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_03.jpg"
+      }
+    },
+    {
+      "answer": "targ",
+      "synonyms": [
+        "targi",
+        "bazar",
+        "targowisko"
+      ],
+      "image": "zdjecia/budynki/1570af439689.webp",
+      "credit": {
+        "author": "Hubertl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuremberg,_Hauptmarkt_and_Frauenkirche_4660.jpg"
+      }
+    },
+    {
+      "answer": "supermarket",
+      "synonyms": [
+        "supermarkety",
+        "sklep"
+      ],
+      "image": "zdjecia/budynki/a48c6af4b704.webp",
+      "credit": {
+        "author": "NYC Guru",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg"
+      }
+    },
+    {
+      "answer": "apteka",
+      "synonyms": [
+        "apteki"
+      ],
+      "image": "zdjecia/budynki/22c2e9f319d1.webp",
+      "credit": {
+        "author": "Reytan",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Muzeum_Farmacji_CMUJ.JPG"
+      }
+    },
+    {
+      "answer": "restauracja",
+      "synonyms": [
+        "restauracje"
+      ],
+      "image": "zdjecia/budynki/f963f554c911.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Restauracja_pod_Gigantami_06.JPG"
+      }
+    },
+    {
+      "answer": "więzienie",
+      "synonyms": [
+        "więzienia"
+      ],
+      "image": "zdjecia/budynki/3229d105a711.webp",
+      "credit": {
+        "author": "Krzysztof Popławski",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Areszt_%C5%9Bledczy_w_Zabrzu.jpg"
+      }
+    },
+    {
+      "answer": "labirynt",
+      "synonyms": [
+        "labirynty"
+      ],
+      "image": "zdjecia/budynki/98031111fb34.webp",
+      "credit": {
+        "author": "NotFromUtrecht",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Maze,_Symonds_Yat.jpg"
+      }
+    },
+    {
+      "answer": "piramida",
+      "synonyms": [
+        "piramidy"
+      ],
+      "image": "zdjecia/budynki/703d8672d4ec.webp",
+      "credit": {
+        "author": "Ricardo Liberato",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+      }
+    },
+    {
+      "answer": "ruiny",
+      "synonyms": [
+        "ruina"
+      ],
+      "image": "zdjecia/budynki/cf8e29422c10.webp",
+      "credit": {
+        "author": "Julian P Guffogg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_(geograph_5793812).jpg"
+      }
+    }
+  ]
+}

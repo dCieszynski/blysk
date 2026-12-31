@@ -1,0 +1,677 @@
+{
+  "id": "wakacje",
+  "name": "Wakacje i podróże",
+  "items": [
+    {
+      "answer": "walizka",
+      "synonyms": [
+        "walizki"
+      ],
+      "image": "zdjecia/wakacje/20f242519ea6.webp",
+      "credit": {
+        "author": "JEXP",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suitcase1.jpg"
+      }
+    },
+    {
+      "answer": "paszport",
+      "synonyms": [
+        "paszporty"
+      ],
+      "image": "zdjecia/wakacje/eddb409628b7.webp",
+      "credit": {
+        "author": "Normadic at English Wikipedia , User:Quistnix , बिजय पोख्रेल , and the PRC Government (as indicated in the file for the PRC passport)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg"
+      }
+    },
+    {
+      "answer": "pocztówka",
+      "synonyms": [
+        "pocztówki",
+        "widokówka"
+      ],
+      "image": "zdjecia/wakacje/b012b30a58ed.webp",
+      "credit": {
+        "author": "CARLOS TEIXIDOR CADENAS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Postal_a%C3%B1o_1898,_de_Costa_Rica.jpg"
+      }
+    },
+    {
+      "answer": "namiot",
+      "synonyms": [
+        "namioty"
+      ],
+      "image": "zdjecia/wakacje/d4a8c3195d51.webp",
+      "credit": {
+        "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Campement_-_20150802_15h44_(10723).jpg"
+      }
+    },
+    {
+      "answer": "śpiwór",
+      "synonyms": [
+        "śpiwory"
+      ],
+      "image": "zdjecia/wakacje/c832fc0f3ce6.webp",
+      "credit": {
+        "author": "Smack ( talk )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mummy_bag.jpg"
+      }
+    },
+    {
+      "answer": "ognisko",
+      "synonyms": [
+        "ogniska"
+      ],
+      "image": "zdjecia/wakacje/43c148cc2e56.webp",
+      "credit": {
+        "author": "Leon Bovenkerk",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_simple_campfire.jpg"
+      }
+    },
+    {
+      "answer": "przyczepa kempingowa",
+      "synonyms": [
+        "przyczepa",
+        "przyczepy kempingowe"
+      ],
+      "image": "zdjecia/wakacje/65d4851f3b5e.webp",
+      "credit": {
+        "author": "W.carter",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:White_caravans_in_S%C3%A4vens_camping_in_Skalhamn.jpg"
+      }
+    },
+    {
+      "answer": "kamper",
+      "synonyms": [
+        "kampery"
+      ],
+      "image": "zdjecia/wakacje/450377aeeae9.webp",
+      "credit": {
+        "author": "Renée Kools",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hymer_B_ML-I_790_side_view.jpg"
+      }
+    },
+    {
+      "answer": "latarka",
+      "synonyms": [
+        "latarki"
+      ],
+      "image": "zdjecia/wakacje/e04a427aa5f9.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Led-flashlight.jpg"
+      }
+    },
+    {
+      "answer": "scyzoryk",
+      "synonyms": [
+        "scyzoryki"
+      ],
+      "image": "zdjecia/wakacje/4f1866fb4b04.webp",
+      "credit": {
+        "author": "Jonas Bergsten",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Swiss_army_knife_open_20050612_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "lornetka",
+      "synonyms": [
+        "lornetki"
+      ],
+      "image": "zdjecia/wakacje/d99533dc8c07.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Lornetka_Baigish_8x30.jpg"
+      }
+    },
+    {
+      "answer": "termos",
+      "synonyms": [
+        "termosy"
+      ],
+      "image": "zdjecia/wakacje/d3f48cadf1eb.webp",
+      "credit": {
+        "author": "Denae Bedard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thermos.JPG"
+      }
+    },
+    {
+      "answer": "manierka",
+      "synonyms": [
+        "manierki",
+        "bidon"
+      ],
+      "image": "zdjecia/wakacje/a1fcd4e0a690.webp",
+      "credit": {
+        "author": "Ashley Pomeroy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Military_Canteen_7984.jpg"
+      }
+    },
+    {
+      "answer": "kosz piknikowy",
+      "synonyms": [
+        "kosze piknikowe",
+        "piknik"
+      ],
+      "image": "zdjecia/wakacje/48ff094d1fac.webp",
+      "credit": {
+        "author": "Jeremy Noble",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Picnic_basket_01.jpg"
+      }
+    },
+    {
+      "answer": "leżak",
+      "synonyms": [
+        "leżaki"
+      ],
+      "image": "zdjecia/wakacje/9ed078c14f3c.webp",
+      "credit": {
+        "author": "Pascal Vyncke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Relax_at_the_beach.jpg"
+      }
+    },
+    {
+      "answer": "kosz plażowy",
+      "synonyms": [
+        "kosze plażowe"
+      ],
+      "image": "zdjecia/wakacje/91ed93024c2b.webp",
+      "credit": {
+        "author": "Daniel Schwen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beach_chair.jpg"
+      }
+    },
+    {
+      "answer": "strój kąpielowy",
+      "synonyms": [
+        "stroje kąpielowe"
+      ],
+      "image": "zdjecia/wakacje/ea33c50ab2db.webp",
+      "credit": {
+        "author": "Alraunenstern",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bademode_1920.jpg"
+      }
+    },
+    {
+      "answer": "kąpielówki",
+      "synonyms": [
+        "spodenki kąpielowe"
+      ],
+      "image": "zdjecia/wakacje/c8ea43aed048.webp",
+      "credit": {
+        "author": "Kameraad Pjotr at Dutch Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Speedo_zwembroek-1.jpg"
+      }
+    },
+    {
+      "answer": "maska do nurkowania",
+      "synonyms": [
+        "maski do nurkowania"
+      ],
+      "image": "zdjecia/wakacje/949a3bee8018.webp",
+      "credit": {
+        "author": "Peter Southwood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diving_half_mask_with_bifocal_lenses_P5180288.JPG"
+      }
+    },
+    {
+      "answer": "fajka do nurkowania",
+      "synonyms": [
+        "snorkel",
+        "rurka do nurkowania"
+      ],
+      "image": "zdjecia/wakacje/39fcc4c8b7bd.webp",
+      "credit": {
+        "author": "Helmardine",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Snorkel_shapes.jpg"
+      }
+    },
+    {
+      "answer": "płetwy",
+      "synonyms": [
+        "płetwa"
+      ],
+      "image": "zdjecia/wakacje/41e1c543415d.webp",
+      "credit": {
+        "author": "Alexander Z.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:SwimFins_02.jpg"
+      }
+    },
+    {
+      "answer": "koło ratunkowe",
+      "synonyms": [
+        "koła ratunkowe"
+      ],
+      "image": "zdjecia/wakacje/cacc0731f8c3.webp",
+      "credit": {
+        "author": "Jebulon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Port_buoy_Rivedoux,_R%C3%A9_island,_Charente-Maritime,_France.jpg"
+      }
+    },
+    {
+      "answer": "kamizelka ratunkowa",
+      "synonyms": [
+        "kamizelki ratunkowe",
+        "kapok"
+      ],
+      "image": "zdjecia/wakacje/4fc18693fda2.webp",
+      "credit": {
+        "author": "Schorschi2 at de.wikipedia",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Feststoffweste.jpg"
+      }
+    },
+    {
+      "answer": "dmuchany materac",
+      "synonyms": [
+        "materac",
+        "materace"
+      ],
+      "image": "zdjecia/wakacje/619199ad14ed.webp",
+      "credit": {
+        "author": "Moonglow",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Airmattress.JPG"
+      }
+    },
+    {
+      "answer": "deska surfingowa",
+      "synonyms": [
+        "deski surfingowe",
+        "surfing"
+      ],
+      "image": "zdjecia/wakacje/1f4da3ca66a2.webp",
+      "credit": {
+        "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(15077335153).jpg"
+      }
+    },
+    {
+      "answer": "skuter wodny",
+      "synonyms": [
+        "skutery wodne"
+      ],
+      "image": "zdjecia/wakacje/0742f014e3bb.webp",
+      "credit": {
+        "author": "User:Isakaisaka1",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vattenskoter2.jpg"
+      }
+    },
+    {
+      "answer": "kajak",
+      "synonyms": [
+        "kajaki"
+      ],
+      "image": "zdjecia/wakacje/b5a9b33bfb68.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Szumyk assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wda_Kajak_2005_Szumyk.jpg"
+      }
+    },
+    {
+      "answer": "rower wodny",
+      "synonyms": [
+        "rowery wodne"
+      ],
+      "image": "zdjecia/wakacje/7415e743c39c.webp",
+      "credit": {
+        "author": "Peter Drier",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pedalo_with_slide.jpg"
+      }
+    },
+    {
+      "answer": "jacht",
+      "synonyms": [
+        "jachty",
+        "żaglówka"
+      ],
+      "image": "zdjecia/wakacje/0a144680c6b0.webp",
+      "credit": {
+        "author": "Justin Leighton",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bavaria_Cruiser_45.jpg"
+      }
+    },
+    {
+      "answer": "statek wycieczkowy",
+      "synonyms": [
+        "wycieczkowiec",
+        "statki wycieczkowe"
+      ],
+      "image": "zdjecia/wakacje/60cd85de3ba3.webp",
+      "credit": {
+        "author": "Darthvadrouw",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:SymphonyOfTheSeas_(cropped)_02.jpg"
+      }
+    },
+    {
+      "answer": "gondola wenecka",
+      "synonyms": [
+        "gondole",
+        "gondola"
+      ],
+      "image": "zdjecia/wakacje/26259b3fa945.webp",
+      "credit": {
+        "author": "NearEMPTiness",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Venice_in_May_2017_(13).jpg"
+      }
+    },
+    {
+      "answer": "kolejka linowa",
+      "synonyms": [
+        "kolejki linowe",
+        "wagonik"
+      ],
+      "image": "zdjecia/wakacje/5867235ecc30.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_4279_Luftseilbahn_Engelberg_-_Ristis_(Brunni).jpg"
+      }
+    },
+    {
+      "answer": "wyciąg krzesełkowy",
+      "synonyms": [
+        "wyciągi krzesełkowe",
+        "wyciąg"
+      ],
+      "image": "zdjecia/wakacje/55a67b35aee1.webp",
+      "credit": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_Laguna_skilift_3.jpg"
+      }
+    },
+    {
+      "answer": "narty",
+      "synonyms": [
+        "narta"
+      ],
+      "image": "zdjecia/wakacje/56d31cc01d45.webp",
+      "credit": {
+        "author": "Chianti",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Skis_carving_race_cross_slalom_02.jpg"
+      }
+    },
+    {
+      "answer": "snowboard",
+      "synonyms": [
+        "deska snowboardowa"
+      ],
+      "image": "zdjecia/wakacje/a847afd8fdc7.webp",
+      "credit": {
+        "author": "Arbor",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Arbor_A-Frame_horiz.jpg"
+      }
+    },
+    {
+      "answer": "sanki",
+      "synonyms": [
+        "sanie",
+        "saneczki"
+      ],
+      "image": "zdjecia/wakacje/57d603a64500.webp",
+      "credit": {
+        "author": "MarkusHagenlocher at de.wikipedia . Later version was uploaded by Wikipeder .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Davoser_Schlitten.jpg"
+      }
+    },
+    {
+      "answer": "raki",
+      "synonyms": [
+        "raki do butów"
+      ],
+      "image": "zdjecia/wakacje/c33d92454185.webp",
+      "credit": {
+        "author": "Johnny.m76",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mointain_Boot_with_Crampons.jpg"
+      }
+    },
+    {
+      "answer": "czekan",
+      "synonyms": [
+        "czekany"
+      ],
+      "image": "zdjecia/wakacje/0a060d97a3b3.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Telnet~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Icetool.jpg"
+      }
+    },
+    {
+      "answer": "buty trekkingowe",
+      "synonyms": [
+        "buty górskie",
+        "but trekkingowy"
+      ],
+      "image": "zdjecia/wakacje/17d5ed9e7e22.webp",
+      "credit": {
+        "author": "DocteurCosmos",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hiking_shoes_Lowa.jpg"
+      }
+    },
+    {
+      "answer": "spadochron",
+      "synonyms": [
+        "spadochrony"
+      ],
+      "image": "zdjecia/wakacje/6f49b35d8ead.webp",
+      "credit": {
+        "author": "Air Force photo by Senior Airman Joe Laws, taken from en:wp, uploaded by Dorbie",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:USN_parachute_demo_team_at_Minot_AFB.jpg"
+      }
+    },
+    {
+      "answer": "lotnia",
+      "synonyms": [
+        "lotnie"
+      ],
+      "image": "zdjecia/wakacje/961444a4b5ce.webp",
+      "credit": {
+        "author": "Audrey from USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hang_gliding_hyner.jpg"
+      }
+    },
+    {
+      "answer": "paralotnia",
+      "synonyms": [
+        "paralotnie"
+      ],
+      "image": "zdjecia/wakacje/d805723dbe01.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Paragliding.jpg"
+      }
+    },
+    {
+      "answer": "balon na gorące powietrze",
+      "synonyms": [
+        "balony",
+        "balon"
+      ],
+      "image": "zdjecia/wakacje/88a0272b4028.webp",
+      "credit": {
+        "author": "Bryan Kennedy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Balloon_free_image.jpg"
+      }
+    },
+    {
+      "answer": "samba",
+      "synonyms": [
+        "karnawał",
+        "karnawał w rio"
+      ],
+      "image": "zdjecia/wakacje/bbcdb3c537a8.webp",
+      "credit": {
+        "author": "Sergio Luiz",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro.jpg"
+      }
+    },
+    {
+      "answer": "fajerwerki",
+      "synonyms": [
+        "sztuczne ognie",
+        "fajerwerk"
+      ],
+      "image": "zdjecia/wakacje/566bc74a0bc5.webp",
+      "credit": {
+        "author": "Илья Бунин",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B9%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BA_%D0%B2_%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%BE%D1%80%D1%82%D1%83_%D0%A1%D0%BE%D1%87%D0%B8_9_%D0%BC%D0%B0%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0.jpg"
+      }
+    },
+    {
+      "answer": "safari",
+      "synonyms": [
+        "dżip safari"
+      ],
+      "image": "zdjecia/wakacje/1d5d7a61e08e.webp",
+      "credit": {
+        "author": "EDUARDO SORTICA",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sabi_sabi_game_drive.jpg"
+      }
+    },
+    {
+      "answer": "drogowskaz",
+      "synonyms": [
+        "drogowskazy"
+      ],
+      "image": "zdjecia/wakacje/67d88ea71814.webp",
+      "credit": {
+        "author": "Paul Hermans",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rekem_Molenberg_9-11-2020_14-33-37.jpg"
+      }
+    },
+    {
+      "answer": "plecak turystyczny",
+      "synonyms": [
+        "plecaki turystyczne",
+        "plecak",
+        "plecaki"
+      ],
+      "image": "zdjecia/wakacje/843d05875307.webp",
+      "credit": {
+        "author": "LassenNPS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lassen_backpackers.jpg"
+      }
+    },
+    {
+      "answer": "park wodny",
+      "synonyms": [
+        "aquapark",
+        "parki wodne"
+      ],
+      "image": "zdjecia/wakacje/801cac11185f.webp",
+      "credit": {
+        "author": "JZ85",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WDW_Typhoon_Lagoon_Surf_Pool.JPG"
+      }
+    },
+    {
+      "answer": "hamak",
+      "synonyms": [
+        "hamaki"
+      ],
+      "image": "zdjecia/wakacje/f1b38d1a70ad.webp",
+      "credit": {
+        "author": "Chris McClave from Connecticut, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hammock_-_Polynesia.jpg"
+      }
+    }
+  ]
+}

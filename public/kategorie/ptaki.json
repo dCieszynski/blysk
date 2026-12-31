@@ -1,0 +1,722 @@
+{
+  "id": "ptaki",
+  "name": "Ptaki",
+  "items": [
+    {
+      "answer": "bocian",
+      "synonyms": [
+        "bociany",
+        "bocian biały"
+      ],
+      "image": "zdjecia/ptaki/8c08836f465f.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+      }
+    },
+    {
+      "answer": "wróbel",
+      "synonyms": [
+        "wróble",
+        "wróbelek"
+      ],
+      "image": "zdjecia/ptaki/6481f8637ef1.webp",
+      "credit": {
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg"
+      }
+    },
+    {
+      "answer": "gołąb",
+      "synonyms": [
+        "gołębie",
+        "gołąbek"
+      ],
+      "image": "zdjecia/ptaki/c9e724ca6100.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paloma_brav%C3%ADa_(Columba_livia),_Palacio_de_Nymphenburg,_M%C3%BAnich,_Alemania01.JPG"
+      }
+    },
+    {
+      "answer": "sikorka",
+      "synonyms": [
+        "sikorki",
+        "sikora",
+        "bogatka"
+      ],
+      "image": "zdjecia/ptaki/e8064b420315.webp",
+      "credit": {
+        "author": "Frank Vassen from Brussels, Belgium",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_tit_(Parus_major),_Parc_de_Woluw%C3%A9,_Brussels_(13042792905).jpg"
+      }
+    },
+    {
+      "answer": "sroka",
+      "synonyms": [
+        "sroki"
+      ],
+      "image": "zdjecia/ptaki/1444dbfae428.webp",
+      "credit": {
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(10860).jpg"
+      }
+    },
+    {
+      "answer": "wrona",
+      "synonyms": [
+        "wrony"
+      ],
+      "image": "zdjecia/ptaki/222d00dabef7.webp",
+      "credit": {
+        "author": "Ricardo Tulio Gandelman from Rio de Janeiro, Brazil",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rockefeller_Archeological_Museum_Rockefeller_Museum_P1120430_(6992763642).jpg"
+      }
+    },
+    {
+      "answer": "kruk",
+      "synonyms": [
+        "kruki"
+      ],
+      "image": "zdjecia/ptaki/2c590fa3d148.webp",
+      "credit": {
+        "author": "Accipiter (R. Altenkamp, Berlin)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_ad_berlin_090516.jpg"
+      }
+    },
+    {
+      "answer": "kawka",
+      "synonyms": [
+        "kawki"
+      ],
+      "image": "zdjecia/ptaki/c7e74bd257e8.webp",
+      "credit": {
+        "author": "hedera.baltica from Wrocław, Poland",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nordic_jackdaw_(52563242448).jpg"
+      }
+    },
+    {
+      "answer": "sójka",
+      "synonyms": [
+        "sójki"
+      ],
+      "image": "zdjecia/ptaki/9f7e5c9ea12a.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "answer": "dzięcioł",
+      "synonyms": [
+        "dzięcioły"
+      ],
+      "image": "zdjecia/ptaki/e0cd82ff6873.webp",
+      "credit": {
+        "author": "Bengt Nyman from Vaxholm, Sweden",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg"
+      }
+    },
+    {
+      "answer": "kukułka",
+      "synonyms": [
+        "kukułki"
+      ],
+      "image": "zdjecia/ptaki/72ac3d1f1a0d.webp",
+      "credit": {
+        "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51169010335).jpg"
+      }
+    },
+    {
+      "answer": "jaskółka",
+      "synonyms": [
+        "jaskółki"
+      ],
+      "image": "zdjecia/ptaki/d64572ea35e6.webp",
+      "credit": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg"
+      }
+    },
+    {
+      "answer": "szpak",
+      "synonyms": [
+        "szpaki"
+      ],
+      "image": "zdjecia/ptaki/f1127ca39ad7.webp",
+      "credit": {
+        "author": "PierreSelim",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Sturnus_vulgaris_-_2012-02-26_-_2.jpg"
+      }
+    },
+    {
+      "answer": "kos",
+      "synonyms": [
+        "kosy"
+      ],
+      "image": "zdjecia/ptaki/f66fd94943b6.webp",
+      "credit": {
+        "author": "Hobbyfotowiki",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Amselm%C3%A4nnchen_der_Unterart_T._m._azorensis_auf_Terceira.jpg"
+      }
+    },
+    {
+      "answer": "słowik",
+      "synonyms": [
+        "słowiki"
+      ],
+      "image": "zdjecia/ptaki/81425172eec0.webp",
+      "credit": {
+        "author": "Warrieboy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal.jpg"
+      }
+    },
+    {
+      "answer": "gil",
+      "synonyms": [
+        "gile"
+      ],
+      "image": "zdjecia/ptaki/7bdac6e7b590.webp",
+      "credit": {
+        "author": "Francis Franklin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
+      }
+    },
+    {
+      "answer": "rudzik",
+      "synonyms": [
+        "rudziki"
+      ],
+      "image": "zdjecia/ptaki/5c58775be0ff.webp",
+      "credit": {
+        "author": "Francis C. Franklin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg"
+      }
+    },
+    {
+      "answer": "zimorodek",
+      "synonyms": [
+        "zimorodki"
+      ],
+      "image": "zdjecia/ptaki/f8bcf3b98e7f.webp",
+      "credit": {
+        "author": "Artemy Voikhansky",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg"
+      }
+    },
+    {
+      "answer": "dudek",
+      "synonyms": [
+        "dudki"
+      ],
+      "image": "zdjecia/ptaki/9f4410ea89ac.webp",
+      "credit": {
+        "author": "Keta",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Upupa_epops_Madrid_01.jpg"
+      }
+    },
+    {
+      "answer": "żuraw",
+      "synonyms": [
+        "żurawie"
+      ],
+      "image": "zdjecia/ptaki/077f47224235.webp",
+      "credit": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg"
+      }
+    },
+    {
+      "answer": "czapla",
+      "synonyms": [
+        "czaple",
+        "czapla siwa"
+      ],
+      "image": "zdjecia/ptaki/05924dfddbf3.webp",
+      "credit": {
+        "author": "Bengt Nyman from Vaxholm, Sweden",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_EM1A2714_(27349354381).jpg"
+      }
+    },
+    {
+      "answer": "łabędź",
+      "synonyms": [
+        "łabędzie"
+      ],
+      "image": "zdjecia/ptaki/0d85b30144ac.webp",
+      "credit": {
+        "author": "Sanchezn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg"
+      }
+    },
+    {
+      "answer": "kaczka",
+      "synonyms": [
+        "kaczki",
+        "krzyżówka",
+        "kaczor"
+      ],
+      "image": "zdjecia/ptaki/09adb31a2f42.webp",
+      "credit": {
+        "author": "Calibas (edit by Aqwis )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_mallard3.jpg"
+      }
+    },
+    {
+      "answer": "gęś",
+      "synonyms": [
+        "gęsi",
+        "gęś gęgawa"
+      ],
+      "image": "zdjecia/ptaki/d2e5c3c76006.webp",
+      "credit": {
+        "author": "Adrian Tync",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anser_anser_Chorz%C3%B3w.jpg"
+      }
+    },
+    {
+      "answer": "indyk",
+      "synonyms": [
+        "indyki"
+      ],
+      "image": "zdjecia/ptaki/c485bfa4d369.webp",
+      "credit": {
+        "author": "Matt Billings",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bourbon_Red_tom_close-up.jpg"
+      }
+    },
+    {
+      "answer": "paw",
+      "synonyms": [
+        "pawie"
+      ],
+      "image": "zdjecia/ptaki/900f0326bf24.webp",
+      "credit": {
+        "author": "BlessPL",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus_L.jpg"
+      }
+    },
+    {
+      "answer": "bażant",
+      "synonyms": [
+        "bażanty"
+      ],
+      "image": "zdjecia/ptaki/eb8aacba796f.webp",
+      "credit": {
+        "author": "Beebe, William; Grönvold, Henrik; Knight, Charles Robert; Lodge, George Edward; New York Zoological Society.; Stanford's Geographical Estabt.; Thorburn, Archibald",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:A_monograph_of_the_pheasants_(10052517376).jpg"
+      }
+    },
+    {
+      "answer": "przepiórka",
+      "synonyms": [
+        "przepiórki"
+      ],
+      "image": "zdjecia/ptaki/533d16ba9106.webp",
+      "credit": {
+        "author": "christoph_moning",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coturnix_coturnix,_Fraunberg,_Bayern,_Deutschland_1,_Ausschnitt.jpg"
+      }
+    },
+    {
+      "answer": "orzeł",
+      "synonyms": [
+        "orły",
+        "orzeł przedni"
+      ],
+      "image": "zdjecia/ptaki/b2d271f644a0.webp",
+      "credit": {
+        "author": "Rocky",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_Flickr.jpg"
+      }
+    },
+    {
+      "answer": "bielik",
+      "synonyms": [
+        "bieliki",
+        "orzeł bielik"
+      ],
+      "image": "zdjecia/ptaki/601a4f36ef08.webp",
+      "credit": {
+        "author": "Karl Adami",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Merikotkas_kanarbikus.jpg"
+      }
+    },
+    {
+      "answer": "sokół",
+      "synonyms": [
+        "sokoły",
+        "sokół wędrowny"
+      ],
+      "image": "zdjecia/ptaki/d51c824a7f9e.webp",
+      "credit": {
+        "author": "Creepanta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peregrine_Falcon_Nepal.jpg"
+      }
+    },
+    {
+      "answer": "jastrząb",
+      "synonyms": [
+        "jastrzębie"
+      ],
+      "image": "zdjecia/ptaki/645b21b90266.webp",
+      "credit": {
+        "author": "Iosto Doneddu",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Accipiter_gentilis_by_Iosto_Doneddu.jpg"
+      }
+    },
+    {
+      "answer": "sęp",
+      "synonyms": [
+        "sępy"
+      ],
+      "image": "zdjecia/ptaki/a573c8527e0d.webp",
+      "credit": {
+        "author": "Chrumps",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gyps-fulvus.jpg"
+      }
+    },
+    {
+      "answer": "sowa śnieżna",
+      "synonyms": [
+        "sowy śnieżne"
+      ],
+      "image": "zdjecia/ptaki/02adf588b0e5.webp",
+      "credit": {
+        "author": "Bill Bouton from San Luis Obispo, CA, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg"
+      }
+    },
+    {
+      "answer": "puchacz",
+      "synonyms": [
+        "puchacze"
+      ],
+      "image": "zdjecia/ptaki/8f025b7d11fa.webp",
+      "credit": {
+        "author": "Kamil. Corrections: Piotr_J",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_winter_1.jpg"
+      }
+    },
+    {
+      "answer": "płomykówka",
+      "synonyms": [
+        "płomykówki"
+      ],
+      "image": "zdjecia/ptaki/4ca0ac47e54d.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg"
+      }
+    },
+    {
+      "answer": "mewa",
+      "synonyms": [
+        "mewy"
+      ],
+      "image": "zdjecia/ptaki/438bcd57f72a.webp",
+      "credit": {
+        "author": "Kulac",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Larus_argentatus01.jpg"
+      }
+    },
+    {
+      "answer": "pelikan",
+      "synonyms": [
+        "pelikany"
+      ],
+      "image": "zdjecia/ptaki/1e88341d444d.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_white_pelican_(Pelecanus_onocrotalus).jpg"
+      }
+    },
+    {
+      "answer": "kormoran",
+      "synonyms": [
+        "kormorany"
+      ],
+      "image": "zdjecia/ptaki/817e46d8e0c1.webp",
+      "credit": {
+        "author": "MPF",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021-05-05_Phalacrocorax_carbo_carbo,_Killingworth_Lake,_Northumberland_1-2.jpg"
+      }
+    },
+    {
+      "answer": "albatros",
+      "synonyms": [
+        "albatrosy"
+      ],
+      "image": "zdjecia/ptaki/142b44f8c3c1.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_2_-_SE_Tasmania.jpg"
+      }
+    },
+    {
+      "answer": "maskonur",
+      "synonyms": [
+        "maskonury"
+      ],
+      "image": "zdjecia/ptaki/146687db62f2.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+      }
+    },
+    {
+      "answer": "pingwin",
+      "synonyms": [
+        "pingwiny"
+      ],
+      "image": "zdjecia/ptaki/e207ed91d862.webp",
+      "credit": {
+        "author": "Godot13",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Fortuna_Bay)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_04.jpg"
+      }
+    },
+    {
+      "answer": "flaming",
+      "synonyms": [
+        "flamingi"
+      ],
+      "image": "zdjecia/ptaki/7e677a5946a6.webp",
+      "credit": {
+        "author": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+      }
+    },
+    {
+      "answer": "struś",
+      "synonyms": [
+        "strusie"
+      ],
+      "image": "zdjecia/ptaki/c9282a8e350f.webp",
+      "credit": {
+        "author": "Yathin S Krishnappa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+      }
+    },
+    {
+      "answer": "emu",
+      "synonyms": [
+        "emu australijski"
+      ],
+      "image": "zdjecia/ptaki/bff66ad50db5.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+      }
+    },
+    {
+      "answer": "kiwi",
+      "synonyms": [
+        "ptak kiwi"
+      ],
+      "image": "zdjecia/ptaki/650a5abea90f.webp",
+      "credit": {
+        "author": "Maungatautari Ecological Island Trust",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg"
+      }
+    },
+    {
+      "answer": "papuga",
+      "synonyms": [
+        "papugi",
+        "ara"
+      ],
+      "image": "zdjecia/ptaki/8e2fda227b4b.webp",
+      "credit": {
+        "author": "Dr. Thomas Liptak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scharlachara_(Ara_macao).jpg"
+      }
+    },
+    {
+      "answer": "papużka falista",
+      "synonyms": [
+        "papużki faliste",
+        "papużka"
+      ],
+      "image": "zdjecia/ptaki/e414fc6f19a0.webp",
+      "credit": {
+        "author": "Elektrofisch",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wellensittich_maennchen_wildfarben.jpg"
+      }
+    },
+    {
+      "answer": "kakadu",
+      "synonyms": [
+        "papuga kakadu"
+      ],
+      "image": "zdjecia/ptaki/1b61a3a94ee5.webp",
+      "credit": {
+        "author": "Cacatua_galerita_-perching_on_branch_-crest-8a.jpg : Duncan Rawlinson This image is a derivative work cropped from the original image: Snowmanradio",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-perching_on_branch_-crest-8a-2c.jpg"
+      }
+    },
+    {
+      "answer": "kanarek",
+      "synonyms": [
+        "kanarki"
+      ],
+      "image": "zdjecia/ptaki/2d7973ea48ab.webp",
+      "credit": {
+        "author": "NEWSchr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:GelbA.JPG"
+      }
+    },
+    {
+      "answer": "tukan",
+      "synonyms": [
+        "tukany"
+      ],
+      "image": "zdjecia/ptaki/af60d1d22f40.webp",
+      "credit": {
+        "author": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "koliber",
+      "synonyms": [
+        "kolibry"
+      ],
+      "image": "zdjecia/ptaki/51ce94b4d4d8.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden-tailed_sapphire_(Chrysuronia_oenone_oenone)_male_in_flight_Sumaco.jpg"
+      }
+    },
+    {
+      "answer": "ibis",
+      "synonyms": [
+        "ibisy"
+      ],
+      "image": "zdjecia/ptaki/64497f495ba9.webp",
+      "credit": {
+        "author": "Adrian Pingstone ( Arpingstone )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Scarlet_ibis_arp.jpg"
+      }
+    },
+    {
+      "answer": "marabut",
+      "synonyms": [
+        "marabuty"
+      ],
+      "image": "zdjecia/ptaki/2dd2c802e21d.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer).jpg"
+      }
+    }
+  ]
+}

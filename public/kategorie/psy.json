@@ -1,0 +1,687 @@
+{
+  "id": "psy",
+  "name": "Rasy psów",
+  "items": [
+    {
+      "answer": "owczarek niemiecki",
+      "synonyms": [
+        "owczarki niemieckie",
+        "wilczur"
+      ],
+      "image": "zdjecia/psy/b650fdca3059.webp",
+      "credit": {
+        "author": "Erick Drumss Hernández",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pastor_aleman_a.jpg"
+      }
+    },
+    {
+      "answer": "owczarek podhalański",
+      "synonyms": [
+        "owczarki podhalańskie",
+        "podhalan"
+      ],
+      "image": "zdjecia/psy/cb959dd01fdf.webp",
+      "credit": {
+        "author": "K.Karpiel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Polski_Owczarek_Podhala%C5%84ski_30.jpg"
+      }
+    },
+    {
+      "answer": "border collie",
+      "synonyms": [
+        "border"
+      ],
+      "image": "zdjecia/psy/cb8564f1c0ec.webp",
+      "credit": {
+        "author": "Horacio Cambeiro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Argentine_border_collie.jpg"
+      }
+    },
+    {
+      "answer": "owczarek szkocki",
+      "synonyms": [
+        "collie",
+        "lassie",
+        "owczarki szkockie"
+      ],
+      "image": "zdjecia/psy/280ad0de4380.webp",
+      "credit": {
+        "author": "Yasu w",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rough-Collie-japan08_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "owczarek australijski",
+      "synonyms": [
+        "owczarki australijskie",
+        "australijczyk"
+      ],
+      "image": "zdjecia/psy/001d22ebdb8f.webp",
+      "credit": {
+        "author": "Martin Voss",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
+      }
+    },
+    {
+      "answer": "labrador",
+      "synonyms": [
+        "labradory",
+        "labrador retriever"
+      ],
+      "image": "zdjecia/psy/baf15030c192.webp",
+      "credit": {
+        "author": "IDS.photos from Tiverton, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
+      }
+    },
+    {
+      "answer": "golden retriever",
+      "synonyms": [
+        "golden",
+        "goldeny"
+      ],
+      "image": "zdjecia/psy/5ef5d479bad5.webp",
+      "credit": {
+        "author": "Willybu",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Goldensondika.jpg"
+      }
+    },
+    {
+      "answer": "husky",
+      "synonyms": [
+        "haski",
+        "husky syberyjski"
+      ],
+      "image": "zdjecia/psy/ef242722d61e.webp",
+      "credit": {
+        "author": "Klmw",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moscow_et_Owana_de_l%E2%80%99%C3%A9levage_Of_Kolyma_Wolves.jpg"
+      }
+    },
+    {
+      "answer": "samojed",
+      "synonyms": [
+        "samojedy"
+      ],
+      "image": "zdjecia/psy/ac2a4ec06b48.webp",
+      "credit": {
+        "author": "Alexander Patrikeev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:11.10.2015_Samoyed_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "bernardyn",
+      "synonyms": [
+        "bernardyny"
+      ],
+      "image": "zdjecia/psy/6c65a21fa72f.webp",
+      "credit": {
+        "author": "Cassie J",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:St_Bernard_Dog_001.jpg"
+      }
+    },
+    {
+      "answer": "berneński pies pasterski",
+      "synonyms": [
+        "berneńczyk",
+        "berneńczyki",
+        "berneński"
+      ],
+      "image": "zdjecia/psy/8d9540b9716a.webp",
+      "credit": {
+        "author": "Heowin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bouvier_Bernois_de_face.jpg"
+      }
+    },
+    {
+      "answer": "nowofundland",
+      "synonyms": [
+        "nowofundlandy",
+        "wodołaz"
+      ],
+      "image": "zdjecia/psy/5f05ca8d5dd8.webp",
+      "credit": {
+        "author": "Flickr user DanDee Shots",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Newfoundland_dog_Smoky.jpg"
+      }
+    },
+    {
+      "answer": "rottweiler",
+      "synonyms": [
+        "rottweilery",
+        "rotwailer"
+      ],
+      "image": "zdjecia/psy/4eff77d07524.webp",
+      "credit": {
+        "author": "Phil Sangwell from United Kingdom",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Prince%22_(7216225820).jpg"
+      }
+    },
+    {
+      "answer": "doberman",
+      "synonyms": [
+        "dobermany"
+      ],
+      "image": "zdjecia/psy/08c5069d1fdf.webp",
+      "credit": {
+        "author": "Felill",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean_Dark_Sn%C3%B6_of_Sweden.jpg"
+      }
+    },
+    {
+      "answer": "bokser",
+      "synonyms": [
+        "boksery"
+      ],
+      "image": "zdjecia/psy/63e9281cb1b5.webp",
+      "credit": {
+        "author": "Mood210",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
+      }
+    },
+    {
+      "answer": "dog niemiecki",
+      "synonyms": [
+        "dogi niemieckie",
+        "dog"
+      ],
+      "image": "zdjecia/psy/7a15de2cd7ff.webp",
+      "credit": {
+        "author": "Dogge_Odin.jpg : bearbeitet durch Regi51 derivative work: Regi51 ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dogge_Odin-2.jpg"
+      }
+    },
+    {
+      "answer": "buldog angielski",
+      "synonyms": [
+        "buldogi angielskie",
+        "buldog"
+      ],
+      "image": "zdjecia/psy/5725deb4676d.webp",
+      "credit": {
+        "author": "Pleple2000",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Racib%C3%B3rz_2007_082.jpg"
+      }
+    },
+    {
+      "answer": "buldożek francuski",
+      "synonyms": [
+        "buldożki",
+        "buldog francuski",
+        "buldożek"
+      ],
+      "image": "zdjecia/psy/28e2d55c17fe.webp",
+      "credit": {
+        "author": "Kora27",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hund_2H1A4842WI.jpg"
+      }
+    },
+    {
+      "answer": "mops",
+      "synonyms": [
+        "mopsy",
+        "mopsik"
+      ],
+      "image": "zdjecia/psy/8e6d97ee320f.webp",
+      "credit": {
+        "author": "Abuk SABUK",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2.5-year-old_fawn_male_pug.jpg"
+      }
+    },
+    {
+      "answer": "jamnik",
+      "synonyms": [
+        "jamniki"
+      ],
+      "image": "zdjecia/psy/3ad914cfcd4a.webp",
+      "credit": {
+        "author": "Katemil94",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+      }
+    },
+    {
+      "answer": "beagle",
+      "synonyms": [
+        "bigle",
+        "bigiel"
+      ],
+      "image": "zdjecia/psy/0795480523f1.webp",
+      "credit": {
+        "author": "Mrumru",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tess_%C5%81aciata_Sfora.jpg"
+      }
+    },
+    {
+      "answer": "pudel",
+      "synonyms": [
+        "pudle",
+        "pudelek"
+      ],
+      "image": "zdjecia/psy/3d32b1c76820.webp",
+      "credit": {
+        "author": "John Leslie from London, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Standard_poodle_apricot.jpg"
+      }
+    },
+    {
+      "answer": "york",
+      "synonyms": [
+        "yorki",
+        "yorkshire terrier",
+        "jorki"
+      ],
+      "image": "zdjecia/psy/8400823ba103.webp",
+      "credit": {
+        "author": "Pelz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Filou_DSC01224_ji.jpg"
+      }
+    },
+    {
+      "answer": "maltańczyk",
+      "synonyms": [
+        "maltańczyki"
+      ],
+      "image": "zdjecia/psy/4fa286e53809.webp",
+      "credit": {
+        "author": "SheltieBoy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1AKC_Maltese_Dog_Show_2011.jpg"
+      }
+    },
+    {
+      "answer": "shih tzu",
+      "synonyms": [
+        "szitsu",
+        "shitzu"
+      ],
+      "image": "zdjecia/psy/69b1299df56b.webp",
+      "credit": {
+        "author": "claralieu",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shih_Tzu_Reference_-21.jpg"
+      }
+    },
+    {
+      "answer": "pekińczyk",
+      "synonyms": [
+        "pekińczyki"
+      ],
+      "image": "zdjecia/psy/ac5b2862813b.webp",
+      "credit": {
+        "author": "SheltieBoy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1AKC_Pekingese_Dog_Show_2011.jpg"
+      }
+    },
+    {
+      "answer": "chihuahua",
+      "synonyms": [
+        "cziłała",
+        "chihuahuy"
+      ],
+      "image": "zdjecia/psy/a020a59de543.webp",
+      "credit": {
+        "author": "Lilly M",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chihuahua_01_K.jpg"
+      }
+    },
+    {
+      "answer": "szpic miniaturowy",
+      "synonyms": [
+        "pomeranian",
+        "szpic",
+        "szpice"
+      ],
+      "image": "zdjecia/psy/94e3d2a7aa9b.webp",
+      "credit": {
+        "author": "Rob Hanson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomeranian_orange-sable_Coco.jpg"
+      }
+    },
+    {
+      "answer": "cavalier",
+      "synonyms": [
+        "cavalier king charles spaniel",
+        "cavaliery"
+      ],
+      "image": "zdjecia/psy/0976f2f72bb4.webp",
+      "credit": {
+        "author": "Mapovfille",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Betty_Verdure.Photo_Ph.BRIZARD.JPG"
+      }
+    },
+    {
+      "answer": "cocker spaniel",
+      "synonyms": [
+        "cocker",
+        "spaniel",
+        "spaniele"
+      ],
+      "image": "zdjecia/psy/76ced9209f5b.webp",
+      "credit": {
+        "author": "John",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:English_Cocker_Spaniel_black_portrait.jpg"
+      }
+    },
+    {
+      "answer": "seter",
+      "synonyms": [
+        "setery",
+        "seter irlandzki"
+      ],
+      "image": "zdjecia/psy/e2dd311b3ec7.webp",
+      "credit": {
+        "author": "Томасина",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Irish_Setter_in_Tallinn_2.JPG"
+      }
+    },
+    {
+      "answer": "wyżeł weimarski",
+      "synonyms": [
+        "wyżły",
+        "wyżeł",
+        "weimar"
+      ],
+      "image": "zdjecia/psy/3b63fd767155.webp",
+      "credit": {
+        "author": "Rufus46",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg"
+      }
+    },
+    {
+      "answer": "chart",
+      "synonyms": [
+        "charty",
+        "greyhound"
+      ],
+      "image": "zdjecia/psy/7d24c09edc24.webp",
+      "credit": {
+        "author": "Neurodoc",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"
+      }
+    },
+    {
+      "answer": "chart afgański",
+      "synonyms": [
+        "charty afgańskie",
+        "afgan"
+      ],
+      "image": "zdjecia/psy/cec977e87164.webp",
+      "credit": {
+        "author": "SheltieBoy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AKC_Helena_Fall_Dog_Show_2011.jpg"
+      }
+    },
+    {
+      "answer": "bichon frise",
+      "synonyms": [
+        "biszon",
+        "bichon"
+      ],
+      "image": "zdjecia/psy/1987c2358b08.webp",
+      "credit": {
+        "author": "Heike Andres",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+      }
+    },
+    {
+      "answer": "west highland white terrier",
+      "synonyms": [
+        "westie",
+        "west",
+        "westy"
+      ],
+      "image": "zdjecia/psy/1fe24ba1c898.webp",
+      "credit": {
+        "author": "Antonio Villascusa",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laika01.jpg"
+      }
+    },
+    {
+      "answer": "jack russell terrier",
+      "synonyms": [
+        "jack russell",
+        "dżek rasel"
+      ],
+      "image": "zdjecia/psy/eeb975430bb3.webp",
+      "credit": {
+        "author": "Laviolettajack",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Favolosa_Fortuna_Diamante_Violetta_Jack_1.jpg"
+      }
+    },
+    {
+      "answer": "sznaucer",
+      "synonyms": [
+        "sznaucery"
+      ],
+      "image": "zdjecia/psy/24cdd7e114d6.webp",
+      "credit": {
+        "author": "Canarian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "bulterier",
+      "synonyms": [
+        "bulteriery",
+        "bull terrier"
+      ],
+      "image": "zdjecia/psy/0ab259312652.webp",
+      "credit": {
+        "author": "Lilly M",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bull_Terrier_R_02.jpg"
+      }
+    },
+    {
+      "answer": "amstaff",
+      "synonyms": [
+        "amstafy",
+        "american staffordshire terrier"
+      ],
+      "image": "zdjecia/psy/81783dc22920.webp",
+      "credit": {
+        "author": "Tatanga 2006",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AmStaff3.jpg"
+      }
+    },
+    {
+      "answer": "corgi",
+      "synonyms": [
+        "korgi",
+        "welsh corgi"
+      ],
+      "image": "zdjecia/psy/7b3d01d8ceb2.webp",
+      "credit": {
+        "author": "Pmuths1956",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Welchcorgipembroke.JPG"
+      }
+    },
+    {
+      "answer": "shiba",
+      "synonyms": [
+        "shiba inu",
+        "sziba"
+      ],
+      "image": "zdjecia/psy/6bc990668df1.webp",
+      "credit": {
+        "author": "Takashiba at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+      }
+    },
+    {
+      "answer": "akita",
+      "synonyms": [
+        "akita inu"
+      ],
+      "image": "zdjecia/psy/4016ce6844b3.webp",
+      "credit": {
+        "author": "Azurfrog",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_Akita_Inu.jpg"
+      }
+    },
+    {
+      "answer": "chow chow",
+      "synonyms": [
+        "czau czau"
+      ],
+      "image": "zdjecia/psy/41189152618c.webp",
+      "credit": {
+        "author": "Prayitno/more than 2.5 millions views: thank you!",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:01_Chow_Chow.jpg"
+      }
+    },
+    {
+      "answer": "shar pei",
+      "synonyms": [
+        "szarpej"
+      ],
+      "image": "zdjecia/psy/b13430c9ab61.webp",
+      "credit": {
+        "author": "Svenska Mässan from Sweden",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BIR_Grupp_2-SHAR_PEI,_Sharpuggles_Moulin_Rouge_(23605985414).jpg"
+      }
+    },
+    {
+      "answer": "bobtail",
+      "synonyms": [
+        "owczarek staroangielski",
+        "bobtaile"
+      ],
+      "image": "zdjecia/psy/33390e0c14c0.webp",
+      "credit": {
+        "author": "AKS.9955",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_English_Sheepdog_(side).jpg"
+      }
+    },
+    {
+      "answer": "puli",
+      "synonyms": [
+        "owczarek węgierski puli"
+      ],
+      "image": "zdjecia/psy/e7b2aa8d2dee.webp",
+      "credit": {
+        "author": "Puli1989",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Csalfa_Sommer_07_10_A.jpg"
+      }
+    },
+    {
+      "answer": "grzywacz chiński",
+      "synonyms": [
+        "chiński grzywacz",
+        "grzywacz"
+      ],
+      "image": "zdjecia/psy/c545d724bbf6.webp",
+      "credit": {
+        "author": "Tommy Gildseth",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IndyStands.jpg"
+      }
+    },
+    {
+      "answer": "papillon",
+      "synonyms": [
+        "spaniel miniaturowy papillon",
+        "papilon"
+      ],
+      "image": "zdjecia/psy/91931b9b791f.webp",
+      "credit": {
+        "author": "Gvdmoort",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Outdoor_Continental_Toy_Spaniel_Papillon.jpeg"
+      }
+    }
+  ]
+}
