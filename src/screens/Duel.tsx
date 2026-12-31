@@ -5,6 +5,7 @@ import { freshWords } from '../game/freshWords';
 import { matches, toKey } from '../game/matcher';
 import { useGameClock } from '../hooks/useGameClock';
 import { useSpeech, type Heard } from '../hooks/useSpeech';
+import { useWakeLock } from '../hooks/useWakeLock';
 import { DuelView } from './DuelView';
 import { MicPrompt } from './MicPrompt';
 import { Paused } from './Paused';
@@ -50,6 +51,7 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
   );
 
   useGameClock(running, dispatch);
+  useWakeLock(running || game.phase === 'waitingForMic');
 
   const accept = () => {
     lastTap.current = performance.now();

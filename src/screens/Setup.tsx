@@ -6,6 +6,7 @@ import {
   type CategoryInfo,
 } from '../data/categories';
 import { isSpeechSupported } from '../hooks/useSpeech';
+import { useInstall } from '../shared/install';
 import { Spark } from '../shared/Spark';
 import ui from '../shared/ui.module.css';
 import styles from './Setup.module.css';
@@ -21,6 +22,7 @@ export function Setup({ onStart, onCredits }: Props) {
   const [loading, setLoading] = useState(false);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const install = useInstall();
 
   useEffect(() => {
     let current = true;
@@ -99,6 +101,11 @@ export function Setup({ onStart, onCredits }: Props) {
           onClick={() => void start()}
         >
           Zacznij pojedynek
+        </button>
+      )}
+      {install && (
+        <button type="button" className={ui.secondary} onClick={install}>
+          Dodaj Błysk do ekranu telefonu
         </button>
       )}
       <p className={styles.note}>
