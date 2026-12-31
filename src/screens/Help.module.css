@@ -1,0 +1,66 @@
+main.help h1 {
+  font-size: 36px;
+}
+
+.topics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.topics button {
+  min-height: 48px;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.topics button[aria-pressed='true'] {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--on-gold);
+}
+
+.topics button:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.steps {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 auto;
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--surface);
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  font-size: 17px;
+  counter-increment: step;
+}
+
+.steps li::before {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--on-gold);
+  content: counter(step);
+  font-size: 15px;
+  font-weight: 700;
+}

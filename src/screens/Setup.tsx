@@ -19,9 +19,10 @@ interface Props {
   /** Podane, gdy istnieje zapisana plansza. */
   onResumeBoard?: () => void;
   onCredits: () => void;
+  onHelp: () => void;
 }
 
-export function Setup({ onStart, onBoard, onResumeBoard, onCredits }: Props) {
+export function Setup({ onStart, onBoard, onResumeBoard, onCredits, onHelp }: Props) {
   const [categories, setCategories] = useState<CategoryInfo[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -71,6 +72,9 @@ export function Setup({ onStart, onBoard, onResumeBoard, onCredits }: Props) {
       <header className={styles.header}>
         <Spark />
         <h1>Błysk</h1>
+        <button type="button" className={ui.link} onClick={onHelp}>
+          Jak grać?
+        </button>
       </header>
       <p className={styles.extra}>Nazwij to, co widzisz, zanim skończy ci się czas.</p>
 

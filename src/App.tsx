@@ -6,12 +6,14 @@ import type { Item } from './game/engine';
 import { BoardMode } from './screens/board/BoardMode';
 import { Credits } from './screens/Credits';
 import { Duel } from './screens/Duel';
+import { Help } from './screens/Help';
 import { Setup } from './screens/Setup';
 import { shuffle } from './shared/shuffle';
 
 type Screen =
   | { name: 'setup' }
   | { name: 'credits' }
+  | { name: 'help' }
   | { name: 'duel'; category: string; deck: Item[]; round: number }
   | { name: 'board'; categories: readonly CategoryInfo[]; game: BoardGame | null };
 
@@ -30,11 +32,14 @@ export function App() {
           onBoard={(categories) => setScreen({ name: 'board', categories, game: null })}
           onResumeBoard={saved ? () => setScreen({ name: 'board', ...saved }) : undefined}
           onCredits={() => setScreen({ name: 'credits' })}
+          onHelp={() => setScreen({ name: 'help' })}
         />
       );
     }
     case 'credits':
       return <Credits onBack={goToSetup} />;
+    case 'help':
+      return <Help onBack={goToSetup} />;
     case 'board':
       return (
         <BoardMode
