@@ -1,0 +1,637 @@
+{
+  "id": "nauka",
+  "name": "Nauka i laboratorium",
+  "items": [
+    {
+      "answer": "menzurka",
+      "synonyms": [
+        "cylinder miarowy",
+        "menzurki"
+      ],
+      "image": "zdjecia/nauka/427e51e50788.webp",
+      "credit": {
+        "author": "Hannes Grobe 19:05, 3 September 2006 (UTC)",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Measuring_cylinder_hg.jpg"
+      }
+    },
+    {
+      "answer": "zlewka",
+      "synonyms": [
+        "zlewki"
+      ],
+      "image": "zdjecia/nauka/2fa48a299a4f.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Beakers.jpg"
+      }
+    },
+    {
+      "answer": "pipeta",
+      "synonyms": [
+        "pipety"
+      ],
+      "image": "zdjecia/nauka/d473f7f42933.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Newbie~commonswiki assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pipetten.JPG"
+      }
+    },
+    {
+      "answer": "szalka petriego",
+      "synonyms": [
+        "szalki petriego",
+        "szalka"
+      ],
+      "image": "zdjecia/nauka/73207848972b.webp",
+      "credit": {
+        "author": "Lilly_M",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Agar_plates_different_types.jpg"
+      }
+    },
+    {
+      "answer": "wirówka",
+      "synonyms": [
+        "wirówki"
+      ],
+      "image": "zdjecia/nauka/2f84c7d3af35.webp",
+      "credit": {
+        "author": "Magnus Manske",
+        "license": "CC BY 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg"
+      }
+    },
+    {
+      "answer": "waga laboratoryjna",
+      "synonyms": [
+        "waga analityczna"
+      ],
+      "image": "zdjecia/nauka/b7164bc0dd88.webp",
+      "credit": {
+        "author": "US DEA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Analytical_balance_mettler_ae-260.jpg"
+      }
+    },
+    {
+      "answer": "mikroskop elektronowy",
+      "synonyms": [
+        "mikroskopy elektronowe"
+      ],
+      "image": "zdjecia/nauka/4b930d370cbb.webp",
+      "credit": {
+        "author": "Stéphane",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JEOL_JSM-6340F.jpg"
+      }
+    },
+    {
+      "answer": "fartuch laboratoryjny",
+      "synonyms": [
+        "kitel",
+        "fartuch"
+      ],
+      "image": "zdjecia/nauka/947840ae64e5.webp",
+      "credit": {
+        "author": "Samir",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lab_coat_and_scrubs.jpg"
+      }
+    },
+    {
+      "answer": "papierek lakmusowy",
+      "synonyms": [
+        "papierki lakmusowe",
+        "lakmus"
+      ],
+      "image": "zdjecia/nauka/05d93d1f2fe7.webp",
+      "credit": {
+        "author": "Michael Krahe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:PH_indicator_paper.jpg"
+      }
+    },
+    {
+      "answer": "statyw laboratoryjny",
+      "synonyms": [
+        "statyw"
+      ],
+      "image": "zdjecia/nauka/9db7ee0a115f.webp",
+      "credit": {
+        "author": "sleepytomcat (Jens Kraglund)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bunsenstativ.JPG"
+      }
+    },
+    {
+      "answer": "destylacja",
+      "synonyms": [
+        "aparat destylacyjny"
+      ],
+      "image": "zdjecia/nauka/64cff6d5dbaa.webp",
+      "credit": {
+        "author": "Reginamorenno",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Extracci%C3%B3n_de_aceite_de_Neem_por_arrastre_de_vapor.jpg"
+      }
+    },
+    {
+      "answer": "bakterie",
+      "synonyms": [
+        "bakteria"
+      ],
+      "image": "zdjecia/nauka/8f3b59839246.webp",
+      "credit": {
+        "author": "NIAID",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(7316101966).jpg"
+      }
+    },
+    {
+      "answer": "wirus",
+      "synonyms": [
+        "wirusy",
+        "koronawirus"
+      ],
+      "image": "zdjecia/nauka/24032e347c1a.webp",
+      "credit": {
+        "author": "NIAID - RML ( https://www.niaid.nih.gov/ & https://www.niaid.nih.gov/about/rocky-mountain-laboratories )",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg"
+      }
+    },
+    {
+      "answer": "ameba",
+      "synonyms": [
+        "ameby"
+      ],
+      "image": "zdjecia/nauka/536b2ab5c674.webp",
+      "credit": {
+        "author": "dr.Tsukii Yuuji",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Chaos_carolinense.jpg"
+      }
+    },
+    {
+      "answer": "niesporczak",
+      "synonyms": [
+        "niesporczaki"
+      ],
+      "image": "zdjecia/nauka/02b216b75bd0.webp",
+      "credit": {
+        "author": "Thomas Shahan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Macrobiotid_tardigrade_-_waterbear_at_20x,_Oklahoma_-_cropped.jpg"
+      }
+    },
+    {
+      "answer": "krwinki",
+      "synonyms": [
+        "czerwone krwinki",
+        "krwinka"
+      ],
+      "image": "zdjecia/nauka/e71202ccfdd0.webp",
+      "credit": {
+        "author": "Arek Socha",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Blood_Cell.jpg"
+      }
+    },
+    {
+      "answer": "czaszka",
+      "synonyms": [
+        "czaszki"
+      ],
+      "image": "zdjecia/nauka/35b838f00bbb.webp",
+      "credit": {
+        "author": "Sven Volkens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_skull_front_%E2%80%94_Sven_Volkens_01.jpg"
+      }
+    },
+    {
+      "answer": "mózg",
+      "synonyms": [
+        "mózgi",
+        "ludzki mózg"
+      ],
+      "image": "zdjecia/nauka/f4c8aff1912e.webp",
+      "credit": {
+        "author": "Jensflorian",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg"
+      }
+    },
+    {
+      "answer": "odcisk palca",
+      "synonyms": [
+        "odciski palców",
+        "linie papilarne"
+      ],
+      "image": "zdjecia/nauka/645cb8cdd5ec.webp",
+      "credit": {
+        "author": "Frettie",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg"
+      }
+    },
+    {
+      "answer": "oko",
+      "synonyms": [
+        "tęczówka",
+        "źrenica"
+      ],
+      "image": "zdjecia/nauka/6a26296923da.webp",
+      "credit": {
+        "author": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.)",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Eye_iris.jpg"
+      }
+    },
+    {
+      "answer": "pryzmat",
+      "synonyms": [
+        "pryzmaty"
+      ],
+      "image": "zdjecia/nauka/39b9d6281a61.webp",
+      "credit": {
+        "author": "PanSG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Widmo_uzyskane_za_pomoc%C4%85_pryzmatu_szklanego_r%C3%B3wnobocznego.jpg"
+      }
+    },
+    {
+      "answer": "laser",
+      "synonyms": [
+        "lasery",
+        "promień lasera"
+      ],
+      "image": "zdjecia/nauka/f39fb483d8a5.webp",
+      "credit": {
+        "author": "PANG KA KIT",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RGB_Laser.jpg"
+      }
+    },
+    {
+      "answer": "cewka tesli",
+      "synonyms": [
+        "transformator tesli"
+      ],
+      "image": "zdjecia/nauka/f476cc29bb6f.webp",
+      "credit": {
+        "author": "User Iantresman on en.wikipedia",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Tesla-coil-discharge.jpg"
+      }
+    },
+    {
+      "answer": "kula plazmowa",
+      "synonyms": [
+        "kule plazmowe"
+      ],
+      "image": "zdjecia/nauka/6291406c139e.webp",
+      "credit": {
+        "author": "Colin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg"
+      }
+    },
+    {
+      "answer": "generator van de graaffa",
+      "synonyms": [
+        "kula elektrostatyczna"
+      ],
+      "image": "zdjecia/nauka/0292d069ab27.webp",
+      "credit": {
+        "author": "Walber",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bendgenratoro-kun.JPG"
+      }
+    },
+    {
+      "answer": "wahadło foucaulta",
+      "synonyms": [
+        "wahadło"
+      ],
+      "image": "zdjecia/nauka/c1b7cb222db4.webp",
+      "credit": {
+        "author": "Rémih",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_Pendule_de_Foucault2.JPG"
+      }
+    },
+    {
+      "answer": "sejsmograf",
+      "synonyms": [
+        "sejsmografy"
+      ],
+      "image": "zdjecia/nauka/0537dfb945be.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kinemetrics_seismograph.jpg"
+      }
+    },
+    {
+      "answer": "higrometr",
+      "synonyms": [
+        "higrometry"
+      ],
+      "image": "zdjecia/nauka/c5735868c657.webp",
+      "credit": {
+        "author": "Schekinov Alexey Victorovich",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hygrometer_USSR_1987.jpg"
+      }
+    },
+    {
+      "answer": "wiatromierz",
+      "synonyms": [
+        "anemometr",
+        "wiatromierze"
+      ],
+      "image": "zdjecia/nauka/ce3be8ef995e.webp",
+      "credit": {
+        "author": "Stefan Kühn",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anemometer.jpg"
+      }
+    },
+    {
+      "answer": "licznik geigera",
+      "synonyms": [
+        "geiger",
+        "licznik promieniowania"
+      ],
+      "image": "zdjecia/nauka/fc4867bb67f6.webp",
+      "credit": {
+        "author": "Boffy b",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Geiger_counter.jpg"
+      }
+    },
+    {
+      "answer": "multimetr",
+      "synonyms": [
+        "miernik",
+        "woltomierz"
+      ],
+      "image": "zdjecia/nauka/936bd550f938.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Cyfrowy_miernik_uniwersalny.jpg"
+      }
+    },
+    {
+      "answer": "oscyloskop",
+      "synonyms": [
+        "oscyloskopy"
+      ],
+      "image": "zdjecia/nauka/e8a59b2fc4b3.webp",
+      "credit": {
+        "author": "Pittigrilli",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tektronix_Oscilloscope_475A.jpg"
+      }
+    },
+    {
+      "answer": "rezystor",
+      "synonyms": [
+        "opornik",
+        "rezystory"
+      ],
+      "image": "zdjecia/nauka/f19428c87bc5.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+      }
+    },
+    {
+      "answer": "układ scalony",
+      "synonyms": [
+        "chip",
+        "układy scalone"
+      ],
+      "image": "zdjecia/nauka/f521deef83dd.webp",
+      "credit": {
+        "author": "cole8888, https://flickr.com/photos/187597251@N05/ (aka Cole L)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NXP_PCF8577C_LCD_driver_with_I%C2%B2C_(Colour_Corrected).jpg"
+      }
+    },
+    {
+      "answer": "zderzacz hadronów",
+      "synonyms": [
+        "wielki zderzacz hadronów",
+        "cern"
+      ],
+      "image": "zdjecia/nauka/e3aaac93c9c8.webp",
+      "credit": {
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CERN_LHC_Tunnel1.jpg"
+      }
+    },
+    {
+      "answer": "reaktor jądrowy",
+      "synonyms": [
+        "reaktor",
+        "reaktory"
+      ],
+      "image": "zdjecia/nauka/a7262c62515f.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Crocus-p1020491.jpg"
+      }
+    },
+    {
+      "answer": "fraktal",
+      "synonyms": [
+        "fraktale",
+        "mandelbrot"
+      ],
+      "image": "zdjecia/nauka/0fc7065e08d9.webp",
+      "credit": {
+        "author": "Created by Wolfgang Beyer with the program Ultra Fractal 3 .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_00_mandelbrot_set.jpg"
+      }
+    },
+    {
+      "answer": "wstęga möbiusa",
+      "synonyms": [
+        "wstęga mobiusa"
+      ],
+      "image": "zdjecia/nauka/ae27aadcf011.webp",
+      "credit": {
+        "author": "David Benbennick",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B6bius_strip.jpg"
+      }
+    },
+    {
+      "answer": "suwak logarytmiczny",
+      "synonyms": [
+        "suwak"
+      ],
+      "image": "zdjecia/nauka/ac860b40e94b.webp",
+      "credit": {
+        "author": "ArnoldReinhold",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg"
+      }
+    },
+    {
+      "answer": "suchy lód",
+      "synonyms": [
+        "dry ice"
+      ],
+      "image": "zdjecia/nauka/6462f5f58c0f.webp",
+      "credit": {
+        "author": "MarkS at German Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Trockeneis.jpg"
+      }
+    },
+    {
+      "answer": "ciekły azot",
+      "synonyms": [
+        "azot"
+      ],
+      "image": "zdjecia/nauka/711df9c3eb25.webp",
+      "credit": {
+        "author": "Cory Doctorow aka gruntzoki on Flickr",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Liquidnitrogen.jpg"
+      }
+    },
+    {
+      "answer": "lampa lawa",
+      "synonyms": [
+        "lawa lamp",
+        "lampa z lawą"
+      ],
+      "image": "zdjecia/nauka/d482202285e7.webp",
+      "credit": {
+        "author": "Dean Hochman from Overland Park, Kansas, U.S.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lava_lamps_(16136876840).jpg"
+      }
+    },
+    {
+      "answer": "ferrofluid",
+      "synonyms": [
+        "ciecz magnetyczna"
+      ],
+      "image": "zdjecia/nauka/bf700158e92e.webp",
+      "credit": {
+        "author": "Steve Jurvetson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferrofluid_in_magnetic_field.jpg"
+      }
+    },
+    {
+      "answer": "teodolit",
+      "synonyms": [
+        "teodolity",
+        "niwelator"
+      ],
+      "image": "zdjecia/nauka/8721e8786d36.webp",
+      "credit": {
+        "author": "Fst76 at de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Askania_Sekunden-Theodolit_TU_e_400.jpg"
+      }
+    },
+    {
+      "answer": "stacja meteorologiczna",
+      "synonyms": [
+        "klatka meteorologiczna"
+      ],
+      "image": "zdjecia/nauka/41eb9a95f1d3.webp",
+      "credit": {
+        "author": "USDA photo by Scott Bauer. Image Number K7688-7",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Weather_Station_USDA.jpg"
+      }
+    },
+    {
+      "answer": "wykopaliska",
+      "synonyms": [
+        "wykopaliska archeologiczne"
+      ],
+      "image": "zdjecia/nauka/de6ac54bb38b.webp",
+      "credit": {
+        "author": "Axel Hindemith",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Harzhorn_Grabungsschnitt_von_unten_1.jpg"
+      }
+    },
+    {
+      "answer": "jajo dinozaura",
+      "synonyms": [
+        "jaja dinozaura"
+      ],
+      "image": "zdjecia/nauka/76c2675ce228.webp",
+      "credit": {
+        "author": "Gerbil",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Oolithes_spheroides_(Senckenberg).jpg"
+      }
+    }
+  ]
+}

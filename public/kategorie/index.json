@@ -228,5 +228,65 @@
     "id": "polska",
     "name": "Polska",
     "count": 45
+  },
+  {
+    "id": "miasta",
+    "name": "Miasta świata",
+    "shortName": "Miasta",
+    "count": 48
+  },
+  {
+    "id": "ssaki",
+    "name": "Ssaki świata",
+    "shortName": "Ssaki",
+    "count": 62
+  },
+  {
+    "id": "dania",
+    "name": "Dania świata",
+    "shortName": "Dania",
+    "count": 61
+  },
+  {
+    "id": "sery",
+    "name": "Pieczywo, sery i makarony",
+    "shortName": "Pieczywo",
+    "count": 55
+  },
+  {
+    "id": "rekodzielo",
+    "name": "Szycie i rękodzieło",
+    "shortName": "Szycie",
+    "count": 47
+  },
+  {
+    "id": "statki",
+    "name": "Statki i samoloty",
+    "shortName": "Statki",
+    "count": 55
+  },
+  {
+    "id": "ogrod",
+    "name": "W ogrodzie",
+    "shortName": "Ogród",
+    "count": 57
+  },
+  {
+    "id": "nauka",
+    "name": "Nauka i laboratorium",
+    "shortName": "Nauka",
+    "count": 47
+  },
+  {
+    "id": "ratunek",
+    "name": "Na ratunek",
+    "shortName": "Ratunek",
+    "count": 51
+  },
+  {
+    "id": "scena",
+    "name": "Taniec i scena",
+    "shortName": "Scena",
+    "count": 58
   }
 ]

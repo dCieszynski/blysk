@@ -1,0 +1,692 @@
+{
+  "id": "ratunek",
+  "name": "Na ratunek",
+  "items": [
+    {
+      "answer": "gaśnica",
+      "synonyms": [
+        "gaśnice"
+      ],
+      "image": "zdjecia/ratunek/19711b3c5aff.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:FireExtinguisherABC.jpg"
+      }
+    },
+    {
+      "answer": "hydrant",
+      "synonyms": [
+        "hydranty"
+      ],
+      "image": "zdjecia/ratunek/196e7e1fb4a9.webp",
+      "credit": {
+        "author": "Ben Schumin",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Downtown_Charlottesville_fire_hydrant.jpg"
+      }
+    },
+    {
+      "answer": "wąż strażacki",
+      "synonyms": [
+        "węże strażackie"
+      ],
+      "image": "zdjecia/ratunek/097b93630e9b.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Jclemens assumed (based on copyright claims).",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_hose_storage_rack.jpg"
+      }
+    },
+    {
+      "answer": "hełm strażacki",
+      "synonyms": [
+        "hełm strażaka",
+        "hełmy strażackie"
+      ],
+      "image": "zdjecia/ratunek/06fbf95e5f8a.webp",
+      "credit": {
+        "author": "Spc. Alyssa Blom",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Fireman%27s_hat_120618-A-EO599-045.jpg"
+      }
+    },
+    {
+      "answer": "remiza",
+      "synonyms": [
+        "remizy",
+        "straż pożarna"
+      ],
+      "image": "zdjecia/ratunek/4cce78e29c3e.webp",
+      "credit": {
+        "author": "JDavid",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kolobrzeg_fire_station_2010-06_aside.jpg"
+      }
+    },
+    {
+      "answer": "alarm pożarowy",
+      "synonyms": [
+        "przycisk pożarowy"
+      ],
+      "image": "zdjecia/ratunek/08596ac9d3a2.webp",
+      "credit": {
+        "author": "Edward Betts",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Manual_call_point_1.jpg"
+      }
+    },
+    {
+      "answer": "czujnik dymu",
+      "synonyms": [
+        "czujniki dymu",
+        "czujka dymu"
+      ],
+      "image": "zdjecia/ratunek/d05556ad3d7d.webp",
+      "credit": {
+        "author": "Tumi-1983",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG"
+      }
+    },
+    {
+      "answer": "zraszacz przeciwpożarowy",
+      "synonyms": [
+        "tryskacz",
+        "tryskacze"
+      ],
+      "image": "zdjecia/ratunek/fa199ce89aba.webp",
+      "credit": {
+        "author": "Brandon Leon",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_roof_mount_side_view.jpg"
+      }
+    },
+    {
+      "answer": "schody przeciwpożarowe",
+      "synonyms": [
+        "schody ewakuacyjne"
+      ],
+      "image": "zdjecia/ratunek/1820daf6b749.webp",
+      "credit": {
+        "author": "Spencer Means on Flickr",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_escape,_West_10th_Street,_Greenwich_Village,_NYC.jpg"
+      }
+    },
+    {
+      "answer": "wyjście ewakuacyjne",
+      "synonyms": [
+        "droga ewakuacyjna"
+      ],
+      "image": "zdjecia/ratunek/3384c2eb9b06.webp",
+      "credit": {
+        "author": "RandomDuck5000",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Notausgang_-_21.jpg"
+      }
+    },
+    {
+      "answer": "koc gaśniczy",
+      "synonyms": [
+        "koce gaśnicze"
+      ],
+      "image": "zdjecia/ratunek/fe688d661606.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Couverture-anti-feu-p1010028.jpg"
+      }
+    },
+    {
+      "answer": "łódź strażacka",
+      "synonyms": [
+        "statek gaśniczy"
+      ],
+      "image": "zdjecia/ratunek/9dd4a59cb92d.webp",
+      "credit": {
+        "author": "Kapitel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Strazak-28_w_Szczecinie_(2026)_(2).jpg"
+      }
+    },
+    {
+      "answer": "nożyce hydrauliczne",
+      "synonyms": [
+        "rozpieracz",
+        "szczęki życia"
+      ],
+      "image": "zdjecia/ratunek/a40717b2fbb6.webp",
+      "credit": {
+        "author": "Pdvd78",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CU_4055_C_NCT_II.jpg"
+      }
+    },
+    {
+      "answer": "syrena alarmowa",
+      "synonyms": [
+        "syrena",
+        "syreny"
+      ],
+      "image": "zdjecia/ratunek/2f346c3a1984.webp",
+      "credit": {
+        "author": "Hssengineering",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg"
+      }
+    },
+    {
+      "answer": "kogut",
+      "synonyms": [
+        "światła alarmowe",
+        "sygnał świetlny"
+      ],
+      "image": "zdjecia/ratunek/6a84c467abb0.webp",
+      "credit": {
+        "author": "Remigiusz Józefowicz",
+        "license": "CC BY-SA 2.5 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Lampa_sygnalizacyjno-ostrzegawcza.jpg"
+      }
+    },
+    {
+      "answer": "śmigłowiec ratunkowy",
+      "synonyms": [
+        "helikopter ratunkowy",
+        "lpr"
+      ],
+      "image": "zdjecia/ratunek/697e94f8bb9b.webp",
+      "credit": {
+        "author": "Matthias Zepper",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zepper-BK_117-C2-(EC145)-SchweizerischeRettungsflugwacht.jpg"
+      }
+    },
+    {
+      "answer": "pies ratowniczy",
+      "synonyms": [
+        "pies lawinowy",
+        "psy ratownicze"
+      ],
+      "image": "zdjecia/ratunek/9e227343dcaf.webp",
+      "credit": {
+        "author": "unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Cross_collie.jpg"
+      }
+    },
+    {
+      "answer": "wał przeciwpowodziowy",
+      "synonyms": [
+        "wały przeciwpowodziowe"
+      ],
+      "image": "zdjecia/ratunek/707ceb099443.webp",
+      "credit": {
+        "author": "Wusel007",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parkplatz_und_Strand_Heidkate.jpg"
+      }
+    },
+    {
+      "answer": "kajdanki",
+      "synonyms": [
+        "kajdanka"
+      ],
+      "image": "zdjecia/ratunek/97d102d3e68e.webp",
+      "credit": {
+        "author": "Mach240390",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NoweKajdankiUZI.jpg"
+      }
+    },
+    {
+      "answer": "pałka policyjna",
+      "synonyms": [
+        "pałka"
+      ],
+      "image": "zdjecia/ratunek/90c7937da2e0.webp",
+      "credit": {
+        "author": "TimothyWF",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mildred_White_Truncheon.JPG"
+      }
+    },
+    {
+      "answer": "fotoradar",
+      "synonyms": [
+        "fotoradary",
+        "radar"
+      ],
+      "image": "zdjecia/ratunek/721b5d79d220.webp",
+      "credit": {
+        "author": "User:Willem_90",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Digitale_filtspaal.jpg"
+      }
+    },
+    {
+      "answer": "alkomat",
+      "synonyms": [
+        "alkomaty"
+      ],
+      "image": "zdjecia/ratunek/0380d4ee6cbc.webp",
+      "credit": {
+        "author": "U.S. Air Force photo by Senior Airman Natasha Stannard",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Breathalyzer_study.jpg"
+      }
+    },
+    {
+      "answer": "motocykl policyjny",
+      "synonyms": [
+        "policyjny motocykl"
+      ],
+      "image": "zdjecia/ratunek/15da709d36b4.webp",
+      "credit": {
+        "author": "artistmac",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chicago_Police_Motorcycle_(6867076537).jpg"
+      }
+    },
+    {
+      "answer": "policja konna",
+      "synonyms": [
+        "koń policyjny",
+        "policjant na koniu"
+      ],
+      "image": "zdjecia/ratunek/55aeaa42ffb8.webp",
+      "credit": {
+        "author": "FeaturingDallas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dallas_Police_2024.jpg"
+      }
+    },
+    {
+      "answer": "pies policyjny",
+      "synonyms": [
+        "psy policyjne"
+      ],
+      "image": "zdjecia/ratunek/c55e48279c0c.webp",
+      "credit": {
+        "author": "Michael Pereckas",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WI_Police_Dog.jpg"
+      }
+    },
+    {
+      "answer": "blokada na koło",
+      "synonyms": [
+        "blokada koła",
+        "blokada"
+      ],
+      "image": "zdjecia/ratunek/79e39a9734a7.webp",
+      "credit": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wheel_clamp_in_Warsaw,_Poland.jpg"
+      }
+    },
+    {
+      "answer": "taśma policyjna",
+      "synonyms": [
+        "taśma ostrzegawcza"
+      ],
+      "image": "zdjecia/ratunek/36487bbf3ddb.webp",
+      "credit": {
+        "author": "heb @ Wikimedia Commons ( mail )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MHE_-_Afsp%C3%A6rring.jpg"
+      }
+    },
+    {
+      "answer": "kolczatka drogowa",
+      "synonyms": [
+        "kolczatka"
+      ],
+      "image": "zdjecia/ratunek/352f5aa1b483.webp",
+      "credit": {
+        "author": "Petty Officer 2nd Class Robert J. Whelan, U.S. Navy.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Army_spike_strip.jpg"
+      }
+    },
+    {
+      "answer": "resuscytacja",
+      "synonyms": [
+        "masaż serca",
+        "reanimacja"
+      ],
+      "image": "zdjecia/ratunek/b58fb048cf67.webp",
+      "credit": {
+        "author": "US Air Force / 445th Airlift Wing, Maj. Ted Theopolos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:CPR_Dummy-Air_Force.JPG"
+      }
+    },
+    {
+      "answer": "kołnierz ortopedyczny",
+      "synonyms": [
+        "kołnierz szyjny"
+      ],
+      "image": "zdjecia/ratunek/739fac1d473e.webp",
+      "credit": {
+        "author": "Biedronki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dziewczyna_w_ko%C5%82nierzu_ortopedycznym.JPG"
+      }
+    },
+    {
+      "answer": "opaska uciskowa",
+      "synonyms": [
+        "staza"
+      ],
+      "image": "zdjecia/ratunek/518cbcc90f5f.webp",
+      "credit": {
+        "author": "me Ernstl",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Stauschlauch.JPG"
+      }
+    },
+    {
+      "answer": "kroplówka",
+      "synonyms": [
+        "kroplówki"
+      ],
+      "image": "zdjecia/ratunek/50fb90fd9382.webp",
+      "credit": {
+        "author": "BrokenSphere",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Baxter_dextrose_and_sodium_chloride_injection_USP.JPG"
+      }
+    },
+    {
+      "answer": "maska tlenowa",
+      "synonyms": [
+        "maski tlenowe"
+      ],
+      "image": "zdjecia/ratunek/6213d367fe6e.webp",
+      "credit": {
+        "author": "James Heilman, MD",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Simple_face_mask.jpg"
+      }
+    },
+    {
+      "answer": "butla z tlenem",
+      "synonyms": [
+        "butla tlenowa",
+        "butla"
+      ],
+      "image": "zdjecia/ratunek/b1ab244c6504.webp",
+      "credit": {
+        "author": "Creosota",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Botella_de_ox%C3%ADgeno.JPG"
+      }
+    },
+    {
+      "answer": "sala operacyjna",
+      "synonyms": [
+        "operacja"
+      ],
+      "image": "zdjecia/ratunek/4b112b1fb3f1.webp",
+      "credit": {
+        "author": "Luv",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Moderner_Operationssaal.jpg"
+      }
+    },
+    {
+      "answer": "łóżko szpitalne",
+      "synonyms": [
+        "łóżka szpitalne"
+      ],
+      "image": "zdjecia/ratunek/475b5bca6e6a.webp",
+      "credit": {
+        "author": "Blogotron",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Hospital_Bed_2011.JPG"
+      }
+    },
+    {
+      "answer": "pasy bezpieczeństwa",
+      "synonyms": [
+        "pas bezpieczeństwa",
+        "pasy"
+      ],
+      "image": "zdjecia/ratunek/fdaf736d0d16.webp",
+      "credit": {
+        "author": "User Gerdbrendel on en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Seatbelt.jpg"
+      }
+    },
+    {
+      "answer": "poduszka powietrzna",
+      "synonyms": [
+        "poduszki powietrzne",
+        "airbag"
+      ],
+      "image": "zdjecia/ratunek/c0c1383c8abe.webp",
+      "credit": {
+        "author": "Pineapple fez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_alto_body2_-_AIMS.JPG"
+      }
+    },
+    {
+      "answer": "fotelik samochodowy",
+      "synonyms": [
+        "fotelik",
+        "foteliki"
+      ],
+      "image": "zdjecia/ratunek/dd4c178d0388.webp",
+      "credit": {
+        "author": "MichalPL",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_child_safety_seat.jpg"
+      }
+    },
+    {
+      "answer": "trójkąt ostrzegawczy",
+      "synonyms": [
+        "trójkąt"
+      ],
+      "image": "zdjecia/ratunek/6a4c843487bd.webp",
+      "credit": {
+        "author": "Roulex 45",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Triangle_de_pr%C3%A9signalisation.JPG"
+      }
+    },
+    {
+      "answer": "kask motocyklowy",
+      "synonyms": [
+        "kask",
+        "kaski motocyklowe"
+      ],
+      "image": "zdjecia/ratunek/b058e45dfd93.webp",
+      "credit": {
+        "author": "Ashley Pomeroy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Full-Face_Helmet_9274.jpg"
+      }
+    },
+    {
+      "answer": "nauszniki ochronne",
+      "synonyms": [
+        "słuchawki ochronne",
+        "nauszniki"
+      ],
+      "image": "zdjecia/ratunek/e6198158b0f1.webp",
+      "credit": {
+        "author": "Ralf Lotys (Sicherlich)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Woodstock_265_Radio_Bagdad.jpg"
+      }
+    },
+    {
+      "answer": "nakolanniki",
+      "synonyms": [
+        "nakolannik",
+        "ochraniacze"
+      ],
+      "image": "zdjecia/ratunek/1abdcf2656b6.webp",
+      "credit": {
+        "author": "Targje",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Splav_tactical_knee_pads.jpg"
+      }
+    },
+    {
+      "answer": "uprząż wspinaczkowa",
+      "synonyms": [
+        "uprząż"
+      ],
+      "image": "zdjecia/ratunek/e1a7a8992066.webp",
+      "credit": {
+        "author": "Savant-fou",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baudrier.jpg"
+      }
+    },
+    {
+      "answer": "karabińczyk",
+      "synonyms": [
+        "karabińczyki"
+      ],
+      "image": "zdjecia/ratunek/5477a0f82d4d.webp",
+      "credit": {
+        "author": "Stefan Bellini",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Carabiner_for_climbing_Petzl_ball_lock.JPG"
+      }
+    },
+    {
+      "answer": "raca",
+      "synonyms": [
+        "race",
+        "flara"
+      ],
+      "image": "zdjecia/ratunek/f9b3c82f0db1.webp",
+      "credit": {
+        "author": "Werner100359",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Mattersburg_(20._Mai_2018)_07.jpg"
+      }
+    },
+    {
+      "answer": "krótkofalówka",
+      "synonyms": [
+        "krótkofalówki",
+        "walkie talkie"
+      ],
+      "image": "zdjecia/ratunek/ac2982aad3dd.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Ulflarsen assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Handheld_Maritime_VHF.jpg"
+      }
+    },
+    {
+      "answer": "megafon",
+      "synonyms": [
+        "megafony"
+      ],
+      "image": "zdjecia/ratunek/82985c553a4f.webp",
+      "credit": {
+        "author": "No machine-readable author provided. NekoJaNekoJa~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:HandlingMegaphone.jpg"
+      }
+    },
+    {
+      "answer": "schron przeciwatomowy",
+      "synonyms": [
+        "schron"
+      ],
+      "image": "zdjecia/ratunek/e5d7a8c560c2.webp",
+      "credit": {
+        "author": "Kecko from Switzerland (Rheintal SG)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Swiss_Civil_Defense_Bunker_(15710856390).jpg"
+      }
+    },
+    {
+      "answer": "trzęsienie ziemi",
+      "synonyms": [
+        "skutki trzęsienia ziemi"
+      ],
+      "image": "zdjecia/ratunek/98bc1108361e.webp",
+      "credit": {
+        "author": "Chadwick, H. D",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Post-and-Grant-Avenue-Look.jpg"
+      }
+    },
+    {
+      "answer": "wieża ratownicza",
+      "synonyms": [
+        "budka ratownika",
+        "wieża ratownika"
+      ],
+      "image": "zdjecia/ratunek/e0b0df988967.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Miami_-_Lifeguard_tower_and_flags_-_0526.jpg"
+      }
+    }
+  ]
+}

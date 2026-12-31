@@ -1,0 +1,747 @@
+{
+  "id": "statki",
+  "name": "Statki i samoloty",
+  "items": [
+    {
+      "answer": "transatlantyk",
+      "synonyms": [
+        "transatlantyki",
+        "liniowiec"
+      ],
+      "image": "zdjecia/statki/3cb17ca37132.webp",
+      "credit": {
+        "author": "Thcipriani",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary.jpg"
+      }
+    },
+    {
+      "answer": "titanic",
+      "synonyms": [
+        "statek titanic"
+      ],
+      "image": "zdjecia/statki/9a2d28a021d4.webp",
+      "credit": {
+        "author": "Francis Godolphin Osbourne Stuart",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg"
+      }
+    },
+    {
+      "answer": "kontenerowiec",
+      "synonyms": [
+        "kontenerowce",
+        "statek kontenerowy"
+      ],
+      "image": "zdjecia/statki/67ebffaf3dca.webp",
+      "credit": {
+        "author": "Bernhard Fuchs",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NYK_Virgo_(8154929586).jpg"
+      }
+    },
+    {
+      "answer": "tankowiec",
+      "synonyms": [
+        "tankowce"
+      ],
+      "image": "zdjecia/statki/fc7e7d6fab2a.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Supertanker_AbQaiq.jpg"
+      }
+    },
+    {
+      "answer": "prom",
+      "synonyms": [
+        "promy",
+        "prom samochodowy"
+      ],
+      "image": "zdjecia/statki/6453ebc90b7b.webp",
+      "credit": {
+        "author": "Ulflarsen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bast%C3%B8_VIII_(former_Bast%C3%B8_V)_leaving_Horten.jpg"
+      }
+    },
+    {
+      "answer": "holownik",
+      "synonyms": [
+        "holowniki"
+      ],
+      "image": "zdjecia/statki/80ce4b3f1f05.webp",
+      "credit": {
+        "author": "Travellers & Tinkers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WOONA.JPG"
+      }
+    },
+    {
+      "answer": "lodołamacz",
+      "synonyms": [
+        "lodołamacze"
+      ],
+      "image": "zdjecia/statki/d6dcfe55c78f.webp",
+      "credit": {
+        "author": "Christopher Michel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_North_Pole_-_19080059914.jpg"
+      }
+    },
+    {
+      "answer": "kuter rybacki",
+      "synonyms": [
+        "kuter",
+        "kutry"
+      ],
+      "image": "zdjecia/statki/d879b6816990.webp",
+      "credit": {
+        "author": "O roxo",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pino_Ladra_29.jpg"
+      }
+    },
+    {
+      "answer": "barka",
+      "synonyms": [
+        "barki"
+      ],
+      "image": "zdjecia/statki/cdb39484463f.webp",
+      "credit": {
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barge_on_River_Thames,_London_-_Dec_2009.jpg"
+      }
+    },
+    {
+      "answer": "poduszkowiec",
+      "synonyms": [
+        "poduszkowce"
+      ],
+      "image": "zdjecia/statki/6cb9ecc56418.webp",
+      "credit": {
+        "author": "Petty Officer 2nd Class Michael D. Degner, U.S. Navy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:LCAC_19970620.jpg"
+      }
+    },
+    {
+      "answer": "wodolot",
+      "synonyms": [
+        "wodoloty"
+      ],
+      "image": "zdjecia/statki/da1cf9487b83.webp",
+      "credit": {
+        "author": "de:Bentzer:Ulbrahe The original uploader was Ulbrahe at German Wikipedia .",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hydrofoil_old.jpg"
+      }
+    },
+    {
+      "answer": "parowiec",
+      "synonyms": [
+        "parowce",
+        "statek parowy"
+      ],
+      "image": "zdjecia/statki/93ab80194336.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:AuSableRiverQueen_Michigan.jpg"
+      }
+    },
+    {
+      "answer": "żaglowiec",
+      "synonyms": [
+        "żaglowce"
+      ],
+      "image": "zdjecia/statki/2a85a78dcd88.webp",
+      "credit": {
+        "author": "Andreas Kosmehl",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanse_sail_2010_warnemuende_einlaufen.jpg"
+      }
+    },
+    {
+      "answer": "windsurfing",
+      "synonyms": [
+        "deska z żaglem"
+      ],
+      "image": "zdjecia/statki/955f269218eb.webp",
+      "credit": {
+        "author": "EncMstr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hood_river_windsurfers_20060701_0759.jpeg"
+      }
+    },
+    {
+      "answer": "kanu",
+      "synonyms": [
+        "kanoe"
+      ],
+      "image": "zdjecia/statki/758bcbfe41fd.webp",
+      "credit": {
+        "author": "Christiaan Briggs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Boat_on_Euphrates.jpg"
+      }
+    },
+    {
+      "answer": "łódź wiosłowa",
+      "synonyms": [
+        "łódka",
+        "łódź",
+        "łódki"
+      ],
+      "image": "zdjecia/statki/d438355ffeae.webp",
+      "credit": {
+        "author": "Poe artist",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Portland_Pudgy_safety_dinghy,_rowing.JPG"
+      }
+    },
+    {
+      "answer": "łódź ratunkowa",
+      "synonyms": [
+        "szalupa",
+        "szalupy"
+      ],
+      "image": "zdjecia/statki/f36b4e1505c0.webp",
+      "credit": {
+        "author": "MaciejKa at Polish Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cap_San_Diego-szalupa.jpg"
+      }
+    },
+    {
+      "answer": "dżonka",
+      "synonyms": [
+        "dżonki"
+      ],
+      "image": "zdjecia/statki/ae60958d8175.webp",
+      "credit": {
+        "author": "Arne Müseler",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Duck_ling_ship_hong_kong.jpg"
+      }
+    },
+    {
+      "answer": "kotwica",
+      "synonyms": [
+        "kotwice"
+      ],
+      "image": "zdjecia/statki/acf0c437153d.webp",
+      "credit": {
+        "author": "Pline",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancre_a_Cosne_sur_Loire_DSC_0029.JPG"
+      }
+    },
+    {
+      "answer": "ster",
+      "synonyms": [
+        "koło sterowe",
+        "koło ster"
+      ],
+      "image": "zdjecia/statki/a50c5fa7fb62.webp",
+      "credit": {
+        "author": "Dr. Karl-Heinz Hochhaus",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2010_08_02_Steuerstand_Pillnitz_DSCI0322.JPG"
+      }
+    },
+    {
+      "answer": "śruba okrętowa",
+      "synonyms": [
+        "śruba napędowa"
+      ],
+      "image": "zdjecia/statki/5d734b5f3748.webp",
+      "credit": {
+        "author": "US gov",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ship-propeller_2000.jpg"
+      }
+    },
+    {
+      "answer": "maszt",
+      "synonyms": [
+        "maszty"
+      ],
+      "image": "zdjecia/statki/293f4654a208.webp",
+      "credit": {
+        "author": "Fanny Schertzer",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mini_6.50_Mast.jpg"
+      }
+    },
+    {
+      "answer": "boja",
+      "synonyms": [
+        "boje"
+      ],
+      "image": "zdjecia/statki/d2b65e3aecac.webp",
+      "credit": {
+        "author": "T.Friedrich",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Ankertonne.jpg"
+      }
+    },
+    {
+      "answer": "wiosło",
+      "synonyms": [
+        "wiosła"
+      ],
+      "image": "zdjecia/statki/745d88331c1d.webp",
+      "credit": {
+        "author": "Motmit",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:OarCollection01.JPG"
+      }
+    },
+    {
+      "answer": "peryskop",
+      "synonyms": [
+        "peryskopy"
+      ],
+      "image": "zdjecia/statki/9672fb3c31e8.webp",
+      "credit": {
+        "author": "Keating G (Lt), War Office official photographer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:A_soldier_from_the_Cameron_Highlanders_looks_through_a_periscope_in_the_Fort_de_Sainghain_on_the_Maginot_Line,_3_November_1939._O228.jpg"
+      }
+    },
+    {
+      "answer": "batyskaf",
+      "synonyms": [
+        "batyskafy"
+      ],
+      "image": "zdjecia/statki/b69534724c67.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg"
+      }
+    },
+    {
+      "answer": "wrak statku",
+      "synonyms": [
+        "wrak",
+        "wraki"
+      ],
+      "image": "zdjecia/statki/1c8bfff5fed5.webp",
+      "credit": {
+        "author": "טל שמע",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Habonim-Dor_Beach.jpg"
+      }
+    },
+    {
+      "answer": "stocznia",
+      "synonyms": [
+        "stocznie"
+      ],
+      "image": "zdjecia/statki/3d4328e4b5dd.webp",
+      "credit": {
+        "author": "Acaro",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Constanta_shipyard.JPG"
+      }
+    },
+    {
+      "answer": "żuraw portowy",
+      "synonyms": [
+        "dźwig portowy",
+        "suwnica"
+      ],
+      "image": "zdjecia/statki/ebed3eda0c52.webp",
+      "credit": {
+        "author": "Hannes Grobe ( talk )",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cranes_ct4-bhv_hg.jpg"
+      }
+    },
+    {
+      "answer": "śluza",
+      "synonyms": [
+        "śluzy",
+        "śluza wodna"
+      ],
+      "image": "zdjecia/statki/8306c016cb4f.webp",
+      "credit": {
+        "author": "Biberbaer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alte_Schleuse_Wusterwitz_(EHK)_01.jpg"
+      }
+    },
+    {
+      "answer": "samolot pasażerski",
+      "synonyms": [
+        "samolot",
+        "samoloty"
+      ],
+      "image": "zdjecia/statki/d65ea2a7600f.webp",
+      "credit": {
+        "author": "G B_NZ",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg"
+      }
+    },
+    {
+      "answer": "jumbo jet",
+      "synonyms": [
+        "boeing 747",
+        "jumbo"
+      ],
+      "image": "zdjecia/statki/e1026646a23c.webp",
+      "credit": {
+        "author": "Mike P from England",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iran_Air_747-100B_EP-IAM.jpg"
+      }
+    },
+    {
+      "answer": "concorde",
+      "synonyms": [
+        "konkord"
+      ],
+      "image": "zdjecia/statki/c5ac4eddba70.webp",
+      "credit": {
+        "author": "Eduard Marmet",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+      }
+    },
+    {
+      "answer": "odrzutowiec prywatny",
+      "synonyms": [
+        "prywatny odrzutowiec",
+        "prywatny samolot"
+      ],
+      "image": "zdjecia/statki/0c5967f98970.webp",
+      "credit": {
+        "author": "Juergen Lehle",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Mustang_N416CM.jpg"
+      }
+    },
+    {
+      "answer": "dwupłatowiec",
+      "synonyms": [
+        "dwupłat",
+        "dwupłaty"
+      ],
+      "image": "zdjecia/statki/b5cc1facd6ed.webp",
+      "credit": {
+        "author": "Airwolfhound",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sopwith_Camel_-_Season_Premiere_Airshow_2018_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "hydroplan",
+      "synonyms": [
+        "wodnosamolot",
+        "hydroplany"
+      ],
+      "image": "zdjecia/statki/c3318f00e9f5.webp",
+      "credit": {
+        "author": "Schvaxet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tailwind_Air_seaplane_arriving_at_the_New_York_Skyport.jpg"
+      }
+    },
+    {
+      "answer": "awionetka",
+      "synonyms": [
+        "awionetki",
+        "mały samolot"
+      ],
+      "image": "zdjecia/statki/906dd91a86b8.webp",
+      "credit": {
+        "author": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_%E2%80%98G-JMKE%E2%80%99_(45077563364).jpg"
+      }
+    },
+    {
+      "answer": "samolot rolniczy",
+      "synonyms": [
+        "samolot do oprysków"
+      ],
+      "image": "zdjecia/statki/85de529bfc4f.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Crop_Duster.jpg"
+      }
+    },
+    {
+      "answer": "samolot braci wright",
+      "synonyms": [
+        "flyer",
+        "pierwszy samolot"
+      ],
+      "image": "zdjecia/statki/fe97bbfc66b0.webp",
+      "credit": {
+        "author": "John T. Daniels",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+      }
+    },
+    {
+      "answer": "samolot gaśniczy",
+      "synonyms": [
+        "gaszenie z samolotu"
+      ],
+      "image": "zdjecia/statki/bf01837db227.webp",
+      "credit": {
+        "author": "Fireman1994 at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:T910_Training.jpg"
+      }
+    },
+    {
+      "answer": "motolotnia",
+      "synonyms": [
+        "motolotnie"
+      ],
+      "image": "zdjecia/statki/d61baf117e5e.webp",
+      "credit": {
+        "author": "Adrian Pingstone ( Arpingstone )",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pegasus_quantum_15-912_microlight_g-byff_kemble_arp.jpg"
+      }
+    },
+    {
+      "answer": "wiatrakowiec",
+      "synonyms": [
+        "wiatrakowce"
+      ],
+      "image": "zdjecia/statki/5f2a7639ab63.webp",
+      "credit": {
+        "author": "Mike Burdett from CROMER, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Magni_Gyro_M-16C_Tandem_Trainer_G-CKZZ_(31016835998).jpg"
+      }
+    },
+    {
+      "answer": "balon meteorologiczny",
+      "synonyms": [
+        "sonda meteorologiczna"
+      ],
+      "image": "zdjecia/statki/ebb5c2e4fb09.webp",
+      "credit": {
+        "author": "Charles Willgren from Fort Collins, Colorado, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NWS_weather_balloon_station,_Riverton_WY.jpg"
+      }
+    },
+    {
+      "answer": "silnik odrzutowy",
+      "synonyms": [
+        "silnik samolotu",
+        "turbina"
+      ],
+      "image": "zdjecia/statki/905bc089c528.webp",
+      "credit": {
+        "author": "Georges Seguin ( Okki )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salon_du_Bourget_20090619_254.jpg"
+      }
+    },
+    {
+      "answer": "śmigło",
+      "synonyms": [
+        "śmigła"
+      ],
+      "image": "zdjecia/statki/a163a90e42de.webp",
+      "credit": {
+        "author": "Photographed by Adrian Pingstone",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hercules.propeller.arp.jpg"
+      }
+    },
+    {
+      "answer": "kokpit",
+      "synonyms": [
+        "kabina pilota",
+        "kokpity"
+      ],
+      "image": "zdjecia/statki/659cd9545a1d.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Airbus-319-cockpit.jpg"
+      }
+    },
+    {
+      "answer": "czarna skrzynka",
+      "synonyms": [
+        "czarne skrzynki"
+      ],
+      "image": "zdjecia/statki/6063ed535f12.webp",
+      "credit": {
+        "author": "NTSBgov",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Flight_data_recorder_recovered_from_the_Potomac_River_on_2_February_2025_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "wieża kontroli lotów",
+      "synonyms": [
+        "wieża kontrolna"
+      ],
+      "image": "zdjecia/statki/7164ff19e115.webp",
+      "credit": {
+        "author": "Danbu14",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schiphol_Control_Tower.jpg"
+      }
+    },
+    {
+      "answer": "pas startowy",
+      "synonyms": [
+        "pasy startowe"
+      ],
+      "image": "zdjecia/statki/f5f1d58e803d.webp",
+      "credit": {
+        "author": "Brussels Airport from Belgium",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Runways_Brussels_Airport_(7655183522).jpg"
+      }
+    },
+    {
+      "answer": "rękaw lotniczy",
+      "synonyms": [
+        "rękaw"
+      ],
+      "image": "zdjecia/statki/d51233bb9672.webp",
+      "credit": {
+        "author": "Sebacalka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Airport_sleeve.jpg"
+      }
+    },
+    {
+      "answer": "terminal lotniska",
+      "synonyms": [
+        "terminal"
+      ],
+      "image": "zdjecia/statki/ead528577cea.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Terminal_A_Warsaw_Chopin_Airport.JPG"
+      }
+    },
+    {
+      "answer": "taśma bagażowa",
+      "synonyms": [
+        "karuzela bagażowa",
+        "odbiór bagażu"
+      ],
+      "image": "zdjecia/statki/4cd0ba392cb7.webp",
+      "credit": {
+        "author": "Craig",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Baggage_reclaim_hahn_airport.jpg"
+      }
+    },
+    {
+      "answer": "smugi kondensacyjne",
+      "synonyms": [
+        "smuga kondensacyjna",
+        "smugi"
+      ],
+      "image": "zdjecia/statki/e35da67d7cb7.webp",
+      "credit": {
+        "author": "Adrian Pingstone Arpingstone",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Contrail.fourengined.arp.jpg"
+      }
+    },
+    {
+      "answer": "wiatrowskaz lotniskowy",
+      "synonyms": [
+        "rękaw na wietrze",
+        "wskaźnik wiatru"
+      ],
+      "image": "zdjecia/statki/72b80303bb75.webp",
+      "credit": {
+        "author": "Olaf Oliviero Riemer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Windsock_Hodenhagen_Aerodrome_2013.jpg"
+      }
+    },
+    {
+      "answer": "katapultowanie",
+      "synonyms": [
+        "katapulta",
+        "fotel katapultowany",
+        "katapultowanie pilota"
+      ],
+      "image": "zdjecia/statki/f32ce78fa847.webp",
+      "credit": {
+        "author": "U.S. Navy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ejection_seart_test_from_YF-4J_Phantom_at_China_Lake_1987.jpg"
+      }
+    }
+  ]
+}

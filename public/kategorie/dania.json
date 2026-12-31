@@ -1,0 +1,814 @@
+{
+  "id": "dania",
+  "name": "Dania świata",
+  "items": [
+    {
+      "answer": "paella",
+      "synonyms": [
+        "paelle"
+      ],
+      "image": "zdjecia/dania/fb809eaa0363.webp",
+      "credit": {
+        "author": "Jan Harenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg"
+      }
+    },
+    {
+      "answer": "risotto",
+      "synonyms": [
+        "rizotto"
+      ],
+      "image": "zdjecia/dania/7689e3cbee9e.webp",
+      "credit": {
+        "author": "Luca Nebuloni from Milan, Italy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_(6101067436).jpg"
+      }
+    },
+    {
+      "answer": "gnocchi",
+      "synonyms": [
+        "kopytka włoskie"
+      ],
+      "image": "zdjecia/dania/e913710f5510.webp",
+      "credit": {
+        "author": "Katrin Gilger",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_mit_Rucola_und_Pilzen_(5370762286).jpg"
+      }
+    },
+    {
+      "answer": "ravioli",
+      "synonyms": [
+        "pierożki ravioli"
+      ],
+      "image": "zdjecia/dania/cce829f9cfda.webp",
+      "credit": {
+        "author": "cyclonebill",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg"
+      }
+    },
+    {
+      "answer": "carbonara",
+      "synonyms": [
+        "spaghetti carbonara"
+      ],
+      "image": "zdjecia/dania/ddee6736dd4d.webp",
+      "credit": {
+        "author": "Ed Hawco",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Classic-spaghetti-carbonara.jpg"
+      }
+    },
+    {
+      "answer": "caprese",
+      "synonyms": [
+        "sałatka caprese"
+      ],
+      "image": "zdjecia/dania/fac1b4f3c7aa.webp",
+      "credit": {
+        "author": "Rainer Zenz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Caprese-1.jpg"
+      }
+    },
+    {
+      "answer": "bruschetta",
+      "synonyms": [
+        "bruschetty",
+        "bruszetta"
+      ],
+      "image": "zdjecia/dania/c49826f43bc8.webp",
+      "credit": {
+        "author": "Takeaway",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Bruschetta_The_Larder_Chiang_Mai.jpg"
+      }
+    },
+    {
+      "answer": "ratatouille",
+      "synonyms": [
+        "ratatuj"
+      ],
+      "image": "zdjecia/dania/d9196f4d7060.webp",
+      "credit": {
+        "author": "Marcus Guimarães",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg"
+      }
+    },
+    {
+      "answer": "zupa cebulowa",
+      "synonyms": [
+        "cebulowa"
+      ],
+      "image": "zdjecia/dania/117a0738a696.webp",
+      "credit": {
+        "author": "Ludovic Péron",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon.jpg"
+      }
+    },
+    {
+      "answer": "fondue",
+      "synonyms": [
+        "fondi",
+        "fondue serowe"
+      ],
+      "image": "zdjecia/dania/1b0bdaf2b256.webp",
+      "credit": {
+        "author": "Juliano Mendes",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg"
+      }
+    },
+    {
+      "answer": "raclette",
+      "synonyms": [
+        "raklet"
+      ],
+      "image": "zdjecia/dania/6377809dfebc.webp",
+      "credit": {
+        "author": "Garanceshan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Raclette_%C3%A0_la_bougie_2.jpg"
+      }
+    },
+    {
+      "answer": "quiche",
+      "synonyms": [
+        "kisz",
+        "quiche lorraine"
+      ],
+      "image": "zdjecia/dania/d3fc950534e3.webp",
+      "credit": {
+        "author": "No Swan So Fine",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Quiche,_May_2023_03.jpg"
+      }
+    },
+    {
+      "answer": "ślimaki po francusku",
+      "synonyms": [
+        "ślimaki",
+        "escargot"
+      ],
+      "image": "zdjecia/dania/d05487fe67b1.webp",
+      "credit": {
+        "author": "J. Patrick Fischer",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooked_snails.JPG"
+      }
+    },
+    {
+      "answer": "gazpacho",
+      "synonyms": [
+        "chłodnik hiszpański",
+        "gaspaczo"
+      ],
+      "image": "zdjecia/dania/8e33c05e4e87.webp",
+      "credit": {
+        "author": "Bocadorada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazpacho_Cazuela_Barro.jpg"
+      }
+    },
+    {
+      "answer": "tortilla hiszpańska",
+      "synonyms": [
+        "tortilla",
+        "omlet hiszpański"
+      ],
+      "image": "zdjecia/dania/c072621dc266.webp",
+      "credit": {
+        "author": "Tamorlan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Totilla_Espa%C3%B1ola_-_Tapa_plato.JPG"
+      }
+    },
+    {
+      "answer": "tapas",
+      "synonyms": [
+        "przekąski tapas"
+      ],
+      "image": "zdjecia/dania/20edacf855de.webp",
+      "credit": {
+        "author": "Arnaud 25",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tapas_01.jpg"
+      }
+    },
+    {
+      "answer": "gyros",
+      "synonyms": [
+        "gyro"
+      ],
+      "image": "zdjecia/dania/56801007778d.webp",
+      "credit": {
+        "author": "Antonio Fajardo i López",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pita_giros.JPG"
+      }
+    },
+    {
+      "answer": "suwlaki",
+      "synonyms": [
+        "souvlaki"
+      ],
+      "image": "zdjecia/dania/6a8c8fb4c5e7.webp",
+      "credit": {
+        "author": "pastitio",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Souvlaki_1.jpg"
+      }
+    },
+    {
+      "answer": "musaka",
+      "synonyms": [
+        "moussaka"
+      ],
+      "image": "zdjecia/dania/ea583961a1e6.webp",
+      "credit": {
+        "author": "Robert Kindermann aka RobertK",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG"
+      }
+    },
+    {
+      "answer": "sałatka grecka",
+      "synonyms": [
+        "grecka"
+      ],
+      "image": "zdjecia/dania/87024a15b49a.webp",
+      "credit": {
+        "author": "User:Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG"
+      }
+    },
+    {
+      "answer": "falafel",
+      "synonyms": [
+        "falafele"
+      ],
+      "image": "zdjecia/dania/fbe73bd9fbed.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+      }
+    },
+    {
+      "answer": "hummus",
+      "synonyms": [
+        "humus"
+      ],
+      "image": "zdjecia/dania/5ce73875899c.webp",
+      "credit": {
+        "author": "Ella Olsson from Stockholm, Sweden",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hummus_Dip_(30863436677).jpg"
+      }
+    },
+    {
+      "answer": "szakszuka",
+      "synonyms": [
+        "shakshuka"
+      ],
+      "image": "zdjecia/dania/2d3b46c36453.webp",
+      "credit": {
+        "author": "Calliopejen1",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg"
+      }
+    },
+    {
+      "answer": "tabbouleh",
+      "synonyms": [
+        "tabule"
+      ],
+      "image": "zdjecia/dania/bcc7a4062e8d.webp",
+      "credit": {
+        "author": "cyclonebill",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg"
+      }
+    },
+    {
+      "answer": "kuskus",
+      "synonyms": [
+        "couscous"
+      ],
+      "image": "zdjecia/dania/ea9bb359dcd9.webp",
+      "credit": {
+        "author": "Lmmima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg"
+      }
+    },
+    {
+      "answer": "tadżin",
+      "synonyms": [
+        "tajine",
+        "tagine"
+      ],
+      "image": "zdjecia/dania/1761bcd5a785.webp",
+      "credit": {
+        "author": "Bawdeep2010",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tajine_marocain.jpg"
+      }
+    },
+    {
+      "answer": "sznycel wiedeński",
+      "synonyms": [
+        "sznycel",
+        "sznycle"
+      ],
+      "image": "zdjecia/dania/491c9591a52c.webp",
+      "credit": {
+        "author": "Burkhard Mücke",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022-12-29_Wiener_Schnitzel_im_Hotel_Kaiserin_Elisabeth.jpg"
+      }
+    },
+    {
+      "answer": "golonka",
+      "synonyms": [
+        "golonki"
+      ],
+      "image": "zdjecia/dania/6633a4e38e19.webp",
+      "credit": {
+        "author": "Takeaway",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schweinshaxe_Chiang_Mai.JPG"
+      }
+    },
+    {
+      "answer": "currywurst",
+      "synonyms": [
+        "kiełbasa curry"
+      ],
+      "image": "zdjecia/dania/3a137307f7db.webp",
+      "credit": {
+        "author": "Rainer Z ...",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg"
+      }
+    },
+    {
+      "answer": "gulasz",
+      "synonyms": [
+        "gulasze"
+      ],
+      "image": "zdjecia/dania/3b16453f4878.webp",
+      "credit": {
+        "author": "Lily15",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gulyas080.jpg"
+      }
+    },
+    {
+      "answer": "langosz",
+      "synonyms": [
+        "langosze",
+        "langos"
+      ],
+      "image": "zdjecia/dania/055c4199fcc2.webp",
+      "credit": {
+        "author": "sikeri",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg"
+      }
+    },
+    {
+      "answer": "placki ziemniaczane",
+      "synonyms": [
+        "placek ziemniaczany",
+        "placki"
+      ],
+      "image": "zdjecia/dania/afca7d915c37.webp",
+      "credit": {
+        "author": "Pohled 111",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brambor%C3%A1%C4%8Dky_01.jpg"
+      }
+    },
+    {
+      "answer": "żurek",
+      "synonyms": [
+        "żur"
+      ],
+      "image": "zdjecia/dania/0d6266cb6b6d.webp",
+      "credit": {
+        "author": "Radosław Drożdżewski ( User:Zwiadowca21 )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zur.jpg"
+      }
+    },
+    {
+      "answer": "rosół",
+      "synonyms": [
+        "rosoły"
+      ],
+      "image": "zdjecia/dania/b7231b8475cd.webp",
+      "credit": {
+        "author": "Mariuszjbie",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Broth.jpg"
+      }
+    },
+    {
+      "answer": "kotlet schabowy",
+      "synonyms": [
+        "schabowy",
+        "schabowe"
+      ],
+      "image": "zdjecia/dania/ee40ee83d8c8.webp",
+      "credit": {
+        "author": "Dmitry Dzema",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kotlet_Schabowy.jpg"
+      }
+    },
+    {
+      "answer": "fish and chips",
+      "synonyms": [
+        "ryba z frytkami"
+      ],
+      "image": "zdjecia/dania/0a7de70ba437.webp",
+      "credit": {
+        "author": "Matthias Meckel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+      }
+    },
+    {
+      "answer": "angielskie śniadanie",
+      "synonyms": [
+        "śniadanie angielskie"
+      ],
+      "image": "zdjecia/dania/a714f9382545.webp",
+      "credit": {
+        "author": "Joadl",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "pieczony indyk",
+      "synonyms": [
+        "indyk",
+        "indyk z nadzieniem"
+      ],
+      "image": "zdjecia/dania/64cb6115e2fd.webp",
+      "credit": {
+        "author": "Patrick Fitzgerald from Atlanta, GA, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thanksgiving_Turkey.jpg"
+      }
+    },
+    {
+      "answer": "żeberka",
+      "synonyms": [
+        "żeberko"
+      ],
+      "image": "zdjecia/dania/c65f695522c1.webp",
+      "credit": {
+        "author": "U.S. Department of Agriculture",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Home_-_Lunch_-_Flickr_-_USDAgov.jpg"
+      }
+    },
+    {
+      "answer": "skrzydełka z kurczaka",
+      "synonyms": [
+        "skrzydełka",
+        "skrzydełko"
+      ],
+      "image": "zdjecia/dania/910d35e86d1b.webp",
+      "credit": {
+        "author": "Elsie Hui",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chicken_Wings,_2013_(01).jpg"
+      }
+    },
+    {
+      "answer": "nuggetsy",
+      "synonyms": [
+        "nugget",
+        "nuggety"
+      ],
+      "image": "zdjecia/dania/e84bbd715e2b.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:McDonalds-Chicken-McNuggets.jpg"
+      }
+    },
+    {
+      "answer": "nachos",
+      "synonyms": [
+        "naczosy"
+      ],
+      "image": "zdjecia/dania/ba401ffbbb67.webp",
+      "credit": {
+        "author": "chee.hong from Kuala Lumpur, Malaysia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nachos-cheese.jpg"
+      }
+    },
+    {
+      "answer": "guacamole",
+      "synonyms": [
+        "gwakamole"
+      ],
+      "image": "zdjecia/dania/dc48a03607a1.webp",
+      "credit": {
+        "author": "Sarah Stierch from Sonoma, CA, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guacamole_amb_%22nachos%22.jpg"
+      }
+    },
+    {
+      "answer": "quesadilla",
+      "synonyms": [
+        "kesadilla"
+      ],
+      "image": "zdjecia/dania/b2a62c0fa3cc.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Quesadilla_2.jpg"
+      }
+    },
+    {
+      "answer": "chili con carne",
+      "synonyms": [
+        "chili"
+      ],
+      "image": "zdjecia/dania/01728d485ae9.webp",
+      "credit": {
+        "author": "Carstor",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg"
+      }
+    },
+    {
+      "answer": "ceviche",
+      "synonyms": [
+        "sewicze"
+      ],
+      "image": "zdjecia/dania/9ec1b19d6053.webp",
+      "credit": {
+        "author": "Picanteria karol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG"
+      }
+    },
+    {
+      "answer": "empanadas",
+      "synonyms": [
+        "empanada"
+      ],
+      "image": "zdjecia/dania/1fe9a5f8c57e.webp",
+      "credit": {
+        "author": "Horacio Cambeiro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Empanadas_argentinas_de_jam%C3%B3n_y_queso_con_or%C3%A9gano_y_tomate,_pinceladas_con_huevo_batido.jpg"
+      }
+    },
+    {
+      "answer": "sajgonki",
+      "synonyms": [
+        "sajgonka"
+      ],
+      "image": "zdjecia/dania/86693891662c.webp",
+      "credit": {
+        "author": "Donna Benjamin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spring_Rolls_(3357696061).jpg"
+      }
+    },
+    {
+      "answer": "pho",
+      "synonyms": [
+        "zupa pho"
+      ],
+      "image": "zdjecia/dania/5e865998a330.webp",
+      "credit": {
+        "author": "Phương Huy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%C4%83n_%C4%90%C3%B4ng_H%C3%A0,_T%E1%BA%BFt_2022_(ph%E1%BB%9F_L%C3%BD_Qu%E1%BB%91c_s%C6%B0_%E1%BB%9F_c%C3%B4ng_vi%C3%AAn_C%E1%BB%8D_D%E1%BA%A7u)_(2).jpg"
+      }
+    },
+    {
+      "answer": "pad thai",
+      "synonyms": [
+        "makaron pad thai"
+      ],
+      "image": "zdjecia/dania/2dee567ed9dd.webp",
+      "credit": {
+        "author": "Takeaway",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+      }
+    },
+    {
+      "answer": "tom yum",
+      "synonyms": [
+        "zupa tom yum"
+      ],
+      "image": "zdjecia/dania/48df134eb58b.webp",
+      "credit": {
+        "author": "OpenCage",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Tom_yum.jpg"
+      }
+    },
+    {
+      "answer": "kimchi",
+      "synonyms": [
+        "kapusta kimchi"
+      ],
+      "image": "zdjecia/dania/6f750e2e71b5.webp",
+      "credit": {
+        "author": "Jeremy Keith",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg"
+      }
+    },
+    {
+      "answer": "bibimbap",
+      "synonyms": [
+        "bibimbab"
+      ],
+      "image": "zdjecia/dania/17338024590a.webp",
+      "credit": {
+        "author": "abex (a flickr user)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibimbap-02.jpg"
+      }
+    },
+    {
+      "answer": "tempura",
+      "synonyms": [
+        "krewetki w tempurze"
+      ],
+      "image": "zdjecia/dania/e6259b47fdb4.webp",
+      "credit": {
+        "author": "Lisa Pinehill from Osaka, Japan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tempura_by_GinkgoTelegraph.jpg"
+      }
+    },
+    {
+      "answer": "onigiri",
+      "synonyms": [
+        "ryżowe trójkąty"
+      ],
+      "image": "zdjecia/dania/4b9398416609.webp",
+      "credit": {
+        "author": "Ocdp",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Onigiri_002.jpg"
+      }
+    },
+    {
+      "answer": "sashimi",
+      "synonyms": [
+        "saszimi"
+      ],
+      "image": "zdjecia/dania/627afa084117.webp",
+      "credit": {
+        "author": "Terence Ong",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Sashimi_Moriawase.JPG"
+      }
+    },
+    {
+      "answer": "kaczka po pekińsku",
+      "synonyms": [
+        "kaczka"
+      ],
+      "image": "zdjecia/dania/e0efaa337411.webp",
+      "credit": {
+        "author": "City Foodsters",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg"
+      }
+    },
+    {
+      "answer": "dim sum",
+      "synonyms": [
+        "pierożki dim sum"
+      ],
+      "image": "zdjecia/dania/75cbc9b4959c.webp",
+      "credit": {
+        "author": "Mshuang2",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Three_dim_sum_in_steamer_basket.jpg"
+      }
+    },
+    {
+      "answer": "butter chicken",
+      "synonyms": [
+        "kurczak w maśle"
+      ],
+      "image": "zdjecia/dania/506cd903ef15.webp",
+      "credit": {
+        "author": "Joe mon bkk",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_0000x0000_0.jpg"
+      }
+    },
+    {
+      "answer": "samosa",
+      "synonyms": [
+        "samosy"
+      ],
+      "image": "zdjecia/dania/534f3aafcfff.webp",
+      "credit": {
+        "author": "kspoddar",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samosachutney.jpg"
+      }
+    },
+    {
+      "answer": "naan",
+      "synonyms": [
+        "chlebek naan",
+        "nan"
+      ],
+      "image": "zdjecia/dania/1bf0af2dafe1.webp",
+      "credit": {
+        "author": "snowpea&bokchoi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg"
+      }
+    }
+  ]
+}

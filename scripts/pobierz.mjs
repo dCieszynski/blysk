@@ -8,15 +8,18 @@ import { categoryFromArgs, FOLDER, get, readJson, writeJson } from './wspolne.mj
 const MIN_ITEMS = 10;
 const MAX_BYTES = 290 * 1024; // sprawdz.mjs przepuszcza do 300 KB
 
-// Zdjęcia pełne drobnych szczegółów wychodzą za ciężkie, więc obniżamy im jakość, aż się zmieszczą.
+// Zdjęcia pełne drobnych szczegółów wychodzą za ciężkie, więc obniżamy im jakość,
+// a gdy to nie wystarcza, także rozmiar.
 async function compress(original) {
-  const resized = sharp(original)
-    .rotate()
-    .resize({ width: 960, height: 960, fit: 'inside', withoutEnlargement: true });
   let image;
-  for (let quality = 75; quality >= 35; quality -= 10) {
-    image = await resized.clone().webp({ quality }).toBuffer();
-    if (image.length <= MAX_BYTES) break;
+  for (const size of [960, 800, 640]) {
+    const resized = sharp(original)
+      .rotate()
+      .resize({ width: size, height: size, fit: 'inside', withoutEnlargement: true });
+    for (let quality = 75; quality >= 35; quality -= 10) {
+      image = await resized.clone().webp({ quality }).toBuffer();
+      if (image.length <= MAX_BYTES) return image;
+    }
   }
   return image;
 }

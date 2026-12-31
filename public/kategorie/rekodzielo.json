@@ -1,0 +1,647 @@
+{
+  "id": "rekodzielo",
+  "name": "Szycie i rękodzieło",
+  "items": [
+    {
+      "answer": "nici",
+      "synonyms": [
+        "nić",
+        "szpulka nici",
+        "szpulka"
+      ],
+      "image": "zdjecia/rekodzielo/4efcb54419d7.webp",
+      "credit": {
+        "author": "carrotmadman6 from Mauritius",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobines_(4732394303).jpg"
+      }
+    },
+    {
+      "answer": "guziki",
+      "synonyms": [
+        "guzik"
+      ],
+      "image": "zdjecia/rekodzielo/d042bac486aa.webp",
+      "credit": {
+        "author": "Jorge Barrios",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Botones.jpg"
+      }
+    },
+    {
+      "answer": "zamek błyskawiczny",
+      "synonyms": [
+        "suwak",
+        "zamek",
+        "ekspres"
+      ],
+      "image": "zdjecia/rekodzielo/42236ed828a2.webp",
+      "credit": {
+        "author": "Woodbine9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg"
+      }
+    },
+    {
+      "answer": "agrafka",
+      "synonyms": [
+        "agrafki"
+      ],
+      "image": "zdjecia/rekodzielo/0a608c97353f.webp",
+      "credit": {
+        "author": "Haragayato",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Safety_pin3.jpg"
+      }
+    },
+    {
+      "answer": "szpilki",
+      "synonyms": [
+        "szpilka",
+        "szpilki krawieckie"
+      ],
+      "image": "zdjecia/rekodzielo/11b8db0c2252.webp",
+      "credit": {
+        "author": "100wass",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stecknadel.jpg"
+      }
+    },
+    {
+      "answer": "rzep",
+      "synonyms": [
+        "rzepy"
+      ],
+      "image": "zdjecia/rekodzielo/b9a1197e4c0e.webp",
+      "credit": {
+        "author": "Alexander Klink",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg"
+      }
+    },
+    {
+      "answer": "kłębek wełny",
+      "synonyms": [
+        "włóczka",
+        "wełna",
+        "kłębek"
+      ],
+      "image": "zdjecia/rekodzielo/e22e6d83926b.webp",
+      "credit": {
+        "author": "Sarah Stierch",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yarn_at_Folklife_-_Stierch.jpg"
+      }
+    },
+    {
+      "answer": "druty do robienia",
+      "synonyms": [
+        "druty",
+        "druty dziewiarskie"
+      ],
+      "image": "zdjecia/rekodzielo/b88784f97990.webp",
+      "credit": {
+        "author": "redjar (Jared C. Benedict.)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Knitting_needles_2.jpg"
+      }
+    },
+    {
+      "answer": "szydełko",
+      "synonyms": [
+        "szydełka"
+      ],
+      "image": "zdjecia/rekodzielo/1064a7f045b2.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Szyde%C5%82ka_(1).jpg"
+      }
+    },
+    {
+      "answer": "robótka na drutach",
+      "synonyms": [
+        "dzierganie",
+        "robienie na drutach"
+      ],
+      "image": "zdjecia/rekodzielo/9b58188874bc.webp",
+      "credit": {
+        "author": "Sadarama",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oma_strickt_Str%C3%BCmpfe.jpg"
+      }
+    },
+    {
+      "answer": "haft",
+      "synonyms": [
+        "haftowanie",
+        "hafty"
+      ],
+      "image": "zdjecia/rekodzielo/cd6142868591.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Kantha_(Quilt)_LACMA_AC1994.131.1.jpg"
+      }
+    },
+    {
+      "answer": "haft krzyżykowy",
+      "synonyms": [
+        "krzyżyki"
+      ],
+      "image": "zdjecia/rekodzielo/cddc411c69f6.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Curra assumed (based on copyright claims).",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Punto_de_cruz,_inicial_3.jpg"
+      }
+    },
+    {
+      "answer": "koronka",
+      "synonyms": [
+        "koronki"
+      ],
+      "image": "zdjecia/rekodzielo/a25524777a3f.webp",
+      "credit": {
+        "author": "Encyclopædia Britannica, 1911",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:1911_Britannica_-_Lace_3.jpg"
+      }
+    },
+    {
+      "answer": "makrama",
+      "synonyms": [
+        "makramy"
+      ],
+      "image": "zdjecia/rekodzielo/920558055660.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Textile_piece,_macram%C3%A9_(AM_16090-2).jpg"
+      }
+    },
+    {
+      "answer": "patchwork",
+      "synonyms": [
+        "narzuta patchworkowa",
+        "narzuta"
+      ],
+      "image": "zdjecia/rekodzielo/e9f8ba9138f3.webp",
+      "credit": {
+        "author": "Hiart",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Quilt_by_Kelsay_Buck,_1870_-_1880,_Honolulu_Museum_of_Art,_2528.JPG"
+      }
+    },
+    {
+      "answer": "gobelin",
+      "synonyms": [
+        "gobeliny"
+      ],
+      "image": "zdjecia/rekodzielo/4c1774351a41.webp",
+      "credit": {
+        "author": "anonymous",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:(Toulouse)_Le_Vue_(La_Dame_%C3%A0_la_licorne)_-_Mus%C3%A9e_de_Cluny_Paris.jpg"
+      }
+    },
+    {
+      "answer": "wstążki",
+      "synonyms": [
+        "wstążka",
+        "tasiemki",
+        "tasiemka"
+      ],
+      "image": "zdjecia/rekodzielo/dfa485131bfc.webp",
+      "credit": {
+        "author": "Lainey Powell",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scrummy_ribbons_by_Lainey_Powell.jpg"
+      }
+    },
+    {
+      "answer": "cekiny",
+      "synonyms": [
+        "cekin"
+      ],
+      "image": "zdjecia/rekodzielo/b168e870260b.webp",
+      "credit": {
+        "author": "Artur Vaz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mineirinha_Biju_-_paet%C3%AA.jpg"
+      }
+    },
+    {
+      "answer": "koraliki",
+      "synonyms": [
+        "koralik",
+        "koraliki szklane"
+      ],
+      "image": "zdjecia/rekodzielo/29049232dfc7.webp",
+      "credit": {
+        "author": "Tony Hisgett from Birmingham, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beads_(5843377458).jpg"
+      }
+    },
+    {
+      "answer": "manekin krawiecki",
+      "synonyms": [
+        "manekin",
+        "manekiny"
+      ],
+      "image": "zdjecia/rekodzielo/c7254925c6f7.webp",
+      "credit": {
+        "author": "Bukk",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Schneiderpuppe.JPG"
+      }
+    },
+    {
+      "answer": "centymetr krawiecki",
+      "synonyms": [
+        "centymetr",
+        "miara krawiecka"
+      ],
+      "image": "zdjecia/rekodzielo/99f704504cfb.webp",
+      "credit": {
+        "author": "Simon A. Eugster",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tape_measure_colored.jpeg"
+      }
+    },
+    {
+      "answer": "nożyczki zygzak",
+      "synonyms": [
+        "nożyczki do zygzaka"
+      ],
+      "image": "zdjecia/rekodzielo/33cb9874d730.webp",
+      "credit": {
+        "author": "The original uploader was Pavel Krok at German Wikipedia .",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Zackenschere.jpg"
+      }
+    },
+    {
+      "answer": "wykrój",
+      "synonyms": [
+        "wykroje"
+      ],
+      "image": "zdjecia/rekodzielo/34c0bff9c7fb.webp",
+      "credit": {
+        "author": "WikiTbs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Patron_costura.jpg"
+      }
+    },
+    {
+      "answer": "poduszka na szpilki",
+      "synonyms": [
+        "igielnik",
+        "jeżyk na szpilki"
+      ],
+      "image": "zdjecia/rekodzielo/4c835bdc3f4b.webp",
+      "credit": {
+        "author": "Dvortygirl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Strawberry_pincushion.jpg"
+      }
+    },
+    {
+      "answer": "dżins",
+      "synonyms": [
+        "dżinsy",
+        "jeans"
+      ],
+      "image": "zdjecia/rekodzielo/7f20d5fa742c.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Denim_texture_03.jpg"
+      }
+    },
+    {
+      "answer": "tartan",
+      "synonyms": [
+        "krata szkocka",
+        "szkocka krata"
+      ],
+      "image": "zdjecia/rekodzielo/9dbfbda2c284.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Three_tartans.jpg"
+      }
+    },
+    {
+      "answer": "futro",
+      "synonyms": [
+        "futra"
+      ],
+      "image": "zdjecia/rekodzielo/245855b23d41.webp",
+      "credit": {
+        "author": "Galco510",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Furs.jpg"
+      }
+    },
+    {
+      "answer": "skóra",
+      "synonyms": [
+        "skóry"
+      ],
+      "image": "zdjecia/rekodzielo/f5e10cd7f182.webp",
+      "credit": {
+        "author": "Scott Bauer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Leathertools.jpg"
+      }
+    },
+    {
+      "answer": "filc",
+      "synonyms": [
+        "filce"
+      ],
+      "image": "zdjecia/rekodzielo/7684252f8759.webp",
+      "credit": {
+        "author": "Bastet78",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colored_felt_cloth.jpg"
+      }
+    },
+    {
+      "answer": "len",
+      "synonyms": [
+        "płótno lniane",
+        "płótno"
+      ],
+      "image": "zdjecia/rekodzielo/3205d606c70f.webp",
+      "credit": {
+        "author": "Florian Gerlach (Nawaro)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flachsstroh_Garn_Vlies_und_Seil.jpg"
+      }
+    },
+    {
+      "answer": "bawełna",
+      "synonyms": [
+        "krzew bawełny",
+        "kwiat bawełny"
+      ],
+      "image": "zdjecia/rekodzielo/4e4963db0613.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:CottonPlant.JPG"
+      }
+    },
+    {
+      "answer": "strzyżenie owiec",
+      "synonyms": [
+        "strzyżenie owcy",
+        "strzyżenie"
+      ],
+      "image": "zdjecia/rekodzielo/ccd0d228ab7d.webp",
+      "credit": {
+        "author": "Biologg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Koyunevi,_Adana_92.jpg"
+      }
+    },
+    {
+      "answer": "dywan perski",
+      "synonyms": [
+        "dywany perskie",
+        "dywan"
+      ],
+      "image": "zdjecia/rekodzielo/131ba7d60cb2.webp",
+      "credit": {
+        "author": "Unknown, Iran, mid-16th Century (Iran)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Unknown,_Iran,_mid-16th_Century_-_The_Rothschild_Small_Silk_Medallion_Carpet_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "answer": "wiklina",
+      "synonyms": [
+        "kosz wiklinowy",
+        "koszyk wiklinowy"
+      ],
+      "image": "zdjecia/rekodzielo/b6ccc95f045b.webp",
+      "credit": {
+        "author": "Elvert Barnes",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:39.SFF41.Day2.NM.WDC.28jun07_(656209309)_(2).jpg"
+      }
+    },
+    {
+      "answer": "koło garncarskie",
+      "synonyms": [
+        "garncarstwo"
+      ],
+      "image": "zdjecia/rekodzielo/a211301085df.webp",
+      "credit": {
+        "author": "Oliver Kurmis",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%B6pferscheibe.jpg"
+      }
+    },
+    {
+      "answer": "piec garncarski",
+      "synonyms": [
+        "piec do ceramiki"
+      ],
+      "image": "zdjecia/rekodzielo/26512b834bcd.webp",
+      "credit": {
+        "author": "Martinvl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FarnhamPotteryKiln.jpg"
+      }
+    },
+    {
+      "answer": "mozaika",
+      "synonyms": [
+        "mozaiki"
+      ],
+      "image": "zdjecia/rekodzielo/3c1400e2b689.webp",
+      "credit": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg"
+      }
+    },
+    {
+      "answer": "witraż",
+      "synonyms": [
+        "witraże"
+      ],
+      "image": "zdjecia/rekodzielo/4fb314740a48.webp",
+      "credit": {
+        "author": "PtrQs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg"
+      }
+    },
+    {
+      "answer": "dmuchanie szkła",
+      "synonyms": [
+        "wydmuchiwanie szkła"
+      ],
+      "image": "zdjecia/rekodzielo/30b90d588a89.webp",
+      "credit": {
+        "author": "KamauxKamau",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_bubble.jpg"
+      }
+    },
+    {
+      "answer": "rzeźbienie w drewnie",
+      "synonyms": [
+        "snycerstwo",
+        "rzeźba w drewnie"
+      ],
+      "image": "zdjecia/rekodzielo/bb91b037aef4.webp",
+      "credit": {
+        "author": "Patrick Damiaens",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Patrick-damiaens-1323207754.jpg"
+      }
+    },
+    {
+      "answer": "kaligrafia",
+      "synonyms": [
+        "kaligrafie"
+      ],
+      "image": "zdjecia/rekodzielo/bd77b388745f.webp",
+      "credit": {
+        "author": "Contemporary museum of calligraphy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Calligraphy_word.jpg"
+      }
+    },
+    {
+      "answer": "wycinanki",
+      "synonyms": [
+        "wycinanka",
+        "wycinanka ludowa"
+      ],
+      "image": "zdjecia/rekodzielo/c93765d75b3b.webp",
+      "credit": {
+        "author": "Made by Fanghong",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_paper_cutting-Pig.jpg"
+      }
+    },
+    {
+      "answer": "łapacz snów",
+      "synonyms": [
+        "łapacze snów"
+      ],
+      "image": "zdjecia/rekodzielo/c95063de770a.webp",
+      "credit": {
+        "author": "Redagavimasss",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sapn%C5%B3_gaudykl%C4%97.jpg"
+      }
+    },
+    {
+      "answer": "kapelusz kowbojski",
+      "synonyms": [
+        "kowbojski kapelusz"
+      ],
+      "image": "zdjecia/rekodzielo/c0ad894f4f38.webp",
+      "credit": {
+        "author": "Ealdgyth",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Felthat.jpg"
+      }
+    },
+    {
+      "answer": "wachlarz",
+      "synonyms": [
+        "wachlarze"
+      ],
+      "image": "zdjecia/rekodzielo/a746180e3c96.webp",
+      "credit": {
+        "author": "Museum Rotterdam",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vouwwaaier,_montuur_van_ebbenhout,_waaierblad_van_glanzend_zwart_zijde_met_veelkleurige_beschildering,_diverse_bloemtakken_en_vlinder,_objectnr_66680.JPG"
+      }
+    },
+    {
+      "answer": "maselnica",
+      "synonyms": [
+        "maselnice",
+        "masielnica",
+        "ubijanie masła"
+      ],
+      "image": "zdjecia/rekodzielo/0c6403afb3b9.webp",
+      "credit": {
+        "author": "Traumrune",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huy_136_musee_barattes.JPG"
+      }
+    },
+    {
+      "answer": "plaster miodu",
+      "synonyms": [
+        "plastry miodu",
+        "wosk pszczeli",
+        "wosk"
+      ],
+      "image": "zdjecia/rekodzielo/2f4f8f3e1f3d.webp",
+      "credit": {
+        "author": "Algont at Dutch Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijenwas1591.JPG"
+      }
+    }
+  ]
+}

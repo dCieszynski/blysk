@@ -1,0 +1,825 @@
+{
+  "id": "ssaki",
+  "name": "Ssaki świata",
+  "items": [
+    {
+      "answer": "gepard",
+      "synonyms": [
+        "gepardy"
+      ],
+      "image": "zdjecia/ssaki/2c05ee17d01c.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"
+      }
+    },
+    {
+      "answer": "lampart",
+      "synonyms": [
+        "lamparty",
+        "leopard"
+      ],
+      "image": "zdjecia/ssaki/095b8e7503ab.webp",
+      "credit": {
+        "author": "Sumeet Moghe",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_leopard_-_Mara.jpg"
+      }
+    },
+    {
+      "answer": "jaguar",
+      "synonyms": [
+        "jaguary"
+      ],
+      "image": "zdjecia/ssaki/0a3b31aeddf9.webp",
+      "credit": {
+        "author": "Thiagomarcelcampi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:On%C3%A7a-pintada-PE_Encontro_das_%C3%81guas-Thiagomarcelcampi(001).jpg"
+      }
+    },
+    {
+      "answer": "puma",
+      "synonyms": [
+        "pumy",
+        "kuguar"
+      ],
+      "image": "zdjecia/ssaki/0c7c48c52f09.webp",
+      "credit": {
+        "author": "Carlos",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puma_-_49044464307.jpg"
+      }
+    },
+    {
+      "answer": "pantera śnieżna",
+      "synonyms": [
+        "irbis",
+        "pantery śnieżne"
+      ],
+      "image": "zdjecia/ssaki/e7daaa24dc0a.webp",
+      "credit": {
+        "author": "Irbis1983",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+      }
+    },
+    {
+      "answer": "ryś",
+      "synonyms": [
+        "rysie"
+      ],
+      "image": "zdjecia/ssaki/7eac6f8453e7.webp",
+      "credit": {
+        "author": "Charlie From Bristol",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lynx_in_the_Woods_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "karakal",
+      "synonyms": [
+        "karakale"
+      ],
+      "image": "zdjecia/ssaki/92ca5cc261b1.webp",
+      "credit": {
+        "author": "Leo za1",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg"
+      }
+    },
+    {
+      "answer": "hiena",
+      "synonyms": [
+        "hieny"
+      ],
+      "image": "zdjecia/ssaki/58751e8e28bf.webp",
+      "credit": {
+        "author": "Joanne Goldby",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_in_Kenya.jpg"
+      }
+    },
+    {
+      "answer": "szakal",
+      "synonyms": [
+        "szakale"
+      ],
+      "image": "zdjecia/ssaki/4e9c95b634b0.webp",
+      "credit": {
+        "author": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:033_Golden_jackal_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
+      }
+    },
+    {
+      "answer": "likaon",
+      "synonyms": [
+        "likaony"
+      ],
+      "image": "zdjecia/ssaki/269baee4830c.webp",
+      "credit": {
+        "author": "Michael Gäbler",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lycaon_pictus_(Temminck,_1820).jpg"
+      }
+    },
+    {
+      "answer": "fenek",
+      "synonyms": [
+        "feneki",
+        "lis pustynny"
+      ],
+      "image": "zdjecia/ssaki/50b0829c4961.webp",
+      "credit": {
+        "author": "Tim Parkinson from Sheffield, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_@_Africa_Alive,_Lowestoft.jpg"
+      }
+    },
+    {
+      "answer": "lis polarny",
+      "synonyms": [
+        "lisy polarne"
+      ],
+      "image": "zdjecia/ssaki/b4fdff4f8549.webp",
+      "credit": {
+        "author": "Jonatan Pie ( unsplash.com/@r3dmax )",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "kojot",
+      "synonyms": [
+        "kojoty"
+      ],
+      "image": "zdjecia/ssaki/9044aa2ee486.webp",
+      "credit": {
+        "author": "USFWS Pacific Southwest Region",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Coyote_Tule_Lake_CA.jpg"
+      }
+    },
+    {
+      "answer": "niedźwiedź polarny",
+      "synonyms": [
+        "niedźwiedzie polarne"
+      ],
+      "image": "zdjecia/ssaki/03e257599cba.webp",
+      "credit": {
+        "author": "Arturo de Frias Marques",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Polar_Bear_AdF.jpg"
+      }
+    },
+    {
+      "answer": "panda czerwona",
+      "synonyms": [
+        "pandy czerwone",
+        "panda ruda"
+      ],
+      "image": "zdjecia/ssaki/0677b90ca265.webp",
+      "credit": {
+        "author": "Mathias Appel",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+      }
+    },
+    {
+      "answer": "szop pracz",
+      "synonyms": [
+        "szop",
+        "szopy"
+      ],
+      "image": "zdjecia/ssaki/bad2439ca84e.webp",
+      "credit": {
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+      }
+    },
+    {
+      "answer": "skunks",
+      "synonyms": [
+        "skunksy"
+      ],
+      "image": "zdjecia/ssaki/4e4ae9d18ac9.webp",
+      "credit": {
+        "author": "Wallace Keck",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Skunk_about_to_spray.jpg"
+      }
+    },
+    {
+      "answer": "rosomak",
+      "synonyms": [
+        "rosomaki"
+      ],
+      "image": "zdjecia/ssaki/701b59d3f355.webp",
+      "credit": {
+        "author": "Esquilo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:J%C3%A4rv1.jpg"
+      }
+    },
+    {
+      "answer": "kuna",
+      "synonyms": [
+        "kuny",
+        "kuna domowa"
+      ],
+      "image": "zdjecia/ssaki/0d7e13fb2173.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_marten_(Martes_foina)_Drenthe.jpg"
+      }
+    },
+    {
+      "answer": "łasica",
+      "synonyms": [
+        "łasice",
+        "łasiczka"
+      ],
+      "image": "zdjecia/ssaki/4a2df188f877.webp",
+      "credit": {
+        "author": "Keven Law",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mustela_nivalis_-British_Wildlife_Centre-4.jpg"
+      }
+    },
+    {
+      "answer": "surykatka",
+      "synonyms": [
+        "surykatki"
+      ],
+      "image": "zdjecia/ssaki/70ccadfab9db.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg"
+      }
+    },
+    {
+      "answer": "mangusta",
+      "synonyms": [
+        "mangusty"
+      ],
+      "image": "zdjecia/ssaki/a8a99cb3a793.webp",
+      "credit": {
+        "author": "Bernard DUPONT from FRANCE",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banded_Mongoose_(Mungos_mungo)_foraging_outside_the_fence_..._(30800475932)_(2).jpg"
+      }
+    },
+    {
+      "answer": "leniwiec",
+      "synonyms": [
+        "leniwce"
+      ],
+      "image": "zdjecia/ssaki/807dd3363e49.webp",
+      "credit": {
+        "author": "Daniella Maraschiello",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg"
+      }
+    },
+    {
+      "answer": "pancernik",
+      "synonyms": [
+        "pancerniki"
+      ],
+      "image": "zdjecia/ssaki/14af0b30d02d.webp",
+      "credit": {
+        "author": "http://www.birdphotos.com",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nine-banded_Armadillo.jpg"
+      }
+    },
+    {
+      "answer": "mrówkojad",
+      "synonyms": [
+        "mrówkojady"
+      ],
+      "image": "zdjecia/ssaki/fe61a28fe1a2.webp",
+      "credit": {
+        "author": "Anagoria",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Myrmecophaga_tridactyla,_Pantanal_region,_Brazil_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "łuskowiec",
+      "synonyms": [
+        "łuskowce"
+      ],
+      "image": "zdjecia/ssaki/b1a45f3ba6b4.webp",
+      "credit": {
+        "author": "derivative work: user:The Explaner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Manidae.jpg"
+      }
+    },
+    {
+      "answer": "tapir",
+      "synonyms": [
+        "tapiry"
+      ],
+      "image": "zdjecia/ssaki/63272fb0c6d8.webp",
+      "credit": {
+        "author": "Rufus46",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
+      }
+    },
+    {
+      "answer": "okapi",
+      "synonyms": [
+        "okapia"
+      ],
+      "image": "zdjecia/ssaki/d9d3ed4565e9.webp",
+      "credit": {
+        "author": "Charles Miller",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg"
+      }
+    },
+    {
+      "answer": "kapibara",
+      "synonyms": [
+        "kapibary"
+      ],
+      "image": "zdjecia/ssaki/b665f01363e3.webp",
+      "credit": {
+        "author": "Bernard DUPONT from FRANCE",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg"
+      }
+    },
+    {
+      "answer": "nutria",
+      "synonyms": [
+        "nutrie"
+      ],
+      "image": "zdjecia/ssaki/4b1b713d9535.webp",
+      "credit": {
+        "author": "Gzen92",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ragondin_(Myocastor_coypus)_(19).jpg"
+      }
+    },
+    {
+      "answer": "świstak",
+      "synonyms": [
+        "świstaki"
+      ],
+      "image": "zdjecia/ssaki/672b631dce15.webp",
+      "credit": {
+        "author": "Ibex73",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Marmotte_2014_2015_(10).JPG"
+      }
+    },
+    {
+      "answer": "suseł",
+      "synonyms": [
+        "susły"
+      ],
+      "image": "zdjecia/ssaki/f9f4ea5841c7.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ischer_Ziesel_in_Hockstellung.jpg"
+      }
+    },
+    {
+      "answer": "jeżozwierz",
+      "synonyms": [
+        "jeżozwierze"
+      ],
+      "image": "zdjecia/ssaki/636cc1c6552a.webp",
+      "credit": {
+        "author": "Quartl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hystrix_cristata_qtl1.jpg"
+      }
+    },
+    {
+      "answer": "szynszyla",
+      "synonyms": [
+        "szynszyle"
+      ],
+      "image": "zdjecia/ssaki/68b23e661963.webp",
+      "credit": {
+        "author": "Maxunbanned",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:YukiTheChinchilla_crop.jpg"
+      }
+    },
+    {
+      "answer": "świnka morska",
+      "synonyms": [
+        "świnki morskie",
+        "kawia"
+      ],
+      "image": "zdjecia/ssaki/c036f24a5201.webp",
+      "credit": {
+        "author": "Variraptor",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yoyocochondinde.JPG"
+      }
+    },
+    {
+      "answer": "fretka",
+      "synonyms": [
+        "fretki"
+      ],
+      "image": "zdjecia/ssaki/dd80f4c30180.webp",
+      "credit": {
+        "author": "Gilowyn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iltisfrettchen.jpg"
+      }
+    },
+    {
+      "answer": "myszoskoczek",
+      "synonyms": [
+        "myszoskoczki"
+      ],
+      "image": "zdjecia/ssaki/25f96d26bbd1.webp",
+      "credit": {
+        "author": "Alastair Rae from London, United Kingdom",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Meriones_unguiculatus_(wild).jpg"
+      }
+    },
+    {
+      "answer": "kret",
+      "synonyms": [
+        "krety"
+      ],
+      "image": "zdjecia/ssaki/bf02c196f4b2.webp",
+      "credit": {
+        "author": "Mick E. Talbot",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mr_Mole.jpg"
+      }
+    },
+    {
+      "answer": "lemur",
+      "synonyms": [
+        "lemury",
+        "lemur katta"
+      ],
+      "image": "zdjecia/ssaki/7277e2931c31.webp",
+      "credit": {
+        "author": "derivative work: Visionholder ( talk ) Lemur_walking.jpg : Twowells",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lemur_walking-2.jpg"
+      }
+    },
+    {
+      "answer": "orangutan",
+      "synonyms": [
+        "orangutany"
+      ],
+      "image": "zdjecia/ssaki/598fd93241bd.webp",
+      "credit": {
+        "author": "Yblieb",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Orangutan_at_Kuala_Lumpur_Zoo_-_Kuala_Lumpur,_Malaysia..JPG"
+      }
+    },
+    {
+      "answer": "gibon",
+      "synonyms": [
+        "gibony"
+      ],
+      "image": "zdjecia/ssaki/f5cc648e5c9d.webp",
+      "credit": {
+        "author": "User:MatthiasKabel",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Hylobates_lar_pair_of_white_and_black_01.jpg"
+      }
+    },
+    {
+      "answer": "mandryl",
+      "synonyms": [
+        "mandryle"
+      ],
+      "image": "zdjecia/ssaki/d6753128cc21.webp",
+      "credit": {
+        "author": "Katma0601",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg"
+      }
+    },
+    {
+      "answer": "pawian",
+      "synonyms": [
+        "pawiany"
+      ],
+      "image": "zdjecia/ssaki/5b9b8c4c0a43.webp",
+      "credit": {
+        "author": "Tumwinekenneth",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olive_baboon_bwindi_impenetrable_national_park.jpg"
+      }
+    },
+    {
+      "answer": "wyrak",
+      "synonyms": [
+        "wyraki"
+      ],
+      "image": "zdjecia/ssaki/17777bbb3802.webp",
+      "credit": {
+        "author": "Kok Leng Yeo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarsier_Hugs_Mossy_Branch.jpg"
+      }
+    },
+    {
+      "answer": "diabeł tasmański",
+      "synonyms": [
+        "diabły tasmańskie"
+      ],
+      "image": "zdjecia/ssaki/c038a1ffdfed.webp",
+      "credit": {
+        "author": "Wayne McLean ( jgritz ) Taken with Nikon D100.",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Tasdevil_large.jpg"
+      }
+    },
+    {
+      "answer": "wombat",
+      "synonyms": [
+        "wombaty"
+      ],
+      "image": "zdjecia/ssaki/12b2cb2f38e0.webp",
+      "credit": {
+        "author": "JJ Harrison ( jjharrison89@facebook.com )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg"
+      }
+    },
+    {
+      "answer": "walabia",
+      "synonyms": [
+        "walabie"
+      ],
+      "image": "zdjecia/ssaki/50628e031e81.webp",
+      "credit": {
+        "author": "Noodle snacks ( https://www.jjharrison.com.au/)Bennett's Wallaby)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Macropus_rufogriseus_rufogriseus_Bruny.jpg"
+      }
+    },
+    {
+      "answer": "dziobak",
+      "synonyms": [
+        "dziobaki"
+      ],
+      "image": "zdjecia/ssaki/32cc799578a4.webp",
+      "credit": {
+        "author": "John Lewin",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Platypus_by_Lewin.jpg"
+      }
+    },
+    {
+      "answer": "kolczatka",
+      "synonyms": [
+        "kolczatki"
+      ],
+      "image": "zdjecia/ssaki/1a2dab9b3d0a.webp",
+      "credit": {
+        "author": "KeresH",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Short-beaked_Echidna_Tasmania.jpg"
+      }
+    },
+    {
+      "answer": "opos",
+      "synonyms": [
+        "oposy"
+      ],
+      "image": "zdjecia/ssaki/20141da25165.webp",
+      "credit": {
+        "author": "Cody Pope",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Opossum_2.jpg"
+      }
+    },
+    {
+      "answer": "bizon",
+      "synonyms": [
+        "bizony"
+      ],
+      "image": "zdjecia/ssaki/0c569a0e391e.webp",
+      "credit": {
+        "author": "Donnie from WV, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bison_bison_009.jpg"
+      }
+    },
+    {
+      "answer": "bawół",
+      "synonyms": [
+        "bawoły",
+        "bawół afrykański"
+      ],
+      "image": "zdjecia/ssaki/666e1e1d8695.webp",
+      "credit": {
+        "author": "Paul M Rae",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:African_Buffalo.JPG"
+      }
+    },
+    {
+      "answer": "jak",
+      "synonyms": [
+        "jaki"
+      ],
+      "image": "zdjecia/ssaki/bc105df0825f.webp",
+      "credit": {
+        "author": "Dave Pape",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bos_grunniens_-_Syracuse_Zoo.jpg"
+      }
+    },
+    {
+      "answer": "antylopa gnu",
+      "synonyms": [
+        "gnu",
+        "antylopy gnu"
+      ],
+      "image": "zdjecia/ssaki/9ddee7131af0.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_wildebeest_(Connochaetes_taurinus_taurinus)_male_Namibia.jpg"
+      }
+    },
+    {
+      "answer": "gazela",
+      "synonyms": [
+        "gazele"
+      ],
+      "image": "zdjecia/ssaki/50bedd9e4f26.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg"
+      }
+    },
+    {
+      "answer": "oryks",
+      "synonyms": [
+        "oryksy"
+      ],
+      "image": "zdjecia/ssaki/64e0a8e98a2e.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gemsbok_(Oryx_gazella)_male.jpg"
+      }
+    },
+    {
+      "answer": "kozica",
+      "synonyms": [
+        "kozice"
+      ],
+      "image": "zdjecia/ssaki/c26e23f52495.webp",
+      "credit": {
+        "author": "Manfred Werner - Tsui",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:G%C3%A4mse_(Rupicapra_rupicapra)_Zoo_Salzburg_2014_g-crop.jpg"
+      }
+    },
+    {
+      "answer": "koziorożec",
+      "synonyms": [
+        "koziorożce"
+      ],
+      "image": "zdjecia/ssaki/529e1e7aaa27.webp",
+      "credit": {
+        "author": "Ibex73",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bouquetin_en_Vanoise,_%C3%A9t%C3%A9_2023_03.jpg"
+      }
+    },
+    {
+      "answer": "muflon",
+      "synonyms": [
+        "muflony"
+      ],
+      "image": "zdjecia/ssaki/43ec97aa891f.webp",
+      "credit": {
+        "author": "Jörg Hempel",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ovis_orientalis_LC0267.jpg"
+      }
+    },
+    {
+      "answer": "guziec",
+      "synonyms": [
+        "guźce"
+      ],
+      "image": "zdjecia/ssaki/478fa755d084.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nolan_warthog_(Phacochoerus_africanus_africanus).jpg"
+      }
+    },
+    {
+      "answer": "alpaka",
+      "synonyms": [
+        "alpaki"
+      ],
+      "image": "zdjecia/ssaki/3c61e0b597db.webp",
+      "credit": {
+        "author": "KKPCW",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alpaca_in_Higashiyama_Zoo_-_1.jpg"
+      }
+    },
+    {
+      "answer": "piżmowół",
+      "synonyms": [
+        "piżmowoły",
+        "wół piżmowy"
+      ],
+      "image": "zdjecia/ssaki/0af901422a32.webp",
+      "credit": {
+        "author": "Quartl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ovibos_moschatus_qtl3.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "id": "sery",
+  "name": "Pieczywo, sery i makarony",
+  "items": [
+    {
+      "answer": "chleb żytni",
+      "synonyms": [
+        "chleb na zakwasie",
+        "bochenek chleba"
+      ],
+      "image": "zdjecia/sery/09bfcabe8828.webp",
+      "credit": {
+        "author": "Fæ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Home_made_sourdough_cob.jpg"
+      }
+    },
+    {
+      "answer": "chleb tostowy",
+      "synonyms": [
+        "tosty",
+        "tost",
+        "grzanka"
+      ],
+      "image": "zdjecia/sery/58c12823e031.webp",
+      "credit": {
+        "author": "Rainer Z ...",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Toast-2.jpg"
+      }
+    },
+    {
+      "answer": "chałka",
+      "synonyms": [
+        "chałki"
+      ],
+      "image": "zdjecia/sery/7dede27eddd0.webp",
+      "credit": {
+        "author": "Aviv Hod",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"
+      }
+    },
+    {
+      "answer": "bajgiel",
+      "synonyms": [
+        "bajgle"
+      ],
+      "image": "zdjecia/sery/bc784b93a0f7.webp",
+      "credit": {
+        "author": "Shisma",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg"
+      }
+    },
+    {
+      "answer": "pita",
+      "synonyms": [
+        "chlebek pita",
+        "pity"
+      ],
+      "image": "zdjecia/sery/addb748a62eb.webp",
+      "credit": {
+        "author": "fugzu",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pita_Flatbread.jpg"
+      }
+    },
+    {
+      "answer": "ciabatta",
+      "synonyms": [
+        "ciabaty"
+      ],
+      "image": "zdjecia/sery/bdf25c0ff1d9.webp",
+      "credit": {
+        "author": "Pohled 111",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ciabatta_klasick%C3%A1_nebo_s_olivou_na_%C5%99ezu_09.jpg"
+      }
+    },
+    {
+      "answer": "focaccia",
+      "synonyms": [
+        "fokaczia"
+      ],
+      "image": "zdjecia/sery/100329931f94.webp",
+      "credit": {
+        "author": "J.P.Lon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Focaccia-erbe-olive.jpg"
+      }
+    },
+    {
+      "answer": "pumpernikiel",
+      "synonyms": [
+        "pumpernikle"
+      ],
+      "image": "zdjecia/sery/563e6f91d9d1.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pumpernickel.jpg"
+      }
+    },
+    {
+      "answer": "obwarzanek",
+      "synonyms": [
+        "obwarzanki",
+        "obwarzanek krakowski"
+      ],
+      "image": "zdjecia/sery/2947958e1a35.webp",
+      "credit": {
+        "author": "Manuel",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Obwarzanek_mak.jpg"
+      }
+    },
+    {
+      "answer": "tortilla pszenna",
+      "synonyms": [
+        "tortilla",
+        "tortille"
+      ],
+      "image": "zdjecia/sery/a93da7cc0739.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:NCI_flour_tortillas.jpg"
+      }
+    },
+    {
+      "answer": "maca",
+      "synonyms": [
+        "mace"
+      ],
+      "image": "zdjecia/sery/a7c4ab231dbd.webp",
+      "credit": {
+        "author": "Photo Claude TRUONG-NGOC",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Matzot_Ren%C3%A9_Neymann_Wasselonne_avril_2014.jpg"
+      }
+    },
+    {
+      "answer": "paluszki chlebowe",
+      "synonyms": [
+        "grissini",
+        "paluszki"
+      ],
+      "image": "zdjecia/sery/2bfbf9b4779c.webp",
+      "credit": {
+        "author": "Sander van der Wel from Netherlands",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Soepstengels_(3871017999).jpg"
+      }
+    },
+    {
+      "answer": "krakersy",
+      "synonyms": [
+        "krakers"
+      ],
+      "image": "zdjecia/sery/60b531919d9d.webp",
+      "credit": {
+        "author": "Rainer Z ...",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cracker-1.jpg"
+      }
+    },
+    {
+      "answer": "pieczywo chrupkie",
+      "synonyms": [
+        "chrupkie pieczywo"
+      ],
+      "image": "zdjecia/sery/1a80f5da1c4d.webp",
+      "credit": {
+        "author": "MatthiasKabel at German Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Knaeckebrot.jpg"
+      }
+    },
+    {
+      "answer": "ciasto francuskie",
+      "synonyms": [
+        "francuskie ciasto"
+      ],
+      "image": "zdjecia/sery/ea69b0aa0252.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pate_feuilletee.jpg"
+      }
+    },
+    {
+      "answer": "drożdże",
+      "synonyms": [
+        "kostka drożdży"
+      ],
+      "image": "zdjecia/sery/7f2758a9f75d.webp",
+      "credit": {
+        "author": "Hellahulla",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Compressed_fresh_yeast_-_1.jpg"
+      }
+    },
+    {
+      "answer": "mąka",
+      "synonyms": [
+        "mąki"
+      ],
+      "image": "zdjecia/sery/b3e92c2e9425.webp",
+      "credit": {
+        "author": "Nga Ahorangi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atta_flour.jpg"
+      }
+    },
+    {
+      "answer": "ser pleśniowy",
+      "synonyms": [
+        "roquefort",
+        "ser z pleśnią",
+        "gorgonzola"
+      ],
+      "image": "zdjecia/sery/c7a4161ab684.webp",
+      "credit": {
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Roquefort_-_20150417_-_003.jpg"
+      }
+    },
+    {
+      "answer": "camembert",
+      "synonyms": [
+        "kamember",
+        "brie",
+        "ser brie",
+        "ser pleśniowy biały"
+      ],
+      "image": "zdjecia/sery/e92f02b4c547.webp",
+      "credit": {
+        "author": "Number55",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Camembert_piemontese.jpg"
+      }
+    },
+    {
+      "answer": "mozzarella",
+      "synonyms": [
+        "mocarela"
+      ],
+      "image": "zdjecia/sery/3e3945e33f06.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala2.jpg"
+      }
+    },
+    {
+      "answer": "parmezan",
+      "synonyms": [
+        "parmezany"
+      ],
+      "image": "zdjecia/sery/b1575c5c3a6f.webp",
+      "credit": {
+        "author": "Sinikka Halme",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parmigiano-Reggiano_at_Eataly_in_Stockholm.jpg"
+      }
+    },
+    {
+      "answer": "ementaler",
+      "synonyms": [
+        "ser z dziurami",
+        "ser szwajcarski"
+      ],
+      "image": "zdjecia/sery/09a53e4eede3.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Emmental_(fromage)_01.jpg"
+      }
+    },
+    {
+      "answer": "gouda",
+      "synonyms": [
+        "ser gouda"
+      ],
+      "image": "zdjecia/sery/e4a3ae7e1d1a.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Alpha.prim~commonswiki assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Chesses_gouda_affinage.JPG"
+      }
+    },
+    {
+      "answer": "edamski",
+      "synonyms": [
+        "ser edamski",
+        "edam"
+      ],
+      "image": "zdjecia/sery/a059339cf3cf.webp",
+      "credit": {
+        "author": "Yvwv",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:SmallEdamCheese.jpg"
+      }
+    },
+    {
+      "answer": "cheddar",
+      "synonyms": [
+        "czedar"
+      ],
+      "image": "zdjecia/sery/d5ee9d4cdec3.webp",
+      "credit": {
+        "author": "Superbass",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022-05-11-Cheddar-.jpg"
+      }
+    },
+    {
+      "answer": "feta",
+      "synonyms": [
+        "ser feta"
+      ],
+      "image": "zdjecia/sery/5acc5f8e4d5f.webp",
+      "credit": {
+        "author": "Martula13",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Feta_siers.JPG"
+      }
+    },
+    {
+      "answer": "halloumi",
+      "synonyms": [
+        "ser halloumi",
+        "haloumi"
+      ],
+      "image": "zdjecia/sery/dbe4d9061ec0.webp",
+      "credit": {
+        "author": "Anatoliy Smaga",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grilled_haloumi_cheese_in_Cyprus.JPG"
+      }
+    },
+    {
+      "answer": "twaróg",
+      "synonyms": [
+        "twarożek",
+        "ser biały"
+      ],
+      "image": "zdjecia/sery/aab086654049.webp",
+      "credit": {
+        "author": "SKopp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg"
+      }
+    },
+    {
+      "answer": "serek wiejski",
+      "synonyms": [
+        "serek ziarnisty"
+      ],
+      "image": "zdjecia/sery/4ffbf470e675.webp",
+      "credit": {
+        "author": "F ASTILY (T ALK )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cottagecheese200px.jpg"
+      }
+    },
+    {
+      "answer": "tofu",
+      "synonyms": [
+        "kostka tofu"
+      ],
+      "image": "zdjecia/sery/165e09b516e3.webp",
+      "credit": {
+        "author": "DryPot",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG"
+      }
+    },
+    {
+      "answer": "penne",
+      "synonyms": [
+        "makaron penne",
+        "rurki"
+      ],
+      "image": "zdjecia/sery/6299439949f9.webp",
+      "credit": {
+        "author": "Ragesoss",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Whole_wheat_penne,_cooked_and_uncooked.jpg"
+      }
+    },
+    {
+      "answer": "fusilli",
+      "synonyms": [
+        "makaron świderki",
+        "świderki"
+      ],
+      "image": "zdjecia/sery/9f4190943576.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Fusilli_bulk.jpg"
+      }
+    },
+    {
+      "answer": "farfalle",
+      "synonyms": [
+        "kokardki",
+        "makaron kokardki"
+      ],
+      "image": "zdjecia/sery/d14be958f8a9.webp",
+      "credit": {
+        "author": "Liveon001 © Travis K. Witt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Farfalle_Pasta.JPG"
+      }
+    },
+    {
+      "answer": "tagliatelle",
+      "synonyms": [
+        "makaron wstążki",
+        "wstążki"
+      ],
+      "image": "zdjecia/sery/b4223fbf3098.webp",
+      "credit": {
+        "author": "Joy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Making_a_better_homemade_pasta_-_16670047286.jpg"
+      }
+    },
+    {
+      "answer": "kolanka",
+      "synonyms": [
+        "makaron kolanka",
+        "macaroni"
+      ],
+      "image": "zdjecia/sery/61554ac3c476.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Macaroni_closeup.jpg"
+      }
+    },
+    {
+      "answer": "makaron ryżowy",
+      "synonyms": [
+        "nitki ryżowe"
+      ],
+      "image": "zdjecia/sery/4b471d65202a.webp",
+      "credit": {
+        "author": "Popo le Chien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rice_vermicelli.jpg"
+      }
+    },
+    {
+      "answer": "salami",
+      "synonyms": [
+        "kiełbasa salami"
+      ],
+      "image": "zdjecia/sery/93a054100aa1.webp",
+      "credit": {
+        "author": "André Karwath aka Aka",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Salami_aka.jpg"
+      }
+    },
+    {
+      "answer": "kabanosy",
+      "synonyms": [
+        "kabanos"
+      ],
+      "image": "zdjecia/sery/ad4a03e04954.webp",
+      "credit": {
+        "author": "Kuruni",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kabanos.jpg"
+      }
+    },
+    {
+      "answer": "prosciutto",
+      "synonyms": [
+        "szynka parmeńska"
+      ],
+      "image": "zdjecia/sery/3efff5755711.webp",
+      "credit": {
+        "author": "Benreis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Daniele_Schinken.JPG"
+      }
+    },
+    {
+      "answer": "chorizo",
+      "synonyms": [
+        "kiełbasa chorizo"
+      ],
+      "image": "zdjecia/sery/69da9fae3894.webp",
+      "credit": {
+        "author": "Asturnut ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palacioschorizo.jpg"
+      }
+    },
+    {
+      "answer": "mortadela",
+      "synonyms": [
+        "mortadele"
+      ],
+      "image": "zdjecia/sery/f449b9393f43.webp",
+      "credit": {
+        "author": "ehud",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mortadella.jpg"
+      }
+    },
+    {
+      "answer": "pasztet",
+      "synonyms": [
+        "pasztety"
+      ],
+      "image": "zdjecia/sery/290d1fdee32e.webp",
+      "credit": {
+        "author": "David Monniaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pates_p1150435.jpg"
+      }
+    },
+    {
+      "answer": "parówki",
+      "synonyms": [
+        "parówka"
+      ],
+      "image": "zdjecia/sery/e34352ac3d71.webp",
+      "credit": {
+        "author": "Dr. Bernd Gross",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Frankfurter_W%C3%BCrstchen_im_Joules_Bistro_Wien_1.JPG"
+      }
+    },
+    {
+      "answer": "kaszanka",
+      "synonyms": [
+        "kaszanki"
+      ],
+      "image": "zdjecia/sery/281cb44c3c2a.webp",
+      "credit": {
+        "author": "Pujanak",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Gruenkohl_mit_Pinkel.jpg"
+      }
+    },
+    {
+      "answer": "biała kiełbasa",
+      "synonyms": [
+        "kiełbasa biała"
+      ],
+      "image": "zdjecia/sery/1b2eb0d54706.webp",
+      "credit": {
+        "author": "Takeaway",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Weisswurst_Brezn_Senf.jpg"
+      }
+    },
+    {
+      "answer": "boczek",
+      "synonyms": [
+        "boczki"
+      ],
+      "image": "zdjecia/sery/ac9325654246.webp",
+      "credit": {
+        "author": "Rainer Zenz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schweinebauch-2.jpg"
+      }
+    },
+    {
+      "answer": "smalec",
+      "synonyms": [
+        "smalce"
+      ],
+      "image": "zdjecia/sery/a582c899617f.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Peter G Werner~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Homelard.jpg"
+      }
+    },
+    {
+      "answer": "oliwki",
+      "synonyms": [
+        "oliwka"
+      ],
+      "image": "zdjecia/sery/2b642e57c502.webp",
+      "credit": {
+        "author": "INRA DIST from France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olives_m%C3%A9lange_SIAL_2008_Cl_J_Weber02_(22754123917).jpg"
+      }
+    },
+    {
+      "answer": "ogórki kiszone",
+      "synonyms": [
+        "ogórek kiszony",
+        "ogórki"
+      ],
+      "image": "zdjecia/sery/7bd8ab22ff88.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Polish_style_pickled_cucumbers_IMGP0464.jpg"
+      }
+    },
+    {
+      "answer": "kiszona kapusta",
+      "synonyms": [
+        "kapusta kiszona"
+      ],
+      "image": "zdjecia/sery/240af4b25fa3.webp",
+      "credit": {
+        "author": "Bdubay",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sauerkraut_Jar.jpg"
+      }
+    },
+    {
+      "answer": "dżem",
+      "synonyms": [
+        "dżemy",
+        "konfitura"
+      ],
+      "image": "zdjecia/sery/f446084b11a1.webp",
+      "credit": {
+        "author": "Vl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Slatko_fragaria_vesca_sumske_jagode_woodland_strawberry_Vlasotince.jpg"
+      }
+    },
+    {
+      "answer": "masło orzechowe",
+      "synonyms": [
+        "masło z orzechów"
+      ],
+      "image": "zdjecia/sery/38f981a6c678.webp",
+      "credit": {
+        "author": "Famartin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+      }
+    },
+    {
+      "answer": "płatki kukurydziane",
+      "synonyms": [
+        "płatki śniadaniowe",
+        "płatki"
+      ],
+      "image": "zdjecia/sery/bf65ddf10335.webp",
+      "credit": {
+        "author": "GeoTrinity",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cornflakes_natur_2.jpg"
+      }
+    },
+    {
+      "answer": "owsianka",
+      "synonyms": [
+        "płatki owsiane"
+      ],
+      "image": "zdjecia/sery/c40c463742b8.webp",
+      "credit": {
+        "author": "Renee Comet (Photographer)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Oatmeal_(1).jpg"
+      }
+    },
+    {
+      "answer": "musli",
+      "synonyms": [
+        "granola"
+      ],
+      "image": "zdjecia/sery/ebb851f3e999.webp",
+      "credit": {
+        "author": "Luigi Chiesa",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muesli_texture.jpg"
+      }
+    }
+  ]
+}

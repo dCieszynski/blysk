@@ -1,0 +1,780 @@
+{
+  "id": "scena",
+  "name": "Taniec i scena",
+  "items": [
+    {
+      "answer": "balet",
+      "synonyms": [
+        "baletnica",
+        "tancerka baletowa"
+      ],
+      "image": "zdjecia/scena/13b6044acb56.webp",
+      "credit": {
+        "author": "Rick Dikeman",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowdance.jpg"
+      }
+    },
+    {
+      "answer": "baletki",
+      "synonyms": [
+        "baletka",
+        "puenty"
+      ],
+      "image": "zdjecia/scena/e256a741329b.webp",
+      "credit": {
+        "author": "Ballett-Wiki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spitzenschuhe_neu.jpg"
+      }
+    },
+    {
+      "answer": "tutu",
+      "synonyms": [
+        "spódniczka baletowa"
+      ],
+      "image": "zdjecia/scena/4d1731a7d2e2.webp",
+      "credit": {
+        "author": "Fanny Schertzer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chenxin_Liu_-_Don_Quichotte,_Kitri_-_Prix_de_Lausanne_2010-12.jpg"
+      }
+    },
+    {
+      "answer": "flamenco",
+      "synonyms": [
+        "tancerka flamenco"
+      ],
+      "image": "zdjecia/scena/966f5cfbf5c3.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flamenco_en_el_Palacio_Andaluz,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_02.JPG"
+      }
+    },
+    {
+      "answer": "tango",
+      "synonyms": [
+        "tango argentyńskie"
+      ],
+      "image": "zdjecia/scena/ddd050855974.webp",
+      "credit": {
+        "author": "Manticora87",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tango_Porte%C3%B1o.jpg"
+      }
+    },
+    {
+      "answer": "walc",
+      "synonyms": [
+        "walc wiedeński"
+      ],
+      "image": "zdjecia/scena/79f6ef474992.webp",
+      "credit": {
+        "author": "Sigismund von Dobschütz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tanzturnier_59.JPG"
+      }
+    },
+    {
+      "answer": "salsa",
+      "synonyms": [
+        "taniec salsa"
+      ],
+      "image": "zdjecia/scena/7f8a08ed52b3.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Salsa_dancing.jpg"
+      }
+    },
+    {
+      "answer": "breakdance",
+      "synonyms": [
+        "breakdancer"
+      ],
+      "image": "zdjecia/scena/a148fca6ad39.webp",
+      "credit": {
+        "author": "BugWarp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_(53).jpeg"
+      }
+    },
+    {
+      "answer": "stepowanie",
+      "synonyms": [
+        "step",
+        "stepy"
+      ],
+      "image": "zdjecia/scena/7e1ecd8396a7.webp",
+      "credit": {
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mark_Mendonca_%26_Upbeat_01.jpg"
+      }
+    },
+    {
+      "answer": "kankan",
+      "synonyms": [
+        "can can"
+      ],
+      "image": "zdjecia/scena/8a53f4e0cedd.webp",
+      "credit": {
+        "author": "Brendan from Vancouver , Canada",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Can_Can_-_Flickr_-_Dance_Photographer_-_Brendan_Lally.jpg"
+      }
+    },
+    {
+      "answer": "taniec brzucha",
+      "synonyms": [
+        "tancerka brzucha"
+      ],
+      "image": "zdjecia/scena/ee5af192d3f3.webp",
+      "credit": {
+        "author": "Dan Lundberg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20111110_Egypt_0421_Cairo_dinner_cruise_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "taniec irlandzki",
+      "synonyms": [
+        "irlandzki taniec"
+      ],
+      "image": "zdjecia/scena/778f76dfc3ef.webp",
+      "credit": {
+        "author": "John Benson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trinity_Academy_of_Irish_Dance.jpg"
+      }
+    },
+    {
+      "answer": "hula",
+      "synonyms": [
+        "taniec hula",
+        "hawajski taniec"
+      ],
+      "image": "zdjecia/scena/016109a3d67c.webp",
+      "credit": {
+        "author": "Ron Ardis",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg"
+      }
+    },
+    {
+      "answer": "taniec lwa",
+      "synonyms": [
+        "chiński lew"
+      ],
+      "image": "zdjecia/scena/d4d1b6d0c1ba.webp",
+      "credit": {
+        "author": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lion_dancers_performing_at_2008_SFIDBF_3.JPG"
+      }
+    },
+    {
+      "answer": "krakowiak",
+      "synonyms": [
+        "taniec krakowiak"
+      ],
+      "image": "zdjecia/scena/23f48f71b515.webp",
+      "credit": {
+        "author": "Silar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:02015_022.1_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Krakowiak%22.jpg"
+      }
+    },
+    {
+      "answer": "kozak",
+      "synonyms": [
+        "taniec kozacki",
+        "hopak"
+      ],
+      "image": "zdjecia/scena/7e8499f859ad.webp",
+      "credit": {
+        "author": "U.S. Army Europe Images",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rapid_Trident_2014_06.jpg"
+      }
+    },
+    {
+      "answer": "haka",
+      "synonyms": [
+        "taniec maorysów"
+      ],
+      "image": "zdjecia/scena/6d7e8a9b752d.webp",
+      "credit": {
+        "author": "Merrett, Joseph Jenner, 1816-1854.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:MaoriWardanceKahuroa.jpg"
+      }
+    },
+    {
+      "answer": "łyżwiarstwo figurowe",
+      "synonyms": [
+        "taniec na lodzie"
+      ],
+      "image": "zdjecia/scena/be20315ab4ad.webp",
+      "credit": {
+        "author": "Uwe Langer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:DenkovaStavyski_1.jpg"
+      }
+    },
+    {
+      "answer": "cheerleaderka",
+      "synonyms": [
+        "cheerleaderki"
+      ],
+      "image": "zdjecia/scena/ea90ba95a35e.webp",
+      "credit": {
+        "author": "SD Dirk from San Diego, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iowa_State_Cyclones_Cheerleaders_-_22_Oct._2011.jpg"
+      }
+    },
+    {
+      "answer": "taniec na rurze",
+      "synonyms": [
+        "rura do tańca",
+        "pole dance"
+      ],
+      "image": "zdjecia/scena/1c839531a106.webp",
+      "credit": {
+        "author": "Polenastics",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JustShootMe-337.jpg"
+      }
+    },
+    {
+      "answer": "opera",
+      "synonyms": [
+        "śpiewak operowy",
+        "sala operowa"
+      ],
+      "image": "zdjecia/scena/eaef3568690a.webp",
+      "credit": {
+        "author": "Jaakko H.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Macbeth_applause_at_Savonlinna_Opera_festival_in_2007_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "orkiestra",
+      "synonyms": [
+        "orkiestra symfoniczna"
+      ],
+      "image": "zdjecia/scena/155fe8826a20.webp",
+      "credit": {
+        "author": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg"
+      }
+    },
+    {
+      "answer": "kwartet smyczkowy",
+      "synonyms": [
+        "kwartet"
+      ],
+      "image": "zdjecia/scena/0ccbab8b4f06.webp",
+      "credit": {
+        "author": "Estonian Foreign Ministry",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallinn_String_Quartet_in_Tel_Aviv.jpg"
+      }
+    },
+    {
+      "answer": "chór",
+      "synonyms": [
+        "chóry"
+      ],
+      "image": "zdjecia/scena/279720039773.webp",
+      "credit": {
+        "author": "Lear 21",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sing-Akademie_12.jpg"
+      }
+    },
+    {
+      "answer": "orkiestra dęta",
+      "synonyms": [
+        "orkiestra marszowa"
+      ],
+      "image": "zdjecia/scena/248b05d3064b.webp",
+      "credit": {
+        "author": "Staff Sgt. Torin Olsen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:West_Point_Band_Army_vs_N_Illinois_Review.jpg"
+      }
+    },
+    {
+      "answer": "dj",
+      "synonyms": [
+        "didżej",
+        "konsoleta"
+      ],
+      "image": "zdjecia/scena/486f6aa14870.webp",
+      "credit": {
+        "author": "AliceBoomer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nail_wyst%C4%99puj%C4%85cy_na_%C5%BCywo_podczas_festiwalu_w_Mys%C5%82owicach_(28.03.2015).jpg"
+      }
+    },
+    {
+      "answer": "karaoke",
+      "synonyms": [
+        "śpiewanie karaoke"
+      ],
+      "image": "zdjecia/scena/f7875172775c.webp",
+      "credit": {
+        "author": "Arupdiary",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rob_Leslie-Carter.JPG"
+      }
+    },
+    {
+      "answer": "didgeridoo",
+      "synonyms": [
+        "granie na didgeridoo"
+      ],
+      "image": "zdjecia/scena/b03a2f795c99.webp",
+      "credit": {
+        "author": "-jkb-",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Didgeridoo_player.jpg"
+      }
+    },
+    {
+      "answer": "katarynka",
+      "synonyms": [
+        "katarynki",
+        "kataryniarz"
+      ],
+      "image": "zdjecia/scena/da153c70908d.webp",
+      "credit": {
+        "author": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Austrian_BarrelOrgan.jpg"
+      }
+    },
+    {
+      "answer": "pozytywka",
+      "synonyms": [
+        "pozytywki"
+      ],
+      "image": "zdjecia/scena/cec0ee84d804.webp",
+      "credit": {
+        "author": "myself ( User:Piotrus )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Biecz_muzeum_regionalne_071.JPG"
+      }
+    },
+    {
+      "answer": "szafa grająca",
+      "synonyms": [
+        "szafy grające"
+      ],
+      "image": "zdjecia/scena/7682a3a47015.webp",
+      "credit": {
+        "author": "Frederic Pasteleurs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dscn2823-Wurlitzer-3500-Zodiac-On.jpg"
+      }
+    },
+    {
+      "answer": "nuty",
+      "synonyms": [
+        "zapis nutowy",
+        "partytura"
+      ],
+      "image": "zdjecia/scena/fab7824d0f61.webp",
+      "credit": {
+        "author": "Alexander Borodin",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Prince_Igor_Full_score_01.jpg"
+      }
+    },
+    {
+      "answer": "metronom",
+      "synonyms": [
+        "metronomy"
+      ],
+      "image": "zdjecia/scena/ce0fd5240b07.webp",
+      "credit": {
+        "author": "Paco from Badajoz, España",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wittner_metronome.jpg"
+      }
+    },
+    {
+      "answer": "pulpit na nuty",
+      "synonyms": [
+        "pulpit"
+      ],
+      "image": "zdjecia/scena/3e5fed4f6e05.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Stojak_na_nuty.jpg"
+      }
+    },
+    {
+      "answer": "batuta",
+      "synonyms": [
+        "batuty"
+      ],
+      "image": "zdjecia/scena/2abfb2a46a68.webp",
+      "credit": {
+        "author": "Tirithel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Batuta_20120227.jpg"
+      }
+    },
+    {
+      "answer": "kamerton",
+      "synonyms": [
+        "kamertony"
+      ],
+      "image": "zdjecia/scena/e29f83dba466.webp",
+      "credit": {
+        "author": "Édouard Hue ( User:EdouardHue )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diapason_Wittner_%C3%A0_branches_carr%C3%A9es_%C3%A0_440_Hz.jpg"
+      }
+    },
+    {
+      "answer": "mikser dźwięku",
+      "synonyms": [
+        "konsola mikserska",
+        "mikser"
+      ],
+      "image": "zdjecia/scena/50b4c9c9d9cd.webp",
+      "credit": {
+        "author": "Rodrigo César",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mixing_console.jpg"
+      }
+    },
+    {
+      "answer": "wzmacniacz gitarowy",
+      "synonyms": [
+        "wzmacniacz"
+      ],
+      "image": "zdjecia/scena/0a7fa4a9bad4.webp",
+      "credit": {
+        "author": "Salvador Calyso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JesseNabers-6_crop.jpg"
+      }
+    },
+    {
+      "answer": "reflektor sceniczny",
+      "synonyms": [
+        "reflektor",
+        "reflektory"
+      ],
+      "image": "zdjecia/scena/957728fca2c1.webp",
+      "credit": {
+        "author": "Krzysztof Popławski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spi%C4%99ty_-_24_Ostr%C3%B3da_Reggae_Festival_2025,_Scena_w_Amfiteatrze,_KsP_089.jpg"
+      }
+    },
+    {
+      "answer": "scena",
+      "synonyms": [
+        "scena teatralna"
+      ],
+      "image": "zdjecia/scena/e9c15813a8d6.webp",
+      "credit": {
+        "author": "Mack Male from Edmonton, AB, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Alexandra_Stage.jpg"
+      }
+    },
+    {
+      "answer": "loża teatralna",
+      "synonyms": [
+        "loża",
+        "loże"
+      ],
+      "image": "zdjecia/scena/180df91892fb.webp",
+      "credit": {
+        "author": "scarletgreen from Japan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Balcon_et_loges_de_c%C3%B4t%C3%A9_de_l%27op%C3%A9ra_Garnier.jpg"
+      }
+    },
+    {
+      "answer": "amfiteatr",
+      "synonyms": [
+        "amfiteatry"
+      ],
+      "image": "zdjecia/scena/dee89f1b7692.webp",
+      "credit": {
+        "author": "Jeroen Komen from Utrecht, Netherlands",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_new_old_amphitheater_in_Pula_Istria_(19629095974).jpg"
+      }
+    },
+    {
+      "answer": "teatr lalek",
+      "synonyms": [
+        "teatrzyk lalek",
+        "kukiełki"
+      ],
+      "image": "zdjecia/scena/aa1fdc395999.webp",
+      "credit": {
+        "author": "ALoan at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Swanage_Punch_%26_Judy.JPG"
+      }
+    },
+    {
+      "answer": "teatr cieni",
+      "synonyms": [
+        "teatrzyk cieni"
+      ],
+      "image": "zdjecia/scena/dc27db7e2ed5.webp",
+      "credit": {
+        "author": "Paul-shy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_shadow_play_at_Wat_Khanon_Temple_003.jpg"
+      }
+    },
+    {
+      "answer": "gejsza",
+      "synonyms": [
+        "gejsze"
+      ],
+      "image": "zdjecia/scena/d93c0fde13b5.webp",
+      "credit": {
+        "author": "Jon Rawlinson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Geisha_dance.jpg"
+      }
+    },
+    {
+      "answer": "mim",
+      "synonyms": [
+        "mimowie",
+        "pantomima"
+      ],
+      "image": "zdjecia/scena/87fe23b276e8.webp",
+      "credit": {
+        "author": "Otto-muell ( Diskussion ) 11:45, 16. Okt. 2017 (CEST)",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pablo_Zibes_Pantomime.jpg"
+      }
+    },
+    {
+      "answer": "brzuchomówca",
+      "synonyms": [
+        "brzuchomówcy"
+      ],
+      "image": "zdjecia/scena/ad989ee11bc6.webp",
+      "credit": {
+        "author": "Bengt Nyman",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zillah_%26_Totte_i_Vaxholm_2009.jpg"
+      }
+    },
+    {
+      "answer": "połykacz ognia",
+      "synonyms": [
+        "plucie ogniem",
+        "taniec z ogniem"
+      ],
+      "image": "zdjecia/scena/adeaa7b9b93c.webp",
+      "credit": {
+        "author": "Aoxfordca",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_Eater_Performing_Dragons_Breath_Trick.jpg"
+      }
+    },
+    {
+      "answer": "trapez cyrkowy",
+      "synonyms": [
+        "trapez",
+        "akrobaci na trapezie"
+      ],
+      "image": "zdjecia/scena/972a521eab84.webp",
+      "credit": {
+        "author": "NeoUrfahraner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Theaker_von_ziarno_20050722_closeup.jpg"
+      }
+    },
+    {
+      "answer": "monocykl",
+      "synonyms": [
+        "monocykle"
+      ],
+      "image": "zdjecia/scena/2b7fe97d3bc1.webp",
+      "credit": {
+        "author": "BuckyB89",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jamesunicycle.jpg"
+      }
+    },
+    {
+      "answer": "szczudła",
+      "synonyms": [
+        "szczudlarz",
+        "szczudlarze"
+      ],
+      "image": "zdjecia/scena/3f2d754b0033.webp",
+      "credit": {
+        "author": "WAVRIK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ethiopia_Banna_tribe_kids.jpg"
+      }
+    },
+    {
+      "answer": "klaps filmowy",
+      "synonyms": [
+        "klaps"
+      ],
+      "image": "zdjecia/scena/2b9e48a54312.webp",
+      "credit": {
+        "author": "Mattbr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg"
+      }
+    },
+    {
+      "answer": "kamera filmowa",
+      "synonyms": [
+        "kamera"
+      ],
+      "image": "zdjecia/scena/655f0ffdbffc.webp",
+      "credit": {
+        "author": "Joe Haupt from USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vintage_Bell_%26_Howell_Focus-Matic_671_XL_Super_8_Zoom_Movie_Camera,_Made_In_Japan,_Circa_1973_(27938881080).jpg"
+      }
+    },
+    {
+      "answer": "rolka filmu",
+      "synonyms": [
+        "taśma filmowa",
+        "klisza"
+      ],
+      "image": "zdjecia/scena/4e8eafddab5a.webp",
+      "credit": {
+        "author": "Bart Everson from New Orleans, Louisiana, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Film_strip.jpg"
+      }
+    },
+    {
+      "answer": "kino samochodowe",
+      "synonyms": [
+        "kino plenerowe"
+      ],
+      "image": "zdjecia/scena/97330b006948.webp",
+      "credit": {
+        "author": "Popie ( de:Benutzer:Popie )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Autokino_gravenbruch.jpg"
+      }
+    },
+    {
+      "answer": "czerwony dywan",
+      "synonyms": [
+        "gala"
+      ],
+      "image": "zdjecia/scena/04de4a13c2ef.webp",
+      "credit": {
+        "author": "David Shankbone",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_red_carpet_at_Tribeca_Film_Festival_by_David_Shankbone.jpg"
+      }
+    },
+    {
+      "answer": "bilet",
+      "synonyms": [
+        "bilety"
+      ],
+      "image": "zdjecia/scena/ba4128538b6c.webp",
+      "credit": {
+        "author": "Andreas -horn- Hornig",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ticket_(unseparated)_Kurkino-Berchtesgaden.JPG"
+      }
+    },
+    {
+      "answer": "żywy pomnik",
+      "synonyms": [
+        "żywa rzeźba",
+        "żywe posągi"
+      ],
+      "image": "zdjecia/scena/bb5f848c1282.webp",
+      "credit": {
+        "author": "Acgenerator",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Copper_Cowboy_living_statue.jpg"
+      }
+    }
+  ]
+}

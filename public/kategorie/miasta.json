@@ -1,0 +1,631 @@
+{
+  "id": "miasta",
+  "name": "Miasta świata",
+  "items": [
+    {
+      "answer": "paryż",
+      "synonyms": [
+        "stolica francji"
+      ],
+      "image": "zdjecia/miasta/8a9436363c27.webp",
+      "credit": {
+        "author": "Yann Caradec from Paris, France",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg"
+      }
+    },
+    {
+      "answer": "londyn",
+      "synonyms": [
+        "stolica anglii"
+      ],
+      "image": "zdjecia/miasta/af8fe0cf02fe.webp",
+      "credit": {
+        "author": "Ilya Grigorik",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg"
+      }
+    },
+    {
+      "answer": "rzym",
+      "synonyms": [
+        "wieczne miasto"
+      ],
+      "image": "zdjecia/miasta/019430bfe384.webp",
+      "credit": {
+        "author": "Anil Öztas",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg"
+      }
+    },
+    {
+      "answer": "wenecja",
+      "synonyms": [
+        "miasto na wodzie"
+      ],
+      "image": "zdjecia/miasta/4a072c0bd664.webp",
+      "credit": {
+        "author": "collection by DanieleDF1995 ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Collage_Venezia.jpg"
+      }
+    },
+    {
+      "answer": "florencja",
+      "synonyms": [
+        "firenze"
+      ],
+      "image": "zdjecia/miasta/9252165f943b.webp",
+      "credit": {
+        "author": "Giorgio Galeotti",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg"
+      }
+    },
+    {
+      "answer": "barcelona",
+      "synonyms": [
+        "barca"
+      ],
+      "image": "zdjecia/miasta/1fb979bcfe0a.webp",
+      "credit": {
+        "author": "Frank Müller, User:Germanramos , Adrià García, User:Johannes Kern , User:Freepenguin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barcelona_collage.JPG"
+      }
+    },
+    {
+      "answer": "lizbona",
+      "synonyms": [
+        "stolica portugalii"
+      ],
+      "image": "zdjecia/miasta/ac6f340ad587.webp",
+      "credit": {
+        "author": "Deensel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "porto",
+      "synonyms": [
+        "miasto porto"
+      ],
+      "image": "zdjecia/miasta/b0e7621b9afc.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG"
+      }
+    },
+    {
+      "answer": "berlin",
+      "synonyms": [
+        "stolica niemiec"
+      ],
+      "image": "zdjecia/miasta/73fbfdce8d71.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cityscape_Berlin.jpg"
+      }
+    },
+    {
+      "answer": "monachium",
+      "synonyms": [
+        "munchen"
+      ],
+      "image": "zdjecia/miasta/941281bb44ac.webp",
+      "credit": {
+        "author": "Martin Falbisoner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG"
+      }
+    },
+    {
+      "answer": "wiedeń",
+      "synonyms": [
+        "stolica austrii"
+      ],
+      "image": "zdjecia/miasta/7def0f28dc51.webp",
+      "credit": {
+        "author": "Domser",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Collage_von_Wien.jpg"
+      }
+    },
+    {
+      "answer": "salzburg",
+      "synonyms": [
+        "miasto mozarta"
+      ],
+      "image": "zdjecia/miasta/932d4e94de3a.webp",
+      "credit": {
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_vom_M%C3%B6nchsberg.jpg"
+      }
+    },
+    {
+      "answer": "praga",
+      "synonyms": [
+        "stolica czech"
+      ],
+      "image": "zdjecia/miasta/2ce9ed72d37f.webp",
+      "credit": {
+        "author": "Deror_avi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pet%C5%99%C3%ADn_Tower_View_IMG_3020.JPG"
+      }
+    },
+    {
+      "answer": "budapeszt",
+      "synonyms": [
+        "stolica węgier"
+      ],
+      "image": "zdjecia/miasta/d71963b387bc.webp",
+      "credit": {
+        "author": "Thomas Depenbusch (Depi) from Cologne, Germany",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Hungary_(explored)_(14995308504).jpg"
+      }
+    },
+    {
+      "answer": "amsterdam",
+      "synonyms": [
+        "stolica holandii"
+      ],
+      "image": "zdjecia/miasta/e43c94a9e93d.webp",
+      "credit": {
+        "author": "Massimo Catarinella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KeizersgrachtReguliersgrachtAmsterdam.jpg"
+      }
+    },
+    {
+      "answer": "bruksela",
+      "synonyms": [
+        "stolica belgii"
+      ],
+      "image": "zdjecia/miasta/2501be85451f.webp",
+      "credit": {
+        "author": "Horst J. Meuter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atomium,_Br%C3%BCssel_2.jpg"
+      }
+    },
+    {
+      "answer": "ateny",
+      "synonyms": [
+        "stolica grecji"
+      ],
+      "image": "zdjecia/miasta/2ad824a51016.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Akropolis_2015.jpg"
+      }
+    },
+    {
+      "answer": "dubrownik",
+      "synonyms": [
+        "dubrovnik"
+      ],
+      "image": "zdjecia/miasta/0ea4669d89f7.webp",
+      "credit": {
+        "author": "Zysko serhii",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg"
+      }
+    },
+    {
+      "answer": "stambuł",
+      "synonyms": [
+        "istambuł"
+      ],
+      "image": "zdjecia/miasta/dc790282d72a.webp",
+      "credit": {
+        "author": "Hunanuk",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"
+      }
+    },
+    {
+      "answer": "moskwa",
+      "synonyms": [
+        "stolica rosji"
+      ],
+      "image": "zdjecia/miasta/141971df9cf1.webp",
+      "credit": {
+        "author": "U.S. Department of State",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg"
+      }
+    },
+    {
+      "answer": "kair",
+      "synonyms": [
+        "stolica egiptu"
+      ],
+      "image": "zdjecia/miasta/7397bb9c352f.webp",
+      "credit": {
+        "author": "سها القاضي",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cairo%E2%80%99s_Qasr_El_Nil_Bridge.jpg"
+      }
+    },
+    {
+      "answer": "marrakesz",
+      "synonyms": [
+        "marakesz"
+      ],
+      "image": "zdjecia/miasta/46cbb2e33f55.webp",
+      "credit": {
+        "author": "Donar Reiskoffer",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna,_evening.JPG"
+      }
+    },
+    {
+      "answer": "kapsztad",
+      "synonyms": [
+        "cape town"
+      ],
+      "image": "zdjecia/miasta/fa74da576bf1.webp",
+      "credit": {
+        "author": "HPBotha",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape-town-port-boats.jpg"
+      }
+    },
+    {
+      "answer": "dubaj",
+      "synonyms": [
+        "dubai"
+      ],
+      "image": "zdjecia/miasta/af0763a478f4.webp",
+      "credit": {
+        "author": "Tim Reckmann from Hamm, Deutschland",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg"
+      }
+    },
+    {
+      "answer": "jerozolima",
+      "synonyms": [
+        "jeruzalem"
+      ],
+      "image": "zdjecia/miasta/b1f4d0a1ceea.webp",
+      "credit": {
+        "author": "askii",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "nowy jork",
+      "synonyms": [
+        "new york",
+        "manhattan"
+      ],
+      "image": "zdjecia/miasta/d4861057aa1c.webp",
+      "credit": {
+        "author": "Fred Hsu on en.wikipedia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "san francisco",
+      "synonyms": [
+        "san fran"
+      ],
+      "image": "zdjecia/miasta/e82fe2b2dd0f.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+      }
+    },
+    {
+      "answer": "los angeles",
+      "synonyms": [
+        "hollywood"
+      ],
+      "image": "zdjecia/miasta/e09d83cea5bd.webp",
+      "credit": {
+        "author": "Alek Leckszas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_with_Mount_Baldy.jpg"
+      }
+    },
+    {
+      "answer": "las vegas",
+      "synonyms": [
+        "vegas"
+      ],
+      "image": "zdjecia/miasta/02c0e631ba95.webp",
+      "credit": {
+        "author": "Eric Kilby",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Center_Strip_Before_Sunrise.jpg"
+      }
+    },
+    {
+      "answer": "chicago",
+      "synonyms": [
+        "miasto chicago"
+      ],
+      "image": "zdjecia/miasta/7256e913a469.webp",
+      "credit": {
+        "author": "File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg"
+      }
+    },
+    {
+      "answer": "waszyngton",
+      "synonyms": [
+        "washington"
+      ],
+      "image": "zdjecia/miasta/962056b3b96c.webp",
+      "credit": {
+        "author": "Ralf Roletschek ( talk ) - Infos über Fahrräder auf fahrradmonteur.de Wikis in der Ausbildung",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg"
+      }
+    },
+    {
+      "answer": "toronto",
+      "synonyms": [
+        "miasto toronto"
+      ],
+      "image": "zdjecia/miasta/7c4d33ca17ed.webp",
+      "credit": {
+        "author": "Dillan Payne",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg"
+      }
+    },
+    {
+      "answer": "rio de janeiro",
+      "synonyms": [
+        "rio"
+      ],
+      "image": "zdjecia/miasta/00651440a355.webp",
+      "credit": {
+        "author": "Rafael Rabello de Barros",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg"
+      }
+    },
+    {
+      "answer": "hawana",
+      "synonyms": [
+        "stolica kuby"
+      ],
+      "image": "zdjecia/miasta/db65edf75938.webp",
+      "credit": {
+        "author": "Angelo Lucia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_la_Fuerza.jpg"
+      }
+    },
+    {
+      "answer": "buenos aires",
+      "synonyms": [
+        "stolica argentyny"
+      ],
+      "image": "zdjecia/miasta/1a5e0b4b54bd.webp",
+      "credit": {
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CABA_-_Avenida_9_de_Julio.jpg"
+      }
+    },
+    {
+      "answer": "tokio",
+      "synonyms": [
+        "stolica japonii"
+      ],
+      "image": "zdjecia/miasta/226bc008afe3.webp",
+      "credit": {
+        "author": "Morio",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg"
+      }
+    },
+    {
+      "answer": "kioto",
+      "synonyms": [
+        "kyoto"
+      ],
+      "image": "zdjecia/miasta/873a3e5ddc61.webp",
+      "credit": {
+        "author": "Martin Falbisoner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg"
+      }
+    },
+    {
+      "answer": "pekin",
+      "synonyms": [
+        "stolica chin"
+      ],
+      "image": "zdjecia/miasta/561308f71b37.webp",
+      "credit": {
+        "author": "Charlie fong 冯成",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg"
+      }
+    },
+    {
+      "answer": "szanghaj",
+      "synonyms": [
+        "shanghai"
+      ],
+      "image": "zdjecia/miasta/081d950cc7bd.webp",
+      "credit": {
+        "author": "MasaneMiyaPA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20191222%E9%99%86%E5%AE%B6%E5%98%B4.jpg"
+      }
+    },
+    {
+      "answer": "hongkong",
+      "synonyms": [
+        "miasto hongkong"
+      ],
+      "image": "zdjecia/miasta/06b893f19999.webp",
+      "credit": {
+        "author": "Mustang Joe",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_from_Victoria_Peak1.jpg"
+      }
+    },
+    {
+      "answer": "singapur",
+      "synonyms": [
+        "singapore"
+      ],
+      "image": "zdjecia/miasta/7b39f6d2e437.webp",
+      "credit": {
+        "author": "chenisyuan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1_singapore_city_skyline_dusk_panorama_2011.jpg"
+      }
+    },
+    {
+      "answer": "bangkok",
+      "synonyms": [
+        "stolica tajlandii"
+      ],
+      "image": "zdjecia/miasta/e0a885a411ac.webp",
+      "credit": {
+        "author": "Preecha.MJ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_of_buddha_or_Wat_Phra_Kaew_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "kuala lumpur",
+      "synonyms": [
+        "stolica malezji"
+      ],
+      "image": "zdjecia/miasta/5597054f6140.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:View_on_Petronas_Towers.JPG"
+      }
+    },
+    {
+      "answer": "sydney",
+      "synonyms": [
+        "miasto sydney"
+      ],
+      "image": "zdjecia/miasta/087ddce0455d.webp",
+      "credit": {
+        "author": "Benh LIEU SONG ( Flickr )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg"
+      }
+    },
+    {
+      "answer": "kraków",
+      "synonyms": [
+        "miasto kraków"
+      ],
+      "image": "zdjecia/miasta/9c005eaa113d.webp",
+      "credit": {
+        "author": "Andrzej Otrębski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg"
+      }
+    },
+    {
+      "answer": "warszawa",
+      "synonyms": [
+        "stolica polski"
+      ],
+      "image": "zdjecia/miasta/73e93ca683d6.webp",
+      "credit": {
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Castle_Square_(22346p).jpg"
+      }
+    },
+    {
+      "answer": "gdańsk",
+      "synonyms": [
+        "miasto gdańsk"
+      ],
+      "image": "zdjecia/miasta/9cdaec3eaf2f.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Calle_Dlugie_Pobrzeze,_Gdansk,_Polonia,_2013-05-20,_DD_05.jpg"
+      }
+    },
+    {
+      "answer": "wrocław",
+      "synonyms": [
+        "miasto wrocław"
+      ],
+      "image": "zdjecia/miasta/65bb38021284.webp",
+      "credit": {
+        "author": "User:Kolossos",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-Rathaus.jpg"
+      }
+    }
+  ]
+}

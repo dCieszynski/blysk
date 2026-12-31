@@ -1,0 +1,778 @@
+{
+  "id": "ogrod",
+  "name": "W ogrodzie",
+  "items": [
+    {
+      "answer": "altana",
+      "synonyms": [
+        "altany",
+        "altanka"
+      ],
+      "image": "zdjecia/ogrod/1c557fd461d6.webp",
+      "credit": {
+        "author": "Oleg Yu.Novikov",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%A0%D0%90%D0%9D,_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80._Moscow,_Russia._-_panoramio_-_Oleg_Yu.Novikov.jpg"
+      }
+    },
+    {
+      "answer": "pergola",
+      "synonyms": [
+        "pergole"
+      ],
+      "image": "zdjecia/ogrod/6374000c44b2.webp",
+      "credit": {
+        "author": "Daniel Case",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rose_Pergola_at_Kew_Gardens.jpg"
+      }
+    },
+    {
+      "answer": "taras",
+      "synonyms": [
+        "tarasy"
+      ],
+      "image": "zdjecia/ogrod/3ff0c5aafd80.webp",
+      "credit": {
+        "author": "Wiki B M",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Terrasa.jpg"
+      }
+    },
+    {
+      "answer": "oczko wodne",
+      "synonyms": [
+        "staw ogrodowy",
+        "staw"
+      ],
+      "image": "zdjecia/ogrod/2e10c3f89778.webp",
+      "credit": {
+        "author": "Nowis",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_pond_1.jpg"
+      }
+    },
+    {
+      "answer": "karmnik",
+      "synonyms": [
+        "karmniki",
+        "karmnik dla ptaków"
+      ],
+      "image": "zdjecia/ogrod/48b621dbb5ef.webp",
+      "credit": {
+        "author": "SPBer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vogelhaus.jpg"
+      }
+    },
+    {
+      "answer": "budka lęgowa",
+      "synonyms": [
+        "domek dla ptaków",
+        "budka dla ptaków"
+      ],
+      "image": "zdjecia/ogrod/70fce5bc8b5d.webp",
+      "credit": {
+        "author": "3268zauber",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nistkasten_mit_Marderschutz.JPG"
+      }
+    },
+    {
+      "answer": "poidełko dla ptaków",
+      "synonyms": [
+        "poidło",
+        "poidełko"
+      ],
+      "image": "zdjecia/ogrod/918239ab2847.webp",
+      "credit": {
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_080215-2865_Lonchura_oryzivora.jpg"
+      }
+    },
+    {
+      "answer": "hotel dla owadów",
+      "synonyms": [
+        "domek dla owadów"
+      ],
+      "image": "zdjecia/ogrod/5bb73d6f42ef.webp",
+      "credit": {
+        "author": "JackyM59",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abri_%C3%A0_insectes_de_l%27%C3%A9cole_de_Paillencourt.jpg"
+      }
+    },
+    {
+      "answer": "kompostownik",
+      "synonyms": [
+        "kompost"
+      ],
+      "image": "zdjecia/ogrod/ae6af934b183.webp",
+      "credit": {
+        "author": "Ksd5",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Compost_pile.JPG"
+      }
+    },
+    {
+      "answer": "zraszacz",
+      "synonyms": [
+        "zraszacze",
+        "spryskiwacz"
+      ],
+      "image": "zdjecia/ogrod/405edc0483c7.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ ) If you enjoy my work, and would like to see more, please subscribe to my profile on Facebook .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Impact_Sprinkler_Mechanism_2.jpg"
+      }
+    },
+    {
+      "answer": "wąż ogrodowy",
+      "synonyms": [
+        "węże ogrodowe",
+        "szlauch"
+      ],
+      "image": "zdjecia/ogrod/82745b0f8059.webp",
+      "credit": {
+        "author": "Nandhp",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_hose.jpg"
+      }
+    },
+    {
+      "answer": "doniczka",
+      "synonyms": [
+        "doniczki",
+        "donica"
+      ],
+      "image": "zdjecia/ogrod/ddd0045cfba1.webp",
+      "credit": {
+        "author": "Arch. Attilio Mileto - attilio.mileto@florero.net",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Meillandine%22_Rose_in_clay_pot.jpg"
+      }
+    },
+    {
+      "answer": "skrzynka na kwiaty",
+      "synonyms": [
+        "skrzynka balkonowa",
+        "skrzynki na kwiaty"
+      ],
+      "image": "zdjecia/ogrod/036ef3f6ba35.webp",
+      "credit": {
+        "author": "RJ Matthews",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:My_favorite_window_box_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "rabata kwiatowa",
+      "synonyms": [
+        "rabata",
+        "klomb"
+      ],
+      "image": "zdjecia/ogrod/5a003c8dc570.webp",
+      "credit": {
+        "author": "Rept0n1x",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flower_garden,_Botanic_Gardens,_Churchtown_2.JPG"
+      }
+    },
+    {
+      "answer": "żywopłot",
+      "synonyms": [
+        "żywopłoty"
+      ],
+      "image": "zdjecia/ogrod/32849a44a448.webp",
+      "credit": {
+        "author": "Holger Casselmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hecke_Liguster_hc.JPG"
+      }
+    },
+    {
+      "answer": "przycięty krzew",
+      "synonyms": [
+        "przycięte krzewy",
+        "żywa rzeźba",
+        "topiary"
+      ],
+      "image": "zdjecia/ogrod/53d79a588a03.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cementerio,_Tulc%C3%A1n,_Ecuador,_2015-07-21,_DD_60.JPG"
+      }
+    },
+    {
+      "answer": "ogród zen",
+      "synonyms": [
+        "ogród japoński"
+      ],
+      "image": "zdjecia/ogrod/69a90cd03a7f.webp",
+      "credit": {
+        "author": "Jnn 。",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Harima-ankokuji-sekitei01.jpg"
+      }
+    },
+    {
+      "answer": "skalniak",
+      "synonyms": [
+        "skalniaki",
+        "ogród skalny"
+      ],
+      "image": "zdjecia/ogrod/fd267a25ca3f.webp",
+      "credit": {
+        "author": "Zipity11",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bedrock_Garden%27s_Rock_Garden.jpg"
+      }
+    },
+    {
+      "answer": "ogród wertykalny",
+      "synonyms": [
+        "zielona ściana"
+      ],
+      "image": "zdjecia/ogrod/94fa80979523.webp",
+      "credit": {
+        "author": "Harry Princethorpe",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:St_Edmund_Hall_Living_Wall.jpg"
+      }
+    },
+    {
+      "answer": "narzędzia ogrodnicze",
+      "synonyms": [
+        "narzędzia",
+        "łopaty"
+      ],
+      "image": "zdjecia/ogrod/bdeacdc33d68.webp",
+      "credit": {
+        "author": "Spitfire Tally-ho! / Spitfire at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_tools.jpg"
+      }
+    },
+    {
+      "answer": "opryskiwacz",
+      "synonyms": [
+        "opryskiwacze"
+      ],
+      "image": "zdjecia/ogrod/832aa88b4a52.webp",
+      "credit": {
+        "author": "KoS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pulverisateur.jpg"
+      }
+    },
+    {
+      "answer": "dmuchawa do liści",
+      "synonyms": [
+        "dmuchawa"
+      ],
+      "image": "zdjecia/ogrod/b08524f1eec5.webp",
+      "credit": {
+        "author": "chris 論",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:LeafBlowerVac.jpg"
+      }
+    },
+    {
+      "answer": "nożyce do żywopłotu",
+      "synonyms": [
+        "sekator elektryczny"
+      ],
+      "image": "zdjecia/ogrod/055e37dc0d06.webp",
+      "credit": {
+        "author": "Simon Speed",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:BnDHedgeTrimmerExtended.JPG"
+      }
+    },
+    {
+      "answer": "podkaszarka",
+      "synonyms": [
+        "kosa spalinowa",
+        "wykaszarka"
+      ],
+      "image": "zdjecia/ogrod/f8709a2926c3.webp",
+      "credit": {
+        "author": "Feťour",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Brush_cutter_02.JPG"
+      }
+    },
+    {
+      "answer": "piła łańcuchowa",
+      "synonyms": [
+        "pilarka",
+        "piła spalinowa"
+      ],
+      "image": "zdjecia/ogrod/f3822bb69a77.webp",
+      "credit": {
+        "author": "User:SB_Johnny",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Husqvarna_338XPT_with_chisel_blade_001.JPG"
+      }
+    },
+    {
+      "answer": "rębak",
+      "synonyms": [
+        "rębak do gałęzi"
+      ],
+      "image": "zdjecia/ogrod/7ff3981cc47e.webp",
+      "credit": {
+        "author": "Stormbringer76",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WHISPER_CHIP_TRAILERJPG.jpg"
+      }
+    },
+    {
+      "answer": "glebogryzarka",
+      "synonyms": [
+        "kultywator"
+      ],
+      "image": "zdjecia/ogrod/6a999eb0ae14.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:HondaTiller.jpg"
+      }
+    },
+    {
+      "answer": "nasiona",
+      "synonyms": [
+        "nasionka",
+        "ziarna"
+      ],
+      "image": "zdjecia/ogrod/64e85d33ce1e.webp",
+      "credit": {
+        "author": "Alexander Klepnev",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg"
+      }
+    },
+    {
+      "answer": "cebulki kwiatów",
+      "synonyms": [
+        "cebulki",
+        "cebulka"
+      ],
+      "image": "zdjecia/ogrod/d1378da53146.webp",
+      "credit": {
+        "author": "This photography was created by Mariluna . Other photos see here .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tulipa_fringed_-_burgundy_lace_-_bulbs.jpg"
+      }
+    },
+    {
+      "answer": "sadzonka",
+      "synonyms": [
+        "sadzonki",
+        "siewka"
+      ],
+      "image": "zdjecia/ogrod/c86f8fb39b1f.webp",
+      "credit": {
+        "author": "Original uploader was ExplicitImplicity at en.wikipedia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cucumber_leaf.jpg"
+      }
+    },
+    {
+      "answer": "kwitnąca wiśnia",
+      "synonyms": [
+        "wiśnia",
+        "sakura"
+      ],
+      "image": "zdjecia/ogrod/b25bca5b3c6f.webp",
+      "credit": {
+        "author": "Scott Bauer, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cherry_tree_blossoms.jpg"
+      }
+    },
+    {
+      "answer": "forsycja",
+      "synonyms": [
+        "forsycje"
+      ],
+      "image": "zdjecia/ogrod/83d42d72a44f.webp",
+      "credit": {
+        "author": "Seha bs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Forsythia_flower.JPG"
+      }
+    },
+    {
+      "answer": "jaśmin",
+      "synonyms": [
+        "jaśminy",
+        "jaśminowiec"
+      ],
+      "image": "zdjecia/ogrod/d0f02b98bec7.webp",
+      "credit": {
+        "author": "Aiwok",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Philadelphus_coronarius_2.jpg"
+      }
+    },
+    {
+      "answer": "glicynia",
+      "synonyms": [
+        "glicynie",
+        "wisteria"
+      ],
+      "image": "zdjecia/ogrod/9b45ea1c6963.webp",
+      "credit": {
+        "author": "3268zauber",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_Wisteria_Bl%C3%BCtentrauben.JPG"
+      }
+    },
+    {
+      "answer": "powojnik",
+      "synonyms": [
+        "powojniki",
+        "clematis"
+      ],
+      "image": "zdjecia/ogrod/e45c7c72907a.webp",
+      "credit": {
+        "author": "Jolly Janner",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Clematis_%27Nelly_Moser%27.JPG"
+      }
+    },
+    {
+      "answer": "azalia",
+      "synonyms": [
+        "azalie"
+      ],
+      "image": "zdjecia/ogrod/a230eaf53f1e.webp",
+      "credit": {
+        "author": "Leonardo Sakaki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Azaleia00005.jpg"
+      }
+    },
+    {
+      "answer": "begonia",
+      "synonyms": [
+        "begonie"
+      ],
+      "image": "zdjecia/ogrod/106297c707b7.webp",
+      "credit": {
+        "author": "Juni from Kyoto, Japan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Begonia_semperflorens.jpg"
+      }
+    },
+    {
+      "answer": "fuksja",
+      "synonyms": [
+        "fuksje",
+        "ułanka"
+      ],
+      "image": "zdjecia/ogrod/0dd8bcac09a4.webp",
+      "credit": {
+        "author": "松岡明芳",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuchsia_flower%E3%83%95%E3%82%AF%E3%82%B7%E3%82%A2%E3%81%AE%E8%8A%B17137619.jpg"
+      }
+    },
+    {
+      "answer": "aksamitka",
+      "synonyms": [
+        "aksamitki"
+      ],
+      "image": "zdjecia/ogrod/1497f25704f7.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:French_marigold.jpg"
+      }
+    },
+    {
+      "answer": "nagietek",
+      "synonyms": [
+        "nagietki"
+      ],
+      "image": "zdjecia/ogrod/a50d763a7157.webp",
+      "credit": {
+        "author": "André Karwath aka Aka",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Marigold_top_(aka).jpg"
+      }
+    },
+    {
+      "answer": "malwa",
+      "synonyms": [
+        "malwy"
+      ],
+      "image": "zdjecia/ogrod/0c7307c5a7c6.webp",
+      "credit": {
+        "author": "PJDespa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcea_rosea_purple.jpg"
+      }
+    },
+    {
+      "answer": "mieczyk",
+      "synonyms": [
+        "mieczyki",
+        "gladiola"
+      ],
+      "image": "zdjecia/ogrod/399670ed8ce5.webp",
+      "credit": {
+        "author": "Gere72",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gladiolus_communis_002.jpg"
+      }
+    },
+    {
+      "answer": "lwia paszcza",
+      "synonyms": [
+        "lwie paszcze",
+        "wyżlin"
+      ],
+      "image": "zdjecia/ogrod/07ad20f7bb54.webp",
+      "credit": {
+        "author": "Craig Franklin",
+        "license": "CC BY-SA 3.0 au",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Antirrhinum_majus_BCBG_(02).jpg"
+      }
+    },
+    {
+      "answer": "rojnik",
+      "synonyms": [
+        "rojniki"
+      ],
+      "image": "zdjecia/ogrod/2a3d562f455e.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sempervivum.jpg"
+      }
+    },
+    {
+      "answer": "tuja",
+      "synonyms": [
+        "tuje",
+        "żywotnik"
+      ],
+      "image": "zdjecia/ogrod/f4c557f6cc1b.webp",
+      "credit": {
+        "author": "André Karwath aka Aka",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_-_tree_(aka).jpg"
+      }
+    },
+    {
+      "answer": "bukszpan",
+      "synonyms": [
+        "bukszpany"
+      ],
+      "image": "zdjecia/ogrod/74e89e8d5bea.webp",
+      "credit": {
+        "author": "Feel free to use my photos, but please mention me as the author and if you want send me a message . or ( rufre@lenz-nenning.at )",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Gew%C3%B6hnlicher_Buchsbaum,_Buxus_sempervirens_.JPG"
+      }
+    },
+    {
+      "answer": "ostróżka",
+      "synonyms": [
+        "ostróżki"
+      ],
+      "image": "zdjecia/ogrod/df2ada8b806f.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoher_Rittersporn.jpg"
+      }
+    },
+    {
+      "answer": "łubin",
+      "synonyms": [
+        "łubiny"
+      ],
+      "image": "zdjecia/ogrod/f0c61843017a.webp",
+      "credit": {
+        "author": "Joe Mabel (on Flickr as Joe Mabel from Seattle, US)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Evans_Creek_Preserve_-_023_-_flowers_(27356481546).jpg"
+      }
+    },
+    {
+      "answer": "naparstnica",
+      "synonyms": [
+        "naparstnice"
+      ],
+      "image": "zdjecia/ogrod/9ff6c664b4e1.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Digitalis-stora_hultrum.sweden-24.jpg"
+      }
+    },
+    {
+      "answer": "barwinek",
+      "synonyms": [
+        "barwinki"
+      ],
+      "image": "zdjecia/ogrod/424347dbe3e3.webp",
+      "credit": {
+        "author": "Ryan Kaldari",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Vinca_minor_Nashville.jpg"
+      }
+    },
+    {
+      "answer": "hosta",
+      "synonyms": [
+        "funkia",
+        "hosty"
+      ],
+      "image": "zdjecia/ogrod/bf7f171eb1cb.webp",
+      "credit": {
+        "author": "Stan Shebs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hosta_Abiqua_Blue_Crinkles_1.jpg"
+      }
+    },
+    {
+      "answer": "pampas",
+      "synonyms": [
+        "trawa pampasowa"
+      ],
+      "image": "zdjecia/ogrod/3855951c0bf0.webp",
+      "credit": {
+        "author": "JLPC",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Herbe_Pampa_FR_2008.jpg"
+      }
+    },
+    {
+      "answer": "juka",
+      "synonyms": [
+        "juki",
+        "yucca"
+      ],
+      "image": "zdjecia/ogrod/9377b0e5d912.webp",
+      "credit": {
+        "author": "Stan Shebs",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yucca_aloifolia_1.jpg"
+      }
+    },
+    {
+      "answer": "monstera",
+      "synonyms": [
+        "monstery"
+      ],
+      "image": "zdjecia/ogrod/288e44e449d9.webp",
+      "credit": {
+        "author": "Raffi Kojian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2481_ucla09.jpg"
+      }
+    },
+    {
+      "answer": "fikus",
+      "synonyms": [
+        "fikusy"
+      ],
+      "image": "zdjecia/ogrod/e76d42c72df2.webp",
+      "credit": {
+        "author": "B.navez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_leaves_02.JPG"
+      }
+    },
+    {
+      "answer": "sansewieria",
+      "synonyms": [
+        "wężownica",
+        "sansevieria"
+      ],
+      "image": "zdjecia/ogrod/c2fa2298a04c.webp",
+      "credit": {
+        "author": "Celinebj",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_cactus_02.JPG"
+      }
+    },
+    {
+      "answer": "kretowisko",
+      "synonyms": [
+        "kretowiska",
+        "kopiec kreta"
+      ],
+      "image": "zdjecia/ogrod/6c804e22489d.webp",
+      "credit": {
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Molshopen_in_weiland.jpg"
+      }
+    }
+  ]
+}
