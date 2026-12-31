@@ -1,0 +1,690 @@
+{
+  "id": "sprzet",
+  "name": "Sprzęt sportowy",
+  "items": [
+    {
+      "answer": "piłka nożna",
+      "synonyms": [
+        "piłka do nogi",
+        "futbolówka"
+      ],
+      "image": "zdjecia/sprzet/e6691f05a123.webp",
+      "credit": {
+        "author": "Tim Reckmann from Hamm, Deutschland",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fu%C3%9Fball_auf_Rasen_(40259829870).jpg"
+      }
+    },
+    {
+      "answer": "piłka do koszykówki",
+      "synonyms": [
+        "piłka do kosza"
+      ],
+      "image": "zdjecia/sprzet/945c5dae6a03.webp",
+      "credit": {
+        "author": "https://en.wikipedia.org/wiki/User:Verpacker_Ing .",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Molten_GL7.jpg"
+      }
+    },
+    {
+      "answer": "kosz do koszykówki",
+      "synonyms": [
+        "kosz",
+        "tablica z koszem"
+      ],
+      "image": "zdjecia/sprzet/bf4ab521214c.webp",
+      "credit": {
+        "author": "Tonniedixon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lifetime_Elite_Basketball_hoop.jpg"
+      }
+    },
+    {
+      "answer": "piłka do siatkówki",
+      "synonyms": [
+        "siatkówka"
+      ],
+      "image": "zdjecia/sprzet/bac08fe749a5.webp",
+      "credit": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mikasa_VLS300_official_beach_volleyball.jpg"
+      }
+    },
+    {
+      "answer": "piłka do rugby",
+      "synonyms": [
+        "rugby"
+      ],
+      "image": "zdjecia/sprzet/2f1d2cd590d6.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lions_signed_ball.jpg"
+      }
+    },
+    {
+      "answer": "piłka tenisowa",
+      "synonyms": [
+        "piłki tenisowe"
+      ],
+      "image": "zdjecia/sprzet/6637be843567.webp",
+      "credit": {
+        "author": "Christian \" VisualBeo \" Horvat",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tennisball.jpg"
+      }
+    },
+    {
+      "answer": "rakieta tenisowa",
+      "synonyms": [
+        "rakieta",
+        "rakiety"
+      ],
+      "image": "zdjecia/sprzet/e81086ed699b.webp",
+      "credit": {
+        "author": "Vladsinger at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tennis_Racket_and_Balls.jpg"
+      }
+    },
+    {
+      "answer": "stół do ping ponga",
+      "synonyms": [
+        "stół do tenisa stołowego",
+        "ping pong"
+      ],
+      "image": "zdjecia/sprzet/4cfed8803758.webp",
+      "credit": {
+        "author": "KeepActive Australia from Melbourne, VIC, Australia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg"
+      }
+    },
+    {
+      "answer": "piłka golfowa",
+      "synonyms": [
+        "piłeczka golfowa"
+      ],
+      "image": "zdjecia/sprzet/36c5f044aa5d.webp",
+      "credit": {
+        "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Golfball.jpg"
+      }
+    },
+    {
+      "answer": "kij golfowy",
+      "synonyms": [
+        "kije golfowe"
+      ],
+      "image": "zdjecia/sprzet/b4d46bd992c7.webp",
+      "credit": {
+        "author": "post406",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golf_clubs.jpg"
+      }
+    },
+    {
+      "answer": "rękawica baseballowa",
+      "synonyms": [
+        "rękawice baseballowe"
+      ],
+      "image": "zdjecia/sprzet/be7a9cf231db.webp",
+      "credit": {
+        "author": "Lionel Allorge",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gant_de_baseball_Wilson_6.jpg"
+      }
+    },
+    {
+      "answer": "kij baseballowy",
+      "synonyms": [
+        "kije baseballowe",
+        "bejsbol"
+      ],
+      "image": "zdjecia/sprzet/7156b0706b5d.webp",
+      "credit": {
+        "author": "The original uploader was Anetode at English Wikipedia .",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fourbats.jpg"
+      }
+    },
+    {
+      "answer": "piłka baseballowa",
+      "synonyms": [
+        "piłeczka baseballowa"
+      ],
+      "image": "zdjecia/sprzet/503c31d79904.webp",
+      "credit": {
+        "author": "Tage Olsin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baseball.jpg"
+      }
+    },
+    {
+      "answer": "kij hokejowy",
+      "synonyms": [
+        "kije hokejowe"
+      ],
+      "image": "zdjecia/sprzet/87a3dcdfa07c.webp",
+      "credit": {
+        "author": "Fanny Schertzer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ice_hockey_sticks_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge,_01.04.2010.jpg"
+      }
+    },
+    {
+      "answer": "krążek hokejowy",
+      "synonyms": [
+        "krążek"
+      ],
+      "image": "zdjecia/sprzet/be2be57b83f9.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Janothird~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hockey_puck.JPG"
+      }
+    },
+    {
+      "answer": "łyżwy",
+      "synonyms": [
+        "łyżwa"
+      ],
+      "image": "zdjecia/sprzet/d998192af2ef.webp",
+      "credit": {
+        "author": "Hedavid",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Amateur_ice_hockey_skates.jpg"
+      }
+    },
+    {
+      "answer": "rolki",
+      "synonyms": [
+        "rolka",
+        "łyżworolki"
+      ],
+      "image": "zdjecia/sprzet/1be2d9e9206e.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Vondelpark_-_1466.jpg"
+      }
+    },
+    {
+      "answer": "wrotki",
+      "synonyms": [
+        "wrotka"
+      ],
+      "image": "zdjecia/sprzet/ee82318557cf.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Roller-skate.jpg"
+      }
+    },
+    {
+      "answer": "kask rowerowy",
+      "synonyms": [
+        "kask",
+        "kaski"
+      ],
+      "image": "zdjecia/sprzet/dc9deb9f671a.webp",
+      "credit": {
+        "author": "Glory Cycles",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KASK_Helmets.jpg"
+      }
+    },
+    {
+      "answer": "rower górski",
+      "synonyms": [
+        "rowery górskie"
+      ],
+      "image": "zdjecia/sprzet/cd89a92b4c65.webp",
+      "credit": {
+        "author": "Glory Cycles",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Orbea_Occam_2020.jpg"
+      }
+    },
+    {
+      "answer": "rower stacjonarny",
+      "synonyms": [
+        "rowerek stacjonarny"
+      ],
+      "image": "zdjecia/sprzet/30d90e22af52.webp",
+      "credit": {
+        "author": "Kirk",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Stationary_bicycle.jpg"
+      }
+    },
+    {
+      "answer": "bieżnia",
+      "synonyms": [
+        "bieżnia elektryczna"
+      ],
+      "image": "zdjecia/sprzet/866f5bcb8b34.webp",
+      "credit": {
+        "author": "Larry D. Moore",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exercise_Treadmill_Convey_Motion.jpg"
+      }
+    },
+    {
+      "answer": "hantle",
+      "synonyms": [
+        "hantel",
+        "hantelki"
+      ],
+      "image": "zdjecia/sprzet/59631173b37c.webp",
+      "credit": {
+        "author": "BGN-WMCO",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Dumbbell.JPG"
+      }
+    },
+    {
+      "answer": "sztanga",
+      "synonyms": [
+        "sztangi"
+      ],
+      "image": "zdjecia/sprzet/743bd4a47ad1.webp",
+      "credit": {
+        "author": "Tomáš Pilík",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg"
+      }
+    },
+    {
+      "answer": "odważnik kettlebell",
+      "synonyms": [
+        "kettlebell",
+        "odważnik"
+      ],
+      "image": "zdjecia/sprzet/e44eabd492f7.webp",
+      "credit": {
+        "author": "Detlef Romeike",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kettlebell_truebalance_romeike.jpg"
+      }
+    },
+    {
+      "answer": "drabinki gimnastyczne",
+      "synonyms": [
+        "drabinki"
+      ],
+      "image": "zdjecia/sprzet/7aa2bdcb5a76.webp",
+      "credit": {
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Erweiterungsbau_Albertus-Magnus-Gymnasium_K%C3%B6ln-5476.jpg"
+      }
+    },
+    {
+      "answer": "kółka gimnastyczne",
+      "synonyms": [
+        "kółka"
+      ],
+      "image": "zdjecia/sprzet/9ac934900440.webp",
+      "credit": {
+        "author": "Agência Brasil Fotografias",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arthur_Zanetti_Rio_2016.jpg"
+      }
+    },
+    {
+      "answer": "równoważnia",
+      "synonyms": [
+        "belka gimnastyczna"
+      ],
+      "image": "zdjecia/sprzet/e16797a460d0.webp",
+      "credit": {
+        "author": "Martin Rulsch , Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018-10-15_Gymnastics_at_2018_Summer_Youth_Olympics_%E2%80%93_Girls%27_Artistic_Gymnastics_%E2%80%93_Apparatus_finals_%E2%80%93_Balance_beam_(Martin_Rulsch)_190.jpg"
+      }
+    },
+    {
+      "answer": "koń z łękami",
+      "synonyms": [
+        "koń gimnastyczny"
+      ],
+      "image": "zdjecia/sprzet/24495e000eb8.webp",
+      "credit": {
+        "author": "Bauken77",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zimmermann_Stuttgart2002_Pauschenpferd.jpg"
+      }
+    },
+    {
+      "answer": "poręcze gimnastyczne",
+      "synonyms": [
+        "poręcze"
+      ],
+      "image": "zdjecia/sprzet/7812e2d5fbf4.webp",
+      "credit": {
+        "author": "Martin Rulsch , Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Deutsche_Jugendmeisterschaften_Ger%C3%A4tturnen_m%C3%A4nnlich_AK_12_Einturnen_Pflicht_at_Internationales_Deutsches_Turnfest_Berlin_2017_(Martin_Rulsch)_380.jpg"
+      }
+    },
+    {
+      "answer": "rękawice bokserskie",
+      "synonyms": [
+        "rękawica bokserska"
+      ],
+      "image": "zdjecia/sprzet/71e4ceb23490.webp",
+      "credit": {
+        "author": "Ralf Berger",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boxhandschuhe_20071227.jpg"
+      }
+    },
+    {
+      "answer": "worek treningowy",
+      "synonyms": [
+        "worek bokserski",
+        "worki treningowe"
+      ],
+      "image": "zdjecia/sprzet/5ece57e87d63.webp",
+      "credit": {
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boxsack_01.jpg"
+      }
+    },
+    {
+      "answer": "kimono do judo",
+      "synonyms": [
+        "judoga",
+        "czarny pas"
+      ],
+      "image": "zdjecia/sprzet/da78b4a1665e.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Judo_newaza.jpg"
+      }
+    },
+    {
+      "answer": "łuk sportowy",
+      "synonyms": [
+        "łuk bloczkowy",
+        "łuk"
+      ],
+      "image": "zdjecia/sprzet/7995b0c0f6cc.webp",
+      "credit": {
+        "author": "StromBer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:HoytCompoundBOW.JPG"
+      }
+    },
+    {
+      "answer": "oszczep",
+      "synonyms": [
+        "oszczepy"
+      ],
+      "image": "zdjecia/sprzet/2b453380cf4d.webp",
+      "credit": {
+        "author": "TRJavelin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thomas_R%C3%B6hler_2011.jpg"
+      }
+    },
+    {
+      "answer": "dysk",
+      "synonyms": [
+        "dysk do rzutu"
+      ],
+      "image": "zdjecia/sprzet/d46e8e9c4994.webp",
+      "credit": {
+        "author": "Robert_Harting_von_der_Sportfördergruppe_Potsdam_der_Bundeswehr.jpg : Bundeswehr-Fotos derivative work: César",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Harting_(2008).jpg"
+      }
+    },
+    {
+      "answer": "młot",
+      "synonyms": [
+        "rzut młotem"
+      ],
+      "image": "zdjecia/sprzet/ccf3b38fe863.webp",
+      "credit": {
+        "author": "Daltoro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:3A9A0218.jpg"
+      }
+    },
+    {
+      "answer": "płotki",
+      "synonyms": [
+        "płotek",
+        "bieg przez płotki"
+      ],
+      "image": "zdjecia/sprzet/c54a2560f2ce.webp",
+      "credit": {
+        "author": "Isiwal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leichtathletik_Gala_Linz_2018_men%C2%B4s_110m_hurdles_Okafor-6401.jpg"
+      }
+    },
+    {
+      "answer": "bloki startowe",
+      "synonyms": [
+        "blok startowy"
+      ],
+      "image": "zdjecia/sprzet/6f90c46f1ef9.webp",
+      "credit": {
+        "author": "Jamain",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starting_block_J1.jpg"
+      }
+    },
+    {
+      "answer": "stoper",
+      "synonyms": [
+        "stopery"
+      ],
+      "image": "zdjecia/sprzet/aaaf58ba8db2.webp",
+      "credit": {
+        "author": "Stefan ( Diskussion ). Original uploader was StefanPohl at German Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg"
+      }
+    },
+    {
+      "answer": "gwizdek",
+      "synonyms": [
+        "gwizdki"
+      ],
+      "image": "zdjecia/sprzet/c7fb50b2dfec.webp",
+      "credit": {
+        "author": "Zephyris at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg"
+      }
+    },
+    {
+      "answer": "puchar",
+      "synonyms": [
+        "puchary",
+        "trofeum"
+      ],
+      "image": "zdjecia/sprzet/96bca3f15ae8.webp",
+      "credit": {
+        "author": "RoyalxOptimum",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Darter_Trophy.jpg"
+      }
+    },
+    {
+      "answer": "medal",
+      "synonyms": [
+        "medale",
+        "złoty medal"
+      ],
+      "image": "zdjecia/sprzet/06ea234d0ead.webp",
+      "credit": {
+        "author": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:211211-D-WD757-3680_(51812107302).jpg"
+      }
+    },
+    {
+      "answer": "podium",
+      "synonyms": [
+        "podia"
+      ],
+      "image": "zdjecia/sprzet/bd65f049149a.webp",
+      "credit": {
+        "author": "Red CreaDeporte",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lanzamiento_de_la_Bala_(9986462854).jpg"
+      }
+    },
+    {
+      "answer": "kula do kręgli",
+      "synonyms": [
+        "kręgle",
+        "kule do kręgli"
+      ],
+      "image": "zdjecia/sprzet/c3768523bcaf.webp",
+      "credit": {
+        "author": "en:User:Scl chua",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowlingball.JPG"
+      }
+    },
+    {
+      "answer": "kula bilardowa",
+      "synonyms": [
+        "bile",
+        "bile bilardowe",
+        "bilard"
+      ],
+      "image": "zdjecia/sprzet/b7e7f4ee782b.webp",
+      "credit": {
+        "author": "cogdogblog",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Break!_(15955696631).jpg"
+      }
+    },
+    {
+      "answer": "kij bilardowy",
+      "synonyms": [
+        "kije bilardowe"
+      ],
+      "image": "zdjecia/sprzet/e99e0100c7a3.webp",
+      "credit": {
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_pool_cues.jpg"
+      }
+    },
+    {
+      "answer": "kamień do curlingu",
+      "synonyms": [
+        "curling",
+        "kamienie do curlingu"
+      ],
+      "image": "zdjecia/sprzet/1c69bc7b4e99.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:12-01-20-yog-674.jpg"
+      }
+    },
+    {
+      "answer": "wędka",
+      "synonyms": [
+        "wędki"
+      ],
+      "image": "zdjecia/sprzet/2dde79807f42.webp",
+      "credit": {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%BChlungsborn,_Blick_von_der_Seebr%C3%BCcke,_Sonnenuntergang_--_2024_--_4895-9.jpg"
+      }
+    },
+    {
+      "answer": "kołowrotek",
+      "synonyms": [
+        "kołowrotki",
+        "kołowrotek wędkarski"
+      ],
+      "image": "zdjecia/sprzet/f2d130661634.webp",
+      "credit": {
+        "author": "Frettie",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fishing_reel_Marimer_Shina_6600_near_Kralice_pond_near_Horn%C3%AD_Lhotice,_Kralice_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.jpg"
+      }
+    },
+    {
+      "answer": "korki piłkarskie",
+      "synonyms": [
+        "korki",
+        "buty piłkarskie"
+      ],
+      "image": "zdjecia/sprzet/425f15922570.webp",
+      "credit": {
+        "author": "Virtual Falcon",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nike_Fussballschuhe_mit_Stollen.jpg"
+      }
+    }
+  ]
+}

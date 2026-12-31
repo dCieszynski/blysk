@@ -1,0 +1,607 @@
+{
+  "id": "grzyby",
+  "name": "Grzyby, zioła i przyprawy",
+  "items": [
+    {
+      "answer": "borowik",
+      "synonyms": [
+        "prawdziwek",
+        "prawdziwki",
+        "borowiki"
+      ],
+      "image": "zdjecia/grzyby/f1a0c5fae4f7.webp",
+      "credit": {
+        "author": "Holger Krisp",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:(Gemeine_Steinpilz)_Boletus_edulis.jpg"
+      }
+    },
+    {
+      "answer": "muchomor czerwony",
+      "synonyms": [
+        "muchomor",
+        "muchomory"
+      ],
+      "image": "zdjecia/grzyby/1ad45d063ecd.webp",
+      "credit": {
+        "author": "Onderwijsgek",
+        "license": "CC BY-SA 3.0 nl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_3_vliegenzwammen_op_rij.jpg"
+      }
+    },
+    {
+      "answer": "muchomor sromotnikowy",
+      "synonyms": [
+        "sromotnik",
+        "muchomory sromotnikowe"
+      ],
+      "image": "zdjecia/grzyby/d8f2cdf91ef4.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_a1_(1).JPG"
+      }
+    },
+    {
+      "answer": "kurka",
+      "synonyms": [
+        "kurki",
+        "pieprznik"
+      ],
+      "image": "zdjecia/grzyby/50c8594c10c0.webp",
+      "credit": {
+        "author": "Heisenberg-pl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_20090717-02.jpg"
+      }
+    },
+    {
+      "answer": "podgrzybek",
+      "synonyms": [
+        "podgrzybki"
+      ],
+      "image": "zdjecia/grzyby/db4b47bb2453.webp",
+      "credit": {
+        "author": "Jean-Pol GRANDMONT",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boletus_badius_JPG1.jpg"
+      }
+    },
+    {
+      "answer": "maślak",
+      "synonyms": [
+        "maślaki"
+      ],
+      "image": "zdjecia/grzyby/59e23d9939e0.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Suillus_luteus_2.jpg"
+      }
+    },
+    {
+      "answer": "koźlarz",
+      "synonyms": [
+        "koźlarze",
+        "kozak",
+        "kozaki"
+      ],
+      "image": "zdjecia/grzyby/98ca335f6779.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinum_scabrum_G3.1.jpg"
+      }
+    },
+    {
+      "answer": "rydz",
+      "synonyms": [
+        "rydze"
+      ],
+      "image": "zdjecia/grzyby/1dcb70579fd4.webp",
+      "credit": {
+        "author": "2009-09-28_Lactarius_deliciosus.jpg : furtwangl from West Seattle derivative work: Ak ccm ( talk )",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2009-09-28_Lactarius_deliciosus_cropped.jpg"
+      }
+    },
+    {
+      "answer": "kania",
+      "synonyms": [
+        "kanie",
+        "czubajka kania"
+      ],
+      "image": "zdjecia/grzyby/ea2ad678d42a.webp",
+      "credit": {
+        "author": "Chrumps",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Macrolepiota-procera.jpg"
+      }
+    },
+    {
+      "answer": "pieczarka",
+      "synonyms": [
+        "pieczarki"
+      ],
+      "image": "zdjecia/grzyby/55abc2db3055.webp",
+      "credit": {
+        "author": "Darkone ( talk · contribs )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Champignons_Agaricus.jpg"
+      }
+    },
+    {
+      "answer": "boczniak",
+      "synonyms": [
+        "boczniaki"
+      ],
+      "image": "zdjecia/grzyby/30476957a8f9.webp",
+      "credit": {
+        "author": "Thomas Pruß",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Austern_Sabine_u._Holger.JPG"
+      }
+    },
+    {
+      "answer": "smardz",
+      "synonyms": [
+        "smardze"
+      ],
+      "image": "zdjecia/grzyby/cc4dabde764c.webp",
+      "credit": {
+        "author": "TOMMES-WIKI",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_-_DE_-_TH_-_2013-05-01_-_01.JPG"
+      }
+    },
+    {
+      "answer": "trufla",
+      "synonyms": [
+        "trufle"
+      ],
+      "image": "zdjecia/grzyby/475d3fedc0a9.webp",
+      "credit": {
+        "author": "Mortazavifar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_White_Truffle.JPG"
+      }
+    },
+    {
+      "answer": "purchawka",
+      "synonyms": [
+        "purchawki"
+      ],
+      "image": "zdjecia/grzyby/610e4adaa15c.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lycoperdon_perlatum_a3.jpg"
+      }
+    },
+    {
+      "answer": "opieńka",
+      "synonyms": [
+        "opieńki"
+      ],
+      "image": "zdjecia/grzyby/a49a70c9f13c.webp",
+      "credit": {
+        "author": "Stu's Images",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Armillaria_mellea,_Honey_Fungus,_UK_1.jpg"
+      }
+    },
+    {
+      "answer": "huba",
+      "synonyms": [
+        "huby"
+      ],
+      "image": "zdjecia/grzyby/934bb7757a74.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_BW43.JPG"
+      }
+    },
+    {
+      "answer": "shiitake",
+      "synonyms": [
+        "grzyby shiitake"
+      ],
+      "image": "zdjecia/grzyby/a3a35a334ba9.webp",
+      "credit": {
+        "author": "Albarubescens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Funghi_Shiitake.jpg"
+      }
+    },
+    {
+      "answer": "enoki",
+      "synonyms": [
+        "grzyby enoki"
+      ],
+      "image": "zdjecia/grzyby/99f634df4f18.webp",
+      "credit": {
+        "author": "Mitrofresh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Enoki_mushroom.jpg"
+      }
+    },
+    {
+      "answer": "bazylia",
+      "synonyms": [
+        "liście bazylii"
+      ],
+      "image": "zdjecia/grzyby/c43b4b6a2adc.webp",
+      "credit": {
+        "author": "Castielli",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basil-Basilico-Ocimum_basilicum-albahaca.jpg"
+      }
+    },
+    {
+      "answer": "pietruszka",
+      "synonyms": [
+        "natka pietruszki",
+        "natka"
+      ],
+      "image": "zdjecia/grzyby/8e7e68143bf0.webp",
+      "credit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Petroselinum_crispum_003.JPG"
+      }
+    },
+    {
+      "answer": "koperek",
+      "synonyms": [
+        "koper"
+      ],
+      "image": "zdjecia/grzyby/12ca9e31091e.webp",
+      "credit": {
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_070906-8839_Anethum_graveolens.jpg"
+      }
+    },
+    {
+      "answer": "szczypiorek",
+      "synonyms": [
+        "szczypior"
+      ],
+      "image": "zdjecia/grzyby/22052f4973b0.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_a1.jpg"
+      }
+    },
+    {
+      "answer": "tymianek",
+      "synonyms": [
+        "gałązki tymianku"
+      ],
+      "image": "zdjecia/grzyby/cf956f7f795a.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Thyme-Bundle.jpg"
+      }
+    },
+    {
+      "answer": "rozmaryn",
+      "synonyms": [
+        "gałązki rozmarynu"
+      ],
+      "image": "zdjecia/grzyby/534f7f456994.webp",
+      "credit": {
+        "author": "Margalob",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG"
+      }
+    },
+    {
+      "answer": "szałwia",
+      "synonyms": [
+        "liście szałwii"
+      ],
+      "image": "zdjecia/grzyby/f0e137ae2a97.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Salvia_officinalis_flowers.jpg"
+      }
+    },
+    {
+      "answer": "kolendra",
+      "synonyms": [
+        "liście kolendry"
+      ],
+      "image": "zdjecia/grzyby/6ee3a8b0adcf.webp",
+      "credit": {
+        "author": "Thamizhpparithi Maari",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG"
+      }
+    },
+    {
+      "answer": "liść laurowy",
+      "synonyms": [
+        "liście laurowe",
+        "laur"
+      ],
+      "image": "zdjecia/grzyby/3baee36eb5fa.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laurier-spice.jpg"
+      }
+    },
+    {
+      "answer": "rumianek",
+      "synonyms": [
+        "rumianki"
+      ],
+      "image": "zdjecia/grzyby/49444a04c39c.webp",
+      "credit": {
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg"
+      }
+    },
+    {
+      "answer": "czosnek niedźwiedzi",
+      "synonyms": [
+        "liście czosnku niedźwiedziego"
+      ],
+      "image": "zdjecia/grzyby/846321c01a35.webp",
+      "credit": {
+        "author": "Agnes Monkelbaan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Daslook_(Allium_ursinum)_07-04-2020._(actm.)_04.jpg"
+      }
+    },
+    {
+      "answer": "trawa cytrynowa",
+      "synonyms": [
+        "lemongrass"
+      ],
+      "image": "zdjecia/grzyby/052f177449a0.webp",
+      "credit": {
+        "author": "Raffi Kojian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2892_rbgs11jan.jpg"
+      }
+    },
+    {
+      "answer": "cynamon",
+      "synonyms": [
+        "laski cynamonu",
+        "kora cynamonu"
+      ],
+      "image": "zdjecia/grzyby/726f67922fff.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "answer": "wanilia",
+      "synonyms": [
+        "laski wanilii"
+      ],
+      "image": "zdjecia/grzyby/06b0087cbeff.webp",
+      "credit": {
+        "author": "B.navez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG"
+      }
+    },
+    {
+      "answer": "gałka muszkatołowa",
+      "synonyms": [
+        "gałki muszkatołowe"
+      ],
+      "image": "zdjecia/grzyby/bc789dd4269f.webp",
+      "credit": {
+        "author": "Herusutimbul",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Biji_Pala_Bubuk.jpg"
+      }
+    },
+    {
+      "answer": "anyż gwiaździsty",
+      "synonyms": [
+        "anyż",
+        "gwiazdki anyżu"
+      ],
+      "image": "zdjecia/grzyby/88315511d3f5.webp",
+      "credit": {
+        "author": "Arria Belli ( Arria Belli )",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Illicium_verum_in_HDR.jpg"
+      }
+    },
+    {
+      "answer": "imbir",
+      "synonyms": [
+        "kłącze imbiru"
+      ],
+      "image": "zdjecia/grzyby/4d3088700435.webp",
+      "credit": {
+        "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Koeh-146-no_text.jpg"
+      }
+    },
+    {
+      "answer": "kurkuma",
+      "synonyms": [
+        "ostryż"
+      ],
+      "image": "zdjecia/grzyby/f8207a100ed5.webp",
+      "credit": {
+        "author": "Simon A. Eugster",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg"
+      }
+    },
+    {
+      "answer": "szafran",
+      "synonyms": [
+        "nitki szafranu"
+      ],
+      "image": "zdjecia/grzyby/d512c41bbd8e.webp",
+      "credit": {
+        "author": "Shaharbano",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saffron_-_premium_spice.jpg"
+      }
+    },
+    {
+      "answer": "pieprz",
+      "synonyms": [
+        "ziarna pieprzu",
+        "pieprz czarny"
+      ],
+      "image": "zdjecia/grzyby/891274ac31d5.webp",
+      "credit": {
+        "author": "Hubertl",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Pepper_IMG_4866_-_02.jpg"
+      }
+    },
+    {
+      "answer": "papryka w proszku",
+      "synonyms": [
+        "papryka mielona",
+        "papryka"
+      ],
+      "image": "zdjecia/grzyby/84e19f8f24dc.webp",
+      "credit": {
+        "author": "Politikaner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paprikagew%C3%BCrz_20090502_001.JPG"
+      }
+    },
+    {
+      "answer": "chili",
+      "synonyms": [
+        "papryczka chili",
+        "papryczki chili"
+      ],
+      "image": "zdjecia/grzyby/d229c74ab91d.webp",
+      "credit": {
+        "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chilis-1.jpg"
+      }
+    },
+    {
+      "answer": "curry",
+      "synonyms": [
+        "przyprawa curry"
+      ],
+      "image": "zdjecia/grzyby/bf1477079366.webp",
+      "credit": {
+        "author": "Slick",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9517.jpg"
+      }
+    },
+    {
+      "answer": "kardamon",
+      "synonyms": [
+        "strąki kardamonu"
+      ],
+      "image": "zdjecia/grzyby/c5a0689f6458.webp",
+      "credit": {
+        "author": "Stephantom",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Elettaria_cardamomum_capsules.jpg"
+      }
+    },
+    {
+      "answer": "gorczyca",
+      "synonyms": [
+        "ziarna gorczycy"
+      ],
+      "image": "zdjecia/grzyby/6255a83e7ecf.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Senf-1.jpg"
+      }
+    },
+    {
+      "answer": "chrzan",
+      "synonyms": [
+        "korzeń chrzanu"
+      ],
+      "image": "zdjecia/grzyby/2e8d31c3a684.webp",
+      "credit": {
+        "author": "Jan Kops",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cochlearia_armoracia_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v4.jpg"
+      }
+    },
+    {
+      "answer": "sól",
+      "synonyms": [
+        "kryształki soli",
+        "sól kuchenna"
+      ],
+      "image": "zdjecia/grzyby/ba9989860e15.webp",
+      "credit": {
+        "author": "Poyraz 72",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Table_salt_with_salt_shaker_V1.jpg"
+      }
+    }
+  ]
+}

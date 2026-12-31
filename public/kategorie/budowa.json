@@ -1,0 +1,628 @@
+{
+  "id": "budowa",
+  "name": "Na budowie",
+  "items": [
+    {
+      "answer": "koparka",
+      "synonyms": [
+        "koparki"
+      ],
+      "image": "zdjecia/budowa/93a6d587389b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Koparka_Warynski_K611.jpg"
+      }
+    },
+    {
+      "answer": "spychacz",
+      "synonyms": [
+        "spychacze",
+        "buldożer"
+      ],
+      "image": "zdjecia/budowa/a645a0196149.webp",
+      "credit": {
+        "author": "Stefan Kühn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Planierraupe.jpg"
+      }
+    },
+    {
+      "answer": "dźwig",
+      "synonyms": [
+        "dźwigi",
+        "żuraw wieżowy",
+        "żuraw"
+      ],
+      "image": "zdjecia/budowa/fe3ad9f1864e.webp",
+      "credit": {
+        "author": "Tarball69",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grue-chantier-construction-03.jpg"
+      }
+    },
+    {
+      "answer": "walec drogowy",
+      "synonyms": [
+        "walec",
+        "walce"
+      ],
+      "image": "zdjecia/budowa/82301773a921.webp",
+      "credit": {
+        "author": "RickP",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Road_roller_ride-on_articulating-swivel_large_02.jpg"
+      }
+    },
+    {
+      "answer": "betoniarka",
+      "synonyms": [
+        "betoniarki",
+        "gruszka",
+        "betonowóz"
+      ],
+      "image": "zdjecia/budowa/1a3a2698c503.webp",
+      "credit": {
+        "author": "Jacks Rache",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cement_mixer2_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "wywrotka",
+      "synonyms": [
+        "wywrotki",
+        "ciężarówka wywrotka"
+      ],
+      "image": "zdjecia/budowa/ddf1638109d7.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arocs_-_dump_truck_version_(1).JPG"
+      }
+    },
+    {
+      "answer": "ładowarka",
+      "synonyms": [
+        "ładowarki",
+        "ładowarka kołowa"
+      ],
+      "image": "zdjecia/budowa/90465bf0ee79.webp",
+      "credit": {
+        "author": "Aconcagua",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bauma_2007_Loader_Liebherr_1.jpg"
+      }
+    },
+    {
+      "answer": "równiarka",
+      "synonyms": [
+        "równiarki"
+      ],
+      "image": "zdjecia/budowa/0b5186defeaa.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Tano4595 assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Motoniveladora_01.jpg"
+      }
+    },
+    {
+      "answer": "wózek widłowy",
+      "synonyms": [
+        "wózki widłowe",
+        "widlak"
+      ],
+      "image": "zdjecia/budowa/065f4c61ab33.webp",
+      "credit": {
+        "author": "Grendelkhan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyster_50XT_forklift_parked_in_downtown_Campbell.jpg"
+      }
+    },
+    {
+      "answer": "podnośnik koszowy",
+      "synonyms": [
+        "zwyżka",
+        "podnośnik"
+      ],
+      "image": "zdjecia/budowa/96e1e286ce52.webp",
+      "credit": {
+        "author": "Haulottegroup",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HLA_16_PX.jpg"
+      }
+    },
+    {
+      "answer": "młot pneumatyczny",
+      "synonyms": [
+        "młoty pneumatyczne"
+      ],
+      "image": "zdjecia/budowa/9535f3fca440.webp",
+      "credit": {
+        "author": "Anthony Appleyard at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pneumatic_drill.jpeg"
+      }
+    },
+    {
+      "answer": "taczka",
+      "synonyms": [
+        "taczki"
+      ],
+      "image": "zdjecia/budowa/3b0336098c3f.webp",
+      "credit": {
+        "author": "User:MarkusHagenlocher",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Moderne_Schubkarre.jpg"
+      }
+    },
+    {
+      "answer": "łopata",
+      "synonyms": [
+        "łopaty",
+        "szpadel"
+      ],
+      "image": "zdjecia/budowa/caa2e8c44030.webp",
+      "credit": {
+        "author": "Alupus",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Three_shovels.JPG"
+      }
+    },
+    {
+      "answer": "kilof",
+      "synonyms": [
+        "kilofy"
+      ],
+      "image": "zdjecia/budowa/700cab7bdf2e.webp",
+      "credit": {
+        "author": "Hyena~commonswiki",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pickaxe.jpg"
+      }
+    },
+    {
+      "answer": "rusztowanie",
+      "synonyms": [
+        "rusztowania"
+      ],
+      "image": "zdjecia/budowa/4ca8c458190d.webp",
+      "credit": {
+        "author": "USCapitol",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_-_Early_October_2014_(15275286649).jpg"
+      }
+    },
+    {
+      "answer": "drabina",
+      "synonyms": [
+        "drabiny"
+      ],
+      "image": "zdjecia/budowa/002134b22a61.webp",
+      "credit": {
+        "author": "Zipacna1",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Step-ladder.JPG"
+      }
+    },
+    {
+      "answer": "kask",
+      "synonyms": [
+        "kaski",
+        "kask budowlany"
+      ],
+      "image": "zdjecia/budowa/d75fd2656ce3.webp",
+      "credit": {
+        "author": "Jack Georges",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cargo_loading,_Operation_Deep_Freeze_2007_070208-N-4868G-323.JPEG"
+      }
+    },
+    {
+      "answer": "kamizelka odblaskowa",
+      "synonyms": [
+        "kamizelki odblaskowe",
+        "kamizelka"
+      ],
+      "image": "zdjecia/budowa/a1f0b9279931.webp",
+      "credit": {
+        "author": "Magnus Mertens",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Warnweste_gelb.jpg"
+      }
+    },
+    {
+      "answer": "pachołek",
+      "synonyms": [
+        "pachołki",
+        "słupek drogowy"
+      ],
+      "image": "zdjecia/budowa/b0a25375617c.webp",
+      "credit": {
+        "author": "Filo gèn'",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4ne_de_signalisation.jpg"
+      }
+    },
+    {
+      "answer": "cegła",
+      "synonyms": [
+        "cegły"
+      ],
+      "image": "zdjecia/budowa/2d2a69ccfc9d.webp",
+      "credit": {
+        "author": "Andrewlister",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Brick.jpg"
+      }
+    },
+    {
+      "answer": "pustak",
+      "synonyms": [
+        "pustaki"
+      ],
+      "image": "zdjecia/budowa/58c6e79e6196.webp",
+      "credit": {
+        "author": "katorisi",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Concrete-block,japan.JPG"
+      }
+    },
+    {
+      "answer": "mur z cegieł",
+      "synonyms": [
+        "mur",
+        "ściana z cegły"
+      ],
+      "image": "zdjecia/budowa/77e2f15fc891.webp",
+      "credit": {
+        "author": "Acabashi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:King%27s_Cross_Central_development_Coal_Drops_Yard_wall,_London,_England.jpg"
+      }
+    },
+    {
+      "answer": "żwir",
+      "synonyms": [
+        "kamyki"
+      ],
+      "image": "zdjecia/budowa/0ca77173ce37.webp",
+      "credit": {
+        "author": "Stan Zurek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gravel_on_a_beach_in_Thirasia,_Santorini,_Greece.jpg"
+      }
+    },
+    {
+      "answer": "piasek",
+      "synonyms": [
+        "kupa piasku"
+      ],
+      "image": "zdjecia/budowa/90cd38b02773.webp",
+      "credit": {
+        "author": "Thamizhpparithi Maari",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_close-up_of_river_sand.JPG"
+      }
+    },
+    {
+      "answer": "pręty zbrojeniowe",
+      "synonyms": [
+        "zbrojenie",
+        "pręty"
+      ],
+      "image": "zdjecia/budowa/fdcdeed3b7eb.webp",
+      "credit": {
+        "author": "W.carter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar.jpg"
+      }
+    },
+    {
+      "answer": "belka stalowa",
+      "synonyms": [
+        "belki stalowe",
+        "dwuteownik"
+      ],
+      "image": "zdjecia/budowa/3eaf3bb0d2cb.webp",
+      "credit": {
+        "author": "Anders Lagerås",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Balk7.jpg"
+      }
+    },
+    {
+      "answer": "deski",
+      "synonyms": [
+        "deska",
+        "tarcica"
+      ],
+      "image": "zdjecia/budowa/51a6f6e1cdb7.webp",
+      "credit": {
+        "author": "George Chernilevsky",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pine_plank_fence_2019_G1.jpg"
+      }
+    },
+    {
+      "answer": "sklejka",
+      "synonyms": [
+        "sklejki"
+      ],
+      "image": "zdjecia/budowa/ae508c39b44f.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Lamat~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Koivuvaneri.jpg"
+      }
+    },
+    {
+      "answer": "płytki",
+      "synonyms": [
+        "płytka",
+        "kafelki",
+        "glazura"
+      ],
+      "image": "zdjecia/budowa/144c256b0acf.webp",
+      "credit": {
+        "author": "Mabit1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bodenfliesen.jpg"
+      }
+    },
+    {
+      "answer": "kostka brukowa",
+      "synonyms": [
+        "bruk",
+        "kostka"
+      ],
+      "image": "zdjecia/budowa/8e4d5015a97a.webp",
+      "credit": {
+        "author": "No machine-readable author provided. AlMare assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_road_surface.jpg"
+      }
+    },
+    {
+      "answer": "asfalt",
+      "synonyms": [
+        "asfaltowanie"
+      ],
+      "image": "zdjecia/budowa/10a4691c59c6.webp",
+      "credit": {
+        "author": "Sammya Nig Ltd",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laying_Asphalt.jpg"
+      }
+    },
+    {
+      "answer": "okno",
+      "synonyms": [
+        "okna"
+      ],
+      "image": "zdjecia/budowa/1cdb5cdb7dfa.webp",
+      "credit": {
+        "author": "Nieuw~commonswiki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordijnen_aan_venster.JPG"
+      }
+    },
+    {
+      "answer": "rura",
+      "synonyms": [
+        "rury"
+      ],
+      "image": "zdjecia/budowa/de5a56de0117.webp",
+      "credit": {
+        "author": "Paul Goyette",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Metal_tubes_stored_in_a_yard.jpg"
+      }
+    },
+    {
+      "answer": "rynna",
+      "synonyms": [
+        "rynny"
+      ],
+      "image": "zdjecia/budowa/1ff92f492438.webp",
+      "credit": {
+        "author": "StromBer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dachrinne%26Einlaufstutzen.JPG"
+      }
+    },
+    {
+      "answer": "komin",
+      "synonyms": [
+        "kominy"
+      ],
+      "image": "zdjecia/budowa/7f1cf3e00380.webp",
+      "credit": {
+        "author": "Anual",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Horno_cartuja_2009002.jpg"
+      }
+    },
+    {
+      "answer": "dach",
+      "synonyms": [
+        "dachy"
+      ],
+      "image": "zdjecia/budowa/2337fe404ba8.webp",
+      "credit": {
+        "author": "Kalispera Dell",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Am_Markt,_Pirna_120449116.jpg"
+      }
+    },
+    {
+      "answer": "strzecha",
+      "synonyms": [
+        "dach kryty strzechą"
+      ],
+      "image": "zdjecia/budowa/9172663c5cf5.webp",
+      "credit": {
+        "author": "Robert Niedźwiedzki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nawojowa_Gora.JPG"
+      }
+    },
+    {
+      "answer": "fundament",
+      "synonyms": [
+        "fundamenty"
+      ],
+      "image": "zdjecia/budowa/6dbf33d56976.webp",
+      "credit": {
+        "author": "Wikideas1",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Foundation_(engineering).jpg"
+      }
+    },
+    {
+      "answer": "kielnia",
+      "synonyms": [
+        "kielnie"
+      ],
+      "image": "zdjecia/budowa/753e6b0a3feb.webp",
+      "credit": {
+        "author": "Mike Lupinacci",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Masons_trowel.jpg"
+      }
+    },
+    {
+      "answer": "poziomica",
+      "synonyms": [
+        "poziomice"
+      ],
+      "image": "zdjecia/budowa/d967696e9b34.webp",
+      "credit": {
+        "author": "Dmitry Makeev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterpass.jpg"
+      }
+    },
+    {
+      "answer": "wiertarka",
+      "synonyms": [
+        "wiertarki"
+      ],
+      "image": "zdjecia/budowa/3f642d2ad41c.webp",
+      "credit": {
+        "author": "Karol Szapsza",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bosch_PSB_550_RE_drill.JPG"
+      }
+    },
+    {
+      "answer": "szlifierka kątowa",
+      "synonyms": [
+        "szlifierka",
+        "flex"
+      ],
+      "image": "zdjecia/budowa/31142232c8d0.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AngleGrinder.jpg"
+      }
+    },
+    {
+      "answer": "studzienka",
+      "synonyms": [
+        "właz",
+        "studzienka kanalizacyjna"
+      ],
+      "image": "zdjecia/budowa/782fbf4ac749.webp",
+      "credit": {
+        "author": "Bart Everson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Open_Manhole_and_Cover_Mid-City_New_Orleans.jpg"
+      }
+    },
+    {
+      "answer": "winda",
+      "synonyms": [
+        "windy"
+      ],
+      "image": "zdjecia/budowa/ea182da4a42c.webp",
+      "credit": {
+        "author": "Another Believer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG"
+      }
+    },
+    {
+      "answer": "schody ruchome",
+      "synonyms": [
+        "ruchome schody"
+      ],
+      "image": "zdjecia/budowa/de8ed9edfe3a.webp",
+      "credit": {
+        "author": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg"
+      }
+    },
+    {
+      "answer": "ogrodzenie",
+      "synonyms": [
+        "płot",
+        "siatka"
+      ],
+      "image": "zdjecia/budowa/8d8881844bf2.webp",
+      "credit": {
+        "author": "David Joyce from Gray, TN, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elizabethton_Tennessee.jpg"
+      }
+    }
+  ]
+}

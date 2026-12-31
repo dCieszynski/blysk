@@ -158,5 +158,75 @@
     "name": "Słynne dzieła sztuki",
     "shortName": "Sztuka",
     "count": 55
+  },
+  {
+    "id": "owady",
+    "name": "Owady i robaki",
+    "shortName": "Owady",
+    "count": 48
+  },
+  {
+    "id": "gady",
+    "name": "Gady i płazy",
+    "shortName": "Gady",
+    "count": 45
+  },
+  {
+    "id": "grzyby",
+    "name": "Grzyby, zioła i przyprawy",
+    "shortName": "Grzyby",
+    "count": 45
+  },
+  {
+    "id": "kosmos",
+    "name": "Kosmos",
+    "count": 44
+  },
+  {
+    "id": "cuda-natury",
+    "name": "Cuda natury",
+    "shortName": "Natura",
+    "count": 45
+  },
+  {
+    "id": "budowa",
+    "name": "Na budowie",
+    "shortName": "Budowa",
+    "count": 46
+  },
+  {
+    "id": "wies",
+    "name": "Na wsi",
+    "shortName": "Wieś",
+    "count": 43
+  },
+  {
+    "id": "sprzet",
+    "name": "Sprzęt sportowy",
+    "shortName": "Sprzęt",
+    "count": 51
+  },
+  {
+    "id": "wojsko",
+    "name": "Wojsko i broń",
+    "shortName": "Wojsko",
+    "count": 49
+  },
+  {
+    "id": "swieta",
+    "name": "Święta i zabawa",
+    "shortName": "Święta",
+    "count": 43
+  },
+  {
+    "id": "mineraly",
+    "name": "Skarby i minerały",
+    "shortName": "Skarby",
+    "count": 47
+  },
+  {
+    "id": "polska",
+    "name": "Polska",
+    "count": 45
   }
 ]

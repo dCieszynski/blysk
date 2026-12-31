@@ -30,7 +30,15 @@ export const writeJson = async (file, data) => {
 /** Pobiera adres powoli i cierpliwie: 429 i 5xx oznaczają prośbę o zwolnienie. */
 export async function get(url, attempt = 0) {
   await pause(300);
-  const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  let response;
+  try {
+    response = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  } catch (error) {
+    if (attempt >= 5) throw error;
+    console.log('  Zerwane połączenie, próbuję ponownie');
+    await pause(2000 * 2 ** attempt);
+    return get(url, attempt + 1);
+  }
   if ((response.status === 429 || response.status >= 500) && attempt < 5) {
     const seconds = Number(response.headers.get('retry-after')) || 5 * 2 ** attempt;
     console.log(`  Serwer prosi o przerwę, czekam ${seconds} s`);

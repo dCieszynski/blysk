@@ -1,0 +1,600 @@
+{
+  "id": "kosmos",
+  "name": "Kosmos",
+  "items": [
+    {
+      "answer": "merkury",
+      "synonyms": [
+        "planeta merkury"
+      ],
+      "image": "zdjecia/kosmos/96c1abb8acb0.webp",
+      "credit": {
+        "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+      }
+    },
+    {
+      "answer": "wenus",
+      "synonyms": [
+        "planeta wenus"
+      ],
+      "image": "zdjecia/kosmos/04a70ad8222a.webp",
+      "credit": {
+        "author": "NASA/JPL",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:PIA00270_Venus_(Computer_Simulated_Global_View_Centered_at_90_Degrees_East_Longitude).jpg"
+      }
+    },
+    {
+      "answer": "ziemia",
+      "synonyms": [
+        "planeta ziemia",
+        "kula ziemska"
+      ],
+      "image": "zdjecia/kosmos/5e4ba957a31b.webp",
+      "credit": {
+        "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg"
+      }
+    },
+    {
+      "answer": "mars",
+      "synonyms": [
+        "planeta mars"
+      ],
+      "image": "zdjecia/kosmos/d4a6df2862e5.webp",
+      "credit": {
+        "author": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 IGO",
+        "license": "CC BY-SA 3.0 igo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg"
+      }
+    },
+    {
+      "answer": "jowisz",
+      "synonyms": [
+        "planeta jowisz"
+      ],
+      "image": "zdjecia/kosmos/1f34abe426af.webp",
+      "credit": {
+        "author": "European Space Agency",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s_observation_of_Jupiter_in_2021_(51688147562).jpg"
+      }
+    },
+    {
+      "answer": "saturn",
+      "synonyms": [
+        "planeta saturn"
+      ],
+      "image": "zdjecia/kosmos/dbc4c7dcb52d.webp",
+      "credit": {
+        "author": "Credit: NASA/JPL-Caltech/SSI",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:8423_20181_1saturn2016.jpg"
+      }
+    },
+    {
+      "answer": "uran",
+      "synonyms": [
+        "planeta uran"
+      ],
+      "image": "zdjecia/kosmos/85df9f6cea5f.webp",
+      "credit": {
+        "author": "NASA/JPL-Caltech",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg"
+      }
+    },
+    {
+      "answer": "pluton",
+      "synonyms": [
+        "planeta pluton"
+      ],
+      "image": "zdjecia/kosmos/3ac298ae29b3.webp",
+      "credit": {
+        "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+      }
+    },
+    {
+      "answer": "słońce",
+      "synonyms": [
+        "gwiazda słońce"
+      ],
+      "image": "zdjecia/kosmos/2e015a2d03d5.webp",
+      "credit": {
+        "author": "NASA Official: Michael Kirk",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:FilamentEruptSun.jpg"
+      }
+    },
+    {
+      "answer": "księżyc",
+      "synonyms": [
+        "pełnia księżyca",
+        "pełnia"
+      ],
+      "image": "zdjecia/kosmos/6d439b46b09a.webp",
+      "credit": {
+        "author": "Torsten Edelmann ( wonderplanets.de )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:FullMoon.jpg"
+      }
+    },
+    {
+      "answer": "zaćmienie księżyca",
+      "synonyms": [
+        "krwawy księżyc"
+      ],
+      "image": "zdjecia/kosmos/643bf9c082cf.webp",
+      "credit": {
+        "author": "Robert Jay GaBany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg"
+      }
+    },
+    {
+      "answer": "zaćmienie słońca",
+      "synonyms": [
+        "całkowite zaćmienie słońca"
+      ],
+      "image": "zdjecia/kosmos/c673c60a427c.webp",
+      "credit": {
+        "author": "Lviatour",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg"
+      }
+    },
+    {
+      "answer": "io",
+      "synonyms": [
+        "księżyc io"
+      ],
+      "image": "zdjecia/kosmos/44bf0ded6fe9.webp",
+      "credit": {
+        "author": "NASA / JPL / University of Arizona",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg"
+      }
+    },
+    {
+      "answer": "droga mleczna",
+      "synonyms": [
+        "mleczna droga"
+      ],
+      "image": "zdjecia/kosmos/5ff006177951.webp",
+      "credit": {
+        "author": "ESO/ Y. Beletsky",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg"
+      }
+    },
+    {
+      "answer": "galaktyka andromedy",
+      "synonyms": [
+        "andromeda",
+        "galaktyka"
+      ],
+      "image": "zdjecia/kosmos/a6faa87d9d81.webp",
+      "credit": {
+        "author": "Lviatour",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+      }
+    },
+    {
+      "answer": "mgławica oriona",
+      "synonyms": [
+        "mgławica",
+        "mgławice"
+      ],
+      "image": "zdjecia/kosmos/f7d35fb320b6.webp",
+      "credit": {
+        "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+      }
+    },
+    {
+      "answer": "mgławica krab",
+      "synonyms": [
+        "krab"
+      ],
+      "image": "zdjecia/kosmos/23b246e02957.webp",
+      "credit": {
+        "author": "NASA , ESA , J. Hester and A. Loll (Arizona State University)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+      }
+    },
+    {
+      "answer": "filary stworzenia",
+      "synonyms": [
+        "filary",
+        "mgławica orzeł"
+      ],
+      "image": "zdjecia/kosmos/0b3b9f20cb44.webp",
+      "credit": {
+        "author": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res.jpg"
+      }
+    },
+    {
+      "answer": "czarna dziura",
+      "synonyms": [
+        "czarne dziury"
+      ],
+      "image": "zdjecia/kosmos/2500ce4052bf.webp",
+      "credit": {
+        "author": "Event Horizon Telescope , uploader cropped and converted TIF to JPG",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+      }
+    },
+    {
+      "answer": "kometa",
+      "synonyms": [
+        "komety"
+      ],
+      "image": "zdjecia/kosmos/6071017ddaf7.webp",
+      "credit": {
+        "author": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria ( https://sternwarte.at )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg"
+      }
+    },
+    {
+      "answer": "meteoryt",
+      "synonyms": [
+        "meteoryty"
+      ],
+      "image": "zdjecia/kosmos/d34ac1908f87.webp",
+      "credit": {
+        "author": "H. Raab ( User:Vesta )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:ChingaMeteorite.jpg"
+      }
+    },
+    {
+      "answer": "deszcz meteorów",
+      "synonyms": [
+        "spadające gwiazdy",
+        "perseidy",
+        "spadająca gwiazda"
+      ],
+      "image": "zdjecia/kosmos/5de401d6d84a.webp",
+      "credit": {
+        "author": "Jim Vajda from Oxford, Ohio, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_at_Mojave_National_Preserve_(51374983157)_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "krater",
+      "synonyms": [
+        "kratery",
+        "krater meteorytowy"
+      ],
+      "image": "zdjecia/kosmos/77eb964d0b1c.webp",
+      "credit": {
+        "author": "D. Roddy, U.S. Geological Survey",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Barringer_Meteor_Crater,_Arizona.jpg"
+      }
+    },
+    {
+      "answer": "plejady",
+      "synonyms": [
+        "gromada plejady"
+      ],
+      "image": "zdjecia/kosmos/44a756c6a03a.webp",
+      "credit": {
+        "author": "NASA, ESA, AURA/Caltech, Palomar Observatory The science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedict and B. Arthur (U. Texas), and B. Jones (Lick Obs.)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg"
+      }
+    },
+    {
+      "answer": "wielki wóz",
+      "synonyms": [
+        "wielka niedźwiedzica"
+      ],
+      "image": "zdjecia/kosmos/1338bfd206dc.webp",
+      "credit": {
+        "author": "BreakdownDiode",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Big_Dipper_20210116.jpg"
+      }
+    },
+    {
+      "answer": "zorza polarna",
+      "synonyms": [
+        "zorza",
+        "zorze polarne"
+      ],
+      "image": "zdjecia/kosmos/90a943708927.webp",
+      "credit": {
+        "author": "Flickr user: Gunnar Hildonen https://www.flickr.com/people/48746111@N04/",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Northern_lights_in_Tromsoe.jpg"
+      }
+    },
+    {
+      "answer": "kosmonauta",
+      "synonyms": [
+        "astronauta",
+        "astronauci",
+        "kosmonauci"
+      ],
+      "image": "zdjecia/kosmos/a4201c06beb1.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg"
+      }
+    },
+    {
+      "answer": "stacja kosmiczna",
+      "synonyms": [
+        "międzynarodowa stacja kosmiczna",
+        "iss"
+      ],
+      "image": "zdjecia/kosmos/a48fc6452533.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg"
+      }
+    },
+    {
+      "answer": "wahadłowiec",
+      "synonyms": [
+        "wahadłowce",
+        "prom kosmiczny"
+      ],
+      "image": "zdjecia/kosmos/5e08fa82aa69.webp",
+      "credit": {
+        "author": "NASA; edited by jjron (tilt corrected)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+      }
+    },
+    {
+      "answer": "rakieta kosmiczna",
+      "synonyms": [
+        "rakieta",
+        "rakiety",
+        "saturn pięć"
+      ],
+      "image": "zdjecia/kosmos/7a0580135f3c.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg"
+      }
+    },
+    {
+      "answer": "kapsuła kosmiczna",
+      "synonyms": [
+        "kapsuła",
+        "sojuz"
+      ],
+      "image": "zdjecia/kosmos/8199d31166fe.webp",
+      "credit": {
+        "author": "The original uploader was Thegreenj at English Wikipedia .",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-7_spacecraft2edit1_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "lądownik księżycowy",
+      "synonyms": [
+        "lądownik"
+      ],
+      "image": "zdjecia/kosmos/937660cdc4a8.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:LEM-OnTheMoon-Hires.jpg"
+      }
+    },
+    {
+      "answer": "odcisk buta na księżycu",
+      "synonyms": [
+        "ślad na księżycu",
+        "odcisk buta"
+      ],
+      "image": "zdjecia/kosmos/4e511ccdd83d.webp",
+      "credit": {
+        "author": "Buzz Aldrin",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877_(21472308758).jpg"
+      }
+    },
+    {
+      "answer": "łazik marsjański",
+      "synonyms": [
+        "łazik",
+        "curiosity"
+      ],
+      "image": "zdjecia/kosmos/a44cec1eb4c3.webp",
+      "credit": {
+        "author": "NASA/JPL-Caltech/MSSS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_self_portrait_at_John_Klein_site_(PIA16764,_cropped).jpg"
+      }
+    },
+    {
+      "answer": "łazik księżycowy",
+      "synonyms": [
+        "pojazd księżycowy"
+      ],
+      "image": "zdjecia/kosmos/58029f7f065a.webp",
+      "credit": {
+        "author": "NASA/Dave Scott; cropped by User:Bubba73",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Apollo15LunarRover.jpg"
+      }
+    },
+    {
+      "answer": "sztuczny satelita",
+      "synonyms": [
+        "satelita",
+        "satelity"
+      ],
+      "image": "zdjecia/kosmos/cbe05fe7e4b3.webp",
+      "credit": {
+        "author": "Poppy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:ERS_2.jpg"
+      }
+    },
+    {
+      "answer": "sputnik",
+      "synonyms": [
+        "sputniki"
+      ],
+      "image": "zdjecia/kosmos/865d230a04a9.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sputnik.jpg"
+      }
+    },
+    {
+      "answer": "sonda kosmiczna",
+      "synonyms": [
+        "sonda",
+        "voyager"
+      ],
+      "image": "zdjecia/kosmos/511b1b2a0492.webp",
+      "credit": {
+        "author": "NASA/JPL",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped2).jpg"
+      }
+    },
+    {
+      "answer": "teleskop hubblea",
+      "synonyms": [
+        "teleskop kosmiczny",
+        "hubble"
+      ],
+      "image": "zdjecia/kosmos/43dde4128e05.webp",
+      "credit": {
+        "author": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up.jpg"
+      }
+    },
+    {
+      "answer": "teleskop",
+      "synonyms": [
+        "teleskopy",
+        "luneta"
+      ],
+      "image": "zdjecia/kosmos/57f64ee73788.webp",
+      "credit": {
+        "author": "Marie-Lan Nguyen ( Jastrow )",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Takahashi_TSA-102S_refractor.jpg"
+      }
+    },
+    {
+      "answer": "radioteleskop",
+      "synonyms": [
+        "radioteleskopy"
+      ],
+      "image": "zdjecia/kosmos/d22b6c5ec842.webp",
+      "credit": {
+        "author": "division, CSIRO",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg"
+      }
+    },
+    {
+      "answer": "obserwatorium astronomiczne",
+      "synonyms": [
+        "obserwatorium"
+      ],
+      "image": "zdjecia/kosmos/83caee3055fe.webp",
+      "credit": {
+        "author": "Adusha",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_observatory_Greenwich.JPG"
+      }
+    },
+    {
+      "answer": "planetarium",
+      "synonyms": [
+        "planetaria"
+      ],
+      "image": "zdjecia/kosmos/86910c962288.webp",
+      "credit": {
+        "author": "Fotoomnia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Planetarium_%C5%9Alaski_Park_Nauki.jpg"
+      }
+    },
+    {
+      "answer": "łajka",
+      "synonyms": [
+        "pies łajka"
+      ],
+      "image": "zdjecia/kosmos/c82aa2f28d96.webp",
+      "credit": {
+        "author": "Музей космонавтики / Главархив Москвы",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg"
+      }
+    }
+  ]
+}

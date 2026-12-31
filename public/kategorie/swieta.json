@@ -1,0 +1,594 @@
+{
+  "id": "swieta",
+  "name": "Święta i zabawa",
+  "items": [
+    {
+      "answer": "choinka",
+      "synonyms": [
+        "choinki",
+        "drzewko świąteczne"
+      ],
+      "image": "zdjecia/swieta/08a2ee0d7cfc.webp",
+      "credit": {
+        "author": "William Warby",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg"
+      }
+    },
+    {
+      "answer": "bombka",
+      "synonyms": [
+        "bombki",
+        "bombka choinkowa"
+      ],
+      "image": "zdjecia/swieta/27ed2f1a2b24.webp",
+      "credit": {
+        "author": "w:User:KamrynsMom",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Czerwona_bombka_choinkowa_ze_stanu_Tennessee_USA_zblizenie.jpg"
+      }
+    },
+    {
+      "answer": "skarpeta świąteczna",
+      "synonyms": [
+        "skarpety świąteczne",
+        "skarpeta"
+      ],
+      "image": "zdjecia/swieta/3221d067abc5.webp",
+      "credit": {
+        "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stuffed_Stocking_(11958233475).jpg"
+      }
+    },
+    {
+      "answer": "kalendarz adwentowy",
+      "synonyms": [
+        "kalendarze adwentowe"
+      ],
+      "image": "zdjecia/swieta/e3c5b93571c4.webp",
+      "credit": {
+        "author": "Andrea Schaufler",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG"
+      }
+    },
+    {
+      "answer": "wieniec adwentowy",
+      "synonyms": [
+        "wieniec",
+        "wieńce adwentowe"
+      ],
+      "image": "zdjecia/swieta/3b27bbee79e4.webp",
+      "credit": {
+        "author": "Burkhard Mücke",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg"
+      }
+    },
+    {
+      "answer": "szopka",
+      "synonyms": [
+        "szopka bożonarodzeniowa",
+        "szopki"
+      ],
+      "image": "zdjecia/swieta/0ed14cdd654b.webp",
+      "credit": {
+        "author": "Yvonne Bentele",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2005-12_Weihnachtskrippe.jpg"
+      }
+    },
+    {
+      "answer": "szopka krakowska",
+      "synonyms": [
+        "szopki krakowskie"
+      ],
+      "image": "zdjecia/swieta/e9117273d2d2.webp",
+      "credit": {
+        "author": "user:cancre",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Szopka_krakowska2.JPG"
+      }
+    },
+    {
+      "answer": "opłatek",
+      "synonyms": [
+        "opłatki"
+      ],
+      "image": "zdjecia/swieta/9b0289717341.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Julo assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Oplatki.w.koszyczku.jpg"
+      }
+    },
+    {
+      "answer": "jemioła",
+      "synonyms": [
+        "jemioły"
+      ],
+      "image": "zdjecia/swieta/666b0035937d.webp",
+      "credit": {
+        "author": "George Chernilevsky",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg"
+      }
+    },
+    {
+      "answer": "ostrokrzew",
+      "synonyms": [
+        "ostrokrzewy"
+      ],
+      "image": "zdjecia/swieta/8ecb023eefa4.webp",
+      "credit": {
+        "author": "Jürgen Howaldt",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ilex-aquifolium_(Europaeische_Stechpalme-1).jpg"
+      }
+    },
+    {
+      "answer": "lampki choinkowe",
+      "synonyms": [
+        "lampki",
+        "światełka"
+      ],
+      "image": "zdjecia/swieta/eb46451b5249.webp",
+      "credit": {
+        "author": "Kim Hansen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Viborg_Christmas_street_illumination_2010-11-30.jpg"
+      }
+    },
+    {
+      "answer": "bałwan",
+      "synonyms": [
+        "bałwanek",
+        "bałwany"
+      ],
+      "image": "zdjecia/swieta/6053e723f369.webp",
+      "credit": {
+        "author": "GutMaze",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowman_in_Indiana_2014.jpg"
+      }
+    },
+    {
+      "answer": "renifer",
+      "synonyms": [
+        "renifery",
+        "rudolf"
+      ],
+      "image": "zdjecia/swieta/e987c8a346c7.webp",
+      "credit": {
+        "author": "Dean Biggins (U.S. Fish and Wildlife Service)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Caribou.jpg"
+      }
+    },
+    {
+      "answer": "cukrowa laska",
+      "synonyms": [
+        "cukrowe laski",
+        "laska cukrowa"
+      ],
+      "image": "zdjecia/swieta/b035a00664be.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg"
+      }
+    },
+    {
+      "answer": "jarmark bożonarodzeniowy",
+      "synonyms": [
+        "jarmark świąteczny",
+        "jarmark"
+      ],
+      "image": "zdjecia/swieta/65a7dc561d36.webp",
+      "credit": {
+        "author": "Dr. Thomas Liptak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_5.jpg"
+      }
+    },
+    {
+      "answer": "sylwester",
+      "synonyms": [
+        "nowy rok",
+        "sztuczne ognie"
+      ],
+      "image": "zdjecia/swieta/249565fc80ca.webp",
+      "credit": {
+        "author": "Marcel Berkmann",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:New_Year_Berlin.jpg"
+      }
+    },
+    {
+      "answer": "zimne ognie",
+      "synonyms": [
+        "zimny ogień"
+      ],
+      "image": "zdjecia/swieta/1cca0ff66267.webp",
+      "credit": {
+        "author": "Gabriel Pollard",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Sparkler.JPG"
+      }
+    },
+    {
+      "answer": "konfetti",
+      "synonyms": [
+        "confetti"
+      ],
+      "image": "zdjecia/swieta/79da0e21b748.webp",
+      "credit": {
+        "author": "Schreibwaren-Upload",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Papierkonfetti.jpg"
+      }
+    },
+    {
+      "answer": "pisanka",
+      "synonyms": [
+        "pisanki",
+        "jajka wielkanocne"
+      ],
+      "image": "zdjecia/swieta/2d2ba3081139.webp",
+      "credit": {
+        "author": "LeCornichon 02:25, 27. Aug. 2007 (CEST)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jatsowne_jajki.jpg"
+      }
+    },
+    {
+      "answer": "koszyczek wielkanocny",
+      "synonyms": [
+        "święconka",
+        "koszyk wielkanocny"
+      ],
+      "image": "zdjecia/swieta/7ae60d7b5e50.webp",
+      "credit": {
+        "author": "Błażej Benisz",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%99cone2007.jpg"
+      }
+    },
+    {
+      "answer": "zając wielkanocny",
+      "synonyms": [
+        "zajączek",
+        "zajączek wielkanocny"
+      ],
+      "image": "zdjecia/swieta/effdb3b19905.webp",
+      "credit": {
+        "author": "Horacio Cambeiro",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Decoraciones_y_alegor%C3%ADas_de_Pascua_2026_en_Capiov%C3%AD_en_una_madrugada_lluviosa_sobre_la_avenida_San_Luis_Gonzaga_(16536).jpg"
+      }
+    },
+    {
+      "answer": "marzanna",
+      "synonyms": [
+        "topienie marzanny"
+      ],
+      "image": "zdjecia/swieta/a7c06803ca46.webp",
+      "credit": {
+        "author": "Tomasz Kuran aka Meteor2017",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Marzanna03.jpg"
+      }
+    },
+    {
+      "answer": "dynia halloweenowa",
+      "synonyms": [
+        "dynia",
+        "dynie"
+      ],
+      "image": "zdjecia/swieta/8a5fd07907ca.webp",
+      "credit": {
+        "author": "ami harikoshi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jack-o%27-lantern_20091031.jpg"
+      }
+    },
+    {
+      "answer": "znicz",
+      "synonyms": [
+        "znicze"
+      ],
+      "image": "zdjecia/swieta/69fbd1c2ff9e.webp",
+      "credit": {
+        "author": "4028mdk09",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:7_brennende_Opferlichter.JPG"
+      }
+    },
+    {
+      "answer": "walentynka",
+      "synonyms": [
+        "walentynki",
+        "serce"
+      ],
+      "image": "zdjecia/swieta/f3a37e5c1133.webp",
+      "credit": {
+        "author": "Upload: Chordboard",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Antique_Valentine_1909_01.jpg"
+      }
+    },
+    {
+      "answer": "bukiet kwiatów",
+      "synonyms": [
+        "bukiet",
+        "bukiety"
+      ],
+      "image": "zdjecia/swieta/f236270ff2ca.webp",
+      "credit": {
+        "author": "Manfred Heyde",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tulpen2010_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "tort weselny",
+      "synonyms": [
+        "torty weselne"
+      ],
+      "image": "zdjecia/swieta/fc3a2a8a42c2.webp",
+      "credit": {
+        "author": "shine oa",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wedding_cake_with_pillar_supports,_2009.jpg"
+      }
+    },
+    {
+      "answer": "panna młoda",
+      "synonyms": [
+        "panny młode",
+        "para młoda"
+      ],
+      "image": "zdjecia/swieta/5a40e8067965.webp",
+      "credit": {
+        "author": "Photo by and (c)2007 Jina Lee",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bridal_bouquet_white_pink_rose_stephanotis.jpg"
+      }
+    },
+    {
+      "answer": "obrączki",
+      "synonyms": [
+        "obrączka"
+      ],
+      "image": "zdjecia/swieta/0d85e2b32fbb.webp",
+      "credit": {
+        "author": "A Minty Penguin",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Traditional_Wedding_Ring.jpg"
+      }
+    },
+    {
+      "answer": "pierścionek zaręczynowy",
+      "synonyms": [
+        "pierścionek"
+      ],
+      "image": "zdjecia/swieta/4e024d27844a.webp",
+      "credit": {
+        "author": "Conrad Nutschan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Promise_ring_in_casket.JPG"
+      }
+    },
+    {
+      "answer": "piniata",
+      "synonyms": [
+        "pinata",
+        "piniaty"
+      ],
+      "image": "zdjecia/swieta/4e4c4a9c482b.webp",
+      "credit": {
+        "author": "2012pinata",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rengb%C3%A5gen_ponny.jpg"
+      }
+    },
+    {
+      "answer": "kula dyskotekowa",
+      "synonyms": [
+        "kule dyskotekowe",
+        "dyskoteka"
+      ],
+      "image": "zdjecia/swieta/866293f9c1fe.webp",
+      "credit": {
+        "author": "Catboy69",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg"
+      }
+    },
+    {
+      "answer": "kasyno",
+      "synonyms": [
+        "kasyna"
+      ],
+      "image": "zdjecia/swieta/15c274578dd2.webp",
+      "credit": {
+        "author": "Sean MacEntee from Monaghan, Ireland",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Caesars_Palace_Casino_(7980362756).jpg"
+      }
+    },
+    {
+      "answer": "klaun",
+      "synonyms": [
+        "klauni",
+        "błazen"
+      ],
+      "image": "zdjecia/swieta/af01143b2fba.webp",
+      "credit": {
+        "author": "WMC2207",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Clown_costume.jpg"
+      }
+    },
+    {
+      "answer": "cyrk",
+      "synonyms": [
+        "namiot cyrkowy",
+        "cyrki"
+      ],
+      "image": "zdjecia/swieta/eeb530d8c6e7.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Circus_roncalli.jpg"
+      }
+    },
+    {
+      "answer": "żongler",
+      "synonyms": [
+        "żonglerzy",
+        "żonglowanie"
+      ],
+      "image": "zdjecia/swieta/7b86730bf16f.webp",
+      "credit": {
+        "author": "Ursula1111222",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luca_Pferdmenges_juggling_7_rings.jpg"
+      }
+    },
+    {
+      "answer": "akrobata",
+      "synonyms": [
+        "akrobaci",
+        "linoskoczek"
+      ],
+      "image": "zdjecia/swieta/603fd17b9ace.webp",
+      "credit": {
+        "author": "Usien",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hochseilartisten_Tsisov.JPG"
+      }
+    },
+    {
+      "answer": "maska wenecka",
+      "synonyms": [
+        "maski weneckie",
+        "maska karnawałowa"
+      ],
+      "image": "zdjecia/swieta/dcca8b680644.webp",
+      "credit": {
+        "author": "alan-light",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_flickr05.jpg"
+      }
+    },
+    {
+      "answer": "kolejka górska",
+      "synonyms": [
+        "kolejki górskie",
+        "rollercoaster"
+      ],
+      "image": "zdjecia/swieta/04540a502ec6.webp",
+      "credit": {
+        "author": "Stevage",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg"
+      }
+    },
+    {
+      "answer": "samochodziki elektryczne",
+      "synonyms": [
+        "autodrom",
+        "elektryczne samochodziki"
+      ],
+      "image": "zdjecia/swieta/22d5f78c5697.webp",
+      "credit": {
+        "author": "Robert Taylor from Stirling, ON, Canada",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bumper_Cars_9944_(14762891777).jpg"
+      }
+    },
+    {
+      "answer": "lampiony",
+      "synonyms": [
+        "lampion",
+        "chińskie lampiony"
+      ],
+      "image": "zdjecia/swieta/5879fb344e19.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lampion_(xndr).jpg"
+      }
+    },
+    {
+      "answer": "chiński nowy rok",
+      "synonyms": [
+        "taniec smoka",
+        "smok"
+      ],
+      "image": "zdjecia/swieta/226f66e7dfb3.webp",
+      "credit": {
+        "author": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2008_Olympic_Torch_Relay_in_SF_-_Dragon_dance_12.JPG"
+      }
+    },
+    {
+      "answer": "menora",
+      "synonyms": [
+        "chanukija"
+      ],
+      "image": "zdjecia/swieta/66963213f36b.webp",
+      "credit": {
+        "author": "The Jewish Museum New York",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_Lamp_-_Lemberg_F_5119.jpg"
+      }
+    }
+  ]
+}

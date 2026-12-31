@@ -1,0 +1,607 @@
+{
+  "id": "cuda-natury",
+  "name": "Cuda natury",
+  "items": [
+    {
+      "answer": "wielki kanion",
+      "synonyms": [
+        "kanion kolorado",
+        "grand canyon"
+      ],
+      "image": "zdjecia/cuda-natury/578cb268b202.webp",
+      "credit": {
+        "author": "Chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_view_from_Pima_Point_2010.jpg"
+      }
+    },
+    {
+      "answer": "wodospad niagara",
+      "synonyms": [
+        "niagara"
+      ],
+      "image": "zdjecia/cuda-natury/a4d7271a0139.webp",
+      "credit": {
+        "author": "Thomaswm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Canadian_Falls_(Horseshoe_Falls)_and_the_Hornblower_Niagara_Cruises_boat;_Niagara_Falls.JPG"
+      }
+    },
+    {
+      "answer": "wodospady wiktorii",
+      "synonyms": [
+        "wodospad wiktorii"
+      ],
+      "image": "zdjecia/cuda-natury/d100724c7d95.webp",
+      "credit": {
+        "author": "Murray Foubister",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Victoria_Falls,_August_2018.jpg"
+      }
+    },
+    {
+      "answer": "wodospady iguazu",
+      "synonyms": [
+        "wodospad iguazu",
+        "iguacu"
+      ],
+      "image": "zdjecia/cuda-natury/37871e1d4b93.webp",
+      "credit": {
+        "author": "Mariordo (Mario Roberto Durán Ortiz)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
+      }
+    },
+    {
+      "answer": "salto angel",
+      "synonyms": [
+        "wodospad salto angel"
+      ],
+      "image": "zdjecia/cuda-natury/d24af234f15b.webp",
+      "credit": {
+        "author": "Inti",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salto_angel_descubierto.jpg"
+      }
+    },
+    {
+      "answer": "uluru",
+      "synonyms": [
+        "ayers rock"
+      ],
+      "image": "zdjecia/cuda-natury/acf45a5def85.webp",
+      "credit": {
+        "author": "Ek2030372672",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ULURU.jpg"
+      }
+    },
+    {
+      "answer": "mount everest",
+      "synonyms": [
+        "everest",
+        "czomolungma"
+      ],
+      "image": "zdjecia/cuda-natury/efe8b82add38.webp",
+      "credit": {
+        "author": "Rdevany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
+      }
+    },
+    {
+      "answer": "k2",
+      "synonyms": [
+        "k dwa"
+      ],
+      "image": "zdjecia/cuda-natury/7d0ecf78856d.webp",
+      "credit": {
+        "author": "Svy123",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:K2_2006b.jpg"
+      }
+    },
+    {
+      "answer": "kilimandżaro",
+      "synonyms": [
+        "góra kilimandżaro"
+      ],
+      "image": "zdjecia/cuda-natury/3359f63133f2.webp",
+      "credit": {
+        "author": "Sergey Pesterev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+      }
+    },
+    {
+      "answer": "matterhorn",
+      "synonyms": [
+        "góra matterhorn"
+      ],
+      "image": "zdjecia/cuda-natury/7b9bdf22ca6a.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_106_0609_Matterhorn_-_Schweizer_Seite.jpg"
+      }
+    },
+    {
+      "answer": "mont blanc",
+      "synonyms": [
+        "góra mont blanc"
+      ],
+      "image": "zdjecia/cuda-natury/84ee5616cacb.webp",
+      "credit": {
+        "author": "Hseugut",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg"
+      }
+    },
+    {
+      "answer": "fudżi",
+      "synonyms": [
+        "góra fudżi",
+        "fudżijama"
+      ],
+      "image": "zdjecia/cuda-natury/92e9e0129832.webp",
+      "credit": {
+        "author": "名古屋太郎, (edited by Hannes_24 )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg"
+      }
+    },
+    {
+      "answer": "wezuwiusz",
+      "synonyms": [
+        "wulkan wezuwiusz"
+      ],
+      "image": "zdjecia/cuda-natury/931308fa132a.webp",
+      "credit": {
+        "author": "Jeffmatt at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Naplesbay01.jpg"
+      }
+    },
+    {
+      "answer": "etna",
+      "synonyms": [
+        "wulkan etna"
+      ],
+      "image": "zdjecia/cuda-natury/1650bdae9952.webp",
+      "credit": {
+        "author": "BenAveling",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mt_Etna_and_Catania1.jpg"
+      }
+    },
+    {
+      "answer": "wielka rafa koralowa",
+      "synonyms": [
+        "rafa koralowa",
+        "wielka rafa"
+      ],
+      "image": "zdjecia/cuda-natury/58dd386863e9.webp",
+      "credit": {
+        "author": "Ayanadak123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_dazzling_colours_of_the_Great_Barrier_Reef_near_Airlie_Beach,_Whitsunday_Islands,_Queensland.jpg"
+      }
+    },
+    {
+      "answer": "grobla olbrzyma",
+      "synonyms": [
+        "grobla olbrzymów"
+      ],
+      "image": "zdjecia/cuda-natury/292475f67b98.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Giants_Causeway_1b.JPG"
+      }
+    },
+    {
+      "answer": "wieża diabła",
+      "synonyms": [
+        "devils tower"
+      ],
+      "image": "zdjecia/cuda-natury/a79937c308cc.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Devils_Tower_CROP.jpg"
+      }
+    },
+    {
+      "answer": "dolina monumentów",
+      "synonyms": [
+        "monument valley"
+      ],
+      "image": "zdjecia/cuda-natury/991695e809fc.webp",
+      "credit": {
+        "author": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Forrest_Gump_Point_Monument_Valley_November_2018_001.jpg"
+      }
+    },
+    {
+      "answer": "kanion antylopy",
+      "synonyms": [
+        "antelope canyon"
+      ],
+      "image": "zdjecia/cuda-natury/010bbd5fa933.webp",
+      "credit": {
+        "author": "Uploaded by Meckimac",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lower_Antelope_Canyon_478.jpg"
+      }
+    },
+    {
+      "answer": "delicate arch",
+      "synonyms": [
+        "łuk skalny"
+      ],
+      "image": "zdjecia/cuda-natury/b53ad060382d.webp",
+      "credit": {
+        "author": "Thomas Schoch",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:USA_Arches_NP_Delicate_Arch(1).jpg"
+      }
+    },
+    {
+      "answer": "horseshoe bend",
+      "synonyms": [
+        "zakole kolorado",
+        "podkowa"
+      ],
+      "image": "zdjecia/cuda-natury/cc1034b14b44.webp",
+      "credit": {
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Horseshoe_Bend_(crop_2).jpg"
+      }
+    },
+    {
+      "answer": "old faithful",
+      "synonyms": [
+        "gejzer old faithful",
+        "gejzer"
+      ],
+      "image": "zdjecia/cuda-natury/a8f4b31542d9.webp",
+      "credit": {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Old_Faithful_Geyser_--_2022_--_2599.jpg"
+      }
+    },
+    {
+      "answer": "grand prismatic spring",
+      "synonyms": [
+        "tęczowe źródło",
+        "wielkie pryzmatyczne źródło"
+      ],
+      "image": "zdjecia/cuda-natury/239aa066a4b2.webp",
+      "credit": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg"
+      }
+    },
+    {
+      "answer": "yosemite",
+      "synonyms": [
+        "dolina yosemite"
+      ],
+      "image": "zdjecia/cuda-natury/575a5b125def.webp",
+      "credit": {
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg"
+      }
+    },
+    {
+      "answer": "dolina śmierci",
+      "synonyms": [
+        "death valley"
+      ],
+      "image": "zdjecia/cuda-natury/db6e6061069a.webp",
+      "credit": {
+        "author": "Photographersnature",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Badwater_Desolation.jpg"
+      }
+    },
+    {
+      "answer": "sekwoja",
+      "synonyms": [
+        "sekwoje",
+        "mamutowiec",
+        "mamutowce"
+      ],
+      "image": "zdjecia/cuda-natury/69d65f8c6476.webp",
+      "credit": {
+        "author": "Mike Murphy ( talk · contribs )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg"
+      }
+    },
+    {
+      "answer": "pamukkale",
+      "synonyms": [
+        "tarasy pamukkale"
+      ],
+      "image": "zdjecia/cuda-natury/5d466420f67e.webp",
+      "credit": {
+        "author": "Biologg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pamukkale,_Denizli_2026_68.jpg"
+      }
+    },
+    {
+      "answer": "kapadocja",
+      "synonyms": [
+        "cappadocia"
+      ],
+      "image": "zdjecia/cuda-natury/c79dd7dff757.webp",
+      "credit": {
+        "author": "DerinGök",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_from_Lovers_Hill_04.jpg"
+      }
+    },
+    {
+      "answer": "zatoka ha long",
+      "synonyms": [
+        "ha long"
+      ],
+      "image": "zdjecia/cuda-natury/e1e989cba721.webp",
+      "credit": {
+        "author": "Thierry Borie colour adjusted by Lycaon",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Halong_ensemble_(colour_corrected).jpg"
+      }
+    },
+    {
+      "answer": "góra stołowa",
+      "synonyms": [
+        "góry stołowe",
+        "table mountain"
+      ],
+      "image": "zdjecia/cuda-natury/adb9fe26b8b4.webp",
+      "credit": {
+        "author": "Pavel Špindler",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stolov%C3%A1_hora_z_Milnerton_Rural,_Kapsk%C3%A9_M%C4%9Bsto,_Jihoafrick%C3%A1_republika_-_panoramio.jpg"
+      }
+    },
+    {
+      "answer": "salar de uyuni",
+      "synonyms": [
+        "solnisko uyuni",
+        "solnisko"
+      ],
+      "image": "zdjecia/cuda-natury/1ce09711429b.webp",
+      "credit": {
+        "author": "Luca Galuzzi ( Lucag ), edit by Trialsanderrors",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg"
+      }
+    },
+    {
+      "answer": "perito moreno",
+      "synonyms": [
+        "lodowiec perito moreno"
+      ],
+      "image": "zdjecia/cuda-natury/cc9ebdf20b08.webp",
+      "credit": {
+        "author": "Luca Galuzzi ( Lucag )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+      }
+    },
+    {
+      "answer": "torres del paine",
+      "synonyms": [
+        "patagonia"
+      ],
+      "image": "zdjecia/cuda-natury/1360e4b19255.webp",
+      "credit": {
+        "author": "LBM1948",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine,_Laguna_Azul_09.jpg"
+      }
+    },
+    {
+      "answer": "preikestolen",
+      "synonyms": [
+        "ambona",
+        "pulpit rock"
+      ],
+      "image": "zdjecia/cuda-natury/c5a9dd1781a3.webp",
+      "credit": {
+        "author": "Stefan Krause, Germany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Preikestolen_Norge.jpg"
+      }
+    },
+    {
+      "answer": "trolltunga",
+      "synonyms": [
+        "język trolla"
+      ],
+      "image": "zdjecia/cuda-natury/e517e5afae27.webp",
+      "credit": {
+        "author": "Jan Skrodzki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trolltunga.jpg"
+      }
+    },
+    {
+      "answer": "geirangerfjord",
+      "synonyms": [
+        "fiord",
+        "fiordy"
+      ],
+      "image": "zdjecia/cuda-natury/1b4fa3e3050f.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_desde_Flydalsjuvet,_Noruega,_2019-09-07,_DD_61.jpg"
+      }
+    },
+    {
+      "answer": "białe klify dover",
+      "synonyms": [
+        "klify w dover",
+        "białe klify"
+      ],
+      "image": "zdjecia/cuda-natury/81b89745b620.webp",
+      "credit": {
+        "author": "Immanuel Giel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_02.JPG"
+      }
+    },
+    {
+      "answer": "klify moheru",
+      "synonyms": [
+        "moher",
+        "klify moher"
+      ],
+      "image": "zdjecia/cuda-natury/4cd21e3a7f64.webp",
+      "credit": {
+        "author": "Lionel Baur",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ireland_CliffsMoher.JPG"
+      }
+    },
+    {
+      "answer": "wydma piłata",
+      "synonyms": [
+        "wydma w arcachon"
+      ],
+      "image": "zdjecia/cuda-natury/7b12d47da844.webp",
+      "credit": {
+        "author": "Jörg Braukmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg"
+      }
+    },
+    {
+      "answer": "jeziora plitwickie",
+      "synonyms": [
+        "plitwice"
+      ],
+      "image": "zdjecia/cuda-natury/1c3216128958.webp",
+      "credit": {
+        "author": "Pablo BM from London, England",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park_(2).jpg"
+      }
+    },
+    {
+      "answer": "meteory",
+      "synonyms": [
+        "klasztory meteory"
+      ],
+      "image": "zdjecia/cuda-natury/b4c983531d33.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_0541_Kloster_Ag%C3%ADa_Tri%C3%A1da_(Meteora)_-_Griechenland.jpg"
+      }
+    },
+    {
+      "answer": "błękitna laguna",
+      "synonyms": [
+        "blue lagoon"
+      ],
+      "image": "zdjecia/cuda-natury/01fa0dffad23.webp",
+      "credit": {
+        "author": "Bloody-libu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_2012-08-23_(4).JPG"
+      }
+    },
+    {
+      "answer": "dwunastu apostołów",
+      "synonyms": [
+        "skały dwunastu apostołów"
+      ],
+      "image": "zdjecia/cuda-natury/69ae3f8efbf9.webp",
+      "credit": {
+        "author": "VH-MEL34.T",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:12_apostles_2019.10.05.jpg"
+      }
+    },
+    {
+      "answer": "głowa cukru",
+      "synonyms": [
+        "góra głowa cukru"
+      ],
+      "image": "zdjecia/cuda-natury/8a06c66e35e4.webp",
+      "credit": {
+        "author": "Arne Müseler",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg"
+      }
+    },
+    {
+      "answer": "gibraltar",
+      "synonyms": [
+        "skała gibraltarska"
+      ],
+      "image": "zdjecia/cuda-natury/2abce82d2e30.webp",
+      "credit": {
+        "author": "Konstantin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gibraltar_Rock_and_border_crossing,_2005.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "id": "polska",
+  "name": "Polska",
+  "items": [
+    {
+      "answer": "morskie oko",
+      "synonyms": [
+        "jezioro morskie oko"
+      ],
+      "image": "zdjecia/polska/1eaf26398200.webp",
+      "credit": {
+        "author": "Aneta Pawska",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Morskie_Oko,_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg"
+      }
+    },
+    {
+      "answer": "giewont",
+      "synonyms": [
+        "góra giewont",
+        "śpiący rycerz"
+      ],
+      "image": "zdjecia/polska/4f2b5ce0dac9.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Giewont_T58.jpg"
+      }
+    },
+    {
+      "answer": "rysy",
+      "synonyms": [
+        "szczyt rysy"
+      ],
+      "image": "zdjecia/polska/39450b0ee985.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Not2bad~commonswiki assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rysy_2.jpg"
+      }
+    },
+    {
+      "answer": "śnieżka",
+      "synonyms": [
+        "góra śnieżka"
+      ],
+      "image": "zdjecia/polska/3066cab0c64b.webp",
+      "credit": {
+        "author": "Derbeth",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCka_z_zachodu.jpg"
+      }
+    },
+    {
+      "answer": "tatry",
+      "synonyms": [
+        "góry tatry"
+      ],
+      "image": "zdjecia/polska/189f0af32fd2.webp",
+      "credit": {
+        "author": "Kristo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lomnicky_and_Kezmarsky_stit_from_Skalnate_pleso_II.jpg"
+      }
+    },
+    {
+      "answer": "trzy korony",
+      "synonyms": [
+        "pieniny"
+      ],
+      "image": "zdjecia/polska/64a150c0b1a0.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Trzy_Korony_i_Facimiech_a2.jpg"
+      }
+    },
+    {
+      "answer": "krzywy las",
+      "synonyms": [
+        "krzywe drzewa"
+      ],
+      "image": "zdjecia/polska/ce43acf5122e.webp",
+      "credit": {
+        "author": "Artur Strzelczyk",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nowe_czarnowo-krzywy_las.jpeg"
+      }
+    },
+    {
+      "answer": "wydmy w łebie",
+      "synonyms": [
+        "wydmy",
+        "łeba"
+      ],
+      "image": "zdjecia/polska/9aedd0c9a9dc.webp",
+      "credit": {
+        "author": "AjriszZona",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C5%82owi%C5%84ski_Park_Narodowy_1.jpg"
+      }
+    },
+    {
+      "answer": "kopalnia soli w wieliczce",
+      "synonyms": [
+        "wieliczka",
+        "kopalnia soli"
+      ],
+      "image": "zdjecia/polska/2251cffc4549.webp",
+      "credit": {
+        "author": "C messier",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg"
+      }
+    },
+    {
+      "answer": "smok wawelski",
+      "synonyms": [
+        "pomnik smoka wawelskiego"
+      ],
+      "image": "zdjecia/polska/62157a64dc65.webp",
+      "credit": {
+        "author": "Sebastian Münster",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wawel_Dragon_from_Cosmographia_by_Munster_1550.jpg"
+      }
+    },
+    {
+      "answer": "wawel",
+      "synonyms": [
+        "zamek na wawelu"
+      ],
+      "image": "zdjecia/polska/2dcf93b6cfc0.webp",
+      "credit": {
+        "author": "Stanislau 93",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Wawel_on_Wisla.JPG"
+      }
+    },
+    {
+      "answer": "sukiennice",
+      "synonyms": [
+        "krakowskie sukiennice"
+      ],
+      "image": "zdjecia/polska/1bd3f825e372.webp",
+      "credit": {
+        "author": "Jorge Lascar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG"
+      }
+    },
+    {
+      "answer": "kościół mariacki",
+      "synonyms": [
+        "bazylika mariacka"
+      ],
+      "image": "zdjecia/polska/1af78b3ad0be.webp",
+      "credit": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Saint_Mary_Basilica_in_Krak%C3%B3w,_2022.jpg"
+      }
+    },
+    {
+      "answer": "barbakan",
+      "synonyms": [
+        "barbakan w krakowie"
+      ],
+      "image": "zdjecia/polska/1901e2bd640d.webp",
+      "credit": {
+        "author": "Mach240390",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barbakan-WidokZUlicyBasztowej-POL,_Krak%C3%B3w.jpg"
+      }
+    },
+    {
+      "answer": "kopiec kościuszki",
+      "synonyms": [
+        "kopiec"
+      ],
+      "image": "zdjecia/polska/0b0c4f347ec7.webp",
+      "credit": {
+        "author": "Mach240390",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KopiecKo%C5%9BciuszkiOrazKaplicaB%C5%82Bronis%C5%82awy-WidokZPo%C5%82udnia-POL,_Krak%C3%B3w.jpg"
+      }
+    },
+    {
+      "answer": "pałac kultury",
+      "synonyms": [
+        "pałac kultury i nauki",
+        "pekin"
+      ],
+      "image": "zdjecia/polska/f57834280a31.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
+      }
+    },
+    {
+      "answer": "kolumna zygmunta",
+      "synonyms": [
+        "zygmunt"
+      ],
+      "image": "zdjecia/polska/c11f48155e2b.webp",
+      "credit": {
+        "author": "Voyager747",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy,Warszawa.jpg"
+      }
+    },
+    {
+      "answer": "łazienki królewskie",
+      "synonyms": [
+        "pałac na wodzie",
+        "łazienki"
+      ],
+      "image": "zdjecia/polska/de483e979b49.webp",
+      "credit": {
+        "author": "Adrian Grycuk",
+        "license": "CC BY 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Na_Wyspie_w_Warszawie_2023.jpg"
+      }
+    },
+    {
+      "answer": "pałac w wilanowie",
+      "synonyms": [
+        "wilanów"
+      ],
+      "image": "zdjecia/polska/cd8fa63307df.webp",
+      "credit": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_facade_of_the_Wilan%C3%B3w_Palace,_2019,_02.jpg"
+      }
+    },
+    {
+      "answer": "stadion narodowy",
+      "synonyms": [
+        "narodowy"
+      ],
+      "image": "zdjecia/polska/7dd4892d855f.webp",
+      "credit": {
+        "author": "XEvansGambitx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stadion_narodowy_panorama.jpg"
+      }
+    },
+    {
+      "answer": "zamek w malborku",
+      "synonyms": [
+        "malbork",
+        "zamek krzyżacki"
+      ],
+      "image": "zdjecia/polska/f056d8002de5.webp",
+      "credit": {
+        "author": "DerHexer ; derivate work: Carschten",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Malbork_Castle,_part_4.jpg"
+      }
+    },
+    {
+      "answer": "fontanna neptuna",
+      "synonyms": [
+        "neptun"
+      ],
+      "image": "zdjecia/polska/471032ee18eb.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Monumento_Neptuno,_Gdansk,_Polonia,_2013-05-20,_DD_03.jpg"
+      }
+    },
+    {
+      "answer": "molo w sopocie",
+      "synonyms": [
+        "sopot",
+        "molo"
+      ],
+      "image": "zdjecia/polska/f3505dee133f.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot,_Polonia,_2013-05-22,_DD_21.jpg"
+      }
+    },
+    {
+      "answer": "krzywy domek",
+      "synonyms": [
+        "krzywy dom"
+      ],
+      "image": "zdjecia/polska/5e30895a2d08.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Krzywy_Domek_w_Sopocie.jpg"
+      }
+    },
+    {
+      "answer": "dar pomorza",
+      "synonyms": [
+        "statek dar pomorza"
+      ],
+      "image": "zdjecia/polska/9d0279580a8e.webp",
+      "credit": {
+        "author": "kkic",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dar_Pomorza_Sker_Kosciuszki.jpg"
+      }
+    },
+    {
+      "answer": "ostrów tumski",
+      "synonyms": [
+        "katedra wrocławska"
+      ],
+      "image": "zdjecia/polska/0082671f1f2d.webp",
+      "credit": {
+        "author": "Андрэй Дзмітрыеў ( http://fgb.by/viewtopic.php?p=60515#60515 )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%80%D0%BE%D1%86%D0%BB%D0%B0%D1%9E%D1%81%D0%BA%D1%96%D1%8F_%D0%B7%D0%B0%D0%BC%D0%B0%D0%BB%D1%91%D1%9E%D0%BA%D1%96_17.jpg"
+      }
+    },
+    {
+      "answer": "krasnale wrocławskie",
+      "synonyms": [
+        "krasnal",
+        "krasnale",
+        "wrocławskie krasnale"
+      ],
+      "image": "zdjecia/polska/faabd713e97c.webp",
+      "credit": {
+        "author": "Pnapora",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Babelek_Chlapus_(Bubble-spiller)_Wroclaw_dwarf_01.JPG"
+      }
+    },
+    {
+      "answer": "panorama racławicka",
+      "synonyms": [
+        "racławicka"
+      ],
+      "image": "zdjecia/polska/dced61bf40e3.webp",
+      "credit": {
+        "author": "Daniel.zolopa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_budynek_Panoramy_Rac%C5%82awickiej_DZolopa_2019-07-21_094925_0658.jpg"
+      }
+    },
+    {
+      "answer": "zamek książ",
+      "synonyms": [
+        "książ"
+      ],
+      "image": "zdjecia/polska/abde58de63d9.webp",
+      "credit": {
+        "author": "Jar.ciurus",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Ksiaz_-_zamek_01.jpg"
+      }
+    },
+    {
+      "answer": "zamek czocha",
+      "synonyms": [
+        "czocha"
+      ],
+      "image": "zdjecia/polska/563330f49704.webp",
+      "credit": {
+        "author": "Rafał Konieczny",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zamek_Czocha_front_1.jpg"
+      }
+    },
+    {
+      "answer": "zamek w mosznej",
+      "synonyms": [
+        "moszna"
+      ],
+      "image": "zdjecia/polska/bbc3c5ebdf7e.webp",
+      "credit": {
+        "author": "Bochnaank",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:7Kat_Boch.JPG"
+      }
+    },
+    {
+      "answer": "zamek w ogrodzieńcu",
+      "synonyms": [
+        "ogrodzieniec"
+      ],
+      "image": "zdjecia/polska/47cc083e0e25.webp",
+      "credit": {
+        "author": "Tamerlan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ogrodzieniec-Zamek-Tamerlan.jpg"
+      }
+    },
+    {
+      "answer": "zamek w łańcucie",
+      "synonyms": [
+        "łańcut"
+      ],
+      "image": "zdjecia/polska/09347078beb1.webp",
+      "credit": {
+        "author": "This photo was taken by Janusz Pruchnik. Autorem zdjęcia jest Janusz Pruchnik. Wykorzystując zdjęcie poza projektem Wikipedii, proszę podać jako autora: Janusz Pruchnik / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zamek_-_Lancut.jpg"
+      }
+    },
+    {
+      "answer": "spodek",
+      "synonyms": [
+        "katowicki spodek"
+      ],
+      "image": "zdjecia/polska/5c8e8c66341a.webp",
+      "credit": {
+        "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Katowice_2024_430_-_Spodek.jpg"
+      }
+    },
+    {
+      "answer": "jasna góra",
+      "synonyms": [
+        "częstochowa"
+      ],
+      "image": "zdjecia/polska/6bbe42711a64.webp",
+      "credit": {
+        "author": "Ebielmaj",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Jasna_G%C3%B3ra_i_otoczenie_06.jpg"
+      }
+    },
+    {
+      "answer": "matka boska częstochowska",
+      "synonyms": [
+        "czarna madonna"
+      ],
+      "image": "zdjecia/polska/c2c6bdfe3503.webp",
+      "credit": {
+        "author": "Unknown Unknown",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Obraz_Matki_Bo%C5%BCej_Cz%C4%99stochowskiej_bez_ram.jpg"
+      }
+    },
+    {
+      "answer": "kościół wang",
+      "synonyms": [
+        "świątynia wang",
+        "wang"
+      ],
+      "image": "zdjecia/polska/4b3c1cfc8e7d.webp",
+      "credit": {
+        "author": "Jar.ciurus",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Karpacz-_zespol_kosciola_Wang.jpg"
+      }
+    },
+    {
+      "answer": "rynek w zamościu",
+      "synonyms": [
+        "ratusz w zamościu",
+        "zamość"
+      ],
+      "image": "zdjecia/polska/1109e6375355.webp",
+      "credit": {
+        "author": "Danutar",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Zamo%C5%9B%C4%87._Ratusz..jpg"
+      }
+    },
+    {
+      "answer": "krzywa wieża w toruniu",
+      "synonyms": [
+        "toruń"
+      ],
+      "image": "zdjecia/polska/6422e9b6c143.webp",
+      "credit": {
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krzywa_Wieza_in_Torun_(5).jpg"
+      }
+    },
+    {
+      "answer": "pomnik kopernika",
+      "synonyms": [
+        "kopernik"
+      ],
+      "image": "zdjecia/polska/8ae83e717755.webp",
+      "credit": {
+        "author": "Bertel Thorvaldsen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Copernicus_by_Thorwaldsen_Warsaw_02.jpg"
+      }
+    },
+    {
+      "answer": "mosty w stańczykach",
+      "synonyms": [
+        "wiadukt w stańczykach",
+        "stańczyki"
+      ],
+      "image": "zdjecia/polska/bbde38e4bfb1.webp",
+      "credit": {
+        "author": "Ciwir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mosty_w_Sta%C5%84czykach.jpg"
+      }
+    },
+    {
+      "answer": "żubr",
+      "synonyms": [
+        "żubry"
+      ],
+      "image": "zdjecia/polska/8bad12525c58.webp",
+      "credit": {
+        "author": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg"
+      }
+    },
+    {
+      "answer": "maluch",
+      "synonyms": [
+        "fiat 126p",
+        "mały fiat"
+      ],
+      "image": "zdjecia/polska/6903b46542a5.webp",
+      "credit": {
+        "author": "P-szat",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Polski_Fiat_126p_rocznik_1973.jpg"
+      }
+    },
+    {
+      "answer": "syrena",
+      "synonyms": [
+        "samochód syrena"
+      ],
+      "image": "zdjecia/polska/b055477d3bc7.webp",
+      "credit": {
+        "author": "SnajperCB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Syrena_105.jpg"
+      }
+    },
+    {
+      "answer": "warszawa",
+      "synonyms": [
+        "samochód warszawa"
+      ],
+      "image": "zdjecia/polska/67e92e04da1c.webp",
+      "credit": {
+        "author": "Marek Argent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abri-FSO-Warszawa-m20-20150503-12-calend.jpg"
+      }
+    }
+  ]
+}

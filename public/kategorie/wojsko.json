@@ -1,0 +1,671 @@
+{
+  "id": "wojsko",
+  "name": "Wojsko i broń",
+  "items": [
+    {
+      "answer": "czołg",
+      "synonyms": [
+        "czołgi"
+      ],
+      "image": "zdjecia/wojsko/0da6693a4742.webp",
+      "credit": {
+        "author": "Boevaya mashina",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG"
+      }
+    },
+    {
+      "answer": "transporter opancerzony",
+      "synonyms": [
+        "transportery opancerzone",
+        "rosomak"
+      ],
+      "image": "zdjecia/wojsko/b0f9e3d5dd67.webp",
+      "credit": {
+        "author": "Ex13",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Patria_AMV_Karlovac_2009_8.jpg"
+      }
+    },
+    {
+      "answer": "moździerz",
+      "synonyms": [
+        "moździerze"
+      ],
+      "image": "zdjecia/wojsko/e7a966255a18.webp",
+      "credit": {
+        "author": "Curiosandrelics",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M2-Mortar.jpg"
+      }
+    },
+    {
+      "answer": "wyrzutnia rakiet",
+      "synonyms": [
+        "wyrzutnie rakiet",
+        "himars",
+        "katiusza"
+      ],
+      "image": "zdjecia/wojsko/559f3fb6b4d5.webp",
+      "credit": {
+        "author": "U.S. Army photo by Capt. Angelo Mejia, 5th Mobile Public Affairs Detachment",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:1-14th_FAR_conducts_HIRAIN_exercise_as_part_of_DEFENDER-Europe_22_DVIDS7232028.jpg"
+      }
+    },
+    {
+      "answer": "bazooka",
+      "synonyms": [
+        "bazuka",
+        "granatnik przeciwpancerny"
+      ],
+      "image": "zdjecia/wojsko/43ff5952ed8e.webp",
+      "credit": {
+        "author": "U.S. Army Signal Corps photograph..",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Soldier_with_Bazooka_M1.jpg"
+      }
+    },
+    {
+      "answer": "granat ręczny",
+      "synonyms": [
+        "granat",
+        "granaty"
+      ],
+      "image": "zdjecia/wojsko/ac3e6e2a4adb.webp",
+      "credit": {
+        "author": "J-L Dubois",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:MkII_07.JPG"
+      }
+    },
+    {
+      "answer": "mina lądowa",
+      "synonyms": [
+        "mina",
+        "miny"
+      ],
+      "image": "zdjecia/wojsko/835d91466092.webp",
+      "credit": {
+        "author": "Max Smith",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Type_59_anti-tank_mine.jpg"
+      }
+    },
+    {
+      "answer": "bomba",
+      "synonyms": [
+        "bomby",
+        "bomba lotnicza"
+      ],
+      "image": "zdjecia/wojsko/0ded2a945512.webp",
+      "credit": {
+        "author": "U.S. Navy photo by Chief Photographer’s Mate Eric A. Clement.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_030323-N-1328C-507_GBU-31_Joint_Direct_Attack_Munitions_(JDAM)_are_staged_in_the_hanger_bay.jpg"
+      }
+    },
+    {
+      "answer": "torpeda",
+      "synonyms": [
+        "torpedy"
+      ],
+      "image": "zdjecia/wojsko/35108efc3672.webp",
+      "credit": {
+        "author": "Bidgee",
+        "license": "CC BY-SA 3.0 au",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mark_8_torpedo_in_Germanton_Park.jpg"
+      }
+    },
+    {
+      "answer": "pistolet",
+      "synonyms": [
+        "pistolety"
+      ],
+      "image": "zdjecia/wojsko/e7c67b5d918e.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:M9-pistolet.jpg"
+      }
+    },
+    {
+      "answer": "rewolwer",
+      "synonyms": [
+        "rewolwery"
+      ],
+      "image": "zdjecia/wojsko/6b86c96be2ff.webp",
+      "credit": {
+        "author": "Hmaag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colt_Factory_engraved.JPG"
+      }
+    },
+    {
+      "answer": "karabin",
+      "synonyms": [
+        "kałasznikow",
+        "kałach"
+      ],
+      "image": "zdjecia/wojsko/4fd9c751def6.webp",
+      "credit": {
+        "author": "Allatur",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%9A-47.jpg"
+      }
+    },
+    {
+      "answer": "strzelba",
+      "synonyms": [
+        "strzelby",
+        "dubeltówka"
+      ],
+      "image": "zdjecia/wojsko/057309cd8a8c.webp",
+      "credit": {
+        "author": "Jens Mohr",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Repeterhagelgev%C3%A4r_-_Livrustkammaren_-_98434_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "karabin snajperski",
+      "synonyms": [
+        "snajperka",
+        "karabiny snajperskie"
+      ],
+      "image": "zdjecia/wojsko/93f40ed90f37.webp",
+      "credit": {
+        "author": "MathKnight",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IDF-M24-SWS-pic001.jpg"
+      }
+    },
+    {
+      "answer": "karabin maszynowy",
+      "synonyms": [
+        "karabiny maszynowe"
+      ],
+      "image": "zdjecia/wojsko/cd040f77dc88.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 3.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:M2_Browning,_Mus%C3%A9e_de_l%27Arm%C3%A9e.jpg"
+      }
+    },
+    {
+      "answer": "nabój",
+      "synonyms": [
+        "naboje",
+        "amunicja",
+        "pociski"
+      ],
+      "image": "zdjecia/wojsko/b648b5e03bf7.webp",
+      "credit": {
+        "author": "Tad Marko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:40sw_38-40_44spl_45acp.jpg"
+      }
+    },
+    {
+      "answer": "bagnet",
+      "synonyms": [
+        "bagnety"
+      ],
+      "image": "zdjecia/wojsko/2a60ac944620.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayonette-p1000740.jpg"
+      }
+    },
+    {
+      "answer": "hełm",
+      "synonyms": [
+        "hełmy"
+      ],
+      "image": "zdjecia/wojsko/e36819d037fc.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Helmet_(AM_607044-2).jpg"
+      }
+    },
+    {
+      "answer": "kamizelka kuloodporna",
+      "synonyms": [
+        "kamizelki kuloodporne"
+      ],
+      "image": "zdjecia/wojsko/5b25a26e5122.webp",
+      "credit": {
+        "author": "PMullahaa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NIJ_LVLIIIA_Kogelvrij_vest,_BA8001.jpg"
+      }
+    },
+    {
+      "answer": "maska przeciwgazowa",
+      "synonyms": [
+        "maski przeciwgazowe",
+        "maska gazowa"
+      ],
+      "image": "zdjecia/wojsko/bdabf023ab57.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gas_mask_MUA_IMGP0157.jpg"
+      }
+    },
+    {
+      "answer": "noktowizor",
+      "synonyms": [
+        "noktowizory",
+        "gogle noktowizyjne"
+      ],
+      "image": "zdjecia/wojsko/d067d2f8e023.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Land_Warrior_PVS-14_Night_Vision_Device.jpg"
+      }
+    },
+    {
+      "answer": "kamuflaż",
+      "synonyms": [
+        "maskowanie",
+        "siatka maskująca"
+      ],
+      "image": "zdjecia/wojsko/12e11647f1dd.webp",
+      "credit": {
+        "author": "Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:160608-N-PF515-_002_(27456243792).jpg"
+      }
+    },
+    {
+      "answer": "nieśmiertelnik",
+      "synonyms": [
+        "nieśmiertelniki"
+      ],
+      "image": "zdjecia/wojsko/c7fd1ebfe6fd.webp",
+      "credit": {
+        "author": "Kguirnela",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dogtags.jpg"
+      }
+    },
+    {
+      "answer": "czapka rogatywka",
+      "synonyms": [
+        "rogatywka"
+      ],
+      "image": "zdjecia/wojsko/a4340019dad0.webp",
+      "credit": {
+        "author": "Joymaster&Reytan",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rogatywka.JPG"
+      }
+    },
+    {
+      "answer": "myśliwiec",
+      "synonyms": [
+        "myśliwce",
+        "f 16"
+      ],
+      "image": "zdjecia/wojsko/25efdd3391ca.webp",
+      "credit": {
+        "author": "Capt. Tana R.H. Stevenson, U.S. Air Force",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070720-F-5502S-003.jpg"
+      }
+    },
+    {
+      "answer": "bombowiec",
+      "synonyms": [
+        "bombowce"
+      ],
+      "image": "zdjecia/wojsko/7e9774416ac4.webp",
+      "credit": {
+        "author": "Airman 1st Class Victor J. Caputo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "samolot niewidzialny",
+      "synonyms": [
+        "bombowiec stealth"
+      ],
+      "image": "zdjecia/wojsko/7268f1440128.webp",
+      "credit": {
+        "author": "U.S. Air Force photo/Staff Sgt. Bennie J. Davis III",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_original.jpg"
+      }
+    },
+    {
+      "answer": "helikopter bojowy",
+      "synonyms": [
+        "apacz",
+        "śmigłowiec bojowy"
+      ],
+      "image": "zdjecia/wojsko/3e667177c9cf.webp",
+      "credit": {
+        "author": "\"Photo Courtesy of U.S. Army\" - by Tech. Sgt. Andy Dunaway",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg"
+      }
+    },
+    {
+      "answer": "chinook",
+      "synonyms": [
+        "śmigłowiec dwuwirnikowy"
+      ],
+      "image": "zdjecia/wojsko/3ac940e4c628.webp",
+      "credit": {
+        "author": "Airwolfhound from Hertfordshire, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CH-47_Chinook_-_RIAT_2015_(20820630144).jpg"
+      }
+    },
+    {
+      "answer": "samolot transportowy",
+      "synonyms": [
+        "herkules",
+        "hercules"
+      ],
+      "image": "zdjecia/wojsko/7922865646c2.webp",
+      "credit": {
+        "author": "U.S. Air Force photo by Tech. Sgt. Howard Blair",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg"
+      }
+    },
+    {
+      "answer": "spadochroniarz",
+      "synonyms": [
+        "spadochroniarze",
+        "desant"
+      ],
+      "image": "zdjecia/wojsko/0fee602c8baa.webp",
+      "credit": {
+        "author": "Petr Kadlec",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Czech_paratrooper.jpg"
+      }
+    },
+    {
+      "answer": "lotniskowiec",
+      "synonyms": [
+        "lotniskowce"
+      ],
+      "image": "zdjecia/wojsko/22fbf771d41a.webp",
+      "credit": {
+        "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Ridge Leoni",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:USS_Gerald_R._Ford_(CVN-78)_arrives_at_Naval_Station_Norfolk_on_14_April_2017.JPG"
+      }
+    },
+    {
+      "answer": "okręt podwodny",
+      "synonyms": [
+        "okręty podwodne",
+        "łódź podwodna"
+      ],
+      "image": "zdjecia/wojsko/811862e55890.webp",
+      "credit": {
+        "author": "U.S. Navy photo by General Dynamics Electric Boat",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg"
+      }
+    },
+    {
+      "answer": "pancernik",
+      "synonyms": [
+        "pancerniki"
+      ],
+      "image": "zdjecia/wojsko/f7a3d760fee8.webp",
+      "credit": {
+        "author": "PH1 Jeff Hilton",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:BB61_USS_Iowa_BB61_broadside_USN.jpg"
+      }
+    },
+    {
+      "answer": "niszczyciel",
+      "synonyms": [
+        "niszczyciele"
+      ],
+      "image": "zdjecia/wojsko/f702559cda6f.webp",
+      "credit": {
+        "author": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HMAS_Hobart_(DDG_39)_participating_in_the_International_Fleet_Review_2022.jpg"
+      }
+    },
+    {
+      "answer": "amfibia",
+      "synonyms": [
+        "amfibie"
+      ],
+      "image": "zdjecia/wojsko/7e47b3201f53.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Assault_Amphibious_Vehicles,_26th_Marine_Expeditionary_Unit,_Port_Ploce,_Croatia,_March_24,_1998._Assigned_to_the_Strategic_Reserve_Force_of_the_Stabilization_Force.jpg"
+      }
+    },
+    {
+      "answer": "jeep",
+      "synonyms": [
+        "dżip",
+        "willys"
+      ],
+      "image": "zdjecia/wojsko/9fb885393404.webp",
+      "credit": {
+        "author": "Spurzem - Lothar Spurzem (cropped by Pibwl )",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Willys_MB_(Bild_1_2008-06-14),_Baujahr_1944_c.JPG"
+      }
+    },
+    {
+      "answer": "hummer",
+      "synonyms": [
+        "humvee",
+        "hummery"
+      ],
+      "image": "zdjecia/wojsko/1e4f01dbceeb.webp",
+      "credit": {
+        "author": "U.S. Marine Corps photo by Lance Cpl. Olivia G. Ortiz/Released",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_MCAS_Beaufort_Air_Show_041215-M-CG676-161.jpg"
+      }
+    },
+    {
+      "answer": "bunkier",
+      "synonyms": [
+        "bunkry",
+        "schron"
+      ],
+      "image": "zdjecia/wojsko/8e66bc3236a9.webp",
+      "credit": {
+        "author": "Kamil Korbik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Filip%C3%B3w_-_Schron_bojowy_Gruppenunterstand_-_Mazurska_Pozycja_Graniczna_-_fot._Kamil_Korbik_2018.jpg"
+      }
+    },
+    {
+      "answer": "okop",
+      "synonyms": [
+        "okopy"
+      ],
+      "image": "zdjecia/wojsko/119186e5aecb.webp",
+      "credit": {
+        "author": "John Warwick Brooke",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
+      }
+    },
+    {
+      "answer": "drut kolczasty",
+      "synonyms": [
+        "druty kolczaste"
+      ],
+      "image": "zdjecia/wojsko/626be9412b71.webp",
+      "credit": {
+        "author": "Waugsberg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Stacheldraht_93.jpg"
+      }
+    },
+    {
+      "answer": "worki z piaskiem",
+      "synonyms": [
+        "barykada z worków"
+      ],
+      "image": "zdjecia/wojsko/e33edd788447.webp",
+      "credit": {
+        "author": "Thomas Richter user:THOMAS",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flood_dresden_april2006_008.jpg"
+      }
+    },
+    {
+      "answer": "jeż przeciwczołgowy",
+      "synonyms": [
+        "jeże przeciwczołgowe",
+        "jeż przeciwpancerny",
+        "jeże przeciwpancerne",
+        "zapora przeciwczołgowa"
+      ],
+      "image": "zdjecia/wojsko/3998187c5c28.webp",
+      "credit": {
+        "author": "Lukáš Malý",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rozsoch%C3%A1%C4%8D.jpg"
+      }
+    },
+    {
+      "answer": "radar",
+      "synonyms": [
+        "radary"
+      ],
+      "image": "zdjecia/wojsko/fbdcc7b60757.webp",
+      "credit": {
+        "author": "Yummifruitbat",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_radar_FuMG.65_at_Douvres-la-D%C3%A9livrande,_Calvados,_France.jpg"
+      }
+    },
+    {
+      "answer": "parada wojskowa",
+      "synonyms": [
+        "defilada",
+        "parada"
+      ],
+      "image": "zdjecia/wojsko/667e416bf2ef.webp",
+      "credit": {
+        "author": "Utente:Jollyroger",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:2june_2007_378.jpg"
+      }
+    },
+    {
+      "answer": "snajper",
+      "synonyms": [
+        "snajperzy"
+      ],
+      "image": "zdjecia/wojsko/337cdabbd52f.webp",
+      "credit": {
+        "author": "US ARMY",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Barrett_M82A1.jpg"
+      }
+    },
+    {
+      "answer": "saper",
+      "synonyms": [
+        "saperzy",
+        "wykrywacz min"
+      ],
+      "image": "zdjecia/wojsko/acd073179d85.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Soldiers_removing_landmines.jpg"
+      }
+    },
+    {
+      "answer": "enigma",
+      "synonyms": [
+        "maszyna enigma"
+      ],
+      "image": "zdjecia/wojsko/0f2e1490bcb5.webp",
+      "credit": {
+        "author": "Alessandro Nassiri",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg"
+      }
+    },
+    {
+      "answer": "spitfire",
+      "synonyms": [
+        "samolot spitfire"
+      ],
+      "image": "zdjecia/wojsko/ee3bfa3d258d.webp",
+      "credit": {
+        "author": "Airwolfhound",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg"
+      }
+    }
+  ]
+}

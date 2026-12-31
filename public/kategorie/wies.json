@@ -1,0 +1,592 @@
+{
+  "id": "wies",
+  "name": "Na wsi",
+  "items": [
+    {
+      "answer": "traktor",
+      "synonyms": [
+        "traktory",
+        "ciągnik"
+      ],
+      "image": "zdjecia/wies/b87e88d26a08.webp",
+      "credit": {
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ursus_1604_Traktor.jpg"
+      }
+    },
+    {
+      "answer": "kombajn",
+      "synonyms": [
+        "kombajny"
+      ],
+      "image": "zdjecia/wies/693d79d014a1.webp",
+      "credit": {
+        "author": "FrankBothe",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Claas_Lexion_770.jpg"
+      }
+    },
+    {
+      "answer": "pług",
+      "synonyms": [
+        "pługi"
+      ],
+      "image": "zdjecia/wies/7482082059c0.webp",
+      "credit": {
+        "author": "Guilhem Vellut from Paris, France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plow_@_Amazone_tractor_demo_@_Innov-Agri_2016_@_Outarville_(28901875064).jpg"
+      }
+    },
+    {
+      "answer": "brona",
+      "synonyms": [
+        "brony"
+      ],
+      "image": "zdjecia/wies/ae977210855b.webp",
+      "credit": {
+        "author": "User:MarkusHagenlocher",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scheibenegge.jpg"
+      }
+    },
+    {
+      "answer": "przyczepa",
+      "synonyms": [
+        "przyczepy"
+      ],
+      "image": "zdjecia/wies/00ca74902e93.webp",
+      "credit": {
+        "author": "Sven Wusch",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anh%C3%A4nger_mit_R%C3%BCben_bei_der_Ernte.jpg"
+      }
+    },
+    {
+      "answer": "wóz konny",
+      "synonyms": [
+        "furmanka",
+        "wóz",
+        "wozy"
+      ],
+      "image": "zdjecia/wies/ebf9076d647d.webp",
+      "credit": {
+        "author": "Silar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Skansen_furmanka.JPG"
+      }
+    },
+    {
+      "answer": "bela siana",
+      "synonyms": [
+        "bele siana",
+        "balot",
+        "baloty",
+        "stóg siana",
+        "stóg",
+        "siano"
+      ],
+      "image": "zdjecia/wies/95c6dded86bd.webp",
+      "credit": {
+        "author": "Montanabw",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Roundbale1.jpg"
+      }
+    },
+    {
+      "answer": "snopek",
+      "synonyms": [
+        "snopki",
+        "snop"
+      ],
+      "image": "zdjecia/wies/fe40785f1dfb.webp",
+      "credit": {
+        "author": "池田正樹 ( talk ) masaki ikeda",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Straw_of_the_rice.08Oct9.jpg"
+      }
+    },
+    {
+      "answer": "kosa",
+      "synonyms": [
+        "kosy"
+      ],
+      "image": "zdjecia/wies/ceddbc7b4898.webp",
+      "credit": {
+        "author": "© 1971markus",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Sense_(Werkzeug).jpg"
+      }
+    },
+    {
+      "answer": "sierp",
+      "synonyms": [
+        "sierpy"
+      ],
+      "image": "zdjecia/wies/d7f025ac44f4.webp",
+      "credit": {
+        "author": "Juan R. Lascorz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:20.Falz.JPG"
+      }
+    },
+    {
+      "answer": "widły",
+      "synonyms": [
+        "widełki"
+      ],
+      "image": "zdjecia/wies/c79112602d11.webp",
+      "credit": {
+        "author": "Elf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CompostBinTube_wb.jpg"
+      }
+    },
+    {
+      "answer": "grabie",
+      "synonyms": [
+        "grabki"
+      ],
+      "image": "zdjecia/wies/bb6f8b028998.webp",
+      "credit": {
+        "author": "AlbertCahalan",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:SoilRake.jpg"
+      }
+    },
+    {
+      "answer": "konewka",
+      "synonyms": [
+        "konewki"
+      ],
+      "image": "zdjecia/wies/94baf0482956.webp",
+      "credit": {
+        "author": "Tangopaso",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Watering_can_for_bonsai.jpg"
+      }
+    },
+    {
+      "answer": "strach na wróble",
+      "synonyms": [
+        "strachy na wróble"
+      ],
+      "image": "zdjecia/wies/5bc92c0cf794.webp",
+      "credit": {
+        "author": "Polimerek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wdzydze_strach.jpg"
+      }
+    },
+    {
+      "answer": "studnia",
+      "synonyms": [
+        "studnie"
+      ],
+      "image": "zdjecia/wies/a6526da85082.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Juntas assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Po%C3%A7o.jpg"
+      }
+    },
+    {
+      "answer": "silos",
+      "synonyms": [
+        "silosy"
+      ],
+      "image": "zdjecia/wies/1a723e838e91.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2026_Elewator_Zi%C4%99bice_(1).jpg"
+      }
+    },
+    {
+      "answer": "stajnia",
+      "synonyms": [
+        "stajnie"
+      ],
+      "image": "zdjecia/wies/393c0246d050.webp",
+      "credit": {
+        "author": "AgnosticPreachersKid",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Horse_stable_-_Middletown.jpg"
+      }
+    },
+    {
+      "answer": "ul",
+      "synonyms": [
+        "ule",
+        "pasieka"
+      ],
+      "image": "zdjecia/wies/8dcd622f4fca.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beehives_in_Butte_County_(2025)-104A8312.jpg"
+      }
+    },
+    {
+      "answer": "buda dla psa",
+      "synonyms": [
+        "buda",
+        "psia buda"
+      ],
+      "image": "zdjecia/wies/198ddb16003a.webp",
+      "credit": {
+        "author": "Vilensija",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meldu%C4%8Diai,_%C5%A1uns_b%C5%ABda.JPG"
+      }
+    },
+    {
+      "answer": "gołębnik",
+      "synonyms": [
+        "gołębniki"
+      ],
+      "image": "zdjecia/wies/1d8247d12865.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Go%C5%82%C4%99bnik_w_R%C3%B3%C5%BCance_(4).jpg"
+      }
+    },
+    {
+      "answer": "bańka na mleko",
+      "synonyms": [
+        "kanka",
+        "kanka na mleko"
+      ],
+      "image": "zdjecia/wies/1d6732487bdc.webp",
+      "credit": {
+        "author": "Quistnix at Dutch Wikipedia",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Melkbus_openluchtmuseum.jpg"
+      }
+    },
+    {
+      "answer": "dojenie krowy",
+      "synonyms": [
+        "dojenie",
+        "udój"
+      ],
+      "image": "zdjecia/wies/f21eefb30c3b.webp",
+      "credit": {
+        "author": "Zamunu45",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%8F%D1%80%D0%BA%D0%B0.jpg"
+      }
+    },
+    {
+      "answer": "siodło",
+      "synonyms": [
+        "siodła"
+      ],
+      "image": "zdjecia/wies/3c11128aaf4b.webp",
+      "credit": {
+        "author": "Unknown artist Unknown artist",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Saddle_with_shabrack_according_to_tradition_linked_with_Hetman_Miko%C5%82aj_Hieronim_Sieniawski.jpg"
+      }
+    },
+    {
+      "answer": "dzwonek pasterski",
+      "synonyms": [
+        "dzwonek",
+        "dzwonek dla krowy"
+      ],
+      "image": "zdjecia/wies/0cad65e54ceb.webp",
+      "credit": {
+        "author": "Léna",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sonnailles_en_m%C3%A9tal.jpg"
+      }
+    },
+    {
+      "answer": "krowa",
+      "synonyms": [
+        "krowy"
+      ],
+      "image": "zdjecia/wies/72d201637c20.webp",
+      "credit": {
+        "author": "Keith Weller/USDA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg"
+      }
+    },
+    {
+      "answer": "byk",
+      "synonyms": [
+        "byki"
+      ],
+      "image": "zdjecia/wies/4d5084df46ef.webp",
+      "credit": {
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Charolais_cattle,_Sierra_Nevada,_Venezuela.jpg"
+      }
+    },
+    {
+      "answer": "cielę",
+      "synonyms": [
+        "cielak",
+        "cielaki",
+        "cielęta"
+      ],
+      "image": "zdjecia/wies/fa9b79c2a5b7.webp",
+      "credit": {
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sand_colored_calf_trotting_in_the_countryside_of_Don_Det_Laos.jpg"
+      }
+    },
+    {
+      "answer": "świnia",
+      "synonyms": [
+        "świnie",
+        "prosię"
+      ],
+      "image": "zdjecia/wies/e1b197eebca1.webp",
+      "credit": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_9.jpg"
+      }
+    },
+    {
+      "answer": "owca",
+      "synonyms": [
+        "owce"
+      ],
+      "image": "zdjecia/wies/e58e7c6788c9.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yorkshire_dales_sheep.jpg"
+      }
+    },
+    {
+      "answer": "koza",
+      "synonyms": [
+        "kozy",
+        "kozioł"
+      ],
+      "image": "zdjecia/wies/6b1175a51735.webp",
+      "credit": {
+        "author": "Kuebi = Armin Kübelbeck",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg"
+      }
+    },
+    {
+      "answer": "koń",
+      "synonyms": [
+        "konie"
+      ],
+      "image": "zdjecia/wies/d743c68065c5.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Pbicalho assumed (based on copyright claims).",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg"
+      }
+    },
+    {
+      "answer": "źrebak",
+      "synonyms": [
+        "źrebię",
+        "źrebaki"
+      ],
+      "image": "zdjecia/wies/d5aabe325dbe.webp",
+      "credit": {
+        "author": "Purplesakura",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Piebald_Gypsy_cob_Colt.jpg"
+      }
+    },
+    {
+      "answer": "osioł",
+      "synonyms": [
+        "osły",
+        "osiołek"
+      ],
+      "image": "zdjecia/wies/b6a2187b456d.webp",
+      "credit": {
+        "author": "Amada44",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Poitou_Donkey_2851.jpg"
+      }
+    },
+    {
+      "answer": "jajka",
+      "synonyms": [
+        "jajko",
+        "jaja"
+      ],
+      "image": "zdjecia/wies/7e794f1c8bae.webp",
+      "credit": {
+        "author": "Silver Spoon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eierdoos.jpg"
+      }
+    },
+    {
+      "answer": "pszenica",
+      "synonyms": [
+        "kłosy pszenicy",
+        "zboże"
+      ],
+      "image": "zdjecia/wies/3531c6746daf.webp",
+      "credit": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg"
+      }
+    },
+    {
+      "answer": "kukurydza",
+      "synonyms": [
+        "pole kukurydzy",
+        "kolby kukurydzy"
+      ],
+      "image": "zdjecia/wies/6d4dd7f7f758.webp",
+      "credit": {
+        "author": "Silverije",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Klip_kukuruza_uzgojen_u_Me%C4%91imurju_(Croatia).JPG"
+      }
+    },
+    {
+      "answer": "rzepak",
+      "synonyms": [
+        "pole rzepaku"
+      ],
+      "image": "zdjecia/wies/acd91c1b2151.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Brassica_napus_-_Habit.jpg"
+      }
+    },
+    {
+      "answer": "chmiel",
+      "synonyms": [
+        "szyszki chmielu"
+      ],
+      "image": "zdjecia/wies/4a3324d5693b.webp",
+      "credit": {
+        "author": "LuckyStarr",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Humulus_Lupulus_Hopfendolde-mit-hopfengarten.jpg"
+      }
+    },
+    {
+      "answer": "pole ryżowe",
+      "synonyms": [
+        "ryż",
+        "pola ryżowe"
+      ],
+      "image": "zdjecia/wies/d89c323ff8ab.webp",
+      "credit": {
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paddy_fields_in_Dinajpur_District_01.jpg"
+      }
+    },
+    {
+      "answer": "winnica",
+      "synonyms": [
+        "winnice",
+        "winorośl"
+      ],
+      "image": "zdjecia/wies/6a4e5f2608b1.webp",
+      "credit": {
+        "author": "Llywelyn2000",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gwinllan_Llanerch_vinyard,_nr_Caerdydd_(Cardiff),_Cymru_(Wales)_July_2025_09.jpg"
+      }
+    },
+    {
+      "answer": "sad",
+      "synonyms": [
+        "sady",
+        "sad jabłkowy"
+      ],
+      "image": "zdjecia/wies/a05e9e5c713b.webp",
+      "credit": {
+        "author": "Olga Ernst",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Streuobstwiesen,_Blick_auf_Traufgang_und_Lochenh%C3%B6rnle.jpg"
+      }
+    },
+    {
+      "answer": "drewniany płot",
+      "synonyms": [
+        "płot",
+        "płoty"
+      ],
+      "image": "zdjecia/wies/0d7faff5751c.webp",
+      "credit": {
+        "author": "BLW",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:RailFence.jpg"
+      }
+    },
+    {
+      "answer": "kapelusz słomkowy",
+      "synonyms": [
+        "słomkowy kapelusz"
+      ],
+      "image": "zdjecia/wies/d10a7870627f.webp",
+      "credit": {
+        "author": "Chirocca77",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chapeau_de_paille_01.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "id": "mineraly",
+  "name": "Skarby i minerały",
+  "items": [
+    {
+      "answer": "złoto",
+      "synonyms": [
+        "sztabka złota",
+        "sztabki złota"
+      ],
+      "image": "zdjecia/mineraly/7573b892f94e.webp",
+      "credit": {
+        "author": "Szaaman",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Gold_Ingots_on_white_background.jpg"
+      }
+    },
+    {
+      "answer": "srebro",
+      "synonyms": [
+        "sztabka srebra"
+      ],
+      "image": "zdjecia/mineraly/6ade36d8362b.webp",
+      "credit": {
+        "author": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg"
+      }
+    },
+    {
+      "answer": "miedź",
+      "synonyms": [
+        "bryłka miedzi"
+      ],
+      "image": "zdjecia/mineraly/e8c366c2562b.webp",
+      "credit": {
+        "author": "Native_Copper_Macro_Digon3.jpg : “Jonathan Zander ( Digon3 )\" derivative work: Materialscientist ( talk )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg"
+      }
+    },
+    {
+      "answer": "rtęć",
+      "synonyms": [
+        "kropla rtęci"
+      ],
+      "image": "zdjecia/mineraly/80ba11bfb3ef.webp",
+      "credit": {
+        "author": "Bionerd",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg"
+      }
+    },
+    {
+      "answer": "diament",
+      "synonyms": [
+        "diamenty",
+        "brylant",
+        "brylanty"
+      ],
+      "image": "zdjecia/mineraly/680429da5a35.webp",
+      "credit": {
+        "author": "Jerry Cone",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Diamond-1128734.jpg"
+      }
+    },
+    {
+      "answer": "szmaragd",
+      "synonyms": [
+        "szmaragdy"
+      ],
+      "image": "zdjecia/mineraly/932ad96daeb2.webp",
+      "credit": {
+        "author": "Géry PARENT",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_2.jpg"
+      }
+    },
+    {
+      "answer": "ametyst",
+      "synonyms": [
+        "ametysty"
+      ],
+      "image": "zdjecia/mineraly/581e56da4e4f.webp",
+      "credit": {
+        "author": "Gonzalo Devia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg"
+      }
+    },
+    {
+      "answer": "opal",
+      "synonyms": [
+        "opale"
+      ],
+      "image": "zdjecia/mineraly/e296117432eb.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:OpaleMexique.jpg"
+      }
+    },
+    {
+      "answer": "turkus",
+      "synonyms": [
+        "turkusy"
+      ],
+      "image": "zdjecia/mineraly/e612d815b7f7.webp",
+      "credit": {
+        "author": "Reno Chris at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Turq_mcGuin_bunker.jpg"
+      }
+    },
+    {
+      "answer": "topaz",
+      "synonyms": [
+        "topazy"
+      ],
+      "image": "zdjecia/mineraly/5100d39fa97b.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Topaze_Br%C3%A9sil.jpg"
+      }
+    },
+    {
+      "answer": "granat",
+      "synonyms": [
+        "granaty"
+      ],
+      "image": "zdjecia/mineraly/f133516086ce.webp",
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:GarnetCrystalUSGOV.jpg"
+      }
+    },
+    {
+      "answer": "akwamaryn",
+      "synonyms": [
+        "akwamaryny"
+      ],
+      "image": "zdjecia/mineraly/855790b33235.webp",
+      "credit": {
+        "author": "Decym92",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Akwamaryn013.jpg"
+      }
+    },
+    {
+      "answer": "bursztyn",
+      "synonyms": [
+        "bursztyny",
+        "jantar"
+      ],
+      "image": "zdjecia/mineraly/81014fbdb7dd.webp",
+      "credit": {
+        "author": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amber2.jpg"
+      }
+    },
+    {
+      "answer": "perła",
+      "synonyms": [
+        "perły"
+      ],
+      "image": "zdjecia/mineraly/e6f75cae2e48.webp",
+      "credit": {
+        "author": "Hannes Grobe/AWI",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pearl-variety_hg.jpg"
+      }
+    },
+    {
+      "answer": "jadeit",
+      "synonyms": [
+        "jadeity",
+        "nefryt"
+      ],
+      "image": "zdjecia/mineraly/e5b7d00cf3a6.webp",
+      "credit": {
+        "author": "Simon A. Eugster",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jade_three_colors.jpg"
+      }
+    },
+    {
+      "answer": "malachit",
+      "synonyms": [
+        "malachity"
+      ],
+      "image": "zdjecia/mineraly/cef73b440333.webp",
+      "credit": {
+        "author": "Burkhard Mücke",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Malachit,_Kupferspat.jpg"
+      }
+    },
+    {
+      "answer": "lapis lazuli",
+      "synonyms": [
+        "lazuryt"
+      ],
+      "image": "zdjecia/mineraly/45ffd4920b52.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Adam Ognisty assumed (based on copyright claims).",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1Lapis_lazuli.jpeg"
+      }
+    },
+    {
+      "answer": "agat",
+      "synonyms": [
+        "agaty"
+      ],
+      "image": "zdjecia/mineraly/381cc4918f48.webp",
+      "credit": {
+        "author": "Hannes Grobe",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Agate1_hg.jpg"
+      }
+    },
+    {
+      "answer": "tygrysie oko",
+      "synonyms": [
+        "kamień tygrysie oko"
+      ],
+      "image": "zdjecia/mineraly/6fb9b3b6ab69.webp",
+      "credit": {
+        "author": "Marek Novotnak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiger%27s_eye.jpg"
+      }
+    },
+    {
+      "answer": "kwarc różowy",
+      "synonyms": [
+        "różowy kwarc",
+        "kwarc"
+      ],
+      "image": "zdjecia/mineraly/90ef407a57a7.webp",
+      "credit": {
+        "author": "James St. John",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rose_quartz_12.jpg"
+      }
+    },
+    {
+      "answer": "kryształ górski",
+      "synonyms": [
+        "kryształ",
+        "kryształy"
+      ],
+      "image": "zdjecia/mineraly/6e153e400e00.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg"
+      }
+    },
+    {
+      "answer": "piryt",
+      "synonyms": [
+        "piryty",
+        "złoto głupców"
+      ],
+      "image": "zdjecia/mineraly/80d435cc0050.webp",
+      "credit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pyrite_from_Ampliaci%C3%B3n_a_Victoria_Mine,_Navaj%C3%BAn,_La_Rioja,_Spain_2.jpg"
+      }
+    },
+    {
+      "answer": "siarka",
+      "synonyms": [
+        "kryształy siarki"
+      ],
+      "image": "zdjecia/mineraly/43d89f55416f.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine,_San_Pablo_de_Napa,_Daniel_Campos_Province,_Potos%C3%AD,_Bolivia.jpg"
+      }
+    },
+    {
+      "answer": "węgiel",
+      "synonyms": [
+        "węgiel kamienny",
+        "bryła węgla"
+      ],
+      "image": "zdjecia/mineraly/914a13f222af.webp",
+      "credit": {
+        "author": "Amcyrus2012",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bituminous_Coal.JPG"
+      }
+    },
+    {
+      "answer": "obsydian",
+      "synonyms": [
+        "obsydiany",
+        "szkło wulkaniczne"
+      ],
+      "image": "zdjecia/mineraly/199448e46696.webp",
+      "credit": {
+        "author": "Ji-Elle It feels nice and warm It feels like a love storm",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg"
+      }
+    },
+    {
+      "answer": "pumeks",
+      "synonyms": [
+        "pumeksy"
+      ],
+      "image": "zdjecia/mineraly/32241a276b58.webp",
+      "credit": {
+        "author": "Hannes Grobe 07:59, 27 October 2007 (UTC)",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bims-kos_hg.jpg"
+      }
+    },
+    {
+      "answer": "granit",
+      "synonyms": [
+        "granity"
+      ],
+      "image": "zdjecia/mineraly/49a4e6523ce9.webp",
+      "credit": {
+        "author": "Tastenquäler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gris_Nevada.jpg"
+      }
+    },
+    {
+      "answer": "sól kamienna",
+      "synonyms": [
+        "halit",
+        "kryształ soli"
+      ],
+      "image": "zdjecia/mineraly/e83bf272bf4c.webp",
+      "credit": {
+        "author": "włodi from Szczecin, Poland",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rock_salt_crystal.jpg"
+      }
+    },
+    {
+      "answer": "geoda",
+      "synonyms": [
+        "geody"
+      ],
+      "image": "zdjecia/mineraly/94a52c568af0.webp",
+      "credit": {
+        "author": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Agate_quartz_druse.jpg"
+      }
+    },
+    {
+      "answer": "róża pustyni",
+      "synonyms": [
+        "róże pustyni"
+      ],
+      "image": "zdjecia/mineraly/f09fd519c7fa.webp",
+      "credit": {
+        "author": "Robin Müller",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandrose_aus_Mexiko.jpg"
+      }
+    },
+    {
+      "answer": "labradoryt",
+      "synonyms": [
+        "labradoryty"
+      ],
+      "image": "zdjecia/mineraly/e104d4aacf3a.webp",
+      "credit": {
+        "author": "Parent Géry",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Labradorite_polie_3(Madagascar).jpg"
+      }
+    },
+    {
+      "answer": "moneta",
+      "synonyms": [
+        "monety"
+      ],
+      "image": "zdjecia/mineraly/3c817228687d.webp",
+      "credit": {
+        "author": "Elembis",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Assorted_United_States_coins.jpg"
+      }
+    },
+    {
+      "answer": "banknot",
+      "synonyms": [
+        "banknoty",
+        "pieniądze"
+      ],
+      "image": "zdjecia/mineraly/cf03ba2b23fe.webp",
+      "credit": {
+        "author": "Santeri Viinamäki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Second_serie_5,_10,_20,_50_Euro_banknotes.jpg"
+      }
+    },
+    {
+      "answer": "skarbonka",
+      "synonyms": [
+        "skarbonki",
+        "świnka skarbonka"
+      ],
+      "image": "zdjecia/mineraly/bb847705eb4a.webp",
+      "credit": {
+        "author": "Joyous!",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Piggy_bank2.jpg"
+      }
+    },
+    {
+      "answer": "skrzynia skarbów",
+      "synonyms": [
+        "skarb",
+        "skrzynia ze skarbem"
+      ],
+      "image": "zdjecia/mineraly/ef2cfeb76a4a.webp",
+      "credit": {
+        "author": "Howard Pyle",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pyle_pirates_burying2.jpg"
+      }
+    },
+    {
+      "answer": "sejf",
+      "synonyms": [
+        "sejfy"
+      ],
+      "image": "zdjecia/mineraly/22f77895d54a.webp",
+      "credit": {
+        "author": "Safecrackerau",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:ASC-Euro-Grade-I-Size-1-Euro1-35-Safe-Outside.jpg"
+      }
+    },
+    {
+      "answer": "kolia",
+      "synonyms": [
+        "kolie",
+        "naszyjnik"
+      ],
+      "image": "zdjecia/mineraly/8490322343ba.webp",
+      "credit": {
+        "author": "Ashley",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Captured_Pearls_Necklace.jpg"
+      }
+    },
+    {
+      "answer": "tiara",
+      "synonyms": [
+        "tiary",
+        "diadem"
+      ],
+      "image": "zdjecia/mineraly/61845e20ee52.webp",
+      "credit": {
+        "author": "Sailko",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%89vrard_e_fr%C3%A9d%C3%A9ric_bapst,_diadema_della_duchessa_d%27anguoleme,_smeraldi,_diamanti,_oro_e_argento,_parigi_1819-20.jpg"
+      }
+    },
+    {
+      "answer": "korona",
+      "synonyms": [
+        "korony"
+      ],
+      "image": "zdjecia/mineraly/d1fa0d74a69b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Reichskrone_Schatzkammer.jpg"
+      }
+    },
+    {
+      "answer": "broszka",
+      "synonyms": [
+        "broszki"
+      ],
+      "image": "zdjecia/mineraly/3ea2cfd8c19a.webp",
+      "credit": {
+        "author": "Jononmac46",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Londesborough_Brooch_(BM).JPG"
+      }
+    },
+    {
+      "answer": "jajko faberge",
+      "synonyms": [
+        "jaja faberge"
+      ],
+      "image": "zdjecia/mineraly/9d86a1e0e982.webp",
+      "credit": {
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Museum_IMG_4284_St._Petersburg,_Russia_(39036213452).jpg"
+      }
+    },
+    {
+      "answer": "płukanie złota",
+      "synonyms": [
+        "poszukiwacz złota",
+        "kopalnia złota"
+      ],
+      "image": "zdjecia/mineraly/c22ca17ba689.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gold_panning_at_Bonanza_Creek.JPG"
+      }
+    },
+    {
+      "answer": "samorodek",
+      "synonyms": [
+        "samorodek złota",
+        "bryłka złota"
+      ],
+      "image": "zdjecia/mineraly/c2325acc2f76.webp",
+      "credit": {
+        "author": "division, CSIRO",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10458_An_8_kg_nugget_from_Victoria_that_was_cut_in_two_and_had_a_thin_slice.jpg"
+      }
+    },
+    {
+      "answer": "muszla",
+      "synonyms": [
+        "muszle",
+        "muszelka"
+      ],
+      "image": "zdjecia/mineraly/76f7ca5ccd04.webp",
+      "credit": {
+        "author": "Żbiczek",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Przyklady_muszli.jpg"
+      }
+    },
+    {
+      "answer": "skamielina",
+      "synonyms": [
+        "skamieliny",
+        "skamieniałość"
+      ],
+      "image": "zdjecia/mineraly/52d6cf514e9d.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Danielm~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Fossil_fish1.jpg"
+      }
+    },
+    {
+      "answer": "trylobit",
+      "synonyms": [
+        "trylobity"
+      ],
+      "image": "zdjecia/mineraly/9d6afa72d92b.webp",
+      "credit": {
+        "author": "Ghedoghedo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Isotelus_brachycephalus.JPG"
+      }
+    },
+    {
+      "answer": "amonit",
+      "synonyms": [
+        "amonity"
+      ],
+      "image": "zdjecia/mineraly/85aa1fd33093.webp",
+      "credit": {
+        "author": "Llez (H. Zell) .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pleuroceras_solare,_Little_Switzerland,_Bavaria,_Germany.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "id": "owady",
+  "name": "Owady i robaki",
+  "items": [
+    {
+      "answer": "pszczoła",
+      "synonyms": [
+        "pszczoły",
+        "pszczółka"
+      ],
+      "image": "zdjecia/owady/276f96e3fe5d.webp",
+      "credit": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg"
+      }
+    },
+    {
+      "answer": "trzmiel",
+      "synonyms": [
+        "trzmiele",
+        "bąk"
+      ],
+      "image": "zdjecia/owady/b604a708c36f.webp",
+      "credit": {
+        "author": "Marco Almbauer",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg"
+      }
+    },
+    {
+      "answer": "osa",
+      "synonyms": [
+        "osy"
+      ],
+      "image": "zdjecia/owady/e379b88c42ed.webp",
+      "credit": {
+        "author": "Gilbertus d'après Bernie Vespula germanica 03.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vespula_germanica-gb.jpg"
+      }
+    },
+    {
+      "answer": "szerszeń",
+      "synonyms": [
+        "szerszenie"
+      ],
+      "image": "zdjecia/owady/fe4c93f12639.webp",
+      "credit": {
+        "author": "Holger Krisp",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hornisse_Vespa_crabro_2.jpg"
+      }
+    },
+    {
+      "answer": "mrówka",
+      "synonyms": [
+        "mrówki"
+      ],
+      "image": "zdjecia/owady/cf65e1bd2e45.webp",
+      "credit": {
+        "author": "Samantha Henneke from Seagrove, North Carolina, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg"
+      }
+    },
+    {
+      "answer": "termit",
+      "synonyms": [
+        "termity"
+      ],
+      "image": "zdjecia/owady/f11588ab61d3.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Reticulitermes_flavipes_K8085-6.jpg"
+      }
+    },
+    {
+      "answer": "mucha",
+      "synonyms": [
+        "muchy",
+        "muszka"
+      ],
+      "image": "zdjecia/owady/267d6963ba51.webp",
+      "credit": {
+        "author": "USDAgov",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_house_fly,_Musca_domestica.jpg"
+      }
+    },
+    {
+      "answer": "komar",
+      "synonyms": [
+        "komary"
+      ],
+      "image": "zdjecia/owady/61463673cd2a.webp",
+      "credit": {
+        "author": "Original author: US Department of Agriculture; then denoised rescaled, enhanced with adaptive denoising filters and minimal resharpening, then unscaled to original resolution, for easier refitting at various resolutions.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg"
+      }
+    },
+    {
+      "answer": "kleszcz",
+      "synonyms": [
+        "kleszcze"
+      ],
+      "image": "zdjecia/owady/ee745af95285.webp",
+      "credit": {
+        "author": "Photo by Scott Bauer.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Adult_deer_tick.jpg"
+      }
+    },
+    {
+      "answer": "pchła",
+      "synonyms": [
+        "pchły"
+      ],
+      "image": "zdjecia/owady/b06800697fda.webp",
+      "credit": {
+        "author": "Katja ZSM",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ctenocephalides_felis_female_ZSM.jpg"
+      }
+    },
+    {
+      "answer": "pluskwa",
+      "synonyms": [
+        "pluskwy"
+      ],
+      "image": "zdjecia/owady/e3f1f4700fdb.webp",
+      "credit": {
+        "author": "Content Providers(s): CDC/ Harvard University, Dr. Gary Alpert; Dr. Harold Harlan; Richard Pollack. Photo Credit: Piotr Naskrecki",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bed_bug,_Cimex_lectularius.jpg"
+      }
+    },
+    {
+      "answer": "wesz",
+      "synonyms": [
+        "wszy"
+      ],
+      "image": "zdjecia/owady/4c3615500465.webp",
+      "credit": {
+        "author": "Gilles San Martin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_human_head_louse.jpg"
+      }
+    },
+    {
+      "answer": "karaluch",
+      "synonyms": [
+        "karaluchy",
+        "karaczan"
+      ],
+      "image": "zdjecia/owady/0c547ed2b0cb.webp",
+      "credit": {
+        "author": "邰秉宥 from Changhua, Taiwan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cockroachcloseup.jpg"
+      }
+    },
+    {
+      "answer": "biedronka",
+      "synonyms": [
+        "biedronki",
+        "boża krówka"
+      ],
+      "image": "zdjecia/owady/1d7edd83d265.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:BIEDRONA.JPG"
+      }
+    },
+    {
+      "answer": "stonka",
+      "synonyms": [
+        "stonka ziemniaczana",
+        "stonki"
+      ],
+      "image": "zdjecia/owady/c370790b5c65.webp",
+      "credit": {
+        "author": "Fritz Geller-Grimm",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leptinotarsa_fg02.jpg"
+      }
+    },
+    {
+      "answer": "jelonek rogacz",
+      "synonyms": [
+        "jelonki rogacze",
+        "jelonek"
+      ],
+      "image": "zdjecia/owady/dd3bed1bf8ee.webp",
+      "credit": {
+        "author": "Orchi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_Saarland_22.jpg"
+      }
+    },
+    {
+      "answer": "rohatyniec",
+      "synonyms": [
+        "rohatyńce",
+        "rohatyniec nosorożec"
+      ],
+      "image": "zdjecia/owady/f8b303de0a50.webp",
+      "credit": {
+        "author": "Hectonichus",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryctes_nasicornis-002.jpg"
+      }
+    },
+    {
+      "answer": "chrabąszcz",
+      "synonyms": [
+        "chrabąszcze",
+        "chrabąszcz majowy"
+      ],
+      "image": "zdjecia/owady/86af5e01a3ff.webp",
+      "credit": {
+        "author": "Frank Vassen from Brussels, Belgium",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanneton_commun_(Melolontha_melolontha)_%E2%99%80,_Parc_de_Woluw%C3%A9,_Bruxelles_(51222810874).jpg"
+      }
+    },
+    {
+      "answer": "skarabeusz",
+      "synonyms": [
+        "skarabeusze",
+        "żuk gnojowy",
+        "żuk"
+      ],
+      "image": "zdjecia/owady/241c6ae9e459.webp",
+      "credit": {
+        "author": "Rafael Brix",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Scarabaeus_laticollis.jpg"
+      }
+    },
+    {
+      "answer": "świetlik",
+      "synonyms": [
+        "świetliki",
+        "robaczek świętojański"
+      ],
+      "image": "zdjecia/owady/1c99c171474f.webp",
+      "credit": {
+        "author": "Bruce Marlin",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Photuris_lucicrescens.jpg"
+      }
+    },
+    {
+      "answer": "ważka",
+      "synonyms": [
+        "ważki"
+      ],
+      "image": "zdjecia/owady/ba57323f553c.webp",
+      "credit": {
+        "author": "André Karwath aka Aka",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Sympetrum_flaveolum_-_side_(aka).jpg"
+      }
+    },
+    {
+      "answer": "konik polny",
+      "synonyms": [
+        "koniki polne",
+        "pasikonik",
+        "pasikoniki"
+      ],
+      "image": "zdjecia/owady/f11572b48ee5.webp",
+      "credit": {
+        "author": "Joachim K. Löckener",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Heuschrecke,_Gro%C3%9Fes_Heupferd.JPG"
+      }
+    },
+    {
+      "answer": "szarańcza",
+      "synonyms": [
+        "szarańcze"
+      ],
+      "image": "zdjecia/owady/ca05f4f7bd4c.webp",
+      "credit": {
+        "author": "AtelierMonpli",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Schistocerca_gregaria_-_W%C3%BCstenheuschrecke.jpg"
+      }
+    },
+    {
+      "answer": "świerszcz",
+      "synonyms": [
+        "świerszcze"
+      ],
+      "image": "zdjecia/owady/195681f3e7fd.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gryllus_campestris_MHNT.jpg"
+      }
+    },
+    {
+      "answer": "modliszka",
+      "synonyms": [
+        "modliszki"
+      ],
+      "image": "zdjecia/owady/b01eb59e9084.webp",
+      "credit": {
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mantid_August_2007-2.jpg"
+      }
+    },
+    {
+      "answer": "liściec",
+      "synonyms": [
+        "liśćce"
+      ],
+      "image": "zdjecia/owady/ac74943c9101.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Else assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wandelndes_Blatt_Phyllium_bioculatum_051031a.jpg"
+      }
+    },
+    {
+      "answer": "cykada",
+      "synonyms": [
+        "cykady"
+      ],
+      "image": "zdjecia/owady/29ed6735a5bc.webp",
+      "credit": {
+        "author": "Bruce Marlin",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Neotibicen_linnei.jpg"
+      }
+    },
+    {
+      "answer": "skorek",
+      "synonyms": [
+        "skorki",
+        "szczypawka",
+        "szczypawica"
+      ],
+      "image": "zdjecia/owady/83e36d2ddeca.webp",
+      "credit": {
+        "author": "fuentedelateja",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tijereta_-_Forficula_auricularia_(553075910).jpg"
+      }
+    },
+    {
+      "answer": "nartnik",
+      "synonyms": [
+        "nartniki"
+      ],
+      "image": "zdjecia/owady/6a2c8f54e701.webp",
+      "credit": {
+        "author": "Webrunner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerris_by_webrunner.JPG"
+      }
+    },
+    {
+      "answer": "mszyca",
+      "synonyms": [
+        "mszyce"
+      ],
+      "image": "zdjecia/owady/d344b5d7ff73.webp",
+      "credit": {
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aphids_September_2008-1.jpg"
+      }
+    },
+    {
+      "answer": "paź królowej",
+      "synonyms": [
+        "motyl paź królowej",
+        "motyl",
+        "motyle"
+      ],
+      "image": "zdjecia/owady/bd34b039a8a8.webp",
+      "credit": {
+        "author": "Michael Wittwer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aix-en-provence_1980_-_Schwalbenschwanz_(ExaI0327).jpg"
+      }
+    },
+    {
+      "answer": "rusałka pawik",
+      "synonyms": [
+        "pawik",
+        "rusałki"
+      ],
+      "image": "zdjecia/owady/9c79fb769dc5.webp",
+      "credit": {
+        "author": "Korall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Inachis_io_Lill-Jansskogen.JPG"
+      }
+    },
+    {
+      "answer": "bielinek",
+      "synonyms": [
+        "bielinek kapustnik",
+        "bielinki"
+      ],
+      "image": "zdjecia/owady/dde4dfabb4d5.webp",
+      "credit": {
+        "author": "gailhampshire from Cradley, Malvern, U.K",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Large_White._Pieris_brassicae_-_Flickr_-_gailhampshire_(1).jpg"
+      }
+    },
+    {
+      "answer": "monarcha",
+      "synonyms": [
+        "motyl monarcha",
+        "danaid"
+      ],
+      "image": "zdjecia/owady/938373e33dc1.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Danaus_plexippus_MHNT.jpg"
+      }
+    },
+    {
+      "answer": "ćma",
+      "synonyms": [
+        "ćmy"
+      ],
+      "image": "zdjecia/owady/6787a22d1e2f.webp",
+      "credit": {
+        "author": "Kulac",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lymantria_monacha02.jpg"
+      }
+    },
+    {
+      "answer": "gąsienica",
+      "synonyms": [
+        "gąsienice"
+      ],
+      "image": "zdjecia/owady/7a01aa8b1050.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chenille_de_Grand_porte_queue_(macaon).jpg"
+      }
+    },
+    {
+      "answer": "pająk krzyżak",
+      "synonyms": [
+        "krzyżak",
+        "pająk",
+        "pająki"
+      ],
+      "image": "zdjecia/owady/c057e3d697e3.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg"
+      }
+    },
+    {
+      "answer": "tarantula",
+      "synonyms": [
+        "ptasznik",
+        "tarantule",
+        "ptaszniki"
+      ],
+      "image": "zdjecia/owady/6f238f3114d3.webp",
+      "credit": {
+        "author": "Ltshears - Trisha M Shears",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarantula_020.jpg"
+      }
+    },
+    {
+      "answer": "czarna wdowa",
+      "synonyms": [
+        "czarne wdowy"
+      ],
+      "image": "zdjecia/owady/39dd9ab13643.webp",
+      "credit": {
+        "author": "Ken-ichi Ueda",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Latrodectus_hesperus_Berkeley,_California.jpg"
+      }
+    },
+    {
+      "answer": "kosarz",
+      "synonyms": [
+        "kosarze"
+      ],
+      "image": "zdjecia/owady/86b1eb575076.webp",
+      "credit": {
+        "author": "Luis Miguel Bugallo Sánchez ( Lmbuga Commons )( Lmbuga Galipedia )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ara%C3%B1a_050618_17.jpg"
+      }
+    },
+    {
+      "answer": "skorpion",
+      "synonyms": [
+        "skorpiony"
+      ],
+      "image": "zdjecia/owady/b051ed65107e.webp",
+      "credit": {
+        "author": "Noodle snacks",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cercophonius_squama.jpg"
+      }
+    },
+    {
+      "answer": "stonoga",
+      "synonyms": [
+        "stonogi",
+        "prosionek"
+      ],
+      "image": "zdjecia/owady/93eebc477208.webp",
+      "credit": {
+        "author": "Andrawaag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019-02-17_Oniscus_asellus.jpg"
+      }
+    },
+    {
+      "answer": "krocionóg",
+      "synonyms": [
+        "krocionogi",
+        "wij"
+      ],
+      "image": "zdjecia/owady/07b421abdcb7.webp",
+      "credit": {
+        "author": "Knowledge and philosophy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Millipede_coiled_on_the_ground.jpg"
+      }
+    },
+    {
+      "answer": "skolopendra",
+      "synonyms": [
+        "skolopendry",
+        "pareczniki"
+      ],
+      "image": "zdjecia/owady/ec1f19a64ac4.webp",
+      "credit": {
+        "author": "ערן פינקל",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_cingulata_-_D7-08-2291.JPG"
+      }
+    },
+    {
+      "answer": "dżdżownica",
+      "synonyms": [
+        "dżdżownice",
+        "glista"
+      ],
+      "image": "zdjecia/owady/5f4f2ad9bb70.webp",
+      "credit": {
+        "author": "Rob Hille",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eisenia_foetida_R.H._(8).JPG"
+      }
+    },
+    {
+      "answer": "pijawka",
+      "synonyms": [
+        "pijawki"
+      ],
+      "image": "zdjecia/owady/76d7f0d677ff.webp",
+      "credit": {
+        "author": "GlebK",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sucking_leech.jpg"
+      }
+    },
+    {
+      "answer": "ślimak winniczek",
+      "synonyms": [
+        "winniczek",
+        "ślimak",
+        "ślimaki"
+      ],
+      "image": "zdjecia/owady/8ef9259e6fbf.webp",
+      "credit": {
+        "author": "Waugsberg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg"
+      }
+    },
+    {
+      "answer": "ślimak nagi",
+      "synonyms": [
+        "ślimak bez skorupy",
+        "pomrów"
+      ],
+      "image": "zdjecia/owady/48accfe15020.webp",
+      "credit": {
+        "author": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arion_rufus_(Dourbes).jpg"
+      }
+    }
+  ]
+}
