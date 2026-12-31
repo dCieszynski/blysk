@@ -16,6 +16,7 @@ const tap = (name: string) => fireEvent.click(screen.getByRole('button', { name 
 beforeEach(() => {
   vi.useFakeTimers();
   render(<Duel deck={deck} flipped={false} onRematch={noop} onExit={noop} />);
+  wait(3_000); // odliczanie
 });
 
 afterEach(() => {
@@ -51,6 +52,7 @@ test('pauza zatrzymuje zegar', () => {
   tap('Pauza');
   wait(60_000);
   tap('Wznów');
+  wait(3_000);
   expect(screen.getAllByText('45')).toHaveLength(2);
 });
 

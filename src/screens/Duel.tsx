@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { preload } from '../data/categories';
 import { createGame, currentItem, other, reduce, type Item, type Player } from '../game/engine';
 import { freshWords } from '../game/freshWords';
@@ -7,6 +7,7 @@ import { useGameClock } from '../hooks/useGameClock';
 import { useSpeech, type Heard } from '../hooks/useSpeech';
 import { useWakeLock } from '../hooks/useWakeLock';
 import { vibrate } from '../shared/vibrate';
+import { Countdown } from './Countdown';
 import { DuelView } from './DuelView';
 import { Flash, type FlashKind } from './Flash';
 import { MicPrompt } from './MicPrompt';
@@ -82,21 +83,19 @@ export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch
     if (texts.some((text) => matches(text, acceptedFor(item), otherKeys))) accept();
   });
 
-  // Od nowego zdjęcia liczą się tylko nowe słowa.
+  // Od nowego zdjęcia i od końca odliczania liczą się tylko nowe słowa.
   useEffect(() => {
     heardBefore.current = latestHeard.current;
-  }, [game.index]);
+  }, [game.index, game.phase]);
 
   useEffect(() => {
     const next = Array.from({ length: PRELOADED }, (_, i) => deck[(game.index + i) % deck.length]!);
     preload(next.map(({ image }) => image));
   }, [deck, game.index]);
 
-  // Zegar rusza, gdy mikrofon działa albo wiadomo, że nie zadziała.
+  // Odliczanie rusza, gdy mikrofon działa albo wiadomo, że nie zadziała.
   const micDecided = !micWanted || (mic !== 'off' && mic !== 'starting');
-  useEffect(() => {
-    if (game.phase === 'waitingForMic' && micDecided) dispatch({ type: 'START' });
-  }, [game.phase, micDecided]);
+  const start = useCallback(() => dispatch({ type: 'START' }), []);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -133,6 +132,7 @@ export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch
     return <Paused onResume={() => dispatch({ type: 'RESUME' })} onExit={onExit} />;
   }
   if (game.phase === 'waitingForMic') {
+    if (micDecided) return <Countdown player={names[game.active]} onDone={start} />;
     return <MicPrompt onSkip={() => setMicWanted(false)} />;
   }
   return (

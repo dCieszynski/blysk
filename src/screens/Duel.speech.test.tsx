@@ -26,6 +26,11 @@ class FakeRecognition {
 }
 
 const mic = () => FakeRecognition.last;
+const countdown = () => act(() => vi.advanceTimersByTime(3_000));
+const startMic = () => {
+  act(() => mic().onstart?.());
+  countdown();
+};
 const say = (transcript: string) => act(() => mic().onresult?.({ results: [[{ transcript }]] }));
 
 beforeEach(() => {
@@ -40,21 +45,24 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-test('obrazek jest ukryty, dopóki mikrofon nie ruszy', () => {
+test('obrazek jest ukryty, dopóki mikrofon nie ruszy i nie minie odliczanie', () => {
   expect(screen.queryByText('obrazek pies')).toBeNull();
   act(() => mic().onstart?.());
+  expect(screen.getByText('3')).toBeTruthy();
+  expect(screen.queryByText('obrazek pies')).toBeNull();
+  countdown();
   expect(screen.getByText('obrazek pies')).toBeTruthy();
 });
 
 test('dobra odpowiedź głosem oddaje turę', () => {
-  act(() => mic().onstart?.());
+  startMic();
   say('to chyba pies');
   expect(screen.getByText('Dobrze: pies')).toBeTruthy();
   expect(screen.getByText('obrazek żółw')).toBeTruthy();
 });
 
 test('słowa sprzed zmiany zdjęcia nie zaliczają kolejnego', () => {
-  act(() => mic().onstart?.());
+  startMic();
   say('żółw pies');
   say('żółw pies');
   expect(screen.getByText('obrazek żółw')).toBeTruthy();
@@ -64,27 +72,39 @@ test('słowa sprzed zmiany zdjęcia nie zaliczają kolejnego', () => {
 
 test('zablokowany mikrofon nie blokuje gry', () => {
   act(() => mic().onerror?.({ error: 'not-allowed' }));
+  countdown();
   expect(screen.getByText('Mikrofon zablokowany. Używaj przycisku Zalicz.')).toBeTruthy();
 });
 
 test('można grać bez czekania na mikrofon', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Graj bez mikrofonu' }));
+  countdown();
   expect(screen.getByText('obrazek pies')).toBeTruthy();
 });
 
 test('po ciszy mikrofon włącza się ponownie', () => {
-  act(() => mic().onstart?.());
+  startMic();
   act(() => mic().onend?.());
   act(() => vi.advanceTimersByTime(200));
   expect(mic().starts).toBe(2);
 });
 
 test('po pauzie to samo słowo znów się liczy', () => {
-  act(() => mic().onstart?.());
+  startMic();
   say('żółw pies');
   fireEvent.click(screen.getByRole('button', { name: 'Pauza' }));
   fireEvent.click(screen.getByRole('button', { name: 'Wznów' }));
-  act(() => mic().onstart?.());
+  startMic();
   say('żółw');
   expect(screen.getByText('obrazek krowa')).toBeTruthy();
+});
+
+test('słowa z odliczania się nie liczą', () => {
+  act(() => mic().onstart?.());
+  say('pies');
+  countdown();
+  say('pies');
+  expect(screen.getByText('obrazek pies')).toBeTruthy();
+  say('pies pies');
+  expect(screen.getByText('obrazek żółw')).toBeTruthy();
 });

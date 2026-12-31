@@ -52,6 +52,9 @@ test('od liczby graczy do wyniku pojedynku', async () => {
     await vi.advanceTimersByTimeAsync(10); // pobranie kategorii
   });
   await act(async () => {
+    await vi.advanceTimersByTimeAsync(3_000); // odliczanie
+  });
+  await act(async () => {
     await vi.advanceTimersByTimeAsync(46_000);
   });
 
@@ -83,6 +86,9 @@ test('mała plansza i krótszy zegar', async () => {
   tap('Zacznij pojedynek');
   await act(async () => {
     await vi.advanceTimersByTimeAsync(10);
+  });
+  await act(async () => {
+    await vi.advanceTimersByTimeAsync(3_000); // odliczanie
   });
   expect(screen.getAllByText('30')).toHaveLength(2);
 });

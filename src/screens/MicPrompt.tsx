@@ -7,7 +7,7 @@ export function MicPrompt({ onSkip }: { onSkip: () => void }) {
     <main className={`${ui.screen} ${ui.centered}`}>
       <Spark />
       <h1>Włączam mikrofon</h1>
-      <p>Jeśli przeglądarka zapyta o zgodę, zezwól. Zegar ruszy zaraz potem.</p>
+      <p>Jeśli przeglądarka zapyta o zgodę, zezwól. Zaraz potem zacznie się odliczanie.</p>
       <button type="button" className={ui.secondary} onClick={onSkip}>
         Graj bez mikrofonu
       </button>

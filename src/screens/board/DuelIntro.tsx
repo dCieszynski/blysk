@@ -35,7 +35,7 @@ export function DuelIntro({ challenger, challenged, category, onStart, onCancel 
         <PlayerBadge player={challenged} />
       </div>
       <h1>{category}</h1>
-      <p>Zaczyna gracz {challenger + 1}. Zegar ruszy po włączeniu mikrofonu.</p>
+      <p>Zaczyna gracz {challenger + 1}. Zegar ruszy po odliczaniu: 3, 2, 1.</p>
       {failed && (
         <p className={styles.error} role="alert">
           Nie udało się pobrać kategorii. Sprawdź internet i spróbuj ponownie.
