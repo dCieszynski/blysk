@@ -2,6 +2,7 @@ import { shuffle, type Random } from '../shared/shuffle';
 import { buildBoard, confirmPicks, createDraft, isDone, type Draft, type Tile } from './draft';
 import { createLayout } from './layout';
 import { legalMoves, nextQueue, resolveDuel, type Move } from './rules';
+import type { Attempt, DuelRecord } from './stats';
 
 /** Skutek ostatniego pojedynku, pokazywany graczom przed powrotem na planszę. */
 export interface Outcome {
@@ -40,6 +41,7 @@ export interface Playing {
   move: Move | null; // wybrany, ale nierozegrany pojedynek
   outcome: Outcome | null;
   duels: number;
+  history: readonly DuelRecord[]; // do podsumowania na koniec
 }
 
 export type BoardGame = Drafting | Playing;
@@ -70,6 +72,7 @@ export function pickCategories(
     move: null,
     outcome: null,
     duels: 0,
+    history: [],
   };
 }
 
@@ -85,10 +88,11 @@ export const cancelMove = (game: Playing): Playing => ({ ...game, move: null });
 export const fieldOf = (tiles: readonly Tile[], categoryId: string): Tile[] =>
   tiles.filter((tile) => tile.categoryId === categoryId);
 
+/** W próbach gracz 0 to wyzywający, a 1 to wyzwany. */
 export function finishDuel(
   game: Playing,
   challengerWon: boolean,
-  lastAnswer: string,
+  attempts: readonly Attempt[],
   random: Random,
 ): Playing {
   const { move } = game;
@@ -111,8 +115,19 @@ export function finishDuel(
       kept: move.from,
       removed: move.to,
       eliminated: tiles.every((tile) => tile.owner !== loser),
-      lastAnswer,
+      lastAnswer: attempts.at(-1)?.answer ?? '',
     },
     duels: game.duels + 1,
+    history: [
+      ...game.history,
+      {
+        categoryId: move.to,
+        players: [challenger, challenged],
+        attempts: attempts.map((attempt) => ({
+          ...attempt,
+          player: attempt.player === 0 ? challenger : challenged,
+        })),
+      },
+    ],
   };
 }

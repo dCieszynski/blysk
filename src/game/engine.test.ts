@@ -82,3 +82,21 @@ test('po ostatnim zdjęciu talia zaczyna się od początku', () => {
   );
   expect(currentItem(game).answer).toBe('pies');
 });
+
+test('zapisuje próby: czas liczy się od pokazania zdjęcia', () => {
+  const game = play(
+    started(),
+    { type: 'TICK', elapsedMs: 700 },
+    { type: 'ACCEPT', index: 0 },
+    { type: 'TICK', elapsedMs: 1_500 },
+    { type: 'PASS' },
+    { type: 'TICK', elapsedMs: 3_000 },
+    { type: 'TICK', elapsedMs: 60_000 },
+  );
+  expect(game.phase).toBe('finished');
+  expect(game.attempts).toEqual([
+    { player: 0, answer: 'pies', ms: 700, correct: true },
+    { player: 1, answer: 'żółw', ms: 1_500, correct: false },
+    { player: 1, answer: 'krowa', ms: 0, correct: false },
+  ]);
+});

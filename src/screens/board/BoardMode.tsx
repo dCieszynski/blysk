@@ -7,7 +7,9 @@ import {
   finishDuel,
   pickCategories,
   type BoardGame,
+  type BoardSettings,
 } from '../../board/game';
+import { sideOf } from '../../board/layout';
 import { boardWinner } from '../../board/rules';
 import { loadCategory, type CategoryInfo } from '../../data/categories';
 import { clearBoard, saveBoard } from '../../data/savedBoard';
@@ -15,6 +17,7 @@ import type { Item } from '../../game/engine';
 import { shuffle } from '../../shared/shuffle';
 import { Duel } from '../Duel';
 import { BoardView } from './BoardView';
+import { BoardSummary } from './BoardSummary';
 import { DraftView } from './DraftView';
 import { DuelIntro } from './DuelIntro';
 import { OutcomeView } from './OutcomeView';
@@ -41,16 +44,17 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
   const infoOf = (id: string): CategoryInfo =>
     categories.find((category) => category.id === id) ?? { id, name: id, count: 0 };
   const nameOf = (id: string) => infoOf(id).name;
+  const start = (settings: BoardSettings) =>
+    setGame(
+      createBoardGame(
+        settings,
+        categories.map(({ id }) => id),
+        Math.random,
+      ),
+    );
 
   if (!game) {
-    const ids = categories.map(({ id }) => id);
-    return (
-      <NewBoard
-        replacesSaved={hasSaved}
-        onStart={(settings) => setGame(createBoardGame(settings, ids, Math.random))}
-        onExit={onExit}
-      />
-    );
+    return <NewBoard replacesSaved={hasSaved} onStart={start} onExit={onExit} />;
   }
 
   if (game.stage === 'drafting') {
@@ -77,9 +81,9 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
           flipped={false}
           seconds={game.seconds}
           names={{ 0: playerName(challenger), 1: playerName(challenged) }}
-          onFinish={(winner, lastAnswer) => {
+          onFinish={(winner, attempts) => {
             setDeck(null);
-            setGame(finishDuel(game, winner === 0, lastAnswer, Math.random));
+            setGame(finishDuel(game, winner === 0, attempts, Math.random));
           }}
           onExit={() => setDeck(null)}
         />
@@ -96,21 +100,31 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
     );
   }
 
+  const winner = boardWinner(tiles);
+  if (winner !== null) {
+    const players = new Set(game.history.flatMap((duel) => duel.players)).size;
+    return (
+      <BoardSummary
+        winner={winner}
+        history={game.history}
+        infoOf={infoOf}
+        onRematch={() =>
+          start({ players: Math.max(2, players), size: sideOf(tiles), seconds: game.seconds })
+        }
+        onExit={() => {
+          clearBoard();
+          onExit();
+        }}
+      />
+    );
+  }
+
   if (outcome) {
-    const finished = boardWinner(tiles) !== null;
     return (
       <OutcomeView
         outcome={outcome}
-        finalDuels={finished ? game.duels : null}
         nameOf={nameOf}
-        onContinue={() => {
-          if (finished) {
-            clearBoard();
-            onExit();
-          } else {
-            setGame({ ...game, outcome: null });
-          }
-        }}
+        onContinue={() => setGame({ ...game, outcome: null })}
       />
     );
   }

@@ -31,3 +31,9 @@ test('uszkodzony zapis i inna wersja formatu są pomijane', () => {
   localStorage.setItem('blysk-plansza', JSON.stringify({ ...board, version: 0 }));
   expect(loadBoard()).toBe(null);
 });
+
+test('gra zapisana przed dodaniem podsumowania dostaje pustą historię', () => {
+  const game = { stage: 'playing', seconds: 45, tiles: [], queue: [], duels: 3 };
+  localStorage.setItem('blysk-plansza', JSON.stringify({ version: 2, categories, game }));
+  expect(loadBoard()?.game).toEqual({ ...game, history: [] });
+});

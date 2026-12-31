@@ -23,7 +23,10 @@ export function loadBoard(): SavedBoard | null {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? 'null') as
       (SavedBoard & { version: number }) | null;
     if (saved?.version !== VERSION) return null;
-    return { categories: saved.categories, game: saved.game };
+    const { categories, game } = saved;
+    // Gra zapisana przed dodaniem podsumowania nie ma historii, ale można ją dokończyć.
+    if (game.stage === 'playing') game.history ??= [];
+    return { categories, game };
   } catch {
     return null;
   }

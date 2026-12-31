@@ -24,6 +24,11 @@ function startPlaying(players: number, size = 5): Playing {
   return game;
 }
 
+const attempts = [
+  { player: 0, answer: 'kot', ms: 800, correct: true },
+  { player: 1, answer: 'pies', ms: 2000, correct: false },
+];
+
 const pickAny = <T>(list: readonly T[]): T => list[Math.floor(Math.random() * list.length)]!;
 
 for (const challengerWon of [true, false]) {
@@ -32,7 +37,7 @@ for (const challengerWon of [true, false]) {
     const challenger = before.queue[0]!;
     const move = legalMoves(before.tiles, challenger)[0]!;
     const challenged = fieldOf(before.tiles, move.to)[0]!.owner;
-    const after = finishDuel(chooseMove(before, move), challengerWon, 'pies', Math.random);
+    const after = finishDuel(chooseMove(before, move), challengerWon, attempts, Math.random);
 
     expect(fieldOf(after.tiles, move.to)).toHaveLength(0);
     const field = fieldOf(after.tiles, move.from);
@@ -40,13 +45,16 @@ for (const challengerWon of [true, false]) {
     expect(field[0]!.owner).toBe(challengerWon ? challenger : challenged);
     expect(after.outcome?.loser).toBe(challengerWon ? challenged : challenger);
     expect(after.duels).toBe(1);
+    expect(after.outcome?.lastAnswer).toBe('pies');
+    expect(after.history[0]?.categoryId).toBe(move.to);
+    expect(after.history[0]?.attempts.map((a) => a.player)).toEqual([challenger, challenged]);
   });
 }
 
 test('niedozwolony ruch i wynik bez pojedynku niczego nie zmieniają', () => {
   const game = startPlaying(2);
   expect(chooseMove(game, { from: 'k0', to: 'k0' })).toBe(game);
-  expect(finishDuel(game, true, '', Math.random)).toBe(game);
+  expect(finishDuel(game, true, [], Math.random)).toBe(game);
 });
 
 test('w rundzie każdy wyzywa raz', () => {
@@ -55,7 +63,7 @@ test('w rundzie każdy wyzywa raz', () => {
   for (let i = 0; i < 4; i++) {
     round.push(game.queue[0]!);
     const move = legalMoves(game.tiles, game.queue[0]!)[0]!;
-    game = finishDuel(chooseMove(game, move), true, '', Math.random);
+    game = finishDuel(chooseMove(game, move), true, [], Math.random);
   }
   expect(round.sort()).toEqual([0, 1, 2, 3]);
 });
@@ -71,7 +79,7 @@ for (const size of SIZES) {
             expect(legalMoves(game.tiles, player).length > 0).toBe(true);
           }
           const move = pickAny(legalMoves(game.tiles, game.queue[0]!));
-          game = finishDuel(chooseMove(game, move), Math.random() < 0.5, '', Math.random);
+          game = finishDuel(chooseMove(game, move), Math.random() < 0.5, [], Math.random);
           expect(fieldOf(game.tiles, move.to)).toHaveLength(0);
         }
         expect(game.duels <= maxDuels(size)).toBe(true);

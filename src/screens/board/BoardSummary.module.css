@@ -1,0 +1,72 @@
+main h1.title {
+  font-size: 36px;
+}
+
+.winner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.table {
+  width: 100%;
+  border-radius: 16px;
+  background: var(--surface);
+  border-spacing: 0;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 8px 4px;
+  text-align: right;
+}
+
+.table th:first-child {
+  padding-left: 14px;
+  text-align: left;
+}
+
+.table tr > :last-child {
+  padding-right: 14px;
+}
+
+.table thead th {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.table tbody th,
+.table tbody td {
+  border-top: 1px solid var(--surface-2);
+}
+
+.player {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mark {
+  width: 1em;
+  height: 1em;
+}
+
+.table td.best {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.actions button {
+  padding: 0 10px;
+}
