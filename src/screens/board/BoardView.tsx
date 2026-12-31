@@ -53,6 +53,14 @@ export function BoardView({ game, infoOf, onChallenge, onExit }: Props) {
       <div className={styles.turn}>
         <PlayerBadge player={player} />
         <h1 className={styles.title}>wyzywa</h1>
+        <button
+          type="button"
+          className={`${ui.link} ${styles.exit}`}
+          aria-label="Wyjdź, gra się zapisze"
+          onClick={onExit}
+        >
+          Wyjdź
+        </button>
       </div>
       <div className={styles.grid}>
         {tiles.map(({ owner, categoryId }, i) => {
@@ -105,9 +113,6 @@ export function BoardView({ game, infoOf, onChallenge, onExit }: Props) {
             </li>
           ))}
       </ul>
-      <button type="button" className={styles.link} onClick={onExit}>
-        Wyjdź, gra się zapisze
-      </button>
     </main>
   );
 }

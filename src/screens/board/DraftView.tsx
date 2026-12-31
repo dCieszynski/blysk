@@ -45,9 +45,11 @@ export function DraftView({ draft, nameOf, onConfirm, onExit }: Props) {
     setChosen((ids) => (ids.includes(id) ? ids.filter((other) => other !== id) : [...ids, id]));
 
   return (
-    <main className={ui.screen}>
-      <PlayerBadge player={player} />
-      <h1 className={styles.title}>Wybierz kategorie</h1>
+    <main className={`${ui.screen} ${styles.draft}`}>
+      <div className={styles.turn}>
+        <PlayerBadge player={player} />
+        <h1 className={styles.title}>wybiera</h1>
+      </div>
       <div className={styles.offer}>
         {offer.map((id) => {
           const checked = chosen.includes(id);

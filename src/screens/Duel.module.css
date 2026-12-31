@@ -16,7 +16,8 @@
 }
 
 .clock,
-.activeClock {
+.activeClock,
+.hurryClock {
   display: grid;
   justify-items: center;
   padding: 10px;
@@ -28,6 +29,44 @@
 .activeClock {
   background: var(--gold);
   color: var(--on-gold);
+  animation: turn 250ms ease-out;
+}
+
+.hurryClock {
+  background: var(--error);
+  color: var(--on-gold);
+  animation: hurry 1s ease-in-out infinite;
+}
+
+/* Zegar gracza, na którego przeszła tura, lekko podskakuje. */
+@keyframes turn {
+  from {
+    scale: 0.94;
+  }
+
+  60% {
+    scale: 1.04;
+  }
+}
+
+@keyframes hurry {
+  50% {
+    scale: 1.04;
+  }
+}
+
+.correct {
+  display: inline-block;
+  color: var(--good);
+  font-weight: 700;
+  animation: rise 250ms ease-out;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
 }
 
 .clocks strong {
@@ -62,6 +101,16 @@
   cursor: pointer;
 }
 
+.pause:active {
+  color: var(--text);
+}
+
+@media (hover: hover) {
+  .pause:hover {
+    color: var(--text);
+  }
+}
+
 .pause:focus-visible {
   outline: 3px solid var(--text);
 }
@@ -82,6 +131,7 @@
 }
 
 .picture img {
+  animation: appear 150ms ease-out;
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -106,4 +156,11 @@
   color: var(--text);
   font-size: 28px;
   font-weight: 700;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    scale: 0.97;
+  }
 }

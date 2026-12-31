@@ -59,20 +59,28 @@ main h1.title {
   color: var(--on-gold);
 }
 
+main.draft {
+  height: 100dvh;
+}
+
+/* Rzędy rosną do 60 px, a na niskich ekranach się ściskają. */
 .offer {
   display: grid;
+  flex: 1;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  grid-auto-rows: minmax(40px, 60px);
+  gap: 6px 8px;
+  min-height: 0;
 }
 
 .option {
   display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 56px;
-  padding: 6px 12px;
-  font-size: 16px;
-  line-height: 1.25;
+  min-width: 0;
+  padding: 0 10px;
+  font-size: 15px;
+  line-height: 1.2;
 }
 
 .option input {
@@ -96,20 +104,14 @@ main h1.title {
 .count:has(input:focus-visible),
 .option:has(input:focus-visible),
 .tile:focus-visible,
-.dimTile:focus-visible,
-.link:focus-visible {
+.dimTile:focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 2px;
 }
 
 .footer {
-  position: sticky;
-  bottom: 0;
   display: grid;
   gap: 8px;
-  margin-top: auto;
-  padding: 12px 0;
-  background: var(--bg);
 }
 
 main.board {
@@ -132,6 +134,9 @@ main.board {
 .grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-self: center;
+  width: min(100%, 100dvh - 290px);
+  container-type: inline-size;
   gap: 4px;
 }
 
@@ -148,7 +153,7 @@ main.board {
   border: 0;
   color: var(--bg);
   font: inherit;
-  font-size: min(3.1vw, 16px);
+  font-size: min(3.4cqi, 16px);
   font-weight: 700;
   line-height: 1.15;
   touch-action: manipulation;
@@ -166,7 +171,7 @@ main.board {
 }
 
 .hint {
-  min-height: 80px;
+  min-height: 78px;
 }
 
 .hint span {
@@ -176,17 +181,19 @@ main.board {
 
 .scores {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px 18px;
+  justify-content: space-between;
+  gap: 6px;
+  max-width: 340px;
   margin: 0;
   padding: 0;
+  font-size: 16px;
   list-style: none;
 }
 
 .scores li {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .scoreMark {
@@ -197,15 +204,56 @@ main p.error {
   color: var(--error);
 }
 
-.link {
-  align-self: flex-start;
-  min-height: 48px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--muted);
-  font: inherit;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  cursor: pointer;
+.exit {
+  margin-left: auto;
+}
+
+.turn > span {
+  align-self: center;
+}
+
+.count,
+.option {
+  transition:
+    scale 120ms ease-out,
+    background-color 120ms ease-out,
+    border-color 120ms ease-out;
+}
+
+.count:active,
+.option:active:has(input:enabled) {
+  scale: 0.95;
+}
+
+.tile,
+.dimTile {
+  transition: filter 120ms ease-out;
+}
+
+.tile:active,
+.dimTile:active {
+  filter: brightness(1.25);
+}
+
+/* Wybrane pole mruga raz, całe naraz, bo kafelki jednego pola wyglądają jak jeden kształt. */
+.tile[aria-pressed='true'] {
+  animation: select 300ms ease-out;
+}
+
+@keyframes select {
+  from {
+    filter: brightness(1.5);
+  }
+}
+
+@media (hover: hover) {
+  .count:hover:not(:has(input:checked)),
+  .option:hover:has(input:enabled) {
+    border-color: var(--gold);
+    background: var(--surface-2);
+  }
+
+  .tile:hover {
+    filter: brightness(1.12);
+  }
 }

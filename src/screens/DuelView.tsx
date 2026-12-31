@@ -5,6 +5,9 @@ import styles from './Duel.module.css';
 import { Picture } from './Picture';
 import { MIC_MESSAGE, toSeconds } from './labels';
 
+/** Od tylu sekund zegar pulsuje, żeby ponaglić gracza. */
+const HURRY_S = 10;
+
 interface Props {
   game: GameState;
   flipped: boolean;
@@ -28,17 +31,26 @@ export function DuelView(props: Props) {
       <div className={styles.clocks}>
         {order.map((player) => {
           const active = player === game.active;
+          const seconds = toSeconds(game.remainingMs[player]);
+          const running = seconds > HURRY_S ? styles.activeClock : styles.hurryClock;
           return (
-            <div key={player} className={active ? styles.activeClock : styles.clock}>
+            <div key={player} className={active ? running : styles.clock}>
               <span>{names[player]}</span>
-              <strong>{toSeconds(game.remainingMs[player])}</strong>
+              <strong>{seconds}</strong>
               <small>{active ? 'Twoja tura' : 'Czeka'}</small>
             </div>
           );
         })}
       </div>
       <div className={styles.status}>
-        <span aria-live="polite">{lastCorrect && `Dobrze: ${lastCorrect}`}</span>
+        <span aria-live="polite">
+          {lastCorrect && (
+            // Nowy key powtarza animację po każdej dobrej odpowiedzi.
+            <span key={game.index} className={styles.correct}>
+              {`Dobrze: ${lastCorrect}`}
+            </span>
+          )}
+        </span>
         <button type="button" className={styles.pause} onClick={onPause}>
           Pauza
         </button>

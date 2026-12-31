@@ -53,3 +53,13 @@ test('pauza zatrzymuje zegar', () => {
   tap('Wznów');
   expect(screen.getAllByText('45')).toHaveLength(2);
 });
+
+test('rogi mrugają na zielono po dobrej odpowiedzi i na czerwono po pasie', () => {
+  const flash = (kind: string) => document.querySelector(`[data-flash="${kind}"]`);
+  expect(flash('good')).toBeNull();
+  tap('Zalicz');
+  expect(flash('good')).toBeTruthy();
+  tap('Pas (3 s)');
+  expect(flash('bad')).toBeTruthy();
+  expect(flash('good')).toBeNull();
+});

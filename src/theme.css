@@ -7,14 +7,23 @@
   --text: #f4f1e6;
   --muted: #b4c0de;
   --gold: #e9b949;
+  --gold-light: #f7d27a;
   --on-gold: #0b1530;
   --error: #ff9c8f;
+  --good: #5fd3a0;
+  --bad: #ff5c4d;
 }
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+button,
+label {
+  /* Naciśnięcie pokazują własne efekty przycisków. */
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -24,4 +33,16 @@ body {
   font:
     18px/1.45 system-ui,
     sans-serif;
+}
+
+/* Kto wyłączył animacje w systemie, widzi tylko zmiany koloru i mrugnięcia rogów. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    rotate: none !important;
+    scale: 1 !important;
+    translate: none !important;
+    animation-iteration-count: 1 !important;
+  }
 }

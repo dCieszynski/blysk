@@ -1,20 +1,31 @@
-.category h2 {
-  margin: 0 0 8px;
-  font-size: 22px;
+main.credits {
+  height: 100dvh;
 }
 
-.category ul {
+main.credits h1 {
+  font-size: 32px;
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
   margin: 0;
-  padding: 0;
+  padding: 0 16px;
+  overflow-y: auto;
+  border-radius: 16px;
+  background: var(--surface);
   list-style: none;
 }
 
-.category li {
-  padding: 8px 0;
-  border-top: 1px solid var(--surface-2);
+.list li {
+  padding: 10px 0;
   overflow-wrap: anywhere;
 }
 
-.category a {
+.list li + li {
+  border-top: 1px solid var(--surface-2);
+}
+
+.list a {
   color: var(--gold);
 }

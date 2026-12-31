@@ -6,7 +6,9 @@ import { matches, toKey } from '../game/matcher';
 import { useGameClock } from '../hooks/useGameClock';
 import { useSpeech, type Heard } from '../hooks/useSpeech';
 import { useWakeLock } from '../hooks/useWakeLock';
+import { vibrate } from '../shared/vibrate';
 import { DuelView } from './DuelView';
+import { Flash, type FlashKind } from './Flash';
 import { MicPrompt } from './MicPrompt';
 import { Paused } from './Paused';
 import { Result } from './Result';
@@ -36,6 +38,7 @@ interface Props {
 export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit }: Props) {
   const [game, dispatch] = useReducer(reduce, deck, createGame);
   const [lastCorrect, setLastCorrect] = useState<string | null>(null);
+  const [flash, setFlash] = useState<{ kind: FlashKind; index: number } | null>(null);
   const [micWanted, setMicWanted] = useState(true);
   const [heard, setHeard] = useState({ index: 0, text: '' });
   const lastTap = useRef(Number.NEGATIVE_INFINITY);
@@ -61,6 +64,8 @@ export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit 
   const accept = () => {
     lastTap.current = performance.now();
     setLastCorrect(item.answer);
+    setFlash({ kind: 'good', index: game.index });
+    vibrate(60);
     dispatch({ type: 'ACCEPT', index: game.index });
   };
 
@@ -99,6 +104,9 @@ export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit 
 
   const finished = game.phase === 'finished';
   useEffect(() => {
+    if (finished) vibrate(400);
+  }, [finished]);
+  useEffect(() => {
     if (finished) onFinish?.(other(game.active), item.answer);
   }, [finished, onFinish, game.active, item]);
 
@@ -108,6 +116,8 @@ export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit 
 
   const pass = () => {
     setLastCorrect(null);
+    setFlash({ kind: 'bad', index: game.index });
+    vibrate([40, 60, 40]);
     dispatch({ type: 'PASS' });
   };
 
@@ -122,16 +132,20 @@ export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit 
     return <MicPrompt onSkip={() => setMicWanted(false)} />;
   }
   return (
-    <DuelView
-      game={game}
-      flipped={flipped}
-      names={names}
-      lastCorrect={lastCorrect}
-      mic={mic}
-      heard={heard.index === game.index ? heard.text : ''}
-      onAccept={tapAccept}
-      onPass={pass}
-      onPause={() => dispatch({ type: 'PAUSE' })}
-    />
+    <>
+      <DuelView
+        game={game}
+        flipped={flipped}
+        names={names}
+        lastCorrect={lastCorrect}
+        mic={mic}
+        heard={heard.index === game.index ? heard.text : ''}
+        onAccept={tapAccept}
+        onPass={pass}
+        onPause={() => dispatch({ type: 'PAUSE' })}
+      />
+      {/* Nowy key uruchamia mrugnięcie od początku, także przy szybkich odpowiedziach. */}
+      {flash && <Flash key={flash.index} kind={flash.kind} onEnd={() => setFlash(null)} />}
+    </>
   );
 }

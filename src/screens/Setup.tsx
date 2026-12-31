@@ -3,8 +3,8 @@ import { MIN_CATEGORIES } from '../board/draft';
 import {
   loadCategory,
   loadCategoryList,
-  type Category,
   withCopies,
+  type Category,
   type CategoryInfo,
 } from '../data/categories';
 import { isSpeechSupported } from '../hooks/useSpeech';
@@ -67,85 +67,93 @@ export function Setup({ onStart, onBoard, onResumeBoard, onCredits }: Props) {
   };
 
   return (
-    <main className={ui.screen}>
-      <Spark />
-      <h1>Błysk</h1>
-      <p>
-        Nazwij to, co widzisz. Dobra odpowiedź zatrzymuje twój zegar i uruchamia zegar rywala.
-        Zaczyna wyzywający.
-      </p>
-      {onResumeBoard && (
-        <button type="button" className={ui.primary} onClick={onResumeBoard}>
-          Wróć do zapisanej planszy
-        </button>
-      )}
+    <main className={`${ui.screen} ${styles.setup}`}>
+      <header className={styles.header}>
+        <Spark />
+        <h1>Błysk</h1>
+      </header>
+      <p className={styles.extra}>Nazwij to, co widzisz, zanim skończy ci się czas.</p>
+
       {categories.length > 0 && (
         <>
-          <button
-            type="button"
-            className={ui.secondary}
-            onClick={() => onBoard(boardCategories)}
-          >
-            {onResumeBoard ? 'Nowa plansza' : 'Plansza dla 2–5 graczy'}
-          </button>
-          {trial && (
-            <p className={styles.note}>
-              Plansza próbna: kategorii jest {categories.length} z {MIN_CATEGORIES}, więc się
-              powtarzają.
-            </p>
-          )}
+          <section className={styles.card}>
+            <h2>Plansza</h2>
+            <p className={styles.extra}>2–5 graczy walczy o wszystkie pola.</p>
+            {trial && (
+              <p className={styles.note}>
+                Plansza próbna: kategorii jest {categories.length} z {MIN_CATEGORIES}, więc się
+                powtarzają.
+              </p>
+            )}
+            <div className={styles.actions}>
+              {onResumeBoard && (
+                <button type="button" className={ui.primary} onClick={onResumeBoard}>
+                  Kontynuuj
+                </button>
+              )}
+              <button
+                type="button"
+                className={onResumeBoard ? ui.secondary : ui.primary}
+                onClick={() => onBoard(boardCategories)}
+              >
+                Nowa plansza
+              </button>
+            </div>
+          </section>
+
+          <section className={styles.card}>
+            <h2>Szybki pojedynek</h2>
+            <select
+              className={ui.select}
+              aria-label="Kategoria"
+              value={selected}
+              onChange={(event) => setChosen(event.target.value)}
+            >
+              {categories.map(({ id, name }) => (
+                <option key={id} value={id}>
+                  {name}
+                </option>
+              ))}
+            </select>
+            <button
+              type="button"
+              className={ui.primary}
+              disabled={loading}
+              onClick={() => void start()}
+            >
+              Zacznij pojedynek
+            </button>
+          </section>
         </>
-      )}
-      {categories.length > 0 && (
-        <fieldset className={styles.categories}>
-          <legend>Szybki pojedynek: wybierz kategorię</legend>
-          {categories.map(({ id, name, count }) => (
-            <label key={id} className={styles.category}>
-              <input
-                type="radio"
-                name="category"
-                value={id}
-                checked={id === selected}
-                onChange={() => setChosen(id)}
-              />
-              <span>{name}</span>
-              <small>{count}</small>
-            </label>
-          ))}
-        </fieldset>
       )}
       {failed && (
         <p className={styles.error} role="alert">
           Nie udało się pobrać kategorii. Sprawdź internet i spróbuj ponownie.
         </p>
       )}
-      {failed && categories.length === 0 ? (
+      {failed && categories.length === 0 && (
         <button type="button" className={ui.primary} onClick={retry}>
           Spróbuj ponownie
         </button>
-      ) : (
-        <button
-          type="button"
-          className={`${ui.primary} ${styles.start}`}
-          disabled={!selected || loading}
-          onClick={() => void start()}
-        >
-          Zacznij pojedynek
-        </button>
       )}
-      {install && (
-        <button type="button" className={ui.secondary} onClick={install}>
-          Dodaj Błysk do ekranu telefonu
-        </button>
-      )}
-      <p className={styles.note}>
-        {isSpeechSupported()
-          ? 'Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.'
-          : 'Ta przeglądarka nie rozpoznaje mowy. Aby grać głosem, otwórz stronę w Chrome. Tutaj zagrasz przyciskiem Zalicz.'}
-      </p>
-      <button type="button" className={styles.link} onClick={onCredits}>
-        Autorzy zdjęć
-      </button>
+
+      <footer className={styles.footer}>
+        <p className={styles.note}>
+          {isSpeechSupported()
+            ? 'Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.'
+            : 'Ta przeglądarka nie rozpoznaje mowy. Aby grać głosem, otwórz stronę w Chrome. Tutaj zagrasz przyciskiem Zalicz.'}
+        </p>
+        <div className={styles.links}>
+          <button type="button" className={ui.link} onClick={onCredits}>
+            Autorzy zdjęć
+          </button>
+          {install && (
+            <button type="button" className={ui.link} onClick={install}>
+              Dodaj do ekranu telefonu
+            </button>
+          )}
+        </div>
+      </footer>
     </main>
   );
 }

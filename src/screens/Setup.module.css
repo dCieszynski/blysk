@@ -1,82 +1,70 @@
-.categories {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  border: 0;
+.setup {
+  gap: 14px;
 }
 
-.categories legend {
-  margin-bottom: 8px;
-  font-weight: 700;
-}
-
-.category {
+.header {
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 56px;
-  padding: 0 20px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  cursor: pointer;
 }
 
-.category:has(input:checked) {
-  border-color: var(--gold);
-  background: var(--surface-2);
+.header svg {
+  width: 40px;
+  height: 40px;
 }
 
-.category:has(input:focus-visible) {
-  outline: 3px solid var(--text);
-  outline-offset: 2px;
+.card {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--surface);
 }
 
-.category input {
-  width: 20px;
-  height: 20px;
+.card h2 {
   margin: 0;
-  accent-color: var(--gold);
+  font-size: 22px;
+  line-height: 1.2;
 }
 
-.category span {
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
   flex: 1;
+  padding: 0 10px;
 }
 
-.category small {
-  color: var(--muted);
-}
-
-.start {
-  position: sticky;
-  bottom: 16px;
-}
-
-.start:disabled {
-  position: static;
-}
-
-p.error {
+main p.error {
   color: var(--error);
 }
 
-.note {
-  font-size: 15px;
+.footer {
+  display: grid;
+  gap: 4px;
+  margin-top: auto;
 }
 
-.link {
-  align-self: flex-start;
-  min-height: 48px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--muted);
-  font: inherit;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  cursor: pointer;
+main p.note {
+  font-size: 14px;
 }
 
-.link:focus-visible {
-  outline: 3px solid var(--text);
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 16px;
+}
+
+/* Najniższe ekrany: zostają tylko nazwy trybów i przyciski. */
+@media (max-height: 640px) {
+  main .extra {
+    display: none;
+  }
+
+  .card {
+    padding: 14px;
+  }
 }

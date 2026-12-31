@@ -1,0 +1,34 @@
+.flash {
+  --size: 62vmin;
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  background:
+    radial-gradient(circle at 0 0, var(--flash), transparent var(--size)),
+    radial-gradient(circle at 100% 0, var(--flash), transparent var(--size)),
+    radial-gradient(circle at 0 100%, var(--flash), transparent var(--size)),
+    radial-gradient(circle at 100% 100%, var(--flash), transparent var(--size));
+  box-shadow: inset 0 0 0 5px var(--flash);
+  opacity: 0;
+  pointer-events: none;
+  animation: blink 600ms ease-out;
+}
+
+.good {
+  --flash: var(--good);
+}
+
+.bad {
+  --flash: var(--bad);
+}
+
+/* Jedno mrugnięcie na odpowiedź, bez migotania. */
+@keyframes blink {
+  15% {
+    opacity: 0.9;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
