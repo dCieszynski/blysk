@@ -36,6 +36,8 @@ const TAP_GAP_MS = 400;
 const PASS_WORD = 'dalej';
 
 interface Props {
+  /** Nazwa kategorii, widoczna przez cały pojedynek. */
+  category: string;
   deck: readonly Item[];
   /** W co drugim rewanżu zegary zamieniają się stronami. */
   flipped: boolean;
@@ -49,7 +51,8 @@ interface Props {
   onExit: () => void;
 }
 
-export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch, onExit }: Props) {
+export function Duel(props: Props) {
+  const { category, deck, flipped, seconds, names = ROLE, onFinish, onRematch, onExit } = props;
   const [game, dispatch] = useReducer(reduce, deck, (items) =>
     createGame(items, seconds && seconds * 1000),
   );
@@ -148,12 +151,15 @@ export function Duel({ deck, flipped, seconds, names = ROLE, onFinish, onRematch
     return <Paused onResume={() => dispatch({ type: 'RESUME' })} onExit={onExit} />;
   }
   if (game.phase === 'waitingForMic') {
-    if (micDecided) return <Countdown player={names[game.active]} onDone={start} />;
+    if (micDecided) {
+      return <Countdown category={category} player={names[game.active]} onDone={start} />;
+    }
     return <MicPrompt onSkip={() => setMicWanted(false)} />;
   }
   return (
     <>
       <DuelView
+        category={category}
         game={game}
         flipped={flipped}
         names={names}

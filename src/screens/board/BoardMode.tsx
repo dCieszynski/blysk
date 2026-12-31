@@ -77,6 +77,7 @@ export function BoardMode({ categories, initial, hasSaved, onExit }: Props) {
     if (deck) {
       return (
         <Duel
+          category={nameOf(move.to)}
           deck={deck}
           flipped={false}
           seconds={game.seconds}

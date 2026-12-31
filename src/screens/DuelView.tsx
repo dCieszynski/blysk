@@ -9,6 +9,7 @@ import { MIC_MESSAGE, toSeconds } from './labels';
 const HURRY_S = 10;
 
 interface Props {
+  category: string;
   game: GameState;
   flipped: boolean;
   names: Record<Player, string>;
@@ -21,7 +22,8 @@ interface Props {
 }
 
 export function DuelView(props: Props) {
-  const { game, flipped, names, lastCorrect, mic, heard, onAccept, onPass, onPause } = props;
+  const { category, game, flipped, names, lastCorrect, mic, heard } = props;
+  const { onAccept, onPass, onPause } = props;
   const item = currentItem(game);
   const penalty = game.phase === 'penalty';
   const order: Player[] = flipped ? [1, 0] : [0, 1];
@@ -43,14 +45,17 @@ export function DuelView(props: Props) {
         })}
       </div>
       <div className={styles.status}>
-        <span aria-live="polite">
-          {lastCorrect && (
-            // Nowy key powtarza animację po każdej dobrej odpowiedzi.
-            <span key={game.index} className={styles.correct}>
-              {`Dobrze: ${lastCorrect}`}
-            </span>
-          )}
-        </span>
+        <div className={styles.lines}>
+          <span className={styles.category}>{category}</span>
+          <span aria-live="polite">
+            {lastCorrect && (
+              // Nowy key powtarza animację po każdej dobrej odpowiedzi.
+              <span key={game.index} className={styles.correct}>
+                {`Dobrze: ${lastCorrect}`}
+              </span>
+            )}
+          </span>
+        </div>
         <button type="button" className={styles.pause} onClick={onPause}>
           Pauza
         </button>

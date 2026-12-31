@@ -15,13 +15,19 @@ const tap = (name: string) => fireEvent.click(screen.getByRole('button', { name 
 
 beforeEach(() => {
   vi.useFakeTimers();
-  render(<Duel deck={deck} flipped={false} onRematch={noop} onExit={noop} />);
+  render(<Duel category="Zwierzęta" deck={deck} flipped={false} onRematch={noop} onExit={noop} />);
   wait(3_000); // odliczanie
 });
 
 afterEach(() => {
   cleanup();
   vi.useRealTimers();
+});
+
+test('kategoria jest widoczna przez cały pojedynek', () => {
+  expect(screen.getByText('Zwierzęta')).toBeTruthy();
+  tap('Zalicz');
+  expect(screen.getByText('Zwierzęta')).toBeTruthy();
 });
 
 test('Zalicz pokazuje następny obrazek', () => {

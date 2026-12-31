@@ -58,7 +58,6 @@
 .correct {
   display: inline-block;
   color: var(--good);
-  font-weight: 700;
   animation: rise 250ms ease-out;
 }
 
@@ -84,8 +83,27 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   min-height: 48px;
+}
+
+/* Drugi wiersz ma stałe miejsce, więc nazwa kategorii nie skacze. */
+.lines {
+  display: grid;
+  grid-template-rows: 24px 24px;
+  min-width: 0;
+  line-height: 24px;
+}
+
+.lines > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.category {
   color: var(--gold);
+  font-weight: 700;
 }
 
 .pause {

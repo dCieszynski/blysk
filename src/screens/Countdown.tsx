@@ -6,6 +6,7 @@ import styles from './Countdown.module.css';
 const SECONDS = 3;
 
 interface Props {
+  category: string;
   /** Kto odpowiada zaraz po odliczaniu. */
   player: string;
   /** Musi być stałą funkcją: zmiana zaczyna odliczanie od nowa. */
@@ -13,7 +14,7 @@ interface Props {
 }
 
 /** Odliczanie przed startem zegara. Obrazek jest jeszcze ukryty. */
-export function Countdown({ player, onDone }: Props) {
+export function Countdown({ category, player, onDone }: Props) {
   const [left, setLeft] = useState(SECONDS);
 
   useEffect(() => {
@@ -36,6 +37,7 @@ export function Countdown({ player, onDone }: Props) {
     <main className={`${ui.screen} ${ui.centered}`}>
       <h1>{player}</h1>
       <p>Przygotuj się, zaraz twoja kolej.</p>
+      <p>Kategoria: {category}</p>
       {/* Nowy key powtarza animację przy każdej cyfrze. */}
       <strong key={left} className={styles.number} role="status">
         {left}

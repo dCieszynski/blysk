@@ -36,7 +36,15 @@ const say = (transcript: string) => act(() => mic().onresult?.({ results: [[{ tr
 beforeEach(() => {
   vi.useFakeTimers();
   vi.stubGlobal('SpeechRecognition', FakeRecognition);
-  render(<Duel deck={deck} flipped={false} onRematch={() => {}} onExit={() => {}} />);
+  render(
+    <Duel
+      category="Zwierzęta"
+      deck={deck}
+      flipped={false}
+      onRematch={() => {}}
+      onExit={() => {}}
+    />,
+  );
 });
 
 afterEach(() => {

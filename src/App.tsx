@@ -12,7 +12,7 @@ import { shuffle } from './shared/shuffle';
 type Screen =
   | { name: 'setup' }
   | { name: 'credits' }
-  | { name: 'duel'; deck: Item[]; round: number }
+  | { name: 'duel'; category: string; deck: Item[]; round: number }
   | { name: 'board'; categories: readonly CategoryInfo[]; game: BoardGame | null };
 
 export function App() {
@@ -24,7 +24,9 @@ export function App() {
       const saved = loadBoard();
       return (
         <Setup
-          onStart={({ items }) => setScreen({ name: 'duel', deck: shuffle(items), round: 0 })}
+          onStart={({ name, items }) =>
+            setScreen({ name: 'duel', category: name, deck: shuffle(items), round: 0 })
+          }
           onBoard={(categories) => setScreen({ name: 'board', categories, game: null })}
           onResumeBoard={saved ? () => setScreen({ name: 'board', ...saved }) : undefined}
           onCredits={() => setScreen({ name: 'credits' })}
@@ -43,14 +45,15 @@ export function App() {
         />
       );
     case 'duel': {
-      const { deck, round } = screen;
+      const { category, deck, round } = screen;
       // Nowy key buduje cały stan pojedynku od zera.
       return (
         <Duel
           key={round}
+          category={category}
           deck={deck}
           flipped={round % 2 === 1}
-          onRematch={() => setScreen({ name: 'duel', deck: shuffle(deck), round: round + 1 })}
+          onRematch={() => setScreen({ ...screen, deck: shuffle(deck), round: round + 1 })}
           onExit={goToSetup}
         />
       );
