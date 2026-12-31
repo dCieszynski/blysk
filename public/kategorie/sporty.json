@@ -1,0 +1,765 @@
+{
+  "id": "sporty",
+  "name": "Sporty",
+  "items": [
+    {
+      "answer": "piłka nożna",
+      "synonyms": [
+        "futbol"
+      ],
+      "image": "zdjecia/sporty/916fe65d6a5c.webp",
+      "credit": {
+        "author": "Rick Dikeman",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg"
+      }
+    },
+    {
+      "answer": "koszykówka",
+      "synonyms": [
+        "kosz"
+      ],
+      "image": "zdjecia/sporty/de394f072513.webp",
+      "credit": {
+        "author": "kris krüg from Vancouver, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_(2751923597).jpg"
+      }
+    },
+    {
+      "answer": "siatkówka",
+      "synonyms": [
+        "siatka"
+      ],
+      "image": "zdjecia/sporty/37f6d15c59ff.webp",
+      "credit": {
+        "author": "Jeffrey Ng from Hong Kong",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Triple_block_(Serbia_vs_China,_Grand_Prix_2017).jpg"
+      }
+    },
+    {
+      "answer": "piłka ręczna",
+      "synonyms": [
+        "szczypiorniak"
+      ],
+      "image": "zdjecia/sporty/67d54550bcc7.webp",
+      "credit": {
+        "author": "Steindy ( talk ) 00:45, 31 January 2010 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DEN_-_ESP_(01)_-_2010_European_Men%27s_Handball_Championship.jpg"
+      }
+    },
+    {
+      "answer": "tenis",
+      "synonyms": [
+        "tenis ziemny"
+      ],
+      "image": "zdjecia/sporty/68a615250a96.webp",
+      "credit": {
+        "author": "Carlos Delgado",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rich%C3%A8l_Hogenkamp_-_Masters_de_Madrid_2015_-_11.jpg"
+      }
+    },
+    {
+      "answer": "ping-pong",
+      "synonyms": [
+        "tenis stołowy"
+      ],
+      "image": "zdjecia/sporty/00e02b21258b.webp",
+      "credit": {
+        "author": "Pierre-Yves Beaudouin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg"
+      }
+    },
+    {
+      "answer": "boks",
+      "synonyms": [
+        "pięściarstwo"
+      ],
+      "image": "zdjecia/sporty/928ac843f704.webp",
+      "credit": {
+        "author": "Wayne Short",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Boxing080905_photoshop.jpg"
+      }
+    },
+    {
+      "answer": "judo",
+      "synonyms": [
+        "dżudo"
+      ],
+      "image": "zdjecia/sporty/a2adc33a59f9.webp",
+      "credit": {
+        "author": "Korea.net / Korean Culture and Information Service (Korean Olympic Committee)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Judo_Kim_Jaebum_London_36_(7696361164).jpg"
+      }
+    },
+    {
+      "answer": "karate",
+      "synonyms": [],
+      "image": "zdjecia/sporty/7935826fa06b.webp",
+      "credit": {
+        "author": "Claus Michelfelder",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WKF-Karate-World-Championships_2012_Paris_263.JPG"
+      }
+    },
+    {
+      "answer": "szermierka",
+      "synonyms": [],
+      "image": "zdjecia/sporty/237b69c9cab7.webp",
+      "credit": {
+        "author": "Marie-Lan Nguyen",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Final_Trophee_Monal_2012_n08.jpg"
+      }
+    },
+    {
+      "answer": "zapasy",
+      "synonyms": [],
+      "image": "zdjecia/sporty/cb7fd6add3b6.webp",
+      "credit": {
+        "author": "Tim Hipps",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Army_51852_Byers_locks_Lopez_in_finale.jpg"
+      }
+    },
+    {
+      "answer": "sumo",
+      "synonyms": [],
+      "image": "zdjecia/sporty/bae731740e06.webp",
+      "credit": {
+        "author": "Eckhard Pecher User:Arcimboldo",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Asashoryu_fight_Jan08.JPG"
+      }
+    },
+    {
+      "answer": "pływanie",
+      "synonyms": [],
+      "image": "zdjecia/sporty/bf7b39364e56.webp",
+      "credit": {
+        "author": "Consell Comarcal del Baix Empordà",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%C3%A0bit_Saludable.jpg"
+      }
+    },
+    {
+      "answer": "skoki do wody",
+      "synonyms": [
+        "skok do wody"
+      ],
+      "image": "zdjecia/sporty/5de822c97b78.webp",
+      "credit": {
+        "author": "Craig Maccubbin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Racing_gravity_-_Summer_Olympics_Beijing_2008.jpg"
+      }
+    },
+    {
+      "answer": "nurkowanie",
+      "synonyms": [],
+      "image": "zdjecia/sporty/8d7b45d9e8ee.webp",
+      "credit": {
+        "author": "Sand Dollar Sports",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Discover_Scuba_Diving_course_at_Sand_Dollar_Sports.jpg"
+      }
+    },
+    {
+      "answer": "piłka wodna",
+      "synonyms": [
+        "waterpolo"
+      ],
+      "image": "zdjecia/sporty/31b364cb9c9a.webp",
+      "credit": {
+        "author": "Marie-Lan Nguyen",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DFC_Sete_v_FNC_Douai_Coupe_de_la_Ligue_2014_t144334.jpg"
+      }
+    },
+    {
+      "answer": "surfing",
+      "synonyms": [
+        "surfowanie"
+      ],
+      "image": "zdjecia/sporty/32dc4763c6e4.webp",
+      "credit": {
+        "author": "Mike Baird",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Surfer_at_the_Cayucos_Pier,_Cayucos,_CA.jpg"
+      }
+    },
+    {
+      "answer": "windsurfing",
+      "synonyms": [],
+      "image": "zdjecia/sporty/955f269218eb.webp",
+      "credit": {
+        "author": "EncMstr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hood_river_windsurfers_20060701_0759.jpeg"
+      }
+    },
+    {
+      "answer": "żeglarstwo",
+      "synonyms": [],
+      "image": "zdjecia/sporty/02f87ba353d2.webp",
+      "credit": {
+        "author": "Kajan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atlantica_SXK_seglarskola.JPG"
+      }
+    },
+    {
+      "answer": "wioślarstwo",
+      "synonyms": [
+        "wiosła"
+      ],
+      "image": "zdjecia/sporty/ec7de0accc34.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG"
+      }
+    },
+    {
+      "answer": "narciarstwo",
+      "synonyms": [
+        "narty"
+      ],
+      "image": "zdjecia/sporty/866c6818e0d1.webp",
+      "credit": {
+        "author": "Florian Lindner",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Skilaeufer_Alpin.jpg"
+      }
+    },
+    {
+      "answer": "snowboard",
+      "synonyms": [
+        "snowboarding"
+      ],
+      "image": "zdjecia/sporty/2ad0f50909ee.webp",
+      "credit": {
+        "author": "Acarpentier",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakedown_2008_Figure_1.jpg"
+      }
+    },
+    {
+      "answer": "łyżwiarstwo",
+      "synonyms": [
+        "łyżwy",
+        "łyżwiarstwo figurowe",
+        "jazda figurowa"
+      ],
+      "image": "zdjecia/sporty/7ff0ef855797.webp",
+      "credit": {
+        "author": "Sandro Halank , Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020-01-11_Ice_Dance_Rhythm_Dance_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%930220.jpg"
+      }
+    },
+    {
+      "answer": "hokej",
+      "synonyms": [
+        "hokej na lodzie"
+      ],
+      "image": "zdjecia/sporty/3286039fcebf.webp",
+      "credit": {
+        "author": "Elliot",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ice_Hockey_sharks_ducks.jpg"
+      }
+    },
+    {
+      "answer": "curling",
+      "synonyms": [],
+      "image": "zdjecia/sporty/1c69bc7b4e99.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:12-01-20-yog-674.jpg"
+      }
+    },
+    {
+      "answer": "saneczkarstwo",
+      "synonyms": [
+        "sanki",
+        "saneczki"
+      ],
+      "image": "zdjecia/sporty/ee3bfb64afb8.webp",
+      "credit": {
+        "author": "Jon Wick",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9part_d%27un_lugeur.jpg"
+      }
+    },
+    {
+      "answer": "bobsleje",
+      "synonyms": [
+        "bobslej"
+      ],
+      "image": "zdjecia/sporty/28b427f374af.webp",
+      "credit": {
+        "author": "U.S. Navy photo by Journalist 1st Class Preston Keres.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_020219-N-3995K-304_Gold_Medal_Women_BobSledders_1.jpg"
+      }
+    },
+    {
+      "answer": "biathlon",
+      "synonyms": [
+        "biatlon"
+      ],
+      "image": "zdjecia/sporty/63bc06ffcf84.webp",
+      "credit": {
+        "author": "Peter Porai-Koshits",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Magdalena_Neuner_Kaisa_M%C3%A4k%C3%A4r%C3%A4inen_Kontiolahti_2012.jpg"
+      }
+    },
+    {
+      "answer": "kolarstwo",
+      "synonyms": [
+        "rowery",
+        "jazda na rowerze"
+      ],
+      "image": "zdjecia/sporty/14c341df58d1.webp",
+      "credit": {
+        "author": "TJBlackwell",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Otley_Cycle_Race_2009.jpg"
+      }
+    },
+    {
+      "answer": "bieganie",
+      "synonyms": [
+        "bieg",
+        "biegi",
+        "maraton"
+      ],
+      "image": "zdjecia/sporty/e33e8043546d.webp",
+      "credit": {
+        "author": "JULIAN MASON from London, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg"
+      }
+    },
+    {
+      "answer": "bieg przez płotki",
+      "synonyms": [
+        "płotki"
+      ],
+      "image": "zdjecia/sporty/c54a2560f2ce.webp",
+      "credit": {
+        "author": "Isiwal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leichtathletik_Gala_Linz_2018_men%C2%B4s_110m_hurdles_Okafor-6401.jpg"
+      }
+    },
+    {
+      "answer": "skok wzwyż",
+      "synonyms": [
+        "skoki wzwyż"
+      ],
+      "image": "zdjecia/sporty/a58af11c229e.webp",
+      "credit": {
+        "author": "filip bossuyt from Kortrijk, Belgium",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:D8_23_hoog_dames_lasitskene_(37446761766).jpg"
+      }
+    },
+    {
+      "answer": "skok w dal",
+      "synonyms": [
+        "skoki w dal"
+      ],
+      "image": "zdjecia/sporty/0e6477815973.webp",
+      "credit": {
+        "author": "Clément Bucco-Lechat",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2013_IPC_Athletics_World_Championships_-_26072013_-_Maximiliano_Rodriguez_Magi_of_Spain_during_the_Men%27s_Long_jump_-_T12.jpg"
+      }
+    },
+    {
+      "answer": "skok o tyczce",
+      "synonyms": [
+        "tyczka",
+        "skoki o tyczce"
+      ],
+      "image": "zdjecia/sporty/0f14d42f99da.webp",
+      "credit": {
+        "author": "Marie-Lan Nguyen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Men_decathlon_PV_French_Athletics_Championships_2013_t141911a.jpg"
+      }
+    },
+    {
+      "answer": "rzut oszczepem",
+      "synonyms": [
+        "oszczep"
+      ],
+      "image": "zdjecia/sporty/2b453380cf4d.webp",
+      "credit": {
+        "author": "TRJavelin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thomas_R%C3%B6hler_2011.jpg"
+      }
+    },
+    {
+      "answer": "rzut dyskiem",
+      "synonyms": [
+        "dysk"
+      ],
+      "image": "zdjecia/sporty/d46e8e9c4994.webp",
+      "credit": {
+        "author": "Robert_Harting_von_der_Sportfördergruppe_Potsdam_der_Bundeswehr.jpg : Bundeswehr-Fotos derivative work: César",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Harting_(2008).jpg"
+      }
+    },
+    {
+      "answer": "pchnięcie kulą",
+      "synonyms": [
+        "kula",
+        "rzut kulą"
+      ],
+      "image": "zdjecia/sporty/ad6180e3fb9e.webp",
+      "credit": {
+        "author": "Charlyneros",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Shannon_VERSTER_au_lanc%C3%A9_du_poids_Heptathlon_femme.jpg"
+      }
+    },
+    {
+      "answer": "rzut młotem",
+      "synonyms": [
+        "młot"
+      ],
+      "image": "zdjecia/sporty/ccf3b38fe863.webp",
+      "credit": {
+        "author": "Daltoro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:3A9A0218.jpg"
+      }
+    },
+    {
+      "answer": "podnoszenie ciężarów",
+      "synonyms": [
+        "ciężary"
+      ],
+      "image": "zdjecia/sporty/dee3c45033ac.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Weightlifting.jpg"
+      }
+    },
+    {
+      "answer": "gimnastyka",
+      "synonyms": [
+        "gimnastyka sportowa"
+      ],
+      "image": "zdjecia/sporty/135ea2124451.webp",
+      "credit": {
+        "author": "Martin Rulsch , Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019-06-29_1st_FIG_Artistic_Gymnastics_JWCH_Men%27s_Apparatus_finals_Floor_exercise_(Martin_Rulsch)_420.jpg"
+      }
+    },
+    {
+      "answer": "łucznictwo",
+      "synonyms": [
+        "łuk"
+      ],
+      "image": "zdjecia/sporty/00f939fb3057.webp",
+      "credit": {
+        "author": "Eddi Laumanns aka RX-Guru",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Image-ArcheryGermanyEarly1980s-OriginalScan.jpg"
+      }
+    },
+    {
+      "answer": "strzelectwo",
+      "synonyms": [
+        "strzelanie"
+      ],
+      "image": "zdjecia/sporty/2693466c72a1.webp",
+      "credit": {
+        "author": "Korea.net / Korean Culture and Information Service (Korean Olympic Committee)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KOCIS_London_Korea_Jinjongoh_Shooting_13_(7683323904).jpg"
+      }
+    },
+    {
+      "answer": "jeździectwo",
+      "synonyms": [
+        "jazda konna"
+      ],
+      "image": "zdjecia/sporty/b321e22f1dda.webp",
+      "credit": {
+        "author": "Tim Hipps",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Eli_Bremer_in_2008_Summer_Olympics_modern_pentathlon_show_jumping_event_1.jpg"
+      }
+    },
+    {
+      "answer": "golf",
+      "synonyms": [],
+      "image": "zdjecia/sporty/f150cc59c457.webp",
+      "credit": {
+        "author": "Lilrizz",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Golfer_swing.jpg"
+      }
+    },
+    {
+      "answer": "baseball",
+      "synonyms": [
+        "bejsbol"
+      ],
+      "image": "zdjecia/sporty/fdfa96b849f7.webp",
+      "credit": {
+        "author": "Keith Allison on Flickr",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zack_Greinke_on_July_29,_2009.jpg"
+      }
+    },
+    {
+      "answer": "rugby",
+      "synonyms": [],
+      "image": "zdjecia/sporty/b3d724cb5e37.webp",
+      "credit": {
+        "author": "https://www.flickr.com/photos/awv/ Rob Gale",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dragons_vs_Leinster_welsh_try_Celtic_League_9_may_2008.jpg"
+      }
+    },
+    {
+      "answer": "futbol amerykański",
+      "synonyms": [],
+      "image": "zdjecia/sporty/9476879ee306.webp",
+      "credit": {
+        "author": "Paul Cutler from Chaska, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bears_v_Packers_02_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "krykiet",
+      "synonyms": [],
+      "image": "zdjecia/sporty/20a72f305efa.webp",
+      "credit": {
+        "author": "Rae Allen from Brisbane, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muttiah_Muralitharan.jpg"
+      }
+    },
+    {
+      "answer": "badminton",
+      "synonyms": [
+        "kometka"
+      ],
+      "image": "zdjecia/sporty/94cb74d9ce96.webp",
+      "credit": {
+        "author": "Wilson Dias/ABr",
+        "license": "CC BY 3.0 br",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Badminton_-_Rio_2007.jpg"
+      }
+    },
+    {
+      "answer": "squash",
+      "synonyms": [],
+      "image": "zdjecia/sporty/8f8393875605.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Jensbn~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Squash_court.JPG"
+      }
+    },
+    {
+      "answer": "bilard",
+      "synonyms": [
+        "snooker"
+      ],
+      "image": "zdjecia/sporty/39ec4557a4be.webp",
+      "credit": {
+        "author": "Anthony O'Neil",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cromlix_House_3_(geograph_4216021).jpg"
+      }
+    },
+    {
+      "answer": "kręgle",
+      "synonyms": [
+        "bowling"
+      ],
+      "image": "zdjecia/sporty/c63de916e677.webp",
+      "credit": {
+        "author": "Created & uploaded by Xiaphias at en.wikipedia .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowlerbowling.JPG"
+      }
+    },
+    {
+      "answer": "dart",
+      "synonyms": [
+        "darts",
+        "rzutki",
+        "lotki"
+      ],
+      "image": "zdjecia/sporty/f0ce8cb84432.webp",
+      "credit": {
+        "author": "PeterPan23",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg"
+      }
+    },
+    {
+      "answer": "wspinaczka",
+      "synonyms": [
+        "wspinanie"
+      ],
+      "image": "zdjecia/sporty/1cd6e5a596a5.webp",
+      "credit": {
+        "author": "Chris",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Under_a_roof.jpg"
+      }
+    },
+    {
+      "answer": "spadochroniarstwo",
+      "synonyms": [
+        "spadochron",
+        "skok ze spadochronem"
+      ],
+      "image": "zdjecia/sporty/d1e4482c84b5.webp",
+      "credit": {
+        "author": "User Alers on sv.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fallsk%C3%A4rm.jpg"
+      }
+    },
+    {
+      "answer": "wyścigi samochodowe",
+      "synonyms": [
+        "wyścigi",
+        "rajdy",
+        "formuła 1"
+      ],
+      "image": "zdjecia/sporty/72a254bd7f84.webp",
+      "credit": {
+        "author": "Zach Catanzareti Photo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ryan_blaney_(51370765488).jpg"
+      }
+    },
+    {
+      "answer": "żużel",
+      "synonyms": [
+        "speedway"
+      ],
+      "image": "zdjecia/sporty/4c9dbc1d6574.webp",
+      "credit": {
+        "author": "Wisniowy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_S%C3%B3wka_wisniowy.JPG"
+      }
+    },
+    {
+      "answer": "szachy",
+      "synonyms": [],
+      "image": "zdjecia/sporty/7c66cba9f857.webp",
+      "credit": {
+        "author": "Bubba73 (talk) , Jud McCranie",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ChessStartingPosition.jpg"
+      }
+    },
+    {
+      "answer": "polo",
+      "synonyms": [],
+      "image": "zdjecia/sporty/bbc393057544.webp",
+      "credit": {
+        "author": "Andreas Polo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Varsity_Polo_2013.jpg"
+      }
+    },
+    {
+      "answer": "joga",
+      "synonyms": [],
+      "image": "zdjecia/sporty/a2ceab0d3889.webp",
+      "credit": {
+        "author": "Judith",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vrksasana.jpg"
+      }
+    }
+  ]
+}

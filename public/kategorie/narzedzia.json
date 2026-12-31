@@ -1,0 +1,734 @@
+{
+  "id": "narzedzia",
+  "name": "Narzędzia",
+  "items": [
+    {
+      "answer": "młotek",
+      "synonyms": [
+        "młotki",
+        "młot"
+      ],
+      "image": "zdjecia/narzedzia/54860007e501.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Claw-hammer.jpg"
+      }
+    },
+    {
+      "answer": "śrubokręt",
+      "synonyms": [
+        "śrubokręty",
+        "wkrętak",
+        "wkrętaki"
+      ],
+      "image": "zdjecia/narzedzia/073ed046ba1f.webp",
+      "credit": {
+        "author": "Jiří Sedláček",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Big_flat_screwdriver.jpg"
+      }
+    },
+    {
+      "answer": "piła",
+      "synonyms": [
+        "piły",
+        "piłka do drewna"
+      ],
+      "image": "zdjecia/narzedzia/caa809a66c88.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Mnemosine assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pily_rozplatnice.jpg"
+      }
+    },
+    {
+      "answer": "kombinerki",
+      "synonyms": [
+        "szczypce",
+        "obcęgi"
+      ],
+      "image": "zdjecia/narzedzia/054f711c9e60.webp",
+      "credit": {
+        "author": "Ricce",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:PINZE_UNIV_VARIE.jpg"
+      }
+    },
+    {
+      "answer": "klucz",
+      "synonyms": [
+        "klucze",
+        "klucz płaski"
+      ],
+      "image": "zdjecia/narzedzia/07e862604e99.webp",
+      "credit": {
+        "author": "Dieses Bild ist von Gert Wrigge & Ilja Gerhardt im November 2003 aufgenommen worden. Es steht unter der GNU FDL & ist frei verfügbar.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Maulschluessel_gr.jpg"
+      }
+    },
+    {
+      "answer": "wiertarka",
+      "synonyms": [
+        "wiertarki"
+      ],
+      "image": "zdjecia/narzedzia/36a2213fcb01.webp",
+      "credit": {
+        "author": "FDominec",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Drill_inside.jpg"
+      }
+    },
+    {
+      "answer": "siekiera",
+      "synonyms": [
+        "siekiery",
+        "topór",
+        "topory"
+      ],
+      "image": "zdjecia/narzedzia/23c144035a92.webp",
+      "credit": {
+        "author": "Rama",
+        "license": "CC BY-SA 3.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Top%C3%B3r_aborda%C5%BCowy.jpg"
+      }
+    },
+    {
+      "answer": "łopata",
+      "synonyms": [
+        "łopaty",
+        "szpadel",
+        "szpadle"
+      ],
+      "image": "zdjecia/narzedzia/f030a49e061f.webp",
+      "credit": {
+        "author": "Tiesse",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pale_003.jpg"
+      }
+    },
+    {
+      "answer": "grabie",
+      "synonyms": [],
+      "image": "zdjecia/narzedzia/41f8b7384318.webp",
+      "credit": {
+        "author": "Stephencdickson",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_rake_made_from_turned_pear_tree_wood,_made_1560,_Rustkammer_Museum,_Dresden.jpg"
+      }
+    },
+    {
+      "answer": "motyka",
+      "synonyms": [
+        "motyki"
+      ],
+      "image": "zdjecia/narzedzia/42464b06154a.webp",
+      "credit": {
+        "author": "Dinkum",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Peasant_in_the_vegetable_garden.JPG"
+      }
+    },
+    {
+      "answer": "widły",
+      "synonyms": [],
+      "image": "zdjecia/narzedzia/463ef645d2b0.webp",
+      "credit": {
+        "author": "Nhz6",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Einstreuforke.JPG"
+      }
+    },
+    {
+      "answer": "kosa",
+      "synonyms": [
+        "kosy"
+      ],
+      "image": "zdjecia/narzedzia/e45386cef415.webp",
+      "credit": {
+        "author": "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist/USDA/Lance Cheung",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:20160520-RD-LSC-0803_(26795735334).jpg"
+      }
+    },
+    {
+      "answer": "sierp",
+      "synonyms": [
+        "sierpy"
+      ],
+      "image": "zdjecia/narzedzia/d7f025ac44f4.webp",
+      "credit": {
+        "author": "Juan R. Lascorz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:20.Falz.JPG"
+      }
+    },
+    {
+      "answer": "taczka",
+      "synonyms": [
+        "taczki"
+      ],
+      "image": "zdjecia/narzedzia/3b0336098c3f.webp",
+      "credit": {
+        "author": "User:MarkusHagenlocher",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Moderne_Schubkarre.jpg"
+      }
+    },
+    {
+      "answer": "drabina",
+      "synonyms": [
+        "drabiny"
+      ],
+      "image": "zdjecia/narzedzia/002134b22a61.webp",
+      "credit": {
+        "author": "Zipacna1",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Step-ladder.JPG"
+      }
+    },
+    {
+      "answer": "poziomica",
+      "synonyms": [
+        "poziomice"
+      ],
+      "image": "zdjecia/narzedzia/d967696e9b34.webp",
+      "credit": {
+        "author": "Dmitry Makeev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterpass.jpg"
+      }
+    },
+    {
+      "answer": "miarka",
+      "synonyms": [
+        "miarki",
+        "miara",
+        "metrówka"
+      ],
+      "image": "zdjecia/narzedzia/88377b350afc.webp",
+      "credit": {
+        "author": "Klein Tools",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tape_Measure_25%27_Klein_Tools.jpg"
+      }
+    },
+    {
+      "answer": "suwmiarka",
+      "synonyms": [
+        "suwmiarki"
+      ],
+      "image": "zdjecia/narzedzia/b81cf85f5755.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suwmiarka_cyfrowa.jpg"
+      }
+    },
+    {
+      "answer": "linijka",
+      "synonyms": [
+        "linijki"
+      ],
+      "image": "zdjecia/narzedzia/eca5f728b2b5.webp",
+      "credit": {
+        "author": "Geof",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
+      }
+    },
+    {
+      "answer": "nożyczki",
+      "synonyms": [
+        "nożyce"
+      ],
+      "image": "zdjecia/narzedzia/37b98707bc27.webp",
+      "credit": {
+        "author": "Crisco 1492",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pair_of_scissors_with_black_handle,_2015-06-07.jpg"
+      }
+    },
+    {
+      "answer": "nóż",
+      "synonyms": [
+        "noże"
+      ],
+      "image": "zdjecia/narzedzia/3e40c50f80cd.webp",
+      "credit": {
+        "author": "Carter Cutlery",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Damascus_Bowie.jpg"
+      }
+    },
+    {
+      "answer": "dłuto",
+      "synonyms": [
+        "dłuta"
+      ],
+      "image": "zdjecia/narzedzia/d11bee945644.webp",
+      "credit": {
+        "author": "Fishdecoy at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Wood_chisel.JPG"
+      }
+    },
+    {
+      "answer": "pilnik",
+      "synonyms": [
+        "pilniki"
+      ],
+      "image": "zdjecia/narzedzia/bf39d95950bc.webp",
+      "credit": {
+        "author": "Luke Milburn",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flat_File.jpg"
+      }
+    },
+    {
+      "answer": "strug",
+      "synonyms": [
+        "strugi",
+        "hebel",
+        "heble"
+      ],
+      "image": "zdjecia/narzedzia/02f8c6559ae4.webp",
+      "credit": {
+        "author": "Jameslwoodward",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JackPlane3.jpg"
+      }
+    },
+    {
+      "answer": "imadło",
+      "synonyms": [
+        "imadła"
+      ],
+      "image": "zdjecia/narzedzia/c1ed9e541b0e.webp",
+      "credit": {
+        "author": "Dmitry Makeev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:An_engineer%27s_vise.jpg"
+      }
+    },
+    {
+      "answer": "łom",
+      "synonyms": [
+        "łomy"
+      ],
+      "image": "zdjecia/narzedzia/2e3136bb6f27.webp",
+      "credit": {
+        "author": "15RCH",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pince_monseigneur.jpg"
+      }
+    },
+    {
+      "answer": "pędzel",
+      "synonyms": [
+        "pędzle"
+      ],
+      "image": "zdjecia/narzedzia/db3280b67d1b.webp",
+      "credit": {
+        "author": "Hans Bernhard ( Schnobby )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brushes_2.jpg"
+      }
+    },
+    {
+      "answer": "wałek malarski",
+      "synonyms": [
+        "wałek",
+        "wałki"
+      ],
+      "image": "zdjecia/narzedzia/ae59a604e67f.webp",
+      "credit": {
+        "author": "M. Prinz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Farbenroller.jpg"
+      }
+    },
+    {
+      "answer": "kielnia",
+      "synonyms": [
+        "kielnie"
+      ],
+      "image": "zdjecia/narzedzia/b35a63e8fe2b.webp",
+      "credit": {
+        "author": "Mielon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kielnia_001.JPG"
+      }
+    },
+    {
+      "answer": "gwóźdź",
+      "synonyms": [
+        "gwoździe"
+      ],
+      "image": "zdjecia/narzedzia/197e2863b65b.webp",
+      "credit": {
+        "author": "Gelpgim22 (Sergio Panei Pitrau)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clavos.JPG"
+      }
+    },
+    {
+      "answer": "śruba",
+      "synonyms": [
+        "śruby",
+        "wkręt",
+        "wkręty"
+      ],
+      "image": "zdjecia/narzedzia/ad766bb0395d.webp",
+      "credit": {
+        "author": "Mynameisnatmo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_wood_screw_with_flat_Phillips_head.jpg"
+      }
+    },
+    {
+      "answer": "nakrętka",
+      "synonyms": [
+        "nakrętki"
+      ],
+      "image": "zdjecia/narzedzia/aa03c6418757.webp",
+      "credit": {
+        "author": "Plbcr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hex_nut.JPG"
+      }
+    },
+    {
+      "answer": "zszywacz",
+      "synonyms": [
+        "zszywacze"
+      ],
+      "image": "zdjecia/narzedzia/bbca663cc69c.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg"
+      }
+    },
+    {
+      "answer": "lutownica",
+      "synonyms": [
+        "lutownice"
+      ],
+      "image": "zdjecia/narzedzia/0ad19d454f16.webp",
+      "credit": {
+        "author": "Soldering_iron_and_accessories.jpg : oomlout derivative work: Bomazi",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Soldering_iron_(UK_Plug).jpg"
+      }
+    },
+    {
+      "answer": "szlifierka",
+      "synonyms": [
+        "szlifierki"
+      ],
+      "image": "zdjecia/narzedzia/31142232c8d0.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AngleGrinder.jpg"
+      }
+    },
+    {
+      "answer": "papier ścierny",
+      "synonyms": [],
+      "image": "zdjecia/narzedzia/b31976caaccb.webp",
+      "credit": {
+        "author": "Simon Eugster – Simon / ?! 12:43, 14 May 2008 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg"
+      }
+    },
+    {
+      "answer": "sekator",
+      "synonyms": [
+        "sekatory"
+      ],
+      "image": "zdjecia/narzedzia/fa0ecfa65068.webp",
+      "credit": {
+        "author": "KoS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Secateur_ouvert.jpg"
+      }
+    },
+    {
+      "answer": "konewka",
+      "synonyms": [
+        "konewki"
+      ],
+      "image": "zdjecia/narzedzia/8d22108294d4.webp",
+      "credit": {
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Regadera,_jard%C3%ADn_del_molino,_Sierra_de_San_Felipe,_Set%C3%BAbal,_Portugal,_2012-05-11,_DD_01.JPG"
+      }
+    },
+    {
+      "answer": "kilof",
+      "synonyms": [
+        "kilofy"
+      ],
+      "image": "zdjecia/narzedzia/700cab7bdf2e.webp",
+      "credit": {
+        "author": "Hyena~commonswiki",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Pickaxe.jpg"
+      }
+    },
+    {
+      "answer": "lupa",
+      "synonyms": [
+        "lupy",
+        "szkło powiększające"
+      ],
+      "image": "zdjecia/narzedzia/04add91cb3cc.webp",
+      "credit": {
+        "author": "Tomomarusan",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Magnifying_glass.jpg"
+      }
+    },
+    {
+      "answer": "latarka",
+      "synonyms": [
+        "latarki"
+      ],
+      "image": "zdjecia/narzedzia/a0729a235bfa.webp",
+      "credit": {
+        "author": "Brownse10",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LED_Flashlights.jpg"
+      }
+    },
+    {
+      "answer": "kompas",
+      "synonyms": [
+        "kompasy"
+      ],
+      "image": "zdjecia/narzedzia/92c22b1dee7a.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Busola.JPG"
+      }
+    },
+    {
+      "answer": "kłódka",
+      "synonyms": [
+        "kłódki"
+      ],
+      "image": "zdjecia/narzedzia/a3cc1631c323.webp",
+      "credit": {
+        "author": "Ardfern",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Security,_Downpatrick,_May_2011.JPG"
+      }
+    },
+    {
+      "answer": "łańcuch",
+      "synonyms": [
+        "łańcuchy"
+      ],
+      "image": "zdjecia/narzedzia/ada6d3a0e61c.webp",
+      "credit": {
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kettenvergleich.jpg"
+      }
+    },
+    {
+      "answer": "lina",
+      "synonyms": [
+        "liny",
+        "sznur"
+      ],
+      "image": "zdjecia/narzedzia/e16ebf52691e.webp",
+      "credit": {
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cordage_en_chanvre.jpg"
+      }
+    },
+    {
+      "answer": "igła",
+      "synonyms": [
+        "igły"
+      ],
+      "image": "zdjecia/narzedzia/8e1c29244d98.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aiguille_os_246.1_Global.jpg"
+      }
+    },
+    {
+      "answer": "naparstek",
+      "synonyms": [
+        "naparstki"
+      ],
+      "image": "zdjecia/narzedzia/5f64b8f75e63.webp",
+      "credit": {
+        "author": "FelixReimann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fingerhuete.jpg"
+      }
+    },
+    {
+      "answer": "maszyna do szycia",
+      "synonyms": [
+        "maszyny do szycia"
+      ],
+      "image": "zdjecia/narzedzia/d0fdfcb1087c.webp",
+      "credit": {
+        "author": "Alorin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Singer_Tradition_2250.jpg"
+      }
+    },
+    {
+      "answer": "kowadło",
+      "synonyms": [
+        "kowadła"
+      ],
+      "image": "zdjecia/narzedzia/9ac9044b5089.webp",
+      "credit": {
+        "author": "Zureks",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Anvil_by_Zureks.jpg"
+      }
+    },
+    {
+      "answer": "scyzoryk",
+      "synonyms": [
+        "scyzoryki"
+      ],
+      "image": "zdjecia/narzedzia/4f1866fb4b04.webp",
+      "credit": {
+        "author": "Jonas Bergsten",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Swiss_army_knife_open_20050612_(cropped).jpg"
+      }
+    },
+    {
+      "answer": "wiadro",
+      "synonyms": [
+        "wiadra"
+      ],
+      "image": "zdjecia/narzedzia/c2422e3e7922.webp",
+      "credit": {
+        "author": "Jon Pallbo (Jon.Pallbo@gmail.com)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:A_metal_bucket.jpg"
+      }
+    },
+    {
+      "answer": "miotła",
+      "synonyms": [
+        "miotły"
+      ],
+      "image": "zdjecia/narzedzia/9a963b18794f.webp",
+      "credit": {
+        "author": "Szlomo Lejb",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Miotla_przyklad_01.JPG"
+      }
+    },
+    {
+      "answer": "lejek",
+      "synonyms": [
+        "lejki"
+      ],
+      "image": "zdjecia/narzedzia/255e95260761.webp",
+      "credit": {
+        "author": "Donovan Govan.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kitchen_Funnel.jpg"
+      }
+    },
+    {
+      "answer": "kask",
+      "synonyms": [
+        "kaski"
+      ],
+      "image": "zdjecia/narzedzia/1792915cf48b.webp",
+      "credit": {
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg"
+      }
+    },
+    {
+      "answer": "kosiarka",
+      "synonyms": [
+        "kosiarki"
+      ],
+      "image": "zdjecia/narzedzia/2838a909acdd.webp",
+      "credit": {
+        "author": "Stehfun",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Rasenmaeher.jpg"
+      }
+    }
+  ]
+}

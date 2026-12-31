@@ -8,5 +8,30 @@
     "id": "jedzenie",
     "name": "Jedzenie",
     "count": 60
+  },
+  {
+    "id": "owoce-warzywa",
+    "name": "Owoce i warzywa",
+    "count": 65
+  },
+  {
+    "id": "instrumenty",
+    "name": "Instrumenty",
+    "count": 49
+  },
+  {
+    "id": "narzedzia",
+    "name": "Narzędzia",
+    "count": 55
+  },
+  {
+    "id": "pojazdy",
+    "name": "Pojazdy",
+    "count": 54
+  },
+  {
+    "id": "sporty",
+    "name": "Sporty",
+    "count": 60
   }
 ]

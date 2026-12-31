@@ -1,0 +1,858 @@
+{
+  "id": "owoce-warzywa",
+  "name": "Owoce i warzywa",
+  "items": [
+    {
+      "answer": "jabłko",
+      "synonyms": [
+        "jabłka"
+      ],
+      "image": "zdjecia/owoce-warzywa/3a877fea795b.webp",
+      "credit": {
+        "author": "Abhijit Tembhekar from Mumbai, India",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+      }
+    },
+    {
+      "answer": "banan",
+      "synonyms": [
+        "banany"
+      ],
+      "image": "zdjecia/owoce-warzywa/4ae487942ef4.webp",
+      "credit": {
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg"
+      }
+    },
+    {
+      "answer": "truskawka",
+      "synonyms": [
+        "truskawki"
+      ],
+      "image": "zdjecia/owoce-warzywa/df03dd15799c.webp",
+      "credit": {
+        "author": "Rick888chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dahu_Township_Strawberry_1.jpg"
+      }
+    },
+    {
+      "answer": "winogrona",
+      "synonyms": [
+        "winogrono"
+      ],
+      "image": "zdjecia/owoce-warzywa/1d3c3d716ef0.webp",
+      "credit": {
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Dry_Creek_Valley-7705.jpg"
+      }
+    },
+    {
+      "answer": "arbuz",
+      "synonyms": [
+        "arbuzy"
+      ],
+      "image": "zdjecia/owoce-warzywa/be81639079cf.webp",
+      "credit": {
+        "author": "Len Worthington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citrullus_lanatus_(Thunb.)_Cucurbitaceae_(7174523558).jpg"
+      }
+    },
+    {
+      "answer": "ananas",
+      "synonyms": [
+        "ananasy"
+      ],
+      "image": "zdjecia/owoce-warzywa/4c4a3fb4788e.webp",
+      "credit": {
+        "author": "MANOJTV at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pineapple1.JPG"
+      }
+    },
+    {
+      "answer": "wiśnie",
+      "synonyms": [
+        "wiśnia",
+        "czereśnie",
+        "czereśnia"
+      ],
+      "image": "zdjecia/owoce-warzywa/7abcc97e670c.webp",
+      "credit": {
+        "author": "Peggy Greb, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg"
+      }
+    },
+    {
+      "answer": "brzoskwinia",
+      "synonyms": [
+        "brzoskwinie"
+      ],
+      "image": "zdjecia/owoce-warzywa/950a6d8da060.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Flameprince_peaches.jpg"
+      }
+    },
+    {
+      "answer": "cytryna",
+      "synonyms": [
+        "cytryny"
+      ],
+      "image": "zdjecia/owoce-warzywa/edfc5bcccd11.webp",
+      "credit": {
+        "author": "Elena Chochkova",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG"
+      }
+    },
+    {
+      "answer": "pomarańcza",
+      "synonyms": [
+        "pomarańcze",
+        "mandarynka",
+        "mandarynki"
+      ],
+      "image": "zdjecia/owoce-warzywa/49a768133d87.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+      }
+    },
+    {
+      "answer": "kiwi",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/2646d5e4051c.webp",
+      "credit": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "answer": "gruszka",
+      "synonyms": [
+        "gruszki"
+      ],
+      "image": "zdjecia/owoce-warzywa/3b4d64d7a56b.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Illustration_Pyrus_communis0.jpg"
+      }
+    },
+    {
+      "answer": "śliwka",
+      "synonyms": [
+        "śliwki"
+      ],
+      "image": "zdjecia/owoce-warzywa/9dedd7df6e0b.webp",
+      "credit": {
+        "author": "Stanislas PERRIN",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Koogan_2002-08-14-160556.JPG"
+      }
+    },
+    {
+      "answer": "malina",
+      "synonyms": [
+        "maliny"
+      ],
+      "image": "zdjecia/owoce-warzywa/ebbdf9093db9.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg"
+      }
+    },
+    {
+      "answer": "borówka",
+      "synonyms": [
+        "borówki",
+        "jagody",
+        "jagoda"
+      ],
+      "image": "zdjecia/owoce-warzywa/26c09757186d.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Blueberries-In-Pack.jpg"
+      }
+    },
+    {
+      "answer": "mango",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/7a4591606002.webp",
+      "credit": {
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_071024-0216_Mangifera_indica.jpg"
+      }
+    },
+    {
+      "answer": "granat",
+      "synonyms": [
+        "granaty"
+      ],
+      "image": "zdjecia/owoce-warzywa/d86b07e8f900.webp",
+      "credit": {
+        "author": "Augustus Binu : flickr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+      }
+    },
+    {
+      "answer": "kokos",
+      "synonyms": [
+        "kokosowy",
+        "kokosy"
+      ],
+      "image": "zdjecia/owoce-warzywa/35e43d1d244e.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg"
+      }
+    },
+    {
+      "answer": "awokado",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/39ca854c2d73.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg"
+      }
+    },
+    {
+      "answer": "pomidor",
+      "synonyms": [
+        "pomidory"
+      ],
+      "image": "zdjecia/owoce-warzywa/fb0ce174b191.webp",
+      "credit": {
+        "author": "User:Luigi Chiesa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomodorini_sulla_pianta.jpg"
+      }
+    },
+    {
+      "answer": "ziemniak",
+      "synonyms": [
+        "ziemniaki",
+        "kartofel",
+        "kartofle",
+        "pyra"
+      ],
+      "image": "zdjecia/owoce-warzywa/dcb80a09ae31.webp",
+      "credit": {
+        "author": "Scott Bauer, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+      }
+    },
+    {
+      "answer": "bakłażan",
+      "synonyms": [
+        "oberżyna",
+        "bakłażany",
+        "oberżyny"
+      ],
+      "image": "zdjecia/owoce-warzywa/785b6583e7b3.webp",
+      "credit": {
+        "author": "Joydeep",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
+      }
+    },
+    {
+      "answer": "ogórek",
+      "synonyms": [
+        "ogórki"
+      ],
+      "image": "zdjecia/owoce-warzywa/ed99de9d4736.webp",
+      "credit": {
+        "author": "Bff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus20090812_496.jpg"
+      }
+    },
+    {
+      "answer": "kukurydza",
+      "synonyms": [
+        "kukurydze",
+        "kolba"
+      ],
+      "image": "zdjecia/owoce-warzywa/1df03b8d55a2.webp",
+      "credit": {
+        "author": "4028mdk09",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reifer_Maiskolben.JPG"
+      }
+    },
+    {
+      "answer": "kalafior",
+      "synonyms": [
+        "kalafiory"
+      ],
+      "image": "zdjecia/owoce-warzywa/4ad231dad760.webp",
+      "credit": {
+        "author": "Coyau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg"
+      }
+    },
+    {
+      "answer": "kapusta",
+      "synonyms": [
+        "kapusty"
+      ],
+      "image": "zdjecia/owoce-warzywa/63c95c2cfbab.webp",
+      "credit": {
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kalkar_-_Wei%C3%9Fkohl_01_ies.jpg"
+      }
+    },
+    {
+      "answer": "papryka",
+      "synonyms": [
+        "papryki"
+      ],
+      "image": "zdjecia/owoce-warzywa/5b82262c0235.webp",
+      "credit": {
+        "author": "Nikodem Nijaki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+      }
+    },
+    {
+      "answer": "cebula",
+      "synonyms": [
+        "cebule"
+      ],
+      "image": "zdjecia/owoce-warzywa/5ad9a10a926b.webp",
+      "credit": {
+        "author": "Stephen Ausmus, USDA ARS",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:ARS_red_onion.jpg"
+      }
+    },
+    {
+      "answer": "czosnek",
+      "synonyms": [
+        "czosnki"
+      ],
+      "image": "zdjecia/owoce-warzywa/17ebbbffaef2.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+      }
+    },
+    {
+      "answer": "dynia",
+      "synonyms": [
+        "dynie"
+      ],
+      "image": "zdjecia/owoce-warzywa/e0efc8032f08.webp",
+      "credit": {
+        "author": "Juliancolton",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:High-quality_C._pepo_fruit_specimen.JPG"
+      }
+    },
+    {
+      "answer": "burak",
+      "synonyms": [
+        "buraki"
+      ],
+      "image": "zdjecia/owoce-warzywa/793eecf3b55f.webp",
+      "credit": {
+        "author": "Evan-Amos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Beets-Bundle.jpg"
+      }
+    },
+    {
+      "answer": "rzodkiewka",
+      "synonyms": [
+        "rzodkiewki"
+      ],
+      "image": "zdjecia/owoce-warzywa/5bdbe276a560.webp",
+      "credit": {
+        "author": "GT1976",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018-06-01_(132)_Raphanus_sativus_(Radish)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg"
+      }
+    },
+    {
+      "answer": "sałata",
+      "synonyms": [
+        "sałaty"
+      ],
+      "image": "zdjecia/owoce-warzywa/278aff8ddf01.webp",
+      "credit": {
+        "author": "Rasbak 13:13, 20 May 2007 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_(IJssla_krop).jpg"
+      }
+    },
+    {
+      "answer": "groszek",
+      "synonyms": [
+        "groch"
+      ],
+      "image": "zdjecia/owoce-warzywa/83c011a6885b.webp",
+      "credit": {
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg"
+      }
+    },
+    {
+      "answer": "pieczarka",
+      "synonyms": [
+        "pieczarki",
+        "grzyb",
+        "grzyby"
+      ],
+      "image": "zdjecia/owoce-warzywa/68d8342b6e49.webp",
+      "credit": {
+        "author": "Мыць Денис",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bisporus_mushroom.jpg"
+      }
+    },
+    {
+      "answer": "limonka",
+      "synonyms": [
+        "limonki"
+      ],
+      "image": "zdjecia/owoce-warzywa/b2650e6ac572.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lime_-_whole_and_halved.jpg"
+      }
+    },
+    {
+      "answer": "grejpfrut",
+      "synonyms": [
+        "grejpfruty"
+      ],
+      "image": "zdjecia/owoce-warzywa/b8dcef42fd39.webp",
+      "credit": {
+        "author": "א (Aleph)",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Citrus_paradisi_(Grapefruit,_pink)-2.jpg"
+      }
+    },
+    {
+      "answer": "morela",
+      "synonyms": [
+        "morele"
+      ],
+      "image": "zdjecia/owoce-warzywa/a0a29aeb61bf.webp",
+      "credit": {
+        "author": "Fir0002",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Apricots.jpg"
+      }
+    },
+    {
+      "answer": "figa",
+      "synonyms": [
+        "figi"
+      ],
+      "image": "zdjecia/owoce-warzywa/0d5daf06742b.webp",
+      "credit": {
+        "author": "AxelRohdeElias ; Caricated on commons by: Galloramenu",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ficus_carica_Panasc%C3%A8.jpg"
+      }
+    },
+    {
+      "answer": "daktyle",
+      "synonyms": [
+        "daktyl"
+      ],
+      "image": "zdjecia/owoce-warzywa/abfedcad61ec.webp",
+      "credit": {
+        "author": "Nepenthes",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dates005.jpg"
+      }
+    },
+    {
+      "answer": "jeżyny",
+      "synonyms": [
+        "jeżyna"
+      ],
+      "image": "zdjecia/owoce-warzywa/a0d1f7ff1907.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blackberries_(Rubus_fruticosus).jpg"
+      }
+    },
+    {
+      "answer": "porzeczki",
+      "synonyms": [
+        "porzeczka"
+      ],
+      "image": "zdjecia/owoce-warzywa/59b565a625d1.webp",
+      "credit": {
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ribes_nigrum_a1.JPG"
+      }
+    },
+    {
+      "answer": "agrest",
+      "synonyms": [
+        "agresty"
+      ],
+      "image": "zdjecia/owoce-warzywa/aae7d1399628.webp",
+      "credit": {
+        "author": "neurovelho",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gooseberries.jpg"
+      }
+    },
+    {
+      "answer": "żurawina",
+      "synonyms": [
+        "żurawiny"
+      ],
+      "image": "zdjecia/owoce-warzywa/0d3fbec12286.webp",
+      "credit": {
+        "author": "Cjboffoli",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cranberries20101210.jpg"
+      }
+    },
+    {
+      "answer": "papaja",
+      "synonyms": [
+        "papaje"
+      ],
+      "image": "zdjecia/owoce-warzywa/a14aa4d2d018.webp",
+      "credit": {
+        "author": "David Monniaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Carica_papaya_dsc07806.jpg"
+      }
+    },
+    {
+      "answer": "liczi",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/8323a4473c3e.webp",
+      "credit": {
+        "author": "B.navez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG"
+      }
+    },
+    {
+      "answer": "marakuja",
+      "synonyms": [
+        "marakuje"
+      ],
+      "image": "zdjecia/owoce-warzywa/b1d46241d16e.webp",
+      "credit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg"
+      }
+    },
+    {
+      "answer": "melon",
+      "synonyms": [
+        "melony"
+      ],
+      "image": "zdjecia/owoce-warzywa/f8881cca7f02.webp",
+      "credit": {
+        "author": "Atomicbre at English Wikipedia",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantaloupe_and_canary_melon.jpg"
+      }
+    },
+    {
+      "answer": "por",
+      "synonyms": [
+        "pory"
+      ],
+      "image": "zdjecia/owoce-warzywa/04eef490a2f6.webp",
+      "credit": {
+        "author": "Amada44",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg"
+      }
+    },
+    {
+      "answer": "seler",
+      "synonyms": [
+        "selery"
+      ],
+      "image": "zdjecia/owoce-warzywa/7d264e766f14.webp",
+      "credit": {
+        "author": "Lombroso",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Celery_1.jpg"
+      }
+    },
+    {
+      "answer": "pietruszka",
+      "synonyms": [
+        "pietruszki",
+        "natka"
+      ],
+      "image": "zdjecia/owoce-warzywa/f93a36d7af9a.webp",
+      "credit": {
+        "author": "Yelkrokoyade",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Petroselinum_crispum_var._tuberosum.jpg"
+      }
+    },
+    {
+      "answer": "szpinak",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/d73f9af95dec.webp",
+      "credit": {
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Breedblad_scherpzaad.jpg"
+      }
+    },
+    {
+      "answer": "szparagi",
+      "synonyms": [
+        "szparag"
+      ],
+      "image": "zdjecia/owoce-warzywa/b6af3a0057b7.webp",
+      "credit": {
+        "author": "AnRo0002",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:20170516Asparagus_officinalis1.jpg"
+      }
+    },
+    {
+      "answer": "cukinia",
+      "synonyms": [
+        "cukinie"
+      ],
+      "image": "zdjecia/owoce-warzywa/32e2ae69736b.webp",
+      "credit": {
+        "author": "Silar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:0.2014_Cucurbita_pepo_subsp._pepo_convar._giromontiina_-_Sanok.JPG"
+      }
+    },
+    {
+      "answer": "fasolka szparagowa",
+      "synonyms": [
+        "fasola",
+        "fasolka",
+        "fasolki"
+      ],
+      "image": "zdjecia/owoce-warzywa/f44bd3a60246.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Phaseolus_vulgaris.jpg"
+      }
+    },
+    {
+      "answer": "karczoch",
+      "synonyms": [
+        "karczochy"
+      ],
+      "image": "zdjecia/owoce-warzywa/77d1e1486838.webp",
+      "credit": {
+        "author": "Nastoshka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carciofo.JPG"
+      }
+    },
+    {
+      "answer": "chrzan",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/93f3da802862.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:,00_3773_Meerrettich_(Armoracia_rusticana).jpg"
+      }
+    },
+    {
+      "answer": "rabarbar",
+      "synonyms": [
+        "rabarbary"
+      ],
+      "image": "zdjecia/owoce-warzywa/98262d57660b.webp",
+      "credit": {
+        "author": "Dieter Weber ( User:Uellue )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rheum_rhabarbarum.2006-04-27.uellue.jpg"
+      }
+    },
+    {
+      "answer": "batat",
+      "synonyms": [
+        "bataty",
+        "słodki ziemniak"
+      ],
+      "image": "zdjecia/owoce-warzywa/c2fef141b574.webp",
+      "credit": {
+        "author": "Llez",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
+      }
+    },
+    {
+      "answer": "oliwki",
+      "synonyms": [
+        "oliwka"
+      ],
+      "image": "zdjecia/owoce-warzywa/2b642e57c502.webp",
+      "credit": {
+        "author": "INRA DIST from France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olives_m%C3%A9lange_SIAL_2008_Cl_J_Weber02_(22754123917).jpg"
+      }
+    },
+    {
+      "answer": "koper",
+      "synonyms": [
+        "koperek"
+      ],
+      "image": "zdjecia/owoce-warzywa/d69aeb85ab3f.webp",
+      "credit": {
+        "author": "Tepeyac",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_02.jpg"
+      }
+    },
+    {
+      "answer": "brukselka",
+      "synonyms": [
+        "brukselki"
+      ],
+      "image": "zdjecia/owoce-warzywa/6153d8df655d.webp",
+      "credit": {
+        "author": "Eric Hunt",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Brussels_sprout_closeup.jpg"
+      }
+    },
+    {
+      "answer": "kalarepa",
+      "synonyms": [
+        "kalarepy"
+      ],
+      "image": "zdjecia/owoce-warzywa/841f520eb6ef.webp",
+      "credit": {
+        "author": "Szyx ( ArséniureDeGallium )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chou_rave_2.jpg"
+      }
+    },
+    {
+      "answer": "papryczka chili",
+      "synonyms": [
+        "chili",
+        "papryczki chili",
+        "ostra papryka"
+      ],
+      "image": "zdjecia/owoce-warzywa/d229c74ab91d.webp",
+      "credit": {
+        "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chilis-1.jpg"
+      }
+    },
+    {
+      "answer": "bazylia",
+      "synonyms": [],
+      "image": "zdjecia/owoce-warzywa/eeda6ba8a93a.webp",
+      "credit": {
+        "author": "The original uploader was Latique at French Wikipedia .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum2.JPG"
+      }
+    }
+  ]
+}

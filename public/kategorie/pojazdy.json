@@ -1,0 +1,741 @@
+{
+  "id": "pojazdy",
+  "name": "Pojazdy",
+  "items": [
+    {
+      "answer": "samochód",
+      "synonyms": [
+        "samochody",
+        "auto",
+        "auta"
+      ],
+      "image": "zdjecia/pojazdy/fcd794914e0b.webp",
+      "credit": {
+        "author": "Daniel Lu ( User:dllu )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg"
+      }
+    },
+    {
+      "answer": "autobus",
+      "synonyms": [
+        "autobusy",
+        "autokar",
+        "autokary"
+      ],
+      "image": "zdjecia/pojazdy/45877eb32e16.webp",
+      "credit": {
+        "author": "Ilya Plekhanov",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LiAZ-5292.20_in_Seversk.jpg"
+      }
+    },
+    {
+      "answer": "tramwaj",
+      "synonyms": [
+        "tramwaje"
+      ],
+      "image": "zdjecia/pojazdy/5f20092af73d.webp",
+      "credit": {
+        "author": "Sillerkiil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Uued_trammid_Tallinnas,_2016._aasta_juunis..jpg"
+      }
+    },
+    {
+      "answer": "pociąg",
+      "synonyms": [
+        "pociągi"
+      ],
+      "image": "zdjecia/pojazdy/0253741760f8.webp",
+      "credit": {
+        "author": "Creatività & Broad Casting FS Italiane",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Frecciarossa_di_Trenitalia.jpg"
+      }
+    },
+    {
+      "answer": "lokomotywa",
+      "synonyms": [
+        "lokomotywy",
+        "parowóz",
+        "parowozy"
+      ],
+      "image": "zdjecia/pojazdy/9cbc60f60609.webp",
+      "credit": {
+        "author": "Original uploader and author was PetrS. at cs.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ctyrkolak.jpg"
+      }
+    },
+    {
+      "answer": "ciężarówka",
+      "synonyms": [
+        "ciężarówki",
+        "tir",
+        "tiry"
+      ],
+      "image": "zdjecia/pojazdy/dda371f4d2b2.webp",
+      "credit": {
+        "author": "Marco 56",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_T-Truck_-_E_5958KC.jpg"
+      }
+    },
+    {
+      "answer": "traktor",
+      "synonyms": [
+        "traktory",
+        "ciągnik",
+        "ciągniki"
+      ],
+      "image": "zdjecia/pojazdy/bc93a4fc5e15.webp",
+      "credit": {
+        "author": "Fruitman cz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zetor_Crystal.jpg"
+      }
+    },
+    {
+      "answer": "kombajn",
+      "synonyms": [
+        "kombajny"
+      ],
+      "image": "zdjecia/pojazdy/693d79d014a1.webp",
+      "credit": {
+        "author": "FrankBothe",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Claas_Lexion_770.jpg"
+      }
+    },
+    {
+      "answer": "koparka",
+      "synonyms": [
+        "koparki"
+      ],
+      "image": "zdjecia/pojazdy/01c423d24bf0.webp",
+      "credit": {
+        "author": "Daniel Christensen ( talk ) (Transferred by User",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_excavator.jpg"
+      }
+    },
+    {
+      "answer": "spychacz",
+      "synonyms": [
+        "spychacze",
+        "buldożer",
+        "spycharka"
+      ],
+      "image": "zdjecia/pojazdy/bba790b4dd32.webp",
+      "credit": {
+        "author": "Anna Frodesiak",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:First_Tractor_Company_-_old_working_model_-_01.jpg"
+      }
+    },
+    {
+      "answer": "dźwig",
+      "synonyms": [
+        "dźwigi",
+        "żuraw"
+      ],
+      "image": "zdjecia/pojazdy/2e2adb6b5375.webp",
+      "credit": {
+        "author": "User:Hilarmont",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Artillerie-Kaserne_Kempten_Tag_der_offenen_T%C3%BCr_(Foto_Hilarmont)_(17).JPG"
+      }
+    },
+    {
+      "answer": "walec",
+      "synonyms": [
+        "walce"
+      ],
+      "image": "zdjecia/pojazdy/42c81a3cf613.webp",
+      "credit": {
+        "author": "RickP",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Road_roller_ride-on_articulating-swivel_small_01.jpg"
+      }
+    },
+    {
+      "answer": "betoniarka",
+      "synonyms": [
+        "betoniarki"
+      ],
+      "image": "zdjecia/pojazdy/e758f03d3796.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Parked_cement_mixer.jpg"
+      }
+    },
+    {
+      "answer": "wózek widłowy",
+      "synonyms": [
+        "wózki widłowe"
+      ],
+      "image": "zdjecia/pojazdy/065f4c61ab33.webp",
+      "credit": {
+        "author": "Grendelkhan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyster_50XT_forklift_parked_in_downtown_Campbell.jpg"
+      }
+    },
+    {
+      "answer": "śmieciarka",
+      "synonyms": [
+        "śmieciarki"
+      ],
+      "image": "zdjecia/pojazdy/46d3680c7cf2.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Dustcart_(prague).jpg"
+      }
+    },
+    {
+      "answer": "karetka",
+      "synonyms": [
+        "karetki",
+        "ambulans",
+        "ambulanse",
+        "pogotowie"
+      ],
+      "image": "zdjecia/pojazdy/9089c224ace3.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Krankentransportwagen_in_Passau.JPG"
+      }
+    },
+    {
+      "answer": "wóz strażacki",
+      "synonyms": [
+        "wozy strażackie",
+        "straż pożarna"
+      ],
+      "image": "zdjecia/pojazdy/3096c74d3fc2.webp",
+      "credit": {
+        "author": "National Interagency Fire Center",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire_Engine_Training_-_49352947881.jpg"
+      }
+    },
+    {
+      "answer": "radiowóz",
+      "synonyms": [
+        "radiowozy",
+        "wóz policyjny",
+        "policja"
+      ],
+      "image": "zdjecia/pojazdy/717f7f0da0f9.webp",
+      "credit": {
+        "author": "Karrmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chrysler_010.jpg"
+      }
+    },
+    {
+      "answer": "taksówka",
+      "synonyms": [
+        "taksówki",
+        "taxi"
+      ],
+      "image": "zdjecia/pojazdy/f09f74b7b079.webp",
+      "credit": {
+        "author": "ℍenry Salomé",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Taxi1.JPG"
+      }
+    },
+    {
+      "answer": "motocykl",
+      "synonyms": [
+        "motocykle",
+        "motor",
+        "motory"
+      ],
+      "image": "zdjecia/pojazdy/8677e621c2ad.webp",
+      "credit": {
+        "author": "pyntofmyld",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Norton_Motorcycle.jpg"
+      }
+    },
+    {
+      "answer": "skuter",
+      "synonyms": [
+        "skutery"
+      ],
+      "image": "zdjecia/pojazdy/accf31ac6797.webp",
+      "credit": {
+        "author": "Spurzem - Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCndapp_Bella_R_154_(2008-05-21)_Seitenansicht_ret.jpg"
+      }
+    },
+    {
+      "answer": "hulajnoga",
+      "synonyms": [
+        "hulajnogi"
+      ],
+      "image": "zdjecia/pojazdy/170b9a60ad84.webp",
+      "credit": {
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Une_trottinette_contre_un_mur_(mars_2022).jpg"
+      }
+    },
+    {
+      "answer": "rower",
+      "synonyms": [
+        "rowery"
+      ],
+      "image": "zdjecia/pojazdy/a5b7dff0268e.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_8327_Historisches_Fahrrad.jpg"
+      }
+    },
+    {
+      "answer": "tandem",
+      "synonyms": [
+        "tandemy"
+      ],
+      "image": "zdjecia/pojazdy/9f51b363a928.webp",
+      "credit": {
+        "author": "FrogsLegs71",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tandem_bike_with_double_electric_batteries.jpg"
+      }
+    },
+    {
+      "answer": "quad",
+      "synonyms": [
+        "quady"
+      ],
+      "image": "zdjecia/pojazdy/72eb63e76af1.webp",
+      "credit": {
+        "author": "Airwolfhound from Hertfordshire, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tanks,_Trucks_and_Firepower_Show_2024_(53962910376).jpg"
+      }
+    },
+    {
+      "answer": "gokart",
+      "synonyms": [
+        "gokarty"
+      ],
+      "image": "zdjecia/pojazdy/94d0c450dfe3.webp",
+      "credit": {
+        "author": "Oscar3kings",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kosmic_TS28.JPG"
+      }
+    },
+    {
+      "answer": "czołg",
+      "synonyms": [
+        "czołgi"
+      ],
+      "image": "zdjecia/pojazdy/182aa22359f2.webp",
+      "credit": {
+        "author": "https://commons.wikimedia.org/wiki/User:Antonov14~commonswiki",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Char_T_34_noBG.jpg"
+      }
+    },
+    {
+      "answer": "samolot",
+      "synonyms": [
+        "samoloty"
+      ],
+      "image": "zdjecia/pojazdy/b5a10807034a.webp",
+      "credit": {
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380-861_A6-EER_MUC_2015_04.jpg"
+      }
+    },
+    {
+      "answer": "helikopter",
+      "synonyms": [
+        "helikoptery",
+        "śmigłowiec",
+        "śmigłowce"
+      ],
+      "image": "zdjecia/pojazdy/1446cdfdcae8.webp",
+      "credit": {
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Army_Westland_WG-13_Lynx_AH7_ZX616_Royal_International_Air_Tattoo_2024_01.jpg"
+      }
+    },
+    {
+      "answer": "balon",
+      "synonyms": [
+        "balony"
+      ],
+      "image": "zdjecia/pojazdy/88a0272b4028.webp",
+      "credit": {
+        "author": "Bryan Kennedy",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Balloon_free_image.jpg"
+      }
+    },
+    {
+      "answer": "sterowiec",
+      "synonyms": [
+        "sterowce"
+      ],
+      "image": "zdjecia/pojazdy/375211cc7ea6.webp",
+      "credit": {
+        "author": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zeppellin_NT_amk.JPG"
+      }
+    },
+    {
+      "answer": "szybowiec",
+      "synonyms": [
+        "szybowce"
+      ],
+      "image": "zdjecia/pojazdy/e6fa9f6d4ff4.webp",
+      "credit": {
+        "author": "AlfvanBeem",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:PH-1274_Rolladen-Schneider_LS-4b.JPG"
+      }
+    },
+    {
+      "answer": "lotnia",
+      "synonyms": [
+        "lotnie"
+      ],
+      "image": "zdjecia/pojazdy/961444a4b5ce.webp",
+      "credit": {
+        "author": "Audrey from USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hang_gliding_hyner.jpg"
+      }
+    },
+    {
+      "answer": "paralotnia",
+      "synonyms": [
+        "paralotnie"
+      ],
+      "image": "zdjecia/pojazdy/fb8e72af0342.webp",
+      "credit": {
+        "author": "Commonists",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Second_Tower_in_San_Marino_and_Paragliding_2.jpg"
+      }
+    },
+    {
+      "answer": "rakieta",
+      "synonyms": [
+        "rakiety"
+      ],
+      "image": "zdjecia/pojazdy/2436943bdc53.webp",
+      "credit": {
+        "author": "Bill Ingalls",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-9_launch.jpg"
+      }
+    },
+    {
+      "answer": "wahadłowiec",
+      "synonyms": [
+        "wahadłowce",
+        "prom kosmiczny"
+      ],
+      "image": "zdjecia/pojazdy/5e08fa82aa69.webp",
+      "credit": {
+        "author": "NASA; edited by jjron (tilt corrected)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+      }
+    },
+    {
+      "answer": "dron",
+      "synonyms": [
+        "drony"
+      ],
+      "image": "zdjecia/pojazdy/47c6a914d2a5.webp",
+      "credit": {
+        "author": "Josh Sorenson",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg"
+      }
+    },
+    {
+      "answer": "statek",
+      "synonyms": [
+        "statki",
+        "wycieczkowiec"
+      ],
+      "image": "zdjecia/pojazdy/60cd85de3ba3.webp",
+      "credit": {
+        "author": "Darthvadrouw",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:SymphonyOfTheSeas_(cropped)_02.jpg"
+      }
+    },
+    {
+      "answer": "żaglówka",
+      "synonyms": [
+        "żaglówki",
+        "jacht",
+        "jachty",
+        "żaglowiec"
+      ],
+      "image": "zdjecia/pojazdy/eb54d1066db9.webp",
+      "credit": {
+        "author": "Reto Meier. Buran at de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:470er_sailing.jpg"
+      }
+    },
+    {
+      "answer": "kajak",
+      "synonyms": [
+        "kajaki"
+      ],
+      "image": "zdjecia/pojazdy/8099f5cb3a9c.webp",
+      "credit": {
+        "author": "Ville Miettinen",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Greenland_kayak_seal_hunter_2006.jpg"
+      }
+    },
+    {
+      "answer": "motorówka",
+      "synonyms": [
+        "motorówki"
+      ],
+      "image": "zdjecia/pojazdy/b9a84f3bdc5e.webp",
+      "credit": {
+        "author": "Don Ramey Logan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lazzara_80_Sky_Lounge_enclosed_bridge_photo_Don_Ramey_Logan.jpg"
+      }
+    },
+    {
+      "answer": "ponton",
+      "synonyms": [
+        "pontony"
+      ],
+      "image": "zdjecia/pojazdy/c2f8fbbf26e7.webp",
+      "credit": {
+        "author": "Jebulon",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Rochelle_Zodiac.jpg"
+      }
+    },
+    {
+      "answer": "okręt podwodny",
+      "synonyms": [
+        "okręty podwodne",
+        "łódź podwodna"
+      ],
+      "image": "zdjecia/pojazdy/811862e55890.webp",
+      "credit": {
+        "author": "U.S. Navy photo by General Dynamics Electric Boat",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg"
+      }
+    },
+    {
+      "answer": "gondola",
+      "synonyms": [
+        "gondole"
+      ],
+      "image": "zdjecia/pojazdy/29983871dc5b.webp",
+      "credit": {
+        "author": "Tony Hisgett from Birmingham, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gondola_2_(7224012446).jpg"
+      }
+    },
+    {
+      "answer": "katamaran",
+      "synonyms": [
+        "katamarany"
+      ],
+      "image": "zdjecia/pojazdy/89004d125c98.webp",
+      "credit": {
+        "author": "Fletcher6",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salem_Ferry.JPG"
+      }
+    },
+    {
+      "answer": "sanie",
+      "synonyms": [
+        "sanki"
+      ],
+      "image": "zdjecia/pojazdy/2318e8692eb5.webp",
+      "credit": {
+        "author": "Denali National Park and Preserve",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Volunteer_Mushing_on_Wonder_Lake_(7065286379).jpg"
+      }
+    },
+    {
+      "answer": "bryczka",
+      "synonyms": [
+        "bryczki",
+        "powóz",
+        "dorożka"
+      ],
+      "image": "zdjecia/pojazdy/f8f7e313aa55.webp",
+      "credit": {
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:.00_4705_Coup%C3%A9-Pferdekutsche.jpg"
+      }
+    },
+    {
+      "answer": "deskorolka",
+      "synonyms": [
+        "deskorolki"
+      ],
+      "image": "zdjecia/pojazdy/367a60567a14.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Horizontal_Skateboard.jpg"
+      }
+    },
+    {
+      "answer": "kamper",
+      "synonyms": [
+        "kampery"
+      ],
+      "image": "zdjecia/pojazdy/1fd19779fd14.webp",
+      "credit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Dodge-based_recreational_vehicle_in_Munich.JPG"
+      }
+    },
+    {
+      "answer": "limuzyna",
+      "synonyms": [
+        "limuzyny"
+      ],
+      "image": "zdjecia/pojazdy/c958dba2913b.webp",
+      "credit": {
+        "author": "IFCAR",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:98-02_Lincoln_Town_Car_limousine.jpg"
+      }
+    },
+    {
+      "answer": "kolejka linowa",
+      "synonyms": [
+        "kolejka",
+        "wyciąg"
+      ],
+      "image": "zdjecia/pojazdy/6b16c9eaf544.webp",
+      "credit": {
+        "author": "Chensiyuan at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Day267jsulphurmountain.JPG"
+      }
+    },
+    {
+      "answer": "wózek inwalidzki",
+      "synonyms": [
+        "wózki inwalidzkie"
+      ],
+      "image": "zdjecia/pojazdy/0c408e67f761.webp",
+      "credit": {
+        "author": "de:User:Bestrossi",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Standard_rollstuhl.jpg"
+      }
+    },
+    {
+      "answer": "segway",
+      "synonyms": [
+        "segwaye"
+      ],
+      "image": "zdjecia/pojazdy/121dc87169e7.webp",
+      "credit": {
+        "author": "ŠJů ( cs:ŠJů )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kl%C3%A1rov,_str%C3%A1%C5%BEn%C3%ADk_na_segwayi.jpg"
+      }
+    },
+    {
+      "answer": "riksza",
+      "synonyms": [
+        "riksze"
+      ],
+      "image": "zdjecia/pojazdy/4e7d2dbc87c0.webp",
+      "credit": {
+        "author": "Liftarn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bangladeshi_style_Rickshaw.jpg"
+      }
+    }
+  ]
+}

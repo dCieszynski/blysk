@@ -1,0 +1,645 @@
+{
+  "id": "instrumenty",
+  "name": "Instrumenty",
+  "items": [
+    {
+      "answer": "gitara",
+      "synonyms": [
+        "gitary"
+      ],
+      "image": "zdjecia/instrumenty/35ee5ac94c95.webp",
+      "credit": {
+        "author": "Martin Möller",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views.jpg"
+      }
+    },
+    {
+      "answer": "fortepian",
+      "synonyms": [
+        "fortepiany",
+        "pianino",
+        "pianina"
+      ],
+      "image": "zdjecia/instrumenty/26465e7e8097.webp",
+      "credit": {
+        "author": "Gryffindor",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG"
+      }
+    },
+    {
+      "answer": "skrzypce",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/9cb6738f4172.webp",
+      "credit": {
+        "author": "Pianoplonkers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:German,_maple_Violin.JPG"
+      }
+    },
+    {
+      "answer": "kontrabas",
+      "synonyms": [
+        "kontrabasy"
+      ],
+      "image": "zdjecia/instrumenty/dbe0a80a3052.webp",
+      "credit": {
+        "author": "User:AndrewKepert",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:AGK_bass1_full.jpg"
+      }
+    },
+    {
+      "answer": "harfa",
+      "synonyms": [
+        "harfy"
+      ],
+      "image": "zdjecia/instrumenty/7fafb0d3eae5.webp",
+      "credit": {
+        "author": "Fred Ernst",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lavinia_Meijer_playing_the_harp,_2011.jpg"
+      }
+    },
+    {
+      "answer": "ukulele",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/76ca46da2ba8.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Arent assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ukulele1.jpg"
+      }
+    },
+    {
+      "answer": "banjo",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/d9d64b3f8370.webp",
+      "credit": {
+        "author": "F2B at Dutch Wikipedia",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bluegrass_Banjo.jpg"
+      }
+    },
+    {
+      "answer": "mandolina",
+      "synonyms": [
+        "mandoliny"
+      ],
+      "image": "zdjecia/instrumenty/22f0ac8939e5.webp",
+      "credit": {
+        "author": "No machine-readable author provided. Arent assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mandolin1.jpg"
+      }
+    },
+    {
+      "answer": "lutnia",
+      "synonyms": [
+        "lutnie"
+      ],
+      "image": "zdjecia/instrumenty/07448cffcfe2.webp",
+      "credit": {
+        "author": "Daderot",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bass_lute,_Michielle_Harton,_Padua,_1599_-_Germanisches_Nationalmuseum_-_Nuremberg,_Germany_-_DSC03258.jpg"
+      }
+    },
+    {
+      "answer": "bałałajka",
+      "synonyms": [
+        "bałałajki"
+      ],
+      "image": "zdjecia/instrumenty/e005b22db74c.webp",
+      "credit": {
+        "author": "Arent",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:TenorBalalaika1.jpg"
+      }
+    },
+    {
+      "answer": "flet",
+      "synonyms": [
+        "flety",
+        "flet poprzeczny"
+      ],
+      "image": "zdjecia/instrumenty/f46dc4cdf3fb.webp",
+      "credit": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Western_concert_flute_(Yamaha).jpg"
+      }
+    },
+    {
+      "answer": "klarnet",
+      "synonyms": [
+        "klarnety"
+      ],
+      "image": "zdjecia/instrumenty/44655afcd569.webp",
+      "credit": {
+        "author": "Yamaha Corporation; collage User:Gisbert K",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamaha_657_CSG_30.jpg"
+      }
+    },
+    {
+      "answer": "obój",
+      "synonyms": [
+        "oboje"
+      ],
+      "image": "zdjecia/instrumenty/f8e42ac18e72.webp",
+      "credit": {
+        "author": "Gebrüder Mönnig, Markneukirchen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B6nnig,_Oboe_Modell_155_Albrecht_Mayer.jpg"
+      }
+    },
+    {
+      "answer": "fagot",
+      "synonyms": [
+        "fagoty"
+      ],
+      "image": "zdjecia/instrumenty/2c59efc32d03.webp",
+      "credit": {
+        "author": "mark.drummer",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bassoon_001.jpg"
+      }
+    },
+    {
+      "answer": "saksofon",
+      "synonyms": [
+        "saksofony"
+      ],
+      "image": "zdjecia/instrumenty/69a2f68d08c6.webp",
+      "credit": {
+        "author": "Sally V",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Saxophone.jpg"
+      }
+    },
+    {
+      "answer": "trąbka",
+      "synonyms": [
+        "trąbki"
+      ],
+      "image": "zdjecia/instrumenty/16ddaa2a23d4.webp",
+      "credit": {
+        "author": "Yamaha Corporation",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg"
+      }
+    },
+    {
+      "answer": "puzon",
+      "synonyms": [
+        "puzony"
+      ],
+      "image": "zdjecia/instrumenty/a38b6b8a017a.webp",
+      "credit": {
+        "author": "Yamaha Corporation",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Tenor_trombone_YSL-891Z_(re-crop).jpg"
+      }
+    },
+    {
+      "answer": "waltornia",
+      "synonyms": [
+        "waltornie",
+        "róg"
+      ],
+      "image": "zdjecia/instrumenty/1af93a760950.webp",
+      "credit": {
+        "author": "Berndt Meyer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:B-Waldhorn_Vorderansicht_Filtered.jpg"
+      }
+    },
+    {
+      "answer": "akordeon",
+      "synonyms": [
+        "akordeony",
+        "harmonia"
+      ],
+      "image": "zdjecia/instrumenty/513516238188.webp",
+      "credit": {
+        "author": "Zygmusc",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scandalli_Extreme_Diva_1.jpg"
+      }
+    },
+    {
+      "answer": "harmonijka ustna",
+      "synonyms": [
+        "harmonijka",
+        "organki",
+        "harmonijki"
+      ],
+      "image": "zdjecia/instrumenty/dab6b0bf8f27.webp",
+      "credit": {
+        "author": "George Leung",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:16-hole_chrom_10-hole_diatonic.jpg"
+      }
+    },
+    {
+      "answer": "organy",
+      "synonyms": [
+        "organy kościelne"
+      ],
+      "image": "zdjecia/instrumenty/95ba54b10269.webp",
+      "credit": {
+        "author": "Manuel Greim",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hauptorgel_im_Dom_zu_Speyer.jpg"
+      }
+    },
+    {
+      "answer": "perkusja",
+      "synonyms": [
+        "perkusje"
+      ],
+      "image": "zdjecia/instrumenty/0eaa6a4e23a2.webp",
+      "credit": {
+        "author": "Stephan Czuratis ( Jazz-face )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:2006-07-06_drum_set.jpg"
+      }
+    },
+    {
+      "answer": "bęben",
+      "synonyms": [
+        "bębny",
+        "bębenek"
+      ],
+      "image": "zdjecia/instrumenty/07df33362fac.webp",
+      "credit": {
+        "author": "EBENEZER ESDRAS",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Les_Guiemb%C3%A9_en_langue_Malink%C3%A9.jpg"
+      }
+    },
+    {
+      "answer": "werbel",
+      "synonyms": [
+        "werble"
+      ],
+      "image": "zdjecia/instrumenty/1b178726ab0f.webp",
+      "credit": {
+        "author": "http://muzyczny.pl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Werbel_stalowy_MPSST-0554_10x5.5%22_firmy_Mapex.jpg"
+      }
+    },
+    {
+      "answer": "kongi",
+      "synonyms": [
+        "konga"
+      ],
+      "image": "zdjecia/instrumenty/8e498f7dcf5e.webp",
+      "credit": {
+        "author": "Stephan Czuratis ( Jazz-face at de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:2006-06-03_Congas1.JPG"
+      }
+    },
+    {
+      "answer": "bongosy",
+      "synonyms": [
+        "bongo"
+      ],
+      "image": "zdjecia/instrumenty/31e4d571bec4.webp",
+      "credit": {
+        "author": "Take A Look In The Mirror",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bongos_(public_domain).jpg"
+      }
+    },
+    {
+      "answer": "djembe",
+      "synonyms": [
+        "dżembe"
+      ],
+      "image": "zdjecia/instrumenty/2f8a72cc8b64.webp",
+      "credit": {
+        "author": "Jacopo Prisco",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Djemb%C3%A9_player.JPG"
+      }
+    },
+    {
+      "answer": "tamburyn",
+      "synonyms": [
+        "tamburyny",
+        "tamburyno"
+      ],
+      "image": "zdjecia/instrumenty/ca8074abb068.webp",
+      "credit": {
+        "author": "Alno",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandeiro3.JPG"
+      }
+    },
+    {
+      "answer": "trójkąt",
+      "synonyms": [
+        "trójkąty"
+      ],
+      "image": "zdjecia/instrumenty/bfa127bbf327.webp",
+      "credit": {
+        "author": "Anonymous Unknown author",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Triangle_001.jpg"
+      }
+    },
+    {
+      "answer": "talerze",
+      "synonyms": [
+        "talerz",
+        "czynele"
+      ],
+      "image": "zdjecia/instrumenty/833a2b5b662a.webp",
+      "credit": {
+        "author": "Stephan Czuratis ( Jazz-face )",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:2006-07-06_crash_paiste_16.jpg"
+      }
+    },
+    {
+      "answer": "kastaniety",
+      "synonyms": [
+        "kastaniet"
+      ],
+      "image": "zdjecia/instrumenty/82d98c0098e8.webp",
+      "credit": {
+        "author": "Alexdevil at Italian Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Nacchere.jpg"
+      }
+    },
+    {
+      "answer": "ksylofon",
+      "synonyms": [
+        "ksylofony"
+      ],
+      "image": "zdjecia/instrumenty/1a7fbd72646f.webp",
+      "credit": {
+        "author": "Roumpf",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Xylophone.jpg"
+      }
+    },
+    {
+      "answer": "dzwon",
+      "synonyms": [
+        "dzwony",
+        "dzwonek",
+        "dzwonki"
+      ],
+      "image": "zdjecia/instrumenty/9917d8e17b62.webp",
+      "credit": {
+        "author": "Vpe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lodeve_cloche_3.JPG"
+      }
+    },
+    {
+      "answer": "gong",
+      "synonyms": [
+        "gongi"
+      ],
+      "image": "zdjecia/instrumenty/8a3f669fe6ec.webp",
+      "credit": {
+        "author": "Eric Bajart",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gong_bali.jpg"
+      }
+    },
+    {
+      "answer": "dudy",
+      "synonyms": [
+        "kobza",
+        "gajdy"
+      ],
+      "image": "zdjecia/instrumenty/ed7bf74d650d.webp",
+      "credit": {
+        "author": "Hendrick Ter Brugghen",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Bagpipe_Player_(1624)_Hendrick_Ter_Brugghen_(Dutch,_1588-1629).jpg"
+      }
+    },
+    {
+      "answer": "fletnia pana",
+      "synonyms": [
+        "fletnia"
+      ],
+      "image": "zdjecia/instrumenty/17e18fc83a3b.webp",
+      "credit": {
+        "author": "Phyrexian",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Milano_-_Castello_Sforzesco_0232.JPG"
+      }
+    },
+    {
+      "answer": "okaryna",
+      "synonyms": [
+        "okaryny"
+      ],
+      "image": "zdjecia/instrumenty/a99abf1a3e89.webp",
+      "credit": {
+        "author": "Matěj Baťha",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Okarina1.jpg"
+      }
+    },
+    {
+      "answer": "drumla",
+      "synonyms": [
+        "drumle"
+      ],
+      "image": "zdjecia/instrumenty/74bc40fd5709.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Maultrom_1a.jpg"
+      }
+    },
+    {
+      "answer": "syntezator",
+      "synonyms": [
+        "syntezatory",
+        "keyboard"
+      ],
+      "image": "zdjecia/instrumenty/a88d12cccacb.webp",
+      "credit": {
+        "author": "glacial23",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:R.A.Moog_minimoog_2.jpg"
+      }
+    },
+    {
+      "answer": "klawesyn",
+      "synonyms": [
+        "klawesyny"
+      ],
+      "image": "zdjecia/instrumenty/a77b14ae1a43.webp",
+      "credit": {
+        "author": "Gérard Janot",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ClavecinRuckers%26Taskin.JPG"
+      }
+    },
+    {
+      "answer": "sitar",
+      "synonyms": [
+        "sitary"
+      ],
+      "image": "zdjecia/instrumenty/23c9ba0f92f4.webp",
+      "credit": {
+        "author": "Sathyadeep",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Sitar3.jpg"
+      }
+    },
+    {
+      "answer": "kotły",
+      "synonyms": [
+        "kocioł"
+      ],
+      "image": "zdjecia/instrumenty/9582dcf19059.webp",
+      "credit": {
+        "author": "Jorge Royan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Munich_-_A_standard_set_of_timpani_Percussion_-_5647.jpg"
+      }
+    },
+    {
+      "answer": "lira korbowa",
+      "synonyms": [
+        "lira"
+      ],
+      "image": "zdjecia/instrumenty/4312c07c9590.webp",
+      "credit": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Maurizio_-_Museo_della_Musica_in_Venice_-_Ghironda_1850_.jpg"
+      }
+    },
+    {
+      "answer": "didgeridoo",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/b03a2f795c99.webp",
+      "credit": {
+        "author": "-jkb-",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Didgeridoo_player.jpg"
+      }
+    },
+    {
+      "answer": "melodyka",
+      "synonyms": [
+        "melodyki"
+      ],
+      "image": "zdjecia/instrumenty/131694e82534.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Melodica.jpg"
+      }
+    },
+    {
+      "answer": "gwizdek",
+      "synonyms": [
+        "gwizdki"
+      ],
+      "image": "zdjecia/instrumenty/c7fb50b2dfec.webp",
+      "credit": {
+        "author": "Zephyris at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg"
+      }
+    },
+    {
+      "answer": "cymbały",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/35ea06b35e96.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Hammered_dulcimer.JPG"
+      }
+    },
+    {
+      "answer": "kazoo",
+      "synonyms": [],
+      "image": "zdjecia/instrumenty/a19945d5ee96.webp",
+      "credit": {
+        "author": "Jacek Halicki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Kazoo_(1).jpg"
+      }
+    },
+    {
+      "answer": "kalimba",
+      "synonyms": [
+        "kalimby"
+      ],
+      "image": "zdjecia/instrumenty/1687e46eb603.webp",
+      "credit": {
+        "author": "autor nieznany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mbira_dzavadzimu_1.jpg"
+      }
+    }
+  ]
+}

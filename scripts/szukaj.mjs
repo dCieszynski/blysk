@@ -9,6 +9,28 @@ const FREE = /^(cc0|cc[ -]by([ -]sa)?[ -]\d|public domain|pd\b)/i;
 
 const id = categoryFromArgs();
 const list = await readJson(`${FOLDER.lists}/${id}.json`);
+
+// Hasło może wskazywać artykuł angielskiej Wikipedii zamiast numeru Wikidata.
+for (const part of chunks(
+  list.items.filter(({ wikidata }) => !wikidata),
+  50,
+)) {
+  const { query } = await api('en.wikipedia.org', {
+    action: 'query',
+    prop: 'pageprops',
+    ppprop: 'wikibase_item',
+    redirects: '1',
+    titles: part.map(({ wikipedia }) => wikipedia).join('|'),
+  });
+  const target = new Map(query.redirects?.map(({ from, to }) => [from, to]));
+  const numbers = new Map(query.pages.map((page) => [page.title, page.pageprops?.wikibase_item]));
+  for (const item of part) {
+    item.wikidata = numbers.get(target.get(item.wikipedia) ?? item.wikipedia);
+    if (!item.wikidata) console.log(`Nie znam artykułu "${item.wikipedia}", pomijam: ${item.answer}`);
+  }
+}
+list.items = list.items.filter(({ wikidata }) => wikidata);
+
 const files = new Map(list.items.map(({ wikidata }) => [wikidata, new Set()]));
 const normal = (file) => file.replaceAll('_', ' ');
 
