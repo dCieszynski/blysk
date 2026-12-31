@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "tęcza",
-      "synonyms": [
-        "tęcze"
-      ],
+      "synonyms": ["tęcze"],
       "image": "zdjecia/przyroda/ef7b6b91c800.webp",
       "credit": {
         "author": "Wing-Chi Poon",
@@ -17,12 +15,7 @@
     },
     {
       "answer": "błyskawica",
-      "synonyms": [
-        "błyskawice",
-        "piorun",
-        "pioruny",
-        "burza"
-      ],
+      "synonyms": ["błyskawice", "piorun", "pioruny", "burza"],
       "image": "zdjecia/przyroda/371244e1b267.webp",
       "credit": {
         "author": "Ziemor at Polish Wikipedia",
@@ -33,9 +26,7 @@
     },
     {
       "answer": "tornado",
-      "synonyms": [
-        "trąba powietrzna"
-      ],
+      "synonyms": ["trąba powietrzna"],
       "image": "zdjecia/przyroda/8b9f704e1ba5.webp",
       "credit": {
         "author": "Justin Hobson ( Justin1569 at English Wikipedia )",
@@ -46,10 +37,7 @@
     },
     {
       "answer": "huragan",
-      "synonyms": [
-        "huragany",
-        "cyklon"
-      ],
+      "synonyms": ["huragany", "cyklon"],
       "image": "zdjecia/przyroda/0eb0054cc5fc.webp",
       "credit": {
         "author": "Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm lens, and is provided by the Earth Observations Laboratory, Johnson Space Center.",
@@ -60,9 +48,7 @@
     },
     {
       "answer": "chmura",
-      "synonyms": [
-        "chmury"
-      ],
+      "synonyms": ["chmury"],
       "image": "zdjecia/przyroda/a1d45bc9e72c.webp",
       "credit": {
         "author": "Gianfranco",
@@ -73,9 +59,7 @@
     },
     {
       "answer": "mgła",
-      "synonyms": [
-        "mgły"
-      ],
+      "synonyms": ["mgły"],
       "image": "zdjecia/przyroda/10650ef4ebe4.webp",
       "credit": {
         "author": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
@@ -108,10 +92,7 @@
     },
     {
       "answer": "płatek śniegu",
-      "synonyms": [
-        "śnieżynka",
-        "płatki śniegu"
-      ],
+      "synonyms": ["śnieżynka", "płatki śniegu"],
       "image": "zdjecia/przyroda/16316a88dfa3.webp",
       "credit": {
         "author": "Michael from U.S.A.",
@@ -122,9 +103,7 @@
     },
     {
       "answer": "grad",
-      "synonyms": [
-        "gradobicie"
-      ],
+      "synonyms": ["gradobicie"],
       "image": "zdjecia/przyroda/8fbe056989a4.webp",
       "credit": {
         "author": "Kevain25460",
@@ -135,9 +114,7 @@
     },
     {
       "answer": "szron",
-      "synonyms": [
-        "szadź"
-      ],
+      "synonyms": ["szadź"],
       "image": "zdjecia/przyroda/daa798addb02.webp",
       "credit": {
         "author": "Przykuta",
@@ -148,10 +125,7 @@
     },
     {
       "answer": "sopel",
-      "synonyms": [
-        "sople",
-        "sopel lodu"
-      ],
+      "synonyms": ["sople", "sopel lodu"],
       "image": "zdjecia/przyroda/20e0044c9d95.webp",
       "credit": {
         "author": "W.carter",
@@ -162,9 +136,7 @@
     },
     {
       "answer": "zorza polarna",
-      "synonyms": [
-        "zorza"
-      ],
+      "synonyms": ["zorza"],
       "image": "zdjecia/przyroda/90a943708927.webp",
       "credit": {
         "author": "Flickr user: Gunnar Hildonen https://www.flickr.com/people/48746111@N04/",
@@ -175,9 +147,7 @@
     },
     {
       "answer": "zachód słońca",
-      "synonyms": [
-        "wschód słońca"
-      ],
+      "synonyms": ["wschód słońca"],
       "image": "zdjecia/przyroda/0817a66a0801.webp",
       "credit": {
         "author": "Alvesgaspar",
@@ -210,9 +180,7 @@
     },
     {
       "answer": "zaćmienie słońca",
-      "synonyms": [
-        "zaćmienie"
-      ],
+      "synonyms": ["zaćmienie"],
       "image": "zdjecia/przyroda/22c50fb12752.webp",
       "credit": {
         "author": "Luc Viatour",
@@ -223,9 +191,7 @@
     },
     {
       "answer": "kometa",
-      "synonyms": [
-        "komety"
-      ],
+      "synonyms": ["komety"],
       "image": "zdjecia/przyroda/d6638c9d7202.webp",
       "credit": {
         "author": "Philipp Salzgeber",
@@ -236,9 +202,7 @@
     },
     {
       "answer": "droga mleczna",
-      "synonyms": [
-        "galaktyka"
-      ],
+      "synonyms": ["galaktyka"],
       "image": "zdjecia/przyroda/b69f891ae8e3.webp",
       "credit": {
         "author": "autor nieznany",
@@ -249,9 +213,7 @@
     },
     {
       "answer": "wulkan",
-      "synonyms": [
-        "wulkany"
-      ],
+      "synonyms": ["wulkany"],
       "image": "zdjecia/przyroda/18d4492bdb9c.webp",
       "credit": {
         "author": "Cyrus Read Geophysicist USGS, Alaska Volcano Observatory cread@usgs.gov",
@@ -273,9 +235,7 @@
     },
     {
       "answer": "gejzer",
-      "synonyms": [
-        "gejzery"
-      ],
+      "synonyms": ["gejzery"],
       "image": "zdjecia/przyroda/347d64900c7f.webp",
       "credit": {
         "author": "W. Bulach",
@@ -286,10 +246,7 @@
     },
     {
       "answer": "góry",
-      "synonyms": [
-        "góra",
-        "szczyt"
-      ],
+      "synonyms": ["góra", "szczyt"],
       "image": "zdjecia/przyroda/1749ac0f8b99.webp",
       "credit": {
         "author": "Vyacheslav Argenberg",
@@ -300,10 +257,7 @@
     },
     {
       "answer": "jaskinia",
-      "synonyms": [
-        "jaskinie",
-        "grota"
-      ],
+      "synonyms": ["jaskinie", "grota"],
       "image": "zdjecia/przyroda/f009d3ac0893.webp",
       "credit": {
         "author": "Dave Bunnell / Under Earth Images",
@@ -314,11 +268,7 @@
     },
     {
       "answer": "stalaktyt",
-      "synonyms": [
-        "stalaktyty",
-        "stalagmity",
-        "stalagmit"
-      ],
+      "synonyms": ["stalaktyty", "stalagmity", "stalagmit"],
       "image": "zdjecia/przyroda/c4471d0eb0d8.webp",
       "credit": {
         "author": "ARBAY",
@@ -329,10 +279,7 @@
     },
     {
       "answer": "kanion",
-      "synonyms": [
-        "kaniony",
-        "wąwóz"
-      ],
+      "synonyms": ["kaniony", "wąwóz"],
       "image": "zdjecia/przyroda/de6fb7a29ec9.webp",
       "credit": {
         "author": "Workman",
@@ -343,9 +290,7 @@
     },
     {
       "answer": "klif",
-      "synonyms": [
-        "klify"
-      ],
+      "synonyms": ["klify"],
       "image": "zdjecia/przyroda/ff97285c5915.webp",
       "credit": {
         "author": "R Torres",
@@ -356,9 +301,7 @@
     },
     {
       "answer": "wodospad",
-      "synonyms": [
-        "wodospady"
-      ],
+      "synonyms": ["wodospady"],
       "image": "zdjecia/przyroda/2e3ff426ade1.webp",
       "credit": {
         "author": "PortalVeneza.com.br",
@@ -369,9 +312,7 @@
     },
     {
       "answer": "rzeka",
-      "synonyms": [
-        "rzeki"
-      ],
+      "synonyms": ["rzeki"],
       "image": "zdjecia/przyroda/ab7f90f1e46b.webp",
       "credit": {
         "author": "Basile Morin",
@@ -382,9 +323,7 @@
     },
     {
       "answer": "jezioro",
-      "synonyms": [
-        "jeziora"
-      ],
+      "synonyms": ["jeziora"],
       "image": "zdjecia/przyroda/a3ac6ae1f239.webp",
       "credit": {
         "author": "Myrabella",
@@ -395,9 +334,7 @@
     },
     {
       "answer": "morze",
-      "synonyms": [
-        "ocean"
-      ],
+      "synonyms": ["ocean"],
       "image": "zdjecia/przyroda/f5daffeb4a50.webp",
       "credit": {
         "author": "Brocken Inaglory",
@@ -408,9 +345,7 @@
     },
     {
       "answer": "fala",
-      "synonyms": [
-        "fale"
-      ],
+      "synonyms": ["fale"],
       "image": "zdjecia/przyroda/b04e59fbc66d.webp",
       "credit": {
         "author": "Jon Sullivan",
@@ -421,9 +356,7 @@
     },
     {
       "answer": "plaża",
-      "synonyms": [
-        "plaże"
-      ],
+      "synonyms": ["plaże"],
       "image": "zdjecia/przyroda/7a4d0699088b.webp",
       "credit": {
         "author": "Dave Naithani",
@@ -434,9 +367,7 @@
     },
     {
       "answer": "wyspa",
-      "synonyms": [
-        "wyspy"
-      ],
+      "synonyms": ["wyspy"],
       "image": "zdjecia/przyroda/ad3e01e0b40a.webp",
       "credit": {
         "author": "Earth Sciences and Image Analysis, NASA-Johnson Space Center",
@@ -447,11 +378,7 @@
     },
     {
       "answer": "rafa koralowa",
-      "synonyms": [
-        "rafa",
-        "koralowiec",
-        "rafy koralowe"
-      ],
+      "synonyms": ["rafa", "koralowiec", "rafy koralowe"],
       "image": "zdjecia/przyroda/d27fb5f8b244.webp",
       "credit": {
         "author": "Toby Hudson",
@@ -462,9 +389,7 @@
     },
     {
       "answer": "góra lodowa",
-      "synonyms": [
-        "góry lodowe"
-      ],
+      "synonyms": ["góry lodowe"],
       "image": "zdjecia/przyroda/3c61d08ed03d.webp",
       "credit": {
         "author": "AWeith",
@@ -475,9 +400,7 @@
     },
     {
       "answer": "lodowiec",
-      "synonyms": [
-        "lodowce"
-      ],
+      "synonyms": ["lodowce"],
       "image": "zdjecia/przyroda/cc9ebdf20b08.webp",
       "credit": {
         "author": "Luca Galuzzi ( Lucag )",
@@ -488,9 +411,7 @@
     },
     {
       "answer": "pustynia",
-      "synonyms": [
-        "pustynie"
-      ],
+      "synonyms": ["pustynie"],
       "image": "zdjecia/przyroda/c4312e04ed5c.webp",
       "credit": {
         "author": "giomodica",
@@ -501,9 +422,7 @@
     },
     {
       "answer": "wydma",
-      "synonyms": [
-        "wydmy"
-      ],
+      "synonyms": ["wydmy"],
       "image": "zdjecia/przyroda/d1553ac283f9.webp",
       "credit": {
         "author": "Gilmour82",
@@ -514,9 +433,7 @@
     },
     {
       "answer": "oaza",
-      "synonyms": [
-        "oazy"
-      ],
+      "synonyms": ["oazy"],
       "image": "zdjecia/przyroda/cea2e80aa919.webp",
       "credit": {
         "author": "Sfivat",
@@ -527,9 +444,7 @@
     },
     {
       "answer": "las",
-      "synonyms": [
-        "lasy"
-      ],
+      "synonyms": ["lasy"],
       "image": "zdjecia/przyroda/db4c36b4290c.webp",
       "credit": {
         "author": "H2OMy at de.wikipedia",
@@ -540,10 +455,7 @@
     },
     {
       "answer": "dżungla",
-      "synonyms": [
-        "las tropikalny",
-        "dżungle"
-      ],
+      "synonyms": ["las tropikalny", "dżungle"],
       "image": "zdjecia/przyroda/4fc9203e8638.webp",
       "credit": {
         "author": "Sascha Grabow www.saschagrabow.com",
@@ -554,10 +466,7 @@
     },
     {
       "answer": "bagno",
-      "synonyms": [
-        "bagna",
-        "mokradła"
-      ],
+      "synonyms": ["bagna", "mokradła"],
       "image": "zdjecia/przyroda/82eadbf098d8.webp",
       "credit": {
         "author": "Bernd Schade",
@@ -568,9 +477,7 @@
     },
     {
       "answer": "łąka",
-      "synonyms": [
-        "łąki"
-      ],
+      "synonyms": ["łąki"],
       "image": "zdjecia/przyroda/d066ab8cbf35.webp",
       "credit": {
         "author": "Артём Полоз",
@@ -581,9 +488,7 @@
     },
     {
       "answer": "sawanna",
-      "synonyms": [
-        "sawanny"
-      ],
+      "synonyms": ["sawanny"],
       "image": "zdjecia/przyroda/9501f243151b.webp",
       "credit": {
         "author": "ProfessorX",
@@ -594,9 +499,7 @@
     },
     {
       "answer": "lawina",
-      "synonyms": [
-        "lawiny"
-      ],
+      "synonyms": ["lawiny"],
       "image": "zdjecia/przyroda/b83c404c1d0b.webp",
       "credit": {
         "author": "Jaan Künnap",
@@ -607,9 +510,7 @@
     },
     {
       "answer": "powódź",
-      "synonyms": [
-        "powodzie"
-      ],
+      "synonyms": ["powodzie"],
       "image": "zdjecia/przyroda/e6be4ee47ae5.webp",
       "credit": {
         "author": "AP Photo/U.S. Coast Guard, Petty Officer 2nd Class Kyle Niemi",
@@ -642,9 +543,7 @@
     },
     {
       "answer": "pożar lasu",
-      "synonyms": [
-        "pożar"
-      ],
+      "synonyms": ["pożar"],
       "image": "zdjecia/przyroda/0e29e2a0d538.webp",
       "credit": {
         "author": "U.S. Forest Service- Pacific Northwest Region",
@@ -655,10 +554,7 @@
     },
     {
       "answer": "muszla",
-      "synonyms": [
-        "muszle",
-        "muszelka"
-      ],
+      "synonyms": ["muszle", "muszelka"],
       "image": "zdjecia/przyroda/824a524d5f7f.webp",
       "credit": {
         "author": "No machine-readable author provided. Bricktop assumed (based on copyright claims).",
@@ -669,9 +565,7 @@
     },
     {
       "answer": "bursztyn",
-      "synonyms": [
-        "bursztyny"
-      ],
+      "synonyms": ["bursztyny"],
       "image": "zdjecia/przyroda/4ab3a2c3add5.webp",
       "credit": {
         "author": "Didier Desouens",
@@ -682,10 +576,7 @@
     },
     {
       "answer": "kryształ",
-      "synonyms": [
-        "kryształy",
-        "kwarc"
-      ],
+      "synonyms": ["kryształy", "kwarc"],
       "image": "zdjecia/przyroda/6e153e400e00.webp",
       "credit": {
         "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -696,10 +587,7 @@
     },
     {
       "answer": "diament",
-      "synonyms": [
-        "diamenty",
-        "brylant"
-      ],
+      "synonyms": ["diamenty", "brylant"],
       "image": "zdjecia/przyroda/3da285ecda60.webp",
       "credit": {
         "author": "Géry PARENT",
@@ -710,10 +598,7 @@
     },
     {
       "answer": "skamieniałość",
-      "synonyms": [
-        "skamieniałości",
-        "amonit"
-      ],
+      "synonyms": ["skamieniałości", "amonit"],
       "image": "zdjecia/przyroda/b0ef4b8bdf60.webp",
       "credit": {
         "author": "Hectonichus",
@@ -724,9 +609,7 @@
     },
     {
       "answer": "pajęczyna",
-      "synonyms": [
-        "pajęczyny"
-      ],
+      "synonyms": ["pajęczyny"],
       "image": "zdjecia/przyroda/3c6e3a1bf372.webp",
       "credit": {
         "author": "Stephencdickson",
@@ -737,9 +620,7 @@
     },
     {
       "answer": "gniazdo",
-      "synonyms": [
-        "gniazda"
-      ],
+      "synonyms": ["gniazda"],
       "image": "zdjecia/przyroda/fb3e4e2f8637.webp",
       "credit": {
         "author": "Ryan Hodnett",
@@ -750,10 +631,7 @@
     },
     {
       "answer": "mrowisko",
-      "synonyms": [
-        "mrowiska",
-        "kopiec"
-      ],
+      "synonyms": ["mrowiska", "kopiec"],
       "image": "zdjecia/przyroda/6869949ffa1e.webp",
       "credit": {
         "author": "Adam Hauner at Czech Wikipedia",

@@ -1,13 +1,18 @@
 {
   "id": "dom",
   "name": "Dom i meble",
+  "shortName": "Dom",
   "items": [
     { "answer": "stół", "synonyms": ["stoły", "stolik"], "wikipedia": "Table (furniture)" },
     { "answer": "krzesło", "synonyms": ["krzesła"], "wikipedia": "Chair" },
     { "answer": "fotel", "synonyms": ["fotele"], "wikipedia": "Club chair" },
     { "answer": "kanapa", "synonyms": ["kanapy", "sofa", "wersalka"], "wikipedia": "Couch" },
     { "answer": "łóżko", "synonyms": ["łóżka"], "wikipedia": "Bed" },
-    { "answer": "łóżko piętrowe", "synonyms": ["łóżka piętrowe", "piętrowe łóżko"], "wikipedia": "Bunk bed" },
+    {
+      "answer": "łóżko piętrowe",
+      "synonyms": ["łóżka piętrowe", "piętrowe łóżko"],
+      "wikipedia": "Bunk bed"
+    },
     { "answer": "hamak", "synonyms": ["hamaki"], "wikipedia": "Hammock" },
     { "answer": "kołyska", "synonyms": ["kołyski"], "wikipedia": "Cradle (bed)" },
     { "answer": "szafa", "synonyms": ["szafy"], "wikipedia": "Wardrobe" },
@@ -15,8 +20,16 @@
     { "answer": "regał", "synonyms": ["regały", "biblioteczka", "półka"], "wikipedia": "Bookcase" },
     { "answer": "biurko", "synonyms": ["biurka"], "wikipedia": "Desk" },
     { "answer": "ławka", "synonyms": ["ławki"], "wikipedia": "Bench (furniture)" },
-    { "answer": "stołek", "synonyms": ["stołki", "taboret", "taborety"], "wikipedia": "Stool (seat)" },
-    { "answer": "fotel bujany", "synonyms": ["bujany fotel", "fotele bujane"], "wikipedia": "Rocking chair" },
+    {
+      "answer": "stołek",
+      "synonyms": ["stołki", "taboret", "taborety"],
+      "wikipedia": "Stool (seat)"
+    },
+    {
+      "answer": "fotel bujany",
+      "synonyms": ["bujany fotel", "fotele bujane"],
+      "wikipedia": "Rocking chair"
+    },
     { "answer": "lustro", "synonyms": ["lustra"], "wikipedia": "Mirror" },
     { "answer": "dywan", "synonyms": ["dywany"], "wikipedia": "Carpet" },
     { "answer": "zasłony", "synonyms": ["zasłona", "firanka", "firanki"], "wikipedia": "Curtain" },
@@ -31,7 +44,11 @@
     { "answer": "budzik", "synonyms": ["budziki"], "wikipedia": "Alarm clock" },
     { "answer": "wazon", "synonyms": ["wazony"], "wikipedia": "Vase" },
     { "answer": "kominek", "synonyms": ["kominki"], "wikipedia": "Fireplace" },
-    { "answer": "grzejnik", "synonyms": ["grzejniki", "kaloryfer", "kaloryfery"], "wikipedia": "Radiator" },
+    {
+      "answer": "grzejnik",
+      "synonyms": ["grzejniki", "kaloryfer", "kaloryfery"],
+      "wikipedia": "Radiator"
+    },
     { "answer": "drzwi", "synonyms": [], "wikipedia": "Door" },
     { "answer": "okno", "synonyms": ["okna"], "wikipedia": "Window" },
     { "answer": "schody", "synonyms": [], "wikipedia": "Stairs" },
@@ -39,23 +56,55 @@
     { "answer": "wanna", "synonyms": ["wanny"], "wikipedia": "Bathtub" },
     { "answer": "prysznic", "synonyms": ["prysznice"], "wikipedia": "Shower" },
     { "answer": "umywalka", "synonyms": ["umywalki"], "wikipedia": "Sink" },
-    { "answer": "toaleta", "synonyms": ["toalety", "sedes", "muszla klozetowa", "ubikacja"], "wikipedia": "Toilet" },
+    {
+      "answer": "toaleta",
+      "synonyms": ["toalety", "sedes", "muszla klozetowa", "ubikacja"],
+      "wikipedia": "Toilet"
+    },
     { "answer": "kran", "synonyms": ["krany"], "wikipedia": "Tap (valve)" },
     { "answer": "papier toaletowy", "synonyms": [], "wikipedia": "Toilet paper" },
     { "answer": "ręcznik", "synonyms": ["ręczniki"], "wikipedia": "Towel" },
     { "answer": "mydło", "synonyms": ["mydła"], "wikipedia": "Soap" },
-    { "answer": "szczoteczka do zębów", "synonyms": ["szczoteczka", "szczoteczki"], "wikipedia": "Toothbrush" },
-    { "answer": "suszarka do włosów", "synonyms": ["suszarka", "suszarki"], "wikipedia": "Hair dryer" },
+    {
+      "answer": "szczoteczka do zębów",
+      "synonyms": ["szczoteczka", "szczoteczki"],
+      "wikipedia": "Toothbrush"
+    },
+    {
+      "answer": "suszarka do włosów",
+      "synonyms": ["suszarka", "suszarki"],
+      "wikipedia": "Hair dryer"
+    },
     { "answer": "grzebień", "synonyms": ["grzebienie"], "wikipedia": "Comb" },
     { "answer": "pralka", "synonyms": ["pralki"], "wikipedia": "Washing machine" },
     { "answer": "odkurzacz", "synonyms": ["odkurzacze"], "wikipedia": "Vacuum cleaner" },
     { "answer": "żelazko", "synonyms": ["żelazka"], "wikipedia": "Clothes iron" },
-    { "answer": "deska do prasowania", "synonyms": ["deski do prasowania"], "wikipedia": "Ironing" },
-    { "answer": "telewizor", "synonyms": ["telewizory", "telewizja"], "wikipedia": "Television set" },
-    { "answer": "wentylator", "synonyms": ["wentylatory", "wiatrak"], "wikipedia": "Fan (machine)" },
+    {
+      "answer": "deska do prasowania",
+      "synonyms": ["deski do prasowania"],
+      "wikipedia": "Ironing"
+    },
+    {
+      "answer": "telewizor",
+      "synonyms": ["telewizory", "telewizja"],
+      "wikipedia": "Television set"
+    },
+    {
+      "answer": "wentylator",
+      "synonyms": ["wentylatory", "wiatrak"],
+      "wikipedia": "Fan (machine)"
+    },
     { "answer": "żarówka", "synonyms": ["żarówki"], "wikipedia": "Incandescent light bulb" },
-    { "answer": "gniazdko", "synonyms": ["gniazdka", "kontakt"], "wikipedia": "AC power plugs and sockets" },
+    {
+      "answer": "gniazdko",
+      "synonyms": ["gniazdka", "kontakt"],
+      "wikipedia": "AC power plugs and sockets"
+    },
     { "answer": "wieszak", "synonyms": ["wieszaki"], "wikipedia": "Clothes hanger" },
-    { "answer": "spinacz do bielizny", "synonyms": ["klamerka", "klamerki", "spinacz"], "wikipedia": "Clothespin" }
+    {
+      "answer": "spinacz do bielizny",
+      "synonyms": ["klamerka", "klamerki", "spinacz"],
+      "wikipedia": "Clothespin"
+    }
   ]
 }

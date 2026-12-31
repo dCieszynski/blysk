@@ -1,6 +1,7 @@
 {
   "id": "owoce-warzywa",
   "name": "Owoce i warzywa",
+  "shortName": "Owoce",
   "items": [
     { "answer": "jabłko", "synonyms": ["jabłka"], "wikidata": "Q89" },
     { "answer": "banan", "synonyms": ["banany"], "wikidata": "Q503" },
@@ -11,7 +12,11 @@
     { "answer": "wiśnie", "synonyms": ["wiśnia", "czereśnie", "czereśnia"], "wikidata": "Q196" },
     { "answer": "brzoskwinia", "synonyms": ["brzoskwinie"], "wikidata": "Q13189" },
     { "answer": "cytryna", "synonyms": ["cytryny"], "wikidata": "Q500" },
-    { "answer": "pomarańcza", "synonyms": ["pomarańcze", "mandarynka", "mandarynki"], "wikidata": "Q13191" },
+    {
+      "answer": "pomarańcza",
+      "synonyms": ["pomarańcze", "mandarynka", "mandarynki"],
+      "wikidata": "Q13191"
+    },
     { "answer": "kiwi", "synonyms": [], "wikidata": "Q13194" },
     { "answer": "gruszka", "synonyms": ["gruszki"], "wikidata": "Q434" },
     { "answer": "śliwka", "synonyms": ["śliwki"], "wikidata": "Q12372598" },
@@ -23,8 +28,16 @@
     { "answer": "awokado", "synonyms": [], "wikidata": "Q37153" },
     { "answer": "pomidor", "synonyms": ["pomidory"], "wikidata": "Q23501" },
     { "answer": "marchewka", "synonyms": ["marchew", "marchewki"], "wikidata": "Q30056" },
-    { "answer": "ziemniak", "synonyms": ["ziemniaki", "kartofel", "kartofle", "pyra"], "wikidata": "Q10998" },
-    { "answer": "bakłażan", "synonyms": ["oberżyna", "bakłażany", "oberżyny"], "wikidata": "Q7540" },
+    {
+      "answer": "ziemniak",
+      "synonyms": ["ziemniaki", "kartofel", "kartofle", "pyra"],
+      "wikidata": "Q10998"
+    },
+    {
+      "answer": "bakłażan",
+      "synonyms": ["oberżyna", "bakłażany", "oberżyny"],
+      "wikidata": "Q7540"
+    },
     { "answer": "ogórek", "synonyms": ["ogórki"], "wikidata": "Q23425" },
     { "answer": "kukurydza", "synonyms": ["kukurydze", "kolba"], "wikidata": "Q11575" },
     { "answer": "brokuł", "synonyms": ["brokuły"], "wikidata": "Q47722" },
@@ -58,7 +71,11 @@
     { "answer": "szpinak", "synonyms": [], "wikipedia": "Spinach" },
     { "answer": "szparagi", "synonyms": ["szparag"], "wikipedia": "Asparagus" },
     { "answer": "cukinia", "synonyms": ["cukinie"], "wikipedia": "Zucchini" },
-    { "answer": "fasolka szparagowa", "synonyms": ["fasola", "fasolka", "fasolki"], "wikipedia": "Green bean" },
+    {
+      "answer": "fasolka szparagowa",
+      "synonyms": ["fasola", "fasolka", "fasolki"],
+      "wikipedia": "Green bean"
+    },
     { "answer": "karczoch", "synonyms": ["karczochy"], "wikipedia": "Artichoke" },
     { "answer": "chrzan", "synonyms": [], "wikipedia": "Horseradish" },
     { "answer": "imbir", "synonyms": [], "wikipedia": "Ginger" },
@@ -68,7 +85,11 @@
     { "answer": "koper", "synonyms": ["koperek"], "wikipedia": "Dill" },
     { "answer": "brukselka", "synonyms": ["brukselki"], "wikipedia": "Brussels sprout" },
     { "answer": "kalarepa", "synonyms": ["kalarepy"], "wikipedia": "Kohlrabi" },
-    { "answer": "papryczka chili", "synonyms": ["chili", "papryczki chili", "ostra papryka"], "wikipedia": "Chili pepper" },
+    {
+      "answer": "papryczka chili",
+      "synonyms": ["chili", "papryczki chili", "ostra papryka"],
+      "wikipedia": "Chili pepper"
+    },
     { "answer": "bazylia", "synonyms": [], "wikipedia": "Basil" }
   ]
 }

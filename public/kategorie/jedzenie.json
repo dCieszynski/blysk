@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "jabłko",
-      "synonyms": [
-        "jabłka"
-      ],
+      "synonyms": ["jabłka"],
       "image": "zdjecia/jedzenie/3a877fea795b.webp",
       "credit": {
         "author": "Abhijit Tembhekar from Mumbai, India",
@@ -17,9 +15,7 @@
     },
     {
       "answer": "banan",
-      "synonyms": [
-        "banany"
-      ],
+      "synonyms": ["banany"],
       "image": "zdjecia/jedzenie/4ae487942ef4.webp",
       "credit": {
         "author": "Krzysztof Golik",
@@ -30,9 +26,7 @@
     },
     {
       "answer": "truskawka",
-      "synonyms": [
-        "truskawki"
-      ],
+      "synonyms": ["truskawki"],
       "image": "zdjecia/jedzenie/df03dd15799c.webp",
       "credit": {
         "author": "Rick888chen",
@@ -43,9 +37,7 @@
     },
     {
       "answer": "winogrona",
-      "synonyms": [
-        "winogrono"
-      ],
+      "synonyms": ["winogrono"],
       "image": "zdjecia/jedzenie/1d3c3d716ef0.webp",
       "credit": {
         "author": "Frank Schulenburg",
@@ -56,9 +48,7 @@
     },
     {
       "answer": "arbuz",
-      "synonyms": [
-        "arbuzy"
-      ],
+      "synonyms": ["arbuzy"],
       "image": "zdjecia/jedzenie/be81639079cf.webp",
       "credit": {
         "author": "Len Worthington",
@@ -69,9 +59,7 @@
     },
     {
       "answer": "ananas",
-      "synonyms": [
-        "ananasy"
-      ],
+      "synonyms": ["ananasy"],
       "image": "zdjecia/jedzenie/4c4a3fb4788e.webp",
       "credit": {
         "author": "MANOJTV at English Wikipedia",
@@ -82,11 +70,7 @@
     },
     {
       "answer": "wiśnie",
-      "synonyms": [
-        "wiśnia",
-        "czereśnie",
-        "czereśnia"
-      ],
+      "synonyms": ["wiśnia", "czereśnie", "czereśnia"],
       "image": "zdjecia/jedzenie/7abcc97e670c.webp",
       "credit": {
         "author": "Peggy Greb, USDA ARS",
@@ -97,9 +81,7 @@
     },
     {
       "answer": "brzoskwinia",
-      "synonyms": [
-        "brzoskwinie"
-      ],
+      "synonyms": ["brzoskwinie"],
       "image": "zdjecia/jedzenie/950a6d8da060.webp",
       "credit": {
         "author": "autor nieznany",
@@ -110,9 +92,7 @@
     },
     {
       "answer": "cytryna",
-      "synonyms": [
-        "cytryny"
-      ],
+      "synonyms": ["cytryny"],
       "image": "zdjecia/jedzenie/edfc5bcccd11.webp",
       "credit": {
         "author": "Elena Chochkova",
@@ -123,11 +103,7 @@
     },
     {
       "answer": "pomarańcza",
-      "synonyms": [
-        "pomarańcze",
-        "mandarynka",
-        "mandarynki"
-      ],
+      "synonyms": ["pomarańcze", "mandarynka", "mandarynki"],
       "image": "zdjecia/jedzenie/49a768133d87.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -149,9 +125,7 @@
     },
     {
       "answer": "gruszka",
-      "synonyms": [
-        "gruszki"
-      ],
+      "synonyms": ["gruszki"],
       "image": "zdjecia/jedzenie/3b4d64d7a56b.webp",
       "credit": {
         "author": "autor nieznany",
@@ -162,9 +136,7 @@
     },
     {
       "answer": "śliwka",
-      "synonyms": [
-        "śliwki"
-      ],
+      "synonyms": ["śliwki"],
       "image": "zdjecia/jedzenie/9dedd7df6e0b.webp",
       "credit": {
         "author": "Stanislas PERRIN",
@@ -175,9 +147,7 @@
     },
     {
       "answer": "malina",
-      "synonyms": [
-        "maliny"
-      ],
+      "synonyms": ["maliny"],
       "image": "zdjecia/jedzenie/ebbdf9093db9.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -188,11 +158,7 @@
     },
     {
       "answer": "borówka",
-      "synonyms": [
-        "borówki",
-        "jagody",
-        "jagoda"
-      ],
+      "synonyms": ["borówki", "jagody", "jagoda"],
       "image": "zdjecia/jedzenie/26c09757186d.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -214,9 +180,7 @@
     },
     {
       "answer": "granat",
-      "synonyms": [
-        "granaty"
-      ],
+      "synonyms": ["granaty"],
       "image": "zdjecia/jedzenie/d86b07e8f900.webp",
       "credit": {
         "author": "Augustus Binu : flickr",
@@ -227,10 +191,7 @@
     },
     {
       "answer": "kokos",
-      "synonyms": [
-        "kokosowy",
-        "kokosy"
-      ],
+      "synonyms": ["kokosowy", "kokosy"],
       "image": "zdjecia/jedzenie/35e43d1d244e.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -252,9 +213,7 @@
     },
     {
       "answer": "pomidor",
-      "synonyms": [
-        "pomidory"
-      ],
+      "synonyms": ["pomidory"],
       "image": "zdjecia/jedzenie/fb0ce174b191.webp",
       "credit": {
         "author": "User:Luigi Chiesa",
@@ -265,12 +224,7 @@
     },
     {
       "answer": "ziemniak",
-      "synonyms": [
-        "ziemniaki",
-        "kartofel",
-        "kartofle",
-        "pyra"
-      ],
+      "synonyms": ["ziemniaki", "kartofel", "kartofle", "pyra"],
       "image": "zdjecia/jedzenie/dcb80a09ae31.webp",
       "credit": {
         "author": "Scott Bauer, USDA ARS",
@@ -281,10 +235,7 @@
     },
     {
       "answer": "kukurydza",
-      "synonyms": [
-        "kukurydze",
-        "kolba"
-      ],
+      "synonyms": ["kukurydze", "kolba"],
       "image": "zdjecia/jedzenie/1df03b8d55a2.webp",
       "credit": {
         "author": "4028mdk09",
@@ -295,9 +246,7 @@
     },
     {
       "answer": "kalafior",
-      "synonyms": [
-        "kalafiory"
-      ],
+      "synonyms": ["kalafiory"],
       "image": "zdjecia/jedzenie/4ad231dad760.webp",
       "credit": {
         "author": "Coyau",
@@ -308,9 +257,7 @@
     },
     {
       "answer": "kapusta",
-      "synonyms": [
-        "kapusty"
-      ],
+      "synonyms": ["kapusty"],
       "image": "zdjecia/jedzenie/63c95c2cfbab.webp",
       "credit": {
         "author": "Frank Vincentz",
@@ -321,9 +268,7 @@
     },
     {
       "answer": "papryka",
-      "synonyms": [
-        "papryki"
-      ],
+      "synonyms": ["papryki"],
       "image": "zdjecia/jedzenie/5b82262c0235.webp",
       "credit": {
         "author": "Nikodem Nijaki",
@@ -334,9 +279,7 @@
     },
     {
       "answer": "cebula",
-      "synonyms": [
-        "cebule"
-      ],
+      "synonyms": ["cebule"],
       "image": "zdjecia/jedzenie/5ad9a10a926b.webp",
       "credit": {
         "author": "Stephen Ausmus, USDA ARS",
@@ -347,9 +290,7 @@
     },
     {
       "answer": "czosnek",
-      "synonyms": [
-        "czosnki"
-      ],
+      "synonyms": ["czosnki"],
       "image": "zdjecia/jedzenie/17ebbbffaef2.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -360,9 +301,7 @@
     },
     {
       "answer": "dynia",
-      "synonyms": [
-        "dynie"
-      ],
+      "synonyms": ["dynie"],
       "image": "zdjecia/jedzenie/e0efc8032f08.webp",
       "credit": {
         "author": "Juliancolton",
@@ -373,9 +312,7 @@
     },
     {
       "answer": "burak",
-      "synonyms": [
-        "buraki"
-      ],
+      "synonyms": ["buraki"],
       "image": "zdjecia/jedzenie/793eecf3b55f.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -386,9 +323,7 @@
     },
     {
       "answer": "rzodkiewka",
-      "synonyms": [
-        "rzodkiewki"
-      ],
+      "synonyms": ["rzodkiewki"],
       "image": "zdjecia/jedzenie/5bdbe276a560.webp",
       "credit": {
         "author": "GT1976",
@@ -399,9 +334,7 @@
     },
     {
       "answer": "sałata",
-      "synonyms": [
-        "sałaty"
-      ],
+      "synonyms": ["sałaty"],
       "image": "zdjecia/jedzenie/278aff8ddf01.webp",
       "credit": {
         "author": "Rasbak 13:13, 20 May 2007 (UTC)",
@@ -412,9 +345,7 @@
     },
     {
       "answer": "groszek",
-      "synonyms": [
-        "groch"
-      ],
+      "synonyms": ["groch"],
       "image": "zdjecia/jedzenie/83c011a6885b.webp",
       "credit": {
         "author": "Rasbak",
@@ -425,11 +356,7 @@
     },
     {
       "answer": "pieczarka",
-      "synonyms": [
-        "pieczarki",
-        "grzyb",
-        "grzyby"
-      ],
+      "synonyms": ["pieczarki", "grzyb", "grzyby"],
       "image": "zdjecia/jedzenie/68d8342b6e49.webp",
       "credit": {
         "author": "Мыць Денис",
@@ -440,11 +367,7 @@
     },
     {
       "answer": "chleb",
-      "synonyms": [
-        "bochenek",
-        "chleby",
-        "bochenki"
-      ],
+      "synonyms": ["bochenek", "chleby", "bochenki"],
       "image": "zdjecia/jedzenie/443803220004.webp",
       "credit": {
         "author": "Dmitry Makeev",
@@ -455,10 +378,7 @@
     },
     {
       "answer": "bułka",
-      "synonyms": [
-        "bułki",
-        "kajzerka"
-      ],
+      "synonyms": ["bułki", "kajzerka"],
       "image": "zdjecia/jedzenie/3225d66c82f7.webp",
       "credit": {
         "author": "3268zauber",
@@ -469,13 +389,7 @@
     },
     {
       "answer": "rogalik",
-      "synonyms": [
-        "croissant",
-        "rogal",
-        "rogaliki",
-        "croissanty",
-        "rogale"
-      ],
+      "synonyms": ["croissant", "rogal", "rogaliki", "croissanty", "rogale"],
       "image": "zdjecia/jedzenie/0024f1de31e8.webp",
       "credit": {
         "author": "Petr Kratochvil",
@@ -486,9 +400,7 @@
     },
     {
       "answer": "bagietka",
-      "synonyms": [
-        "bagietki"
-      ],
+      "synonyms": ["bagietki"],
       "image": "zdjecia/jedzenie/73dce8959933.webp",
       "credit": {
         "author": "jules / stonesoup",
@@ -499,9 +411,7 @@
     },
     {
       "answer": "precel",
-      "synonyms": [
-        "precle"
-      ],
+      "synonyms": ["precle"],
       "image": "zdjecia/jedzenie/b5767cf69e58.webp",
       "credit": {
         "author": "A.Savin",
@@ -512,11 +422,7 @@
     },
     {
       "answer": "ser",
-      "synonyms": [
-        "żółty ser",
-        "sery",
-        "żółte sery"
-      ],
+      "synonyms": ["żółty ser", "sery", "żółte sery"],
       "image": "zdjecia/jedzenie/728225c4466c.webp",
       "credit": {
         "author": "Maria from Washington, USA",
@@ -527,10 +433,7 @@
     },
     {
       "answer": "jajko",
-      "synonyms": [
-        "jajka",
-        "jajo"
-      ],
+      "synonyms": ["jajka", "jajo"],
       "image": "zdjecia/jedzenie/7e794f1c8bae.webp",
       "credit": {
         "author": "Silver Spoon",
@@ -541,9 +444,7 @@
     },
     {
       "answer": "masło",
-      "synonyms": [
-        "kostka masła"
-      ],
+      "synonyms": ["kostka masła"],
       "image": "zdjecia/jedzenie/e735c0f33569.webp",
       "credit": {
         "author": "Julikalucky",
@@ -554,9 +455,7 @@
     },
     {
       "answer": "pizza",
-      "synonyms": [
-        "pizze"
-      ],
+      "synonyms": ["pizze"],
       "image": "zdjecia/jedzenie/64192c25a0c3.webp",
       "credit": {
         "author": "stu_spivack",
@@ -567,11 +466,7 @@
     },
     {
       "answer": "hamburger",
-      "synonyms": [
-        "burger",
-        "hamburgery",
-        "burgery"
-      ],
+      "synonyms": ["burger", "hamburgery", "burgery"],
       "image": "zdjecia/jedzenie/765085258709.webp",
       "credit": {
         "author": "Luke",
@@ -582,9 +477,7 @@
     },
     {
       "answer": "frytki",
-      "synonyms": [
-        "frytka"
-      ],
+      "synonyms": ["frytka"],
       "image": "zdjecia/jedzenie/1308467e5399.webp",
       "credit": {
         "author": "Popo le Chien",
@@ -595,9 +488,7 @@
     },
     {
       "answer": "hot dog",
-      "synonyms": [
-        "hot dogi"
-      ],
+      "synonyms": ["hot dogi"],
       "image": "zdjecia/jedzenie/2388dd16f71c.webp",
       "credit": {
         "author": "Arnaud 25",
@@ -608,10 +499,7 @@
     },
     {
       "answer": "naleśniki",
-      "synonyms": [
-        "naleśnik",
-        "pankejki"
-      ],
+      "synonyms": ["naleśnik", "pankejki"],
       "image": "zdjecia/jedzenie/5dc2bdd68e7e.webp",
       "credit": {
         "author": "Brandon Martin-Anderson",
@@ -622,10 +510,7 @@
     },
     {
       "answer": "pierogi",
-      "synonyms": [
-        "pieróg",
-        "pierożki"
-      ],
+      "synonyms": ["pieróg", "pierożki"],
       "image": "zdjecia/jedzenie/ad76a8403eb6.webp",
       "credit": {
         "author": "File:Pierogi 07-01.JPG : Piotrus File:Pierogarnia Stary Młyn9.jpg : Kinga1989 derivative work (merge): SpiderMum",
@@ -647,9 +532,7 @@
     },
     {
       "answer": "kebab",
-      "synonyms": [
-        "kebaby"
-      ],
+      "synonyms": ["kebaby"],
       "image": "zdjecia/jedzenie/6f8143a09a0a.webp",
       "credit": {
         "author": "AleGranholm",
@@ -660,10 +543,7 @@
     },
     {
       "answer": "kiełbasa",
-      "synonyms": [
-        "kiełbasy",
-        "kiełbaski"
-      ],
+      "synonyms": ["kiełbasy", "kiełbaski"],
       "image": "zdjecia/jedzenie/3f762f8e4a99.webp",
       "credit": {
         "author": "Mariuszjbie",
@@ -674,9 +554,7 @@
     },
     {
       "answer": "szynka",
-      "synonyms": [
-        "szynki"
-      ],
+      "synonyms": ["szynki"],
       "image": "zdjecia/jedzenie/a40d6d8b235f.webp",
       "credit": {
         "author": "Renee Comet (Photographer)",
@@ -687,9 +565,7 @@
     },
     {
       "answer": "kanapka",
-      "synonyms": [
-        "kanapki"
-      ],
+      "synonyms": ["kanapki"],
       "image": "zdjecia/jedzenie/54553e812332.webp",
       "credit": {
         "author": "leigh wolf",
@@ -711,9 +587,7 @@
     },
     {
       "answer": "lody",
-      "synonyms": [
-        "lód"
-      ],
+      "synonyms": ["lód"],
       "image": "zdjecia/jedzenie/8e08bb20eb5c.webp",
       "credit": {
         "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
@@ -724,11 +598,7 @@
     },
     {
       "answer": "pączek",
-      "synonyms": [
-        "pączki",
-        "donut",
-        "donuty"
-      ],
+      "synonyms": ["pączki", "donut", "donuty"],
       "image": "zdjecia/jedzenie/dbd354907d50.webp",
       "credit": {
         "author": "Weetjesman",
@@ -739,9 +609,7 @@
     },
     {
       "answer": "czekolada",
-      "synonyms": [
-        "czekolady"
-      ],
+      "synonyms": ["czekolady"],
       "image": "zdjecia/jedzenie/da6284e86fa2.webp",
       "credit": {
         "author": "SKopp",
@@ -763,9 +631,7 @@
     },
     {
       "answer": "sernik",
-      "synonyms": [
-        "serniki"
-      ],
+      "synonyms": ["serniki"],
       "image": "zdjecia/jedzenie/369467af9beb.webp",
       "credit": {
         "author": "zingyyellow",
@@ -776,9 +642,7 @@
     },
     {
       "answer": "gofry",
-      "synonyms": [
-        "gofr"
-      ],
+      "synonyms": ["gofr"],
       "image": "zdjecia/jedzenie/5c40816cc0a7.webp",
       "credit": {
         "author": "Parkerman & Christie from San Diego, USA",
@@ -789,12 +653,7 @@
     },
     {
       "answer": "orzechy włoskie",
-      "synonyms": [
-        "orzech włoski",
-        "orzechy",
-        "orzech",
-        "orzechów włoskich"
-      ],
+      "synonyms": ["orzech włoski", "orzechy", "orzech", "orzechów włoskich"],
       "image": "zdjecia/jedzenie/61c9513c1114.webp",
       "credit": {
         "author": "Ivar Leidus",

@@ -3,11 +3,12 @@ import type { MicStatus } from '../hooks/useSpeech';
 import ui from '../shared/ui.module.css';
 import styles from './Duel.module.css';
 import { Picture } from './Picture';
-import { MIC_MESSAGE, ROLE, toSeconds } from './labels';
+import { MIC_MESSAGE, toSeconds } from './labels';
 
 interface Props {
   game: GameState;
   flipped: boolean;
+  names: Record<Player, string>;
   lastCorrect: string | null;
   mic: MicStatus;
   heard: string;
@@ -17,7 +18,7 @@ interface Props {
 }
 
 export function DuelView(props: Props) {
-  const { game, flipped, lastCorrect, mic, heard, onAccept, onPass, onPause } = props;
+  const { game, flipped, names, lastCorrect, mic, heard, onAccept, onPass, onPause } = props;
   const item = currentItem(game);
   const penalty = game.phase === 'penalty';
   const order: Player[] = flipped ? [1, 0] : [0, 1];
@@ -29,7 +30,7 @@ export function DuelView(props: Props) {
           const active = player === game.active;
           return (
             <div key={player} className={active ? styles.activeClock : styles.clock}>
-              <span>{ROLE[player]}</span>
+              <span>{names[player]}</span>
               <strong>{toSeconds(game.remainingMs[player])}</strong>
               <small>{active ? 'Twoja tura' : 'Czeka'}</small>
             </div>

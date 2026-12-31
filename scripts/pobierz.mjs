@@ -60,7 +60,7 @@ for (const [index, { answer, synonyms, photo }] of chosen.entries()) {
 
 await writeJson(`${FOLDER.categories}/${id}.json`, { id, name: proposals.name, items });
 const index = await readJson(`${FOLDER.categories}/index.json`, []);
-const entry = { id, name: proposals.name, count: items.length };
+const entry = { id, name: proposals.name, shortName: list.shortName, count: items.length };
 const position = index.findIndex((category) => category.id === id);
 if (position === -1) index.push(entry);
 else index[position] = entry;

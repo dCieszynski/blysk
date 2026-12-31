@@ -1,55 +1,108 @@
 {
   "id": "zabytki",
   "name": "Zabytki świata",
+  "shortName": "Zabytki",
   "items": [
     { "answer": "wieża eiffla", "synonyms": ["eiffla"], "wikipedia": "Eiffel Tower" },
     { "answer": "łuk triumfalny", "synonyms": [], "wikipedia": "Arc de Triomphe" },
-    { "answer": "katedra notre-dame", "synonyms": ["notre dame"], "wikipedia": "Notre-Dame de Paris" },
+    {
+      "answer": "katedra notre-dame",
+      "synonyms": ["notre dame"],
+      "wikipedia": "Notre-Dame de Paris"
+    },
     { "answer": "wersal", "synonyms": ["pałac w wersalu"], "wikipedia": "Palace of Versailles" },
     { "answer": "luwr", "synonyms": [], "wikipedia": "Louvre" },
     { "answer": "koloseum", "synonyms": [], "wikipedia": "Colosseum" },
-    { "answer": "krzywa wieża w pizie", "synonyms": ["krzywa wieża", "wieża w pizie"], "wikipedia": "Leaning Tower of Pisa" },
+    {
+      "answer": "krzywa wieża w pizie",
+      "synonyms": ["krzywa wieża", "wieża w pizie"],
+      "wikipedia": "Leaning Tower of Pisa"
+    },
     { "answer": "fontanna di trevi", "synonyms": ["di trevi"], "wikipedia": "Trevi Fountain" },
     { "answer": "panteon", "synonyms": [], "wikipedia": "Pantheon, Rome" },
-    { "answer": "bazylika świętego piotra", "synonyms": ["watykan"], "wikipedia": "St. Peter's Basilica" },
+    {
+      "answer": "bazylika świętego piotra",
+      "synonyms": ["watykan"],
+      "wikipedia": "St. Peter's Basilica"
+    },
     { "answer": "big ben", "synonyms": [], "wikipedia": "Big Ben" },
     { "answer": "tower bridge", "synonyms": [], "wikipedia": "Tower Bridge" },
     { "answer": "stonehenge", "synonyms": [], "wikipedia": "Stonehenge" },
     { "answer": "zamek windsor", "synonyms": ["windsor"], "wikipedia": "Windsor Castle" },
     { "answer": "pałac buckingham", "synonyms": ["buckingham"], "wikipedia": "Buckingham Palace" },
     { "answer": "brama brandenburska", "synonyms": [], "wikipedia": "Brandenburg Gate" },
-    { "answer": "zamek neuschwanstein", "synonyms": ["neuschwanstein"], "wikipedia": "Neuschwanstein Castle" },
+    {
+      "answer": "zamek neuschwanstein",
+      "synonyms": ["neuschwanstein"],
+      "wikipedia": "Neuschwanstein Castle"
+    },
     { "answer": "katedra w kolonii", "synonyms": [], "wikipedia": "Cologne Cathedral" },
     { "answer": "sagrada familia", "synonyms": [], "wikipedia": "Sagrada Família" },
     { "answer": "alhambra", "synonyms": [], "wikipedia": "Alhambra" },
     { "answer": "akropol", "synonyms": ["partenon"], "wikipedia": "Parthenon" },
     { "answer": "statua wolności", "synonyms": [], "wikipedia": "Statue of Liberty" },
-    { "answer": "most golden gate", "synonyms": ["golden gate"], "wikipedia": "Golden Gate Bridge" },
+    {
+      "answer": "most golden gate",
+      "synonyms": ["golden gate"],
+      "wikipedia": "Golden Gate Bridge"
+    },
     { "answer": "góra rushmore", "synonyms": ["mount rushmore"], "wikipedia": "Mount Rushmore" },
     { "answer": "biały dom", "synonyms": [], "wikipedia": "White House" },
     { "answer": "empire state building", "synonyms": [], "wikipedia": "Empire State Building" },
     { "answer": "machu picchu", "synonyms": [], "wikipedia": "Machu Picchu" },
     { "answer": "chichén itzá", "synonyms": ["chichen itza"], "wikipedia": "Chichen Itza" },
-    { "answer": "posągi z wyspy wielkanocnej", "synonyms": ["moai", "wyspa wielkanocna"], "wikipedia": "Moai" },
-    { "answer": "piramidy w gizie", "synonyms": ["piramidy", "piramida cheopsa", "piramida"], "wikipedia": "Great Pyramid of Giza" },
+    {
+      "answer": "posągi z wyspy wielkanocnej",
+      "synonyms": ["moai", "wyspa wielkanocna"],
+      "wikipedia": "Moai"
+    },
+    {
+      "answer": "piramidy w gizie",
+      "synonyms": ["piramidy", "piramida cheopsa", "piramida"],
+      "wikipedia": "Great Pyramid of Giza"
+    },
     { "answer": "sfinks", "synonyms": [], "wikipedia": "Great Sphinx of Giza" },
     { "answer": "petra", "synonyms": [], "wikipedia": "Petra" },
     { "answer": "tadż mahal", "synonyms": ["taj mahal"], "wikipedia": "Taj Mahal" },
-    { "answer": "wielki mur chiński", "synonyms": ["mur chiński", "chiński mur"], "wikipedia": "Great Wall of China" },
+    {
+      "answer": "wielki mur chiński",
+      "synonyms": ["mur chiński", "chiński mur"],
+      "wikipedia": "Great Wall of China"
+    },
     { "answer": "zakazane miasto", "synonyms": [], "wikipedia": "Forbidden City" },
-    { "answer": "terakotowa armia", "synonyms": ["armia terakotowa"], "wikipedia": "Terracotta Army" },
+    {
+      "answer": "terakotowa armia",
+      "synonyms": ["armia terakotowa"],
+      "wikipedia": "Terracotta Army"
+    },
     { "answer": "angkor wat", "synonyms": [], "wikipedia": "Angkor Wat" },
     { "answer": "hagia sophia", "synonyms": [], "wikipedia": "Hagia Sophia" },
     { "answer": "błękitny meczet", "synonyms": [], "wikipedia": "Blue Mosque, Istanbul" },
-    { "answer": "sobór wasyla błogosławionego", "synonyms": ["cerkiew wasyla błogosławionego", "bazyl"], "wikipedia": "Saint Basil's Cathedral" },
+    {
+      "answer": "sobór wasyla błogosławionego",
+      "synonyms": ["cerkiew wasyla błogosławionego", "bazyl"],
+      "wikipedia": "Saint Basil's Cathedral"
+    },
     { "answer": "kreml", "synonyms": [], "wikipedia": "Moscow Kremlin" },
     { "answer": "opera w sydney", "synonyms": ["opera"], "wikipedia": "Sydney Opera House" },
     { "answer": "wawel", "synonyms": ["zamek na wawelu"], "wikipedia": "Wawel Castle" },
     { "answer": "sukiennice", "synonyms": [], "wikipedia": "Kraków Cloth Hall" },
     { "answer": "kościół mariacki", "synonyms": [], "wikipedia": "St. Mary's Basilica, Kraków" },
-    { "answer": "zamek w malborku", "synonyms": ["malbork", "zamek krzyżacki"], "wikipedia": "Malbork Castle" },
-    { "answer": "zamek królewski w warszawie", "synonyms": ["zamek królewski"], "wikipedia": "Royal Castle, Warsaw" },
-    { "answer": "pałac kultury i nauki", "synonyms": ["pałac kultury"], "wikipedia": "Palace of Culture and Science" },
+    {
+      "answer": "zamek w malborku",
+      "synonyms": ["malbork", "zamek krzyżacki"],
+      "wikipedia": "Malbork Castle"
+    },
+    {
+      "answer": "zamek królewski w warszawie",
+      "synonyms": ["zamek królewski"],
+      "wikipedia": "Royal Castle, Warsaw"
+    },
+    {
+      "answer": "pałac kultury i nauki",
+      "synonyms": ["pałac kultury"],
+      "wikipedia": "Palace of Culture and Science"
+    },
     { "answer": "pałac w wilanowie", "synonyms": ["wilanów"], "wikipedia": "Wilanów Palace" },
     { "answer": "kolumna zygmunta", "synonyms": [], "wikipedia": "Sigismund's Column" },
     { "answer": "most karola", "synonyms": [], "wikipedia": "Charles Bridge" },

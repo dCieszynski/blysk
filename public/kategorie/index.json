@@ -12,11 +12,13 @@
   {
     "id": "owoce-warzywa",
     "name": "Owoce i warzywa",
+    "shortName": "Owoce",
     "count": 65
   },
   {
     "id": "instrumenty",
     "name": "Instrumenty",
+    "shortName": "Muzyka",
     "count": 49
   },
   {
@@ -42,31 +44,37 @@
   {
     "id": "ubrania",
     "name": "Ubrania i dodatki",
+    "shortName": "Ubrania",
     "count": 57
   },
   {
     "id": "dom",
     "name": "Dom i meble",
+    "shortName": "Dom",
     "count": 54
   },
   {
     "id": "kuchnia",
     "name": "W kuchni",
+    "shortName": "Kuchnia",
     "count": 54
   },
   {
     "id": "zabytki",
     "name": "Zabytki świata",
+    "shortName": "Zabytki",
     "count": 51
   },
   {
     "id": "przyroda",
     "name": "Przyroda i pogoda",
+    "shortName": "Przyroda",
     "count": 58
   },
   {
     "id": "kwiaty-drzewa",
     "name": "Kwiaty i drzewa",
+    "shortName": "Kwiaty",
     "count": 59
   }
 ]

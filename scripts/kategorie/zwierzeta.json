@@ -6,10 +6,22 @@
     { "answer": "kot", "synonyms": ["kotek", "koty", "kotki"], "wikidata": "Q146" },
     { "answer": "koń", "synonyms": ["konik", "konie", "koniki"], "wikidata": "Q726" },
     { "answer": "krowa", "synonyms": ["krowy"], "wikidata": "Q830" },
-    { "answer": "świnia", "synonyms": ["świnka", "prosiak", "świnie", "świnki", "prosiaki"], "wikidata": "Q787" },
-    { "answer": "owca", "synonyms": ["owieczka", "baran", "owce", "owieczki", "barany"], "wikidata": "Q7368" },
+    {
+      "answer": "świnia",
+      "synonyms": ["świnka", "prosiak", "świnie", "świnki", "prosiaki"],
+      "wikidata": "Q787"
+    },
+    {
+      "answer": "owca",
+      "synonyms": ["owieczka", "baran", "owce", "owieczki", "barany"],
+      "wikidata": "Q7368"
+    },
     { "answer": "koza", "synonyms": ["kózka", "kozy", "kózki"], "wikidata": "Q2934" },
-    { "answer": "kura", "synonyms": ["kogut", "kurczak", "kury", "koguty", "kurczaki"], "wikidata": "Q780" },
+    {
+      "answer": "kura",
+      "synonyms": ["kogut", "kurczak", "kury", "koguty", "kurczaki"],
+      "wikidata": "Q780"
+    },
     { "answer": "kaczka", "synonyms": ["kaczki"], "wikidata": "Q25348" },
     { "answer": "gęś", "synonyms": ["gąska", "gęsi", "gąski"], "wikidata": "Q25882" },
     { "answer": "indyk", "synonyms": ["indyki"], "wikidata": "Q26844" },
@@ -22,7 +34,11 @@
     { "answer": "zebra", "synonyms": ["zebry"], "wikidata": "Q245305" },
     { "answer": "nosorożec", "synonyms": ["nosorożce"], "wikidata": "Q159918" },
     { "answer": "hipopotam", "synonyms": ["hipcio", "hipopotamy"], "wikidata": "Q34505" },
-    { "answer": "krokodyl", "synonyms": ["aligator", "krokodyle", "aligatory"], "wikidata": "Q168745" },
+    {
+      "answer": "krokodyl",
+      "synonyms": ["aligator", "krokodyle", "aligatory"],
+      "wikidata": "Q168745"
+    },
     { "answer": "żółw", "synonyms": ["żółwie"], "wikidata": "Q223044" },
     { "answer": "wąż", "synonyms": ["żmija", "węże", "żmije"], "wikidata": "Q2102" },
     { "answer": "żaba", "synonyms": ["żabka", "żaby", "żabki"], "wikidata": "Q27465" },
@@ -61,7 +77,11 @@
     { "answer": "flaming", "synonyms": ["flamingi"], "wikidata": "Q179863" },
     { "answer": "struś", "synonyms": ["strusie"], "wikidata": "Q17592" },
     { "answer": "motyl", "synonyms": ["motylek", "motyle", "motylki"], "wikidata": "Q158699" },
-    { "answer": "pszczoła", "synonyms": ["pszczółka", "pszczoły", "pszczółki"], "wikidata": "Q30034" },
+    {
+      "answer": "pszczoła",
+      "synonyms": ["pszczółka", "pszczoły", "pszczółki"],
+      "wikidata": "Q30034"
+    },
     { "answer": "biedronka", "synonyms": ["biedronki"], "wikidata": "Q159543" },
     { "answer": "ślimak", "synonyms": ["ślimaki"], "wikidata": "Q245314" },
     { "answer": "pająk", "synonyms": ["pająki"], "wikidata": "Q337509" },

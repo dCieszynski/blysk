@@ -4,10 +4,7 @@
   "items": [
     {
       "answer": "stół",
-      "synonyms": [
-        "stoły",
-        "stolik"
-      ],
+      "synonyms": ["stoły", "stolik"],
       "image": "zdjecia/dom/45aa6fc1ffd0.webp",
       "credit": {
         "author": "autor nieznany",
@@ -18,9 +15,7 @@
     },
     {
       "answer": "krzesło",
-      "synonyms": [
-        "krzesła"
-      ],
+      "synonyms": ["krzesła"],
       "image": "zdjecia/dom/de008d6c0133.webp",
       "credit": {
         "author": "Thomas Chippendale",
@@ -31,11 +26,7 @@
     },
     {
       "answer": "kanapa",
-      "synonyms": [
-        "kanapy",
-        "sofa",
-        "wersalka"
-      ],
+      "synonyms": ["kanapy", "sofa", "wersalka"],
       "image": "zdjecia/dom/f88fa4f9407f.webp",
       "credit": {
         "author": "AlejandroLinaresGarcia",
@@ -46,9 +37,7 @@
     },
     {
       "answer": "łóżko",
-      "synonyms": [
-        "łóżka"
-      ],
+      "synonyms": ["łóżka"],
       "image": "zdjecia/dom/9b988223ccaa.webp",
       "credit": {
         "author": "Juanejacome",
@@ -59,10 +48,7 @@
     },
     {
       "answer": "łóżko piętrowe",
-      "synonyms": [
-        "łóżka piętrowe",
-        "piętrowe łóżko"
-      ],
+      "synonyms": ["łóżka piętrowe", "piętrowe łóżko"],
       "image": "zdjecia/dom/0464b69baa91.webp",
       "credit": {
         "author": "Luistxo",
@@ -73,9 +59,7 @@
     },
     {
       "answer": "hamak",
-      "synonyms": [
-        "hamaki"
-      ],
+      "synonyms": ["hamaki"],
       "image": "zdjecia/dom/4f8d915c6f56.webp",
       "credit": {
         "author": "Gustave Courbet",
@@ -86,9 +70,7 @@
     },
     {
       "answer": "kołyska",
-      "synonyms": [
-        "kołyski"
-      ],
+      "synonyms": ["kołyski"],
       "image": "zdjecia/dom/2e732dc391cb.webp",
       "credit": {
         "author": "Baillie Scott",
@@ -99,9 +81,7 @@
     },
     {
       "answer": "szafa",
-      "synonyms": [
-        "szafy"
-      ],
+      "synonyms": ["szafy"],
       "image": "zdjecia/dom/d1dc099a93ce.webp",
       "credit": {
         "author": "Herter Brothers",
@@ -112,9 +92,7 @@
     },
     {
       "answer": "komoda",
-      "synonyms": [
-        "komody"
-      ],
+      "synonyms": ["komody"],
       "image": "zdjecia/dom/aaaf018fec63.webp",
       "credit": {
         "author": "Unknown author Unknown author",
@@ -125,11 +103,7 @@
     },
     {
       "answer": "regał",
-      "synonyms": [
-        "regały",
-        "biblioteczka",
-        "półka"
-      ],
+      "synonyms": ["regały", "biblioteczka", "półka"],
       "image": "zdjecia/dom/cd019f7571c3.webp",
       "credit": {
         "author": "Czarna Trucizna",
@@ -140,9 +114,7 @@
     },
     {
       "answer": "biurko",
-      "synonyms": [
-        "biurka"
-      ],
+      "synonyms": ["biurka"],
       "image": "zdjecia/dom/6db0412ec981.webp",
       "credit": {
         "author": "Centraal Museum Utrecht (CMU) / Adriaan van Dam",
@@ -153,9 +125,7 @@
     },
     {
       "answer": "ławka",
-      "synonyms": [
-        "ławki"
-      ],
+      "synonyms": ["ławki"],
       "image": "zdjecia/dom/d137c1d0afe6.webp",
       "credit": {
         "author": "Michal Klajban",
@@ -166,11 +136,7 @@
     },
     {
       "answer": "stołek",
-      "synonyms": [
-        "stołki",
-        "taboret",
-        "taborety"
-      ],
+      "synonyms": ["stołki", "taboret", "taborety"],
       "image": "zdjecia/dom/343080c9355f.webp",
       "credit": {
         "author": "Frank C. Müller , Baden-Baden",
@@ -181,10 +147,7 @@
     },
     {
       "answer": "fotel bujany",
-      "synonyms": [
-        "bujany fotel",
-        "fotele bujane"
-      ],
+      "synonyms": ["bujany fotel", "fotele bujane"],
       "image": "zdjecia/dom/395e2a07e250.webp",
       "credit": {
         "author": "Dominik Matus",
@@ -195,9 +158,7 @@
     },
     {
       "answer": "lustro",
-      "synonyms": [
-        "lustra"
-      ],
+      "synonyms": ["lustra"],
       "image": "zdjecia/dom/9dd1f3916cb1.webp",
       "credit": {
         "author": "Coyau",
@@ -208,9 +169,7 @@
     },
     {
       "answer": "dywan",
-      "synonyms": [
-        "dywany"
-      ],
+      "synonyms": ["dywany"],
       "image": "zdjecia/dom/ee87e7e3dab0.webp",
       "credit": {
         "author": "dearbarbie / 金娜 Kim S from Birmingham, UK",
@@ -221,11 +180,7 @@
     },
     {
       "answer": "zasłony",
-      "synonyms": [
-        "zasłona",
-        "firanka",
-        "firanki"
-      ],
+      "synonyms": ["zasłona", "firanka", "firanki"],
       "image": "zdjecia/dom/1cdb5cdb7dfa.webp",
       "credit": {
         "author": "Nieuw~commonswiki",
@@ -236,9 +191,7 @@
     },
     {
       "answer": "poduszka",
-      "synonyms": [
-        "poduszki"
-      ],
+      "synonyms": ["poduszki"],
       "image": "zdjecia/dom/0f9a7454d82d.webp",
       "credit": {
         "author": "Amin",
@@ -249,9 +202,7 @@
     },
     {
       "answer": "kołdra",
-      "synonyms": [
-        "kołdry"
-      ],
+      "synonyms": ["kołdry"],
       "image": "zdjecia/dom/eff951b81bfb.webp",
       "credit": {
         "author": "losmininos",
@@ -262,9 +213,7 @@
     },
     {
       "answer": "materac",
-      "synonyms": [
-        "materace"
-      ],
+      "synonyms": ["materace"],
       "image": "zdjecia/dom/9581dad4fb8d.webp",
       "credit": {
         "author": "Jeffrey M. Vinocur",
@@ -275,10 +224,7 @@
     },
     {
       "answer": "lampa",
-      "synonyms": [
-        "lampy",
-        "lampka"
-      ],
+      "synonyms": ["lampy", "lampka"],
       "image": "zdjecia/dom/7110fb9eea8a.webp",
       "credit": {
         "author": "W.carter",
@@ -289,9 +235,7 @@
     },
     {
       "answer": "żyrandol",
-      "synonyms": [
-        "żyrandole"
-      ],
+      "synonyms": ["żyrandole"],
       "image": "zdjecia/dom/a8b13fed6695.webp",
       "credit": {
         "author": "Uploaded by Thierry Caro",
@@ -302,11 +246,7 @@
     },
     {
       "answer": "świeca",
-      "synonyms": [
-        "świece",
-        "świeczka",
-        "świeczki"
-      ],
+      "synonyms": ["świece", "świeczka", "świeczki"],
       "image": "zdjecia/dom/cac1b79596ab.webp",
       "credit": {
         "author": "Arivumathi",
@@ -317,9 +257,7 @@
     },
     {
       "answer": "świecznik",
-      "synonyms": [
-        "świeczniki"
-      ],
+      "synonyms": ["świeczniki"],
       "image": "zdjecia/dom/c4e27b814c18.webp",
       "credit": {
         "author": "Janko Ferlič thepootphotographer",
@@ -330,9 +268,7 @@
     },
     {
       "answer": "zegar",
-      "synonyms": [
-        "zegary"
-      ],
+      "synonyms": ["zegary"],
       "image": "zdjecia/dom/6eae81fe224f.webp",
       "credit": {
         "author": "Christoph Braun",
@@ -343,9 +279,7 @@
     },
     {
       "answer": "budzik",
-      "synonyms": [
-        "budziki"
-      ],
+      "synonyms": ["budziki"],
       "image": "zdjecia/dom/539e7407b095.webp",
       "credit": {
         "author": "Sun Ladder",
@@ -356,9 +290,7 @@
     },
     {
       "answer": "wazon",
-      "synonyms": [
-        "wazony"
-      ],
+      "synonyms": ["wazony"],
       "image": "zdjecia/dom/65297f0a3223.webp",
       "credit": {
         "author": "André Karwath aka Aka",
@@ -369,9 +301,7 @@
     },
     {
       "answer": "kominek",
-      "synonyms": [
-        "kominki"
-      ],
+      "synonyms": ["kominki"],
       "image": "zdjecia/dom/967006c72512.webp",
       "credit": {
         "author": "kirq (Tomasz Halszka)",
@@ -382,11 +312,7 @@
     },
     {
       "answer": "grzejnik",
-      "synonyms": [
-        "grzejniki",
-        "kaloryfer",
-        "kaloryfery"
-      ],
+      "synonyms": ["grzejniki", "kaloryfer", "kaloryfery"],
       "image": "zdjecia/dom/ba8fde8dc343.webp",
       "credit": {
         "author": "autor nieznany",
@@ -408,9 +334,7 @@
     },
     {
       "answer": "okno",
-      "synonyms": [
-        "okna"
-      ],
+      "synonyms": ["okna"],
       "image": "zdjecia/dom/0510a3e99581.webp",
       "credit": {
         "author": "Dietmar Rabich",
@@ -432,9 +356,7 @@
     },
     {
       "answer": "klamka",
-      "synonyms": [
-        "klamki"
-      ],
+      "synonyms": ["klamki"],
       "image": "zdjecia/dom/87948e5ec942.webp",
       "credit": {
         "author": "User:W7KyzmJt",
@@ -445,9 +367,7 @@
     },
     {
       "answer": "wanna",
-      "synonyms": [
-        "wanny"
-      ],
+      "synonyms": ["wanny"],
       "image": "zdjecia/dom/9ebd7c5162b5.webp",
       "credit": {
         "author": "Yannick Trottier ( ytrottier )",
@@ -458,9 +378,7 @@
     },
     {
       "answer": "prysznic",
-      "synonyms": [
-        "prysznice"
-      ],
+      "synonyms": ["prysznice"],
       "image": "zdjecia/dom/9d0f3d68ddab.webp",
       "credit": {
         "author": "autor nieznany",
@@ -471,9 +389,7 @@
     },
     {
       "answer": "umywalka",
-      "synonyms": [
-        "umywalki"
-      ],
+      "synonyms": ["umywalki"],
       "image": "zdjecia/dom/cbd26e1c1f88.webp",
       "credit": {
         "author": "Oimabe",
@@ -484,12 +400,7 @@
     },
     {
       "answer": "toaleta",
-      "synonyms": [
-        "toalety",
-        "sedes",
-        "muszla klozetowa",
-        "ubikacja"
-      ],
+      "synonyms": ["toalety", "sedes", "muszla klozetowa", "ubikacja"],
       "image": "zdjecia/dom/d3ca841f55d7.webp",
       "credit": {
         "author": "No machine-readable author provided. Jarlhelm assumed (based on copyright claims).",
@@ -500,9 +411,7 @@
     },
     {
       "answer": "kran",
-      "synonyms": [
-        "krany"
-      ],
+      "synonyms": ["krany"],
       "image": "zdjecia/dom/0e3b493d5164.webp",
       "credit": {
         "author": "autor nieznany",
@@ -524,9 +433,7 @@
     },
     {
       "answer": "ręcznik",
-      "synonyms": [
-        "ręczniki"
-      ],
+      "synonyms": ["ręczniki"],
       "image": "zdjecia/dom/90b74b00873e.webp",
       "credit": {
         "author": "User:Mattes",
@@ -537,9 +444,7 @@
     },
     {
       "answer": "mydło",
-      "synonyms": [
-        "mydła"
-      ],
+      "synonyms": ["mydła"],
       "image": "zdjecia/dom/d25c9bf41556.webp",
       "credit": {
         "author": "Malene Thyssen , simplified by HLHJ",
@@ -550,10 +455,7 @@
     },
     {
       "answer": "szczoteczka do zębów",
-      "synonyms": [
-        "szczoteczka",
-        "szczoteczki"
-      ],
+      "synonyms": ["szczoteczka", "szczoteczki"],
       "image": "zdjecia/dom/2cff144801ed.webp",
       "credit": {
         "author": "Jonas Bergsten",
@@ -564,10 +466,7 @@
     },
     {
       "answer": "suszarka do włosów",
-      "synonyms": [
-        "suszarka",
-        "suszarki"
-      ],
+      "synonyms": ["suszarka", "suszarki"],
       "image": "zdjecia/dom/76c9029c84b9.webp",
       "credit": {
         "author": "Batholith ( talk )",
@@ -578,9 +477,7 @@
     },
     {
       "answer": "grzebień",
-      "synonyms": [
-        "grzebienie"
-      ],
+      "synonyms": ["grzebienie"],
       "image": "zdjecia/dom/9319f45fffc6.webp",
       "credit": {
         "author": "Crisco 1492",
@@ -591,9 +488,7 @@
     },
     {
       "answer": "pralka",
-      "synonyms": [
-        "pralki"
-      ],
+      "synonyms": ["pralki"],
       "image": "zdjecia/dom/dd39e3efefda.webp",
       "credit": {
         "author": "Bin im Garten",
@@ -604,9 +499,7 @@
     },
     {
       "answer": "odkurzacz",
-      "synonyms": [
-        "odkurzacze"
-      ],
+      "synonyms": ["odkurzacze"],
       "image": "zdjecia/dom/4c5da4a71d59.webp",
       "credit": {
         "author": "Tnarik Innael from London",
@@ -617,9 +510,7 @@
     },
     {
       "answer": "żelazko",
-      "synonyms": [
-        "żelazka"
-      ],
+      "synonyms": ["żelazka"],
       "image": "zdjecia/dom/762fc1143044.webp",
       "credit": {
         "author": "Colin",
@@ -630,9 +521,7 @@
     },
     {
       "answer": "deska do prasowania",
-      "synonyms": [
-        "deski do prasowania"
-      ],
+      "synonyms": ["deski do prasowania"],
       "image": "zdjecia/dom/60544c216800.webp",
       "credit": {
         "author": "Colin",
@@ -643,10 +532,7 @@
     },
     {
       "answer": "telewizor",
-      "synonyms": [
-        "telewizory",
-        "telewizja"
-      ],
+      "synonyms": ["telewizory", "telewizja"],
       "image": "zdjecia/dom/d373d8253c8e.webp",
       "credit": {
         "author": "Artyom Vasilyev",
@@ -657,10 +543,7 @@
     },
     {
       "answer": "wentylator",
-      "synonyms": [
-        "wentylatory",
-        "wiatrak"
-      ],
+      "synonyms": ["wentylatory", "wiatrak"],
       "image": "zdjecia/dom/6299d82b5a28.webp",
       "credit": {
         "author": "Trongphu",
@@ -671,9 +554,7 @@
     },
     {
       "answer": "żarówka",
-      "synonyms": [
-        "żarówki"
-      ],
+      "synonyms": ["żarówki"],
       "image": "zdjecia/dom/d0adb847c2ad.webp",
       "credit": {
         "author": "Steven Bornholtz",
@@ -684,10 +565,7 @@
     },
     {
       "answer": "gniazdko",
-      "synonyms": [
-        "gniazdka",
-        "kontakt"
-      ],
+      "synonyms": ["gniazdka", "kontakt"],
       "image": "zdjecia/dom/8ff99f85c2ec.webp",
       "credit": {
         "author": "Etienne Rastoul ( User:FF7Sephiroth )",
@@ -698,9 +576,7 @@
     },
     {
       "answer": "wieszak",
-      "synonyms": [
-        "wieszaki"
-      ],
+      "synonyms": ["wieszaki"],
       "image": "zdjecia/dom/a714218005f4.webp",
       "credit": {
         "author": "Siglianok",
@@ -711,11 +587,7 @@
     },
     {
       "answer": "spinacz do bielizny",
-      "synonyms": [
-        "klamerka",
-        "klamerki",
-        "spinacz"
-      ],
+      "synonyms": ["klamerka", "klamerki", "spinacz"],
       "image": "zdjecia/dom/101e8378a2d7.webp",
       "credit": {
         "author": "Santeri Viinamäki",

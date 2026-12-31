@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "róża",
-      "synonyms": [
-        "róże"
-      ],
+      "synonyms": ["róże"],
       "image": "zdjecia/kwiaty-drzewa/b7e087b66d26.webp",
       "credit": {
         "author": "Diego Delso",
@@ -17,9 +15,7 @@
     },
     {
       "answer": "tulipan",
-      "synonyms": [
-        "tulipany"
-      ],
+      "synonyms": ["tulipany"],
       "image": "zdjecia/kwiaty-drzewa/30b8501aa492.webp",
       "credit": {
         "author": "John O'Neill",
@@ -30,9 +26,7 @@
     },
     {
       "answer": "słonecznik",
-      "synonyms": [
-        "słoneczniki"
-      ],
+      "synonyms": ["słoneczniki"],
       "image": "zdjecia/kwiaty-drzewa/a282b65ef17e.webp",
       "credit": {
         "author": "Michael Hoelzl",
@@ -43,9 +37,7 @@
     },
     {
       "answer": "stokrotka",
-      "synonyms": [
-        "stokrotki"
-      ],
+      "synonyms": ["stokrotki"],
       "image": "zdjecia/kwiaty-drzewa/66737ce7c10a.webp",
       "credit": {
         "author": "m.dolores paderne sanchez",
@@ -56,9 +48,7 @@
     },
     {
       "answer": "mak",
-      "synonyms": [
-        "maki"
-      ],
+      "synonyms": ["maki"],
       "image": "zdjecia/kwiaty-drzewa/e2d7d88b5cc8.webp",
       "credit": {
         "author": "Kieran Roy Powell",
@@ -69,11 +59,7 @@
     },
     {
       "answer": "mniszek lekarski",
-      "synonyms": [
-        "mlecz",
-        "dmuchawiec",
-        "mniszek"
-      ],
+      "synonyms": ["mlecz", "dmuchawiec", "mniszek"],
       "image": "zdjecia/kwiaty-drzewa/453b58ed8090.webp",
       "credit": {
         "author": "Greg Hume",
@@ -84,11 +70,7 @@
     },
     {
       "answer": "żonkil",
-      "synonyms": [
-        "żonkile",
-        "narcyz",
-        "narcyzy"
-      ],
+      "synonyms": ["żonkile", "narcyz", "narcyzy"],
       "image": "zdjecia/kwiaty-drzewa/989387072f46.webp",
       "credit": {
         "author": "John O'Neill",
@@ -99,9 +81,7 @@
     },
     {
       "answer": "krokus",
-      "synonyms": [
-        "krokusy"
-      ],
+      "synonyms": ["krokusy"],
       "image": "zdjecia/kwiaty-drzewa/a60c28327be4.webp",
       "credit": {
         "author": "Meneerke bloem",
@@ -112,9 +92,7 @@
     },
     {
       "answer": "przebiśnieg",
-      "synonyms": [
-        "przebiśniegi"
-      ],
+      "synonyms": ["przebiśniegi"],
       "image": "zdjecia/kwiaty-drzewa/637c27ff3a7f.webp",
       "credit": {
         "author": "Tim Green",
@@ -125,9 +103,7 @@
     },
     {
       "answer": "hiacynt",
-      "synonyms": [
-        "hiacynty"
-      ],
+      "synonyms": ["hiacynty"],
       "image": "zdjecia/kwiaty-drzewa/8e6aee6c295a.webp",
       "credit": {
         "author": "The wub",
@@ -138,9 +114,7 @@
     },
     {
       "answer": "konwalia",
-      "synonyms": [
-        "konwalie"
-      ],
+      "synonyms": ["konwalie"],
       "image": "zdjecia/kwiaty-drzewa/3c5f4560ea1f.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -151,9 +125,7 @@
     },
     {
       "answer": "lilia",
-      "synonyms": [
-        "lilie"
-      ],
+      "synonyms": ["lilie"],
       "image": "zdjecia/kwiaty-drzewa/f6a6ab0a0807.webp",
       "credit": {
         "author": "Stan Shebs",
@@ -164,10 +136,7 @@
     },
     {
       "answer": "storczyk",
-      "synonyms": [
-        "storczyki",
-        "orchidea"
-      ],
+      "synonyms": ["storczyki", "orchidea"],
       "image": "zdjecia/kwiaty-drzewa/eed3c747c496.webp",
       "credit": {
         "author": "Lycogalaepidendrum",
@@ -178,9 +147,7 @@
     },
     {
       "answer": "goździk",
-      "synonyms": [
-        "goździki"
-      ],
+      "synonyms": ["goździki"],
       "image": "zdjecia/kwiaty-drzewa/9caeb3a58115.webp",
       "credit": {
         "author": "Noordzee23",
@@ -191,9 +158,7 @@
     },
     {
       "answer": "piwonia",
-      "synonyms": [
-        "piwonie"
-      ],
+      "synonyms": ["piwonie"],
       "image": "zdjecia/kwiaty-drzewa/349dec22d040.webp",
       "credit": {
         "author": "Gil-Estel",
@@ -204,10 +169,7 @@
     },
     {
       "answer": "irys",
-      "synonyms": [
-        "irysy",
-        "kosaciec"
-      ],
+      "synonyms": ["irysy", "kosaciec"],
       "image": "zdjecia/kwiaty-drzewa/d567b48717c8.webp",
       "credit": {
         "author": "Za",
@@ -218,10 +180,7 @@
     },
     {
       "answer": "chaber",
-      "synonyms": [
-        "chabry",
-        "bławatek"
-      ],
+      "synonyms": ["chabry", "bławatek"],
       "image": "zdjecia/kwiaty-drzewa/6f7a653c1dce.webp",
       "credit": {
         "author": "TeunSpaans",
@@ -232,9 +191,7 @@
     },
     {
       "answer": "fiołek",
-      "synonyms": [
-        "fiołki"
-      ],
+      "synonyms": ["fiołki"],
       "image": "zdjecia/kwiaty-drzewa/aeca92b74df1.webp",
       "credit": {
         "author": "Jörg Hempel",
@@ -245,9 +202,7 @@
     },
     {
       "answer": "bratek",
-      "synonyms": [
-        "bratki"
-      ],
+      "synonyms": ["bratki"],
       "image": "zdjecia/kwiaty-drzewa/3da38dd834e2.webp",
       "credit": {
         "author": "Hugo.arg",
@@ -258,9 +213,7 @@
     },
     {
       "answer": "niezapominajka",
-      "synonyms": [
-        "niezapominajki"
-      ],
+      "synonyms": ["niezapominajki"],
       "image": "zdjecia/kwiaty-drzewa/7a505ddca269.webp",
       "credit": {
         "author": "David Monniaux",
@@ -271,9 +224,7 @@
     },
     {
       "answer": "lawenda",
-      "synonyms": [
-        "lawendy"
-      ],
+      "synonyms": ["lawendy"],
       "image": "zdjecia/kwiaty-drzewa/16dcc0148936.webp",
       "credit": {
         "author": "Laitche",
@@ -284,9 +235,7 @@
     },
     {
       "answer": "hortensja",
-      "synonyms": [
-        "hortensje"
-      ],
+      "synonyms": ["hortensje"],
       "image": "zdjecia/kwiaty-drzewa/3352ca307e3b.webp",
       "credit": {
         "author": "autor nieznany",
@@ -297,9 +246,7 @@
     },
     {
       "answer": "chryzantema",
-      "synonyms": [
-        "chryzantemy"
-      ],
+      "synonyms": ["chryzantemy"],
       "image": "zdjecia/kwiaty-drzewa/1fa3eba7620a.webp",
       "credit": {
         "author": "Satdeep gill",
@@ -310,9 +257,7 @@
     },
     {
       "answer": "dalia",
-      "synonyms": [
-        "dalie"
-      ],
+      "synonyms": ["dalie"],
       "image": "zdjecia/kwiaty-drzewa/8cbdbbb61f5b.webp",
       "credit": {
         "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .",
@@ -323,9 +268,7 @@
     },
     {
       "answer": "pelargonia",
-      "synonyms": [
-        "pelargonie"
-      ],
+      "synonyms": ["pelargonie"],
       "image": "zdjecia/kwiaty-drzewa/c4de3053ecd3.webp",
       "credit": {
         "author": "Gabriel Collares",
@@ -336,9 +279,7 @@
     },
     {
       "answer": "petunia",
-      "synonyms": [
-        "petunie"
-      ],
+      "synonyms": ["petunie"],
       "image": "zdjecia/kwiaty-drzewa/02c3954be100.webp",
       "credit": {
         "author": "Joonas Suominen",
@@ -349,10 +290,7 @@
     },
     {
       "answer": "bez",
-      "synonyms": [
-        "bzy",
-        "lilak"
-      ],
+      "synonyms": ["bzy", "lilak"],
       "image": "zdjecia/kwiaty-drzewa/399786386532.webp",
       "credit": {
         "author": "Nedelin",
@@ -363,9 +301,7 @@
     },
     {
       "answer": "magnolia",
-      "synonyms": [
-        "magnolie"
-      ],
+      "synonyms": ["magnolie"],
       "image": "zdjecia/kwiaty-drzewa/565285cc3a4f.webp",
       "credit": {
         "author": "William (Ned) Friedman",
@@ -376,11 +312,7 @@
     },
     {
       "answer": "różanecznik",
-      "synonyms": [
-        "rododendron",
-        "rododendrony",
-        "azalia"
-      ],
+      "synonyms": ["rododendron", "rododendrony", "azalia"],
       "image": "zdjecia/kwiaty-drzewa/4f87d9634943.webp",
       "credit": {
         "author": "Tomasz Bienias",
@@ -391,11 +323,7 @@
     },
     {
       "answer": "nenufar",
-      "synonyms": [
-        "nenufary",
-        "lilia wodna",
-        "grzybień"
-      ],
+      "synonyms": ["nenufary", "lilia wodna", "grzybień"],
       "image": "zdjecia/kwiaty-drzewa/ec1de9f1ab96.webp",
       "credit": {
         "author": "Krzysztof Ziarnek, Kenraiz",
@@ -406,9 +334,7 @@
     },
     {
       "answer": "lotos",
-      "synonyms": [
-        "lotosy"
-      ],
+      "synonyms": ["lotosy"],
       "image": "zdjecia/kwiaty-drzewa/92b0b2dcf606.webp",
       "credit": {
         "author": "T.Voekler",
@@ -419,9 +345,7 @@
     },
     {
       "answer": "kaktus",
-      "synonyms": [
-        "kaktusy"
-      ],
+      "synonyms": ["kaktusy"],
       "image": "zdjecia/kwiaty-drzewa/08480ec63f58.webp",
       "credit": {
         "author": "H. Zell",
@@ -432,9 +356,7 @@
     },
     {
       "answer": "aloes",
-      "synonyms": [
-        "aloesy"
-      ],
+      "synonyms": ["aloesy"],
       "image": "zdjecia/kwiaty-drzewa/8b2ab2010d0a.webp",
       "credit": {
         "author": "Forest & Kim Starr",
@@ -445,9 +367,7 @@
     },
     {
       "answer": "gwiazda betlejemska",
-      "synonyms": [
-        "poinsecja"
-      ],
+      "synonyms": ["poinsecja"],
       "image": "zdjecia/kwiaty-drzewa/79cae1cf322c.webp",
       "credit": {
         "author": "autor nieznany",
@@ -458,9 +378,7 @@
     },
     {
       "answer": "muchołówka",
-      "synonyms": [
-        "muchołówki"
-      ],
+      "synonyms": ["muchołówki"],
       "image": "zdjecia/kwiaty-drzewa/8f20e973cfa1.webp",
       "credit": {
         "author": "Len Worthington",
@@ -471,9 +389,7 @@
     },
     {
       "answer": "wrzos",
-      "synonyms": [
-        "wrzosy"
-      ],
+      "synonyms": ["wrzosy"],
       "image": "zdjecia/kwiaty-drzewa/8ac3b741ab72.webp",
       "credit": {
         "author": "Foxypar4",
@@ -484,10 +400,7 @@
     },
     {
       "answer": "koniczyna",
-      "synonyms": [
-        "koniczyny",
-        "czterolistna koniczyna"
-      ],
+      "synonyms": ["koniczyny", "czterolistna koniczyna"],
       "image": "zdjecia/kwiaty-drzewa/2bce4c0ffd40.webp",
       "credit": {
         "author": "AnRo0002",
@@ -498,9 +411,7 @@
     },
     {
       "answer": "bluszcz",
-      "synonyms": [
-        "bluszcze"
-      ],
+      "synonyms": ["bluszcze"],
       "image": "zdjecia/kwiaty-drzewa/f668bbe52a75.webp",
       "credit": {
         "author": "kallerna",
@@ -511,9 +422,7 @@
     },
     {
       "answer": "paproć",
-      "synonyms": [
-        "paprocie"
-      ],
+      "synonyms": ["paprocie"],
       "image": "zdjecia/kwiaty-drzewa/707b24834c9e.webp",
       "credit": {
         "author": "No machine-readable author provided. MPF assumed (based on copyright claims).",
@@ -524,9 +433,7 @@
     },
     {
       "answer": "mech",
-      "synonyms": [
-        "mchy"
-      ],
+      "synonyms": ["mchy"],
       "image": "zdjecia/kwiaty-drzewa/ed1f6a7f0fe8.webp",
       "credit": {
         "author": "Knowledge and philosophy",
@@ -537,9 +444,7 @@
     },
     {
       "answer": "trawa",
-      "synonyms": [
-        "trawy"
-      ],
+      "synonyms": ["trawy"],
       "image": "zdjecia/kwiaty-drzewa/1e09d4febfac.webp",
       "credit": {
         "author": "No machine-readable author provided. Majorica assumed (based on copyright claims).",
@@ -550,9 +455,7 @@
     },
     {
       "answer": "pokrzywa",
-      "synonyms": [
-        "pokrzywy"
-      ],
+      "synonyms": ["pokrzywy"],
       "image": "zdjecia/kwiaty-drzewa/59552cfc54e0.webp",
       "credit": {
         "author": "autor nieznany",
@@ -563,9 +466,7 @@
     },
     {
       "answer": "bambus",
-      "synonyms": [
-        "bambusy"
-      ],
+      "synonyms": ["bambusy"],
       "image": "zdjecia/kwiaty-drzewa/bd56f0e7873b.webp",
       "credit": {
         "author": "High Contrast",
@@ -576,9 +477,7 @@
     },
     {
       "answer": "dąb",
-      "synonyms": [
-        "dęby"
-      ],
+      "synonyms": ["dęby"],
       "image": "zdjecia/kwiaty-drzewa/7d1411efb0ca.webp",
       "credit": {
         "author": "François GOGLINS",
@@ -589,9 +488,7 @@
     },
     {
       "answer": "brzoza",
-      "synonyms": [
-        "brzozy"
-      ],
+      "synonyms": ["brzozy"],
       "image": "zdjecia/kwiaty-drzewa/f4a3961be345.webp",
       "credit": {
         "author": "Willow",
@@ -602,9 +499,7 @@
     },
     {
       "answer": "sosna",
-      "synonyms": [
-        "sosny"
-      ],
+      "synonyms": ["sosny"],
       "image": "zdjecia/kwiaty-drzewa/1101de783b3b.webp",
       "credit": {
         "author": "Crusier",
@@ -615,9 +510,7 @@
     },
     {
       "answer": "świerk",
-      "synonyms": [
-        "świerki"
-      ],
+      "synonyms": ["świerki"],
       "image": "zdjecia/kwiaty-drzewa/6e6785261a41.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -628,10 +521,7 @@
     },
     {
       "answer": "wierzba",
-      "synonyms": [
-        "wierzby",
-        "wierzba płacząca"
-      ],
+      "synonyms": ["wierzby", "wierzba płacząca"],
       "image": "zdjecia/kwiaty-drzewa/400477cef076.webp",
       "credit": {
         "author": "Willow",
@@ -642,11 +532,7 @@
     },
     {
       "answer": "kasztanowiec",
-      "synonyms": [
-        "kasztanowce",
-        "kasztan",
-        "kasztany"
-      ],
+      "synonyms": ["kasztanowce", "kasztan", "kasztany"],
       "image": "zdjecia/kwiaty-drzewa/d647b215327e.webp",
       "credit": {
         "author": "Andrey Butko",
@@ -657,9 +543,7 @@
     },
     {
       "answer": "klon",
-      "synonyms": [
-        "klony"
-      ],
+      "synonyms": ["klony"],
       "image": "zdjecia/kwiaty-drzewa/fe35f909c5f3.webp",
       "credit": {
         "author": "Willow",
@@ -670,9 +554,7 @@
     },
     {
       "answer": "lipa",
-      "synonyms": [
-        "lipy"
-      ],
+      "synonyms": ["lipy"],
       "image": "zdjecia/kwiaty-drzewa/f6ad4c59304d.webp",
       "credit": {
         "author": "Daderot",
@@ -683,9 +565,7 @@
     },
     {
       "answer": "topola",
-      "synonyms": [
-        "topole"
-      ],
+      "synonyms": ["topole"],
       "image": "zdjecia/kwiaty-drzewa/2b8769aba901.webp",
       "credit": {
         "author": "Rasbak",
@@ -696,9 +576,7 @@
     },
     {
       "answer": "palma",
-      "synonyms": [
-        "palmy"
-      ],
+      "synonyms": ["palmy"],
       "image": "zdjecia/kwiaty-drzewa/189adaecd36c.webp",
       "credit": {
         "author": "Pavelsteidl",
@@ -709,9 +587,7 @@
     },
     {
       "answer": "baobab",
-      "synonyms": [
-        "baobaby"
-      ],
+      "synonyms": ["baobaby"],
       "image": "zdjecia/kwiaty-drzewa/ae5bcb024fe6.webp",
       "credit": {
         "author": "Bernard Gagnon",
@@ -722,9 +598,7 @@
     },
     {
       "answer": "jarzębina",
-      "synonyms": [
-        "jarząb"
-      ],
+      "synonyms": ["jarząb"],
       "image": "zdjecia/kwiaty-drzewa/ff4046680446.webp",
       "credit": {
         "author": "Giallopolenta",
@@ -735,9 +609,7 @@
     },
     {
       "answer": "żołądź",
-      "synonyms": [
-        "żołędzie"
-      ],
+      "synonyms": ["żołędzie"],
       "image": "zdjecia/kwiaty-drzewa/4cc46f6bb91f.webp",
       "credit": {
         "author": "H. Zell",
@@ -748,9 +620,7 @@
     },
     {
       "answer": "szyszka",
-      "synonyms": [
-        "szyszki"
-      ],
+      "synonyms": ["szyszki"],
       "image": "zdjecia/kwiaty-drzewa/63a5e7f8528f.webp",
       "credit": {
         "author": "Tosycyzkiewicy",
@@ -761,9 +631,7 @@
     },
     {
       "answer": "choinka",
-      "synonyms": [
-        "choinki"
-      ],
+      "synonyms": ["choinki"],
       "image": "zdjecia/kwiaty-drzewa/08a2ee0d7cfc.webp",
       "credit": {
         "author": "William Warby",

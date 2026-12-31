@@ -1,9 +1,14 @@
 {
   "id": "ubrania",
   "name": "Ubrania i dodatki",
+  "shortName": "Ubrania",
   "items": [
     { "answer": "koszula", "synonyms": ["koszule"], "wikipedia": "Shirt" },
-    { "answer": "koszulka", "synonyms": ["koszulki", "podkoszulek", "t-shirt"], "wikipedia": "T-shirt" },
+    {
+      "answer": "koszulka",
+      "synonyms": ["koszulki", "podkoszulek", "t-shirt"],
+      "wikipedia": "T-shirt"
+    },
     { "answer": "sweter", "synonyms": ["swetry"], "wikipedia": "Sweater" },
     { "answer": "bluza", "synonyms": ["bluzy"], "wikipedia": "Hoodie" },
     { "answer": "kurtka", "synonyms": ["kurtki"], "wikipedia": "Jacket" },
@@ -24,12 +29,20 @@
     { "answer": "kilt", "synonyms": ["kilty"], "wikipedia": "Kilt" },
     { "answer": "poncho", "synonyms": [], "wikipedia": "Poncho" },
     { "answer": "ogrodniczki", "synonyms": [], "wikipedia": "Overall" },
-    { "answer": "płaszcz przeciwdeszczowy", "synonyms": ["peleryna", "pelerynka"], "wikipedia": "Raincoat" },
+    {
+      "answer": "płaszcz przeciwdeszczowy",
+      "synonyms": ["peleryna", "pelerynka"],
+      "wikipedia": "Raincoat"
+    },
     { "answer": "skarpetki", "synonyms": ["skarpety", "skarpetka"], "wikipedia": "Sock" },
     { "answer": "rajstopy", "synonyms": [], "wikipedia": "Tights" },
     { "answer": "rękawiczki", "synonyms": ["rękawiczka", "rękawice"], "wikipedia": "Glove" },
     { "answer": "szalik", "synonyms": ["szaliki", "szal"], "wikipedia": "Scarf" },
-    { "answer": "czapka z daszkiem", "synonyms": ["bejsbolówka", "czapka", "czapki"], "wikipedia": "Baseball cap" },
+    {
+      "answer": "czapka z daszkiem",
+      "synonyms": ["bejsbolówka", "czapka", "czapki"],
+      "wikipedia": "Baseball cap"
+    },
     { "answer": "beret", "synonyms": ["berety"], "wikipedia": "Beret" },
     { "answer": "kapelusz", "synonyms": ["kapelusze"], "wikipedia": "Fedora" },
     { "answer": "cylinder", "synonyms": ["cylindry"], "wikipedia": "Top hat" },
@@ -39,8 +52,16 @@
     { "answer": "muszka", "synonyms": ["muszki"], "wikipedia": "Bow tie" },
     { "answer": "pasek", "synonyms": ["paski", "pas"], "wikipedia": "Belt (clothing)" },
     { "answer": "szelki", "synonyms": [], "wikipedia": "Suspenders" },
-    { "answer": "buty sportowe", "synonyms": ["adidasy", "trampki", "buty", "tenisówki"], "wikipedia": "Sneakers" },
-    { "answer": "szpilki", "synonyms": ["obcasy", "buty na obcasie"], "wikipedia": "High-heeled shoe" },
+    {
+      "answer": "buty sportowe",
+      "synonyms": ["adidasy", "trampki", "buty", "tenisówki"],
+      "wikipedia": "Sneakers"
+    },
+    {
+      "answer": "szpilki",
+      "synonyms": ["obcasy", "buty na obcasie"],
+      "wikipedia": "High-heeled shoe"
+    },
     { "answer": "sandały", "synonyms": ["sandał"], "wikipedia": "Sandal" },
     { "answer": "klapki", "synonyms": ["japonki", "klapek"], "wikipedia": "Flip-flops" },
     { "answer": "kalosze", "synonyms": ["gumowce", "gumiaki"], "wikipedia": "Wellington boot" },
@@ -48,16 +69,28 @@
     { "answer": "kapcie", "synonyms": ["pantofle", "kapeć"], "wikipedia": "Slipper" },
     { "answer": "drewniaki", "synonyms": ["chodaki"], "wikipedia": "Clog" },
     { "answer": "okulary", "synonyms": [], "wikipedia": "Glasses" },
-    { "answer": "okulary przeciwsłoneczne", "synonyms": ["przeciwsłoneczne"], "wikipedia": "Sunglasses" },
+    {
+      "answer": "okulary przeciwsłoneczne",
+      "synonyms": ["przeciwsłoneczne"],
+      "wikipedia": "Sunglasses"
+    },
     { "answer": "zegarek", "synonyms": ["zegarki"], "wikipedia": "Watch" },
-    { "answer": "pierścionek", "synonyms": ["pierścionki", "pierścień", "obrączka"], "wikipedia": "Ring (jewellery)" },
+    {
+      "answer": "pierścionek",
+      "synonyms": ["pierścionki", "pierścień", "obrączka"],
+      "wikipedia": "Ring (jewellery)"
+    },
     { "answer": "naszyjnik", "synonyms": ["naszyjniki", "wisiorek"], "wikipedia": "Necklace" },
     { "answer": "kolczyki", "synonyms": ["kolczyk"], "wikipedia": "Earring" },
     { "answer": "bransoletka", "synonyms": ["bransoletki", "bransoleta"], "wikipedia": "Bracelet" },
     { "answer": "korona", "synonyms": ["korony"], "wikipedia": "Crown" },
     { "answer": "torebka", "synonyms": ["torebki", "torba"], "wikipedia": "Handbag" },
     { "answer": "plecak", "synonyms": ["plecaki"], "wikipedia": "Backpack" },
-    { "answer": "parasol", "synonyms": ["parasole", "parasolka", "parasolki"], "wikipedia": "Umbrella" },
+    {
+      "answer": "parasol",
+      "synonyms": ["parasole", "parasolka", "parasolki"],
+      "wikipedia": "Umbrella"
+    },
     { "answer": "portfel", "synonyms": ["portfele"], "wikipedia": "Wallet" }
   ]
 }

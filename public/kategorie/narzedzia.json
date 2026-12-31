@@ -4,10 +4,7 @@
   "items": [
     {
       "answer": "młotek",
-      "synonyms": [
-        "młotki",
-        "młot"
-      ],
+      "synonyms": ["młotki", "młot"],
       "image": "zdjecia/narzedzia/54860007e501.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -18,11 +15,7 @@
     },
     {
       "answer": "śrubokręt",
-      "synonyms": [
-        "śrubokręty",
-        "wkrętak",
-        "wkrętaki"
-      ],
+      "synonyms": ["śrubokręty", "wkrętak", "wkrętaki"],
       "image": "zdjecia/narzedzia/073ed046ba1f.webp",
       "credit": {
         "author": "Jiří Sedláček",
@@ -33,10 +26,7 @@
     },
     {
       "answer": "piła",
-      "synonyms": [
-        "piły",
-        "piłka do drewna"
-      ],
+      "synonyms": ["piły", "piłka do drewna"],
       "image": "zdjecia/narzedzia/caa809a66c88.webp",
       "credit": {
         "author": "No machine-readable author provided. Mnemosine assumed (based on copyright claims).",
@@ -47,10 +37,7 @@
     },
     {
       "answer": "kombinerki",
-      "synonyms": [
-        "szczypce",
-        "obcęgi"
-      ],
+      "synonyms": ["szczypce", "obcęgi"],
       "image": "zdjecia/narzedzia/054f711c9e60.webp",
       "credit": {
         "author": "Ricce",
@@ -61,10 +48,7 @@
     },
     {
       "answer": "klucz",
-      "synonyms": [
-        "klucze",
-        "klucz płaski"
-      ],
+      "synonyms": ["klucze", "klucz płaski"],
       "image": "zdjecia/narzedzia/07e862604e99.webp",
       "credit": {
         "author": "Dieses Bild ist von Gert Wrigge & Ilja Gerhardt im November 2003 aufgenommen worden. Es steht unter der GNU FDL & ist frei verfügbar.",
@@ -75,9 +59,7 @@
     },
     {
       "answer": "wiertarka",
-      "synonyms": [
-        "wiertarki"
-      ],
+      "synonyms": ["wiertarki"],
       "image": "zdjecia/narzedzia/36a2213fcb01.webp",
       "credit": {
         "author": "FDominec",
@@ -88,11 +70,7 @@
     },
     {
       "answer": "siekiera",
-      "synonyms": [
-        "siekiery",
-        "topór",
-        "topory"
-      ],
+      "synonyms": ["siekiery", "topór", "topory"],
       "image": "zdjecia/narzedzia/23c144035a92.webp",
       "credit": {
         "author": "Rama",
@@ -103,11 +81,7 @@
     },
     {
       "answer": "łopata",
-      "synonyms": [
-        "łopaty",
-        "szpadel",
-        "szpadle"
-      ],
+      "synonyms": ["łopaty", "szpadel", "szpadle"],
       "image": "zdjecia/narzedzia/f030a49e061f.webp",
       "credit": {
         "author": "Tiesse",
@@ -129,9 +103,7 @@
     },
     {
       "answer": "motyka",
-      "synonyms": [
-        "motyki"
-      ],
+      "synonyms": ["motyki"],
       "image": "zdjecia/narzedzia/42464b06154a.webp",
       "credit": {
         "author": "Dinkum",
@@ -153,9 +125,7 @@
     },
     {
       "answer": "kosa",
-      "synonyms": [
-        "kosy"
-      ],
+      "synonyms": ["kosy"],
       "image": "zdjecia/narzedzia/e45386cef415.webp",
       "credit": {
         "author": "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist/USDA/Lance Cheung",
@@ -166,9 +136,7 @@
     },
     {
       "answer": "sierp",
-      "synonyms": [
-        "sierpy"
-      ],
+      "synonyms": ["sierpy"],
       "image": "zdjecia/narzedzia/d7f025ac44f4.webp",
       "credit": {
         "author": "Juan R. Lascorz",
@@ -179,9 +147,7 @@
     },
     {
       "answer": "taczka",
-      "synonyms": [
-        "taczki"
-      ],
+      "synonyms": ["taczki"],
       "image": "zdjecia/narzedzia/3b0336098c3f.webp",
       "credit": {
         "author": "User:MarkusHagenlocher",
@@ -192,9 +158,7 @@
     },
     {
       "answer": "drabina",
-      "synonyms": [
-        "drabiny"
-      ],
+      "synonyms": ["drabiny"],
       "image": "zdjecia/narzedzia/002134b22a61.webp",
       "credit": {
         "author": "Zipacna1",
@@ -205,9 +169,7 @@
     },
     {
       "answer": "poziomica",
-      "synonyms": [
-        "poziomice"
-      ],
+      "synonyms": ["poziomice"],
       "image": "zdjecia/narzedzia/d967696e9b34.webp",
       "credit": {
         "author": "Dmitry Makeev",
@@ -218,11 +180,7 @@
     },
     {
       "answer": "miarka",
-      "synonyms": [
-        "miarki",
-        "miara",
-        "metrówka"
-      ],
+      "synonyms": ["miarki", "miara", "metrówka"],
       "image": "zdjecia/narzedzia/88377b350afc.webp",
       "credit": {
         "author": "Klein Tools",
@@ -233,9 +191,7 @@
     },
     {
       "answer": "suwmiarka",
-      "synonyms": [
-        "suwmiarki"
-      ],
+      "synonyms": ["suwmiarki"],
       "image": "zdjecia/narzedzia/b81cf85f5755.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -246,9 +202,7 @@
     },
     {
       "answer": "linijka",
-      "synonyms": [
-        "linijki"
-      ],
+      "synonyms": ["linijki"],
       "image": "zdjecia/narzedzia/eca5f728b2b5.webp",
       "credit": {
         "author": "Geof",
@@ -259,9 +213,7 @@
     },
     {
       "answer": "nożyczki",
-      "synonyms": [
-        "nożyce"
-      ],
+      "synonyms": ["nożyce"],
       "image": "zdjecia/narzedzia/37b98707bc27.webp",
       "credit": {
         "author": "Crisco 1492",
@@ -272,9 +224,7 @@
     },
     {
       "answer": "nóż",
-      "synonyms": [
-        "noże"
-      ],
+      "synonyms": ["noże"],
       "image": "zdjecia/narzedzia/3e40c50f80cd.webp",
       "credit": {
         "author": "Carter Cutlery",
@@ -285,9 +235,7 @@
     },
     {
       "answer": "dłuto",
-      "synonyms": [
-        "dłuta"
-      ],
+      "synonyms": ["dłuta"],
       "image": "zdjecia/narzedzia/d11bee945644.webp",
       "credit": {
         "author": "Fishdecoy at English Wikipedia",
@@ -298,9 +246,7 @@
     },
     {
       "answer": "pilnik",
-      "synonyms": [
-        "pilniki"
-      ],
+      "synonyms": ["pilniki"],
       "image": "zdjecia/narzedzia/bf39d95950bc.webp",
       "credit": {
         "author": "Luke Milburn",
@@ -311,11 +257,7 @@
     },
     {
       "answer": "strug",
-      "synonyms": [
-        "strugi",
-        "hebel",
-        "heble"
-      ],
+      "synonyms": ["strugi", "hebel", "heble"],
       "image": "zdjecia/narzedzia/02f8c6559ae4.webp",
       "credit": {
         "author": "Jameslwoodward",
@@ -326,9 +268,7 @@
     },
     {
       "answer": "imadło",
-      "synonyms": [
-        "imadła"
-      ],
+      "synonyms": ["imadła"],
       "image": "zdjecia/narzedzia/c1ed9e541b0e.webp",
       "credit": {
         "author": "Dmitry Makeev",
@@ -339,9 +279,7 @@
     },
     {
       "answer": "łom",
-      "synonyms": [
-        "łomy"
-      ],
+      "synonyms": ["łomy"],
       "image": "zdjecia/narzedzia/2e3136bb6f27.webp",
       "credit": {
         "author": "15RCH",
@@ -352,9 +290,7 @@
     },
     {
       "answer": "pędzel",
-      "synonyms": [
-        "pędzle"
-      ],
+      "synonyms": ["pędzle"],
       "image": "zdjecia/narzedzia/db3280b67d1b.webp",
       "credit": {
         "author": "Hans Bernhard ( Schnobby )",
@@ -365,10 +301,7 @@
     },
     {
       "answer": "wałek malarski",
-      "synonyms": [
-        "wałek",
-        "wałki"
-      ],
+      "synonyms": ["wałek", "wałki"],
       "image": "zdjecia/narzedzia/ae59a604e67f.webp",
       "credit": {
         "author": "M. Prinz",
@@ -379,9 +312,7 @@
     },
     {
       "answer": "kielnia",
-      "synonyms": [
-        "kielnie"
-      ],
+      "synonyms": ["kielnie"],
       "image": "zdjecia/narzedzia/b35a63e8fe2b.webp",
       "credit": {
         "author": "Mielon",
@@ -392,9 +323,7 @@
     },
     {
       "answer": "gwóźdź",
-      "synonyms": [
-        "gwoździe"
-      ],
+      "synonyms": ["gwoździe"],
       "image": "zdjecia/narzedzia/197e2863b65b.webp",
       "credit": {
         "author": "Gelpgim22 (Sergio Panei Pitrau)",
@@ -405,11 +334,7 @@
     },
     {
       "answer": "śruba",
-      "synonyms": [
-        "śruby",
-        "wkręt",
-        "wkręty"
-      ],
+      "synonyms": ["śruby", "wkręt", "wkręty"],
       "image": "zdjecia/narzedzia/ad766bb0395d.webp",
       "credit": {
         "author": "Mynameisnatmo",
@@ -420,9 +345,7 @@
     },
     {
       "answer": "nakrętka",
-      "synonyms": [
-        "nakrętki"
-      ],
+      "synonyms": ["nakrętki"],
       "image": "zdjecia/narzedzia/aa03c6418757.webp",
       "credit": {
         "author": "Plbcr",
@@ -433,9 +356,7 @@
     },
     {
       "answer": "zszywacz",
-      "synonyms": [
-        "zszywacze"
-      ],
+      "synonyms": ["zszywacze"],
       "image": "zdjecia/narzedzia/bbca663cc69c.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -446,9 +367,7 @@
     },
     {
       "answer": "lutownica",
-      "synonyms": [
-        "lutownice"
-      ],
+      "synonyms": ["lutownice"],
       "image": "zdjecia/narzedzia/0ad19d454f16.webp",
       "credit": {
         "author": "Soldering_iron_and_accessories.jpg : oomlout derivative work: Bomazi",
@@ -459,9 +378,7 @@
     },
     {
       "answer": "szlifierka",
-      "synonyms": [
-        "szlifierki"
-      ],
+      "synonyms": ["szlifierki"],
       "image": "zdjecia/narzedzia/31142232c8d0.webp",
       "credit": {
         "author": "autor nieznany",
@@ -483,9 +400,7 @@
     },
     {
       "answer": "sekator",
-      "synonyms": [
-        "sekatory"
-      ],
+      "synonyms": ["sekatory"],
       "image": "zdjecia/narzedzia/fa0ecfa65068.webp",
       "credit": {
         "author": "KoS",
@@ -496,9 +411,7 @@
     },
     {
       "answer": "konewka",
-      "synonyms": [
-        "konewki"
-      ],
+      "synonyms": ["konewki"],
       "image": "zdjecia/narzedzia/8d22108294d4.webp",
       "credit": {
         "author": "Diego Delso",
@@ -509,9 +422,7 @@
     },
     {
       "answer": "kilof",
-      "synonyms": [
-        "kilofy"
-      ],
+      "synonyms": ["kilofy"],
       "image": "zdjecia/narzedzia/700cab7bdf2e.webp",
       "credit": {
         "author": "Hyena~commonswiki",
@@ -522,10 +433,7 @@
     },
     {
       "answer": "lupa",
-      "synonyms": [
-        "lupy",
-        "szkło powiększające"
-      ],
+      "synonyms": ["lupy", "szkło powiększające"],
       "image": "zdjecia/narzedzia/04add91cb3cc.webp",
       "credit": {
         "author": "Tomomarusan",
@@ -536,9 +444,7 @@
     },
     {
       "answer": "latarka",
-      "synonyms": [
-        "latarki"
-      ],
+      "synonyms": ["latarki"],
       "image": "zdjecia/narzedzia/a0729a235bfa.webp",
       "credit": {
         "author": "Brownse10",
@@ -549,9 +455,7 @@
     },
     {
       "answer": "kompas",
-      "synonyms": [
-        "kompasy"
-      ],
+      "synonyms": ["kompasy"],
       "image": "zdjecia/narzedzia/92c22b1dee7a.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -562,9 +466,7 @@
     },
     {
       "answer": "kłódka",
-      "synonyms": [
-        "kłódki"
-      ],
+      "synonyms": ["kłódki"],
       "image": "zdjecia/narzedzia/a3cc1631c323.webp",
       "credit": {
         "author": "Ardfern",
@@ -575,9 +477,7 @@
     },
     {
       "answer": "łańcuch",
-      "synonyms": [
-        "łańcuchy"
-      ],
+      "synonyms": ["łańcuchy"],
       "image": "zdjecia/narzedzia/ada6d3a0e61c.webp",
       "credit": {
         "author": "Ralf Roletschek",
@@ -588,10 +488,7 @@
     },
     {
       "answer": "lina",
-      "synonyms": [
-        "liny",
-        "sznur"
-      ],
+      "synonyms": ["liny", "sznur"],
       "image": "zdjecia/narzedzia/e16ebf52691e.webp",
       "credit": {
         "author": "Ji-Elle",
@@ -602,9 +499,7 @@
     },
     {
       "answer": "igła",
-      "synonyms": [
-        "igły"
-      ],
+      "synonyms": ["igły"],
       "image": "zdjecia/narzedzia/8e1c29244d98.webp",
       "credit": {
         "author": "Didier Descouens",
@@ -615,9 +510,7 @@
     },
     {
       "answer": "naparstek",
-      "synonyms": [
-        "naparstki"
-      ],
+      "synonyms": ["naparstki"],
       "image": "zdjecia/narzedzia/5f64b8f75e63.webp",
       "credit": {
         "author": "FelixReimann",
@@ -628,9 +521,7 @@
     },
     {
       "answer": "maszyna do szycia",
-      "synonyms": [
-        "maszyny do szycia"
-      ],
+      "synonyms": ["maszyny do szycia"],
       "image": "zdjecia/narzedzia/d0fdfcb1087c.webp",
       "credit": {
         "author": "Alorin",
@@ -641,9 +532,7 @@
     },
     {
       "answer": "kowadło",
-      "synonyms": [
-        "kowadła"
-      ],
+      "synonyms": ["kowadła"],
       "image": "zdjecia/narzedzia/9ac9044b5089.webp",
       "credit": {
         "author": "Zureks",
@@ -654,9 +543,7 @@
     },
     {
       "answer": "scyzoryk",
-      "synonyms": [
-        "scyzoryki"
-      ],
+      "synonyms": ["scyzoryki"],
       "image": "zdjecia/narzedzia/4f1866fb4b04.webp",
       "credit": {
         "author": "Jonas Bergsten",
@@ -667,9 +554,7 @@
     },
     {
       "answer": "wiadro",
-      "synonyms": [
-        "wiadra"
-      ],
+      "synonyms": ["wiadra"],
       "image": "zdjecia/narzedzia/c2422e3e7922.webp",
       "credit": {
         "author": "Jon Pallbo (Jon.Pallbo@gmail.com)",
@@ -680,9 +565,7 @@
     },
     {
       "answer": "miotła",
-      "synonyms": [
-        "miotły"
-      ],
+      "synonyms": ["miotły"],
       "image": "zdjecia/narzedzia/9a963b18794f.webp",
       "credit": {
         "author": "Szlomo Lejb",
@@ -693,9 +576,7 @@
     },
     {
       "answer": "lejek",
-      "synonyms": [
-        "lejki"
-      ],
+      "synonyms": ["lejki"],
       "image": "zdjecia/narzedzia/255e95260761.webp",
       "credit": {
         "author": "Donovan Govan.",
@@ -706,9 +587,7 @@
     },
     {
       "answer": "kask",
-      "synonyms": [
-        "kaski"
-      ],
+      "synonyms": ["kaski"],
       "image": "zdjecia/narzedzia/1792915cf48b.webp",
       "credit": {
         "author": "CEphoto, Uwe Aranas",
@@ -719,9 +598,7 @@
     },
     {
       "answer": "kosiarka",
-      "synonyms": [
-        "kosiarki"
-      ],
+      "synonyms": ["kosiarki"],
       "image": "zdjecia/narzedzia/2838a909acdd.webp",
       "credit": {
         "author": "Stehfun",

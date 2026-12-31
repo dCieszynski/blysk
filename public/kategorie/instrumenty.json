@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "gitara",
-      "synonyms": [
-        "gitary"
-      ],
+      "synonyms": ["gitary"],
       "image": "zdjecia/instrumenty/35ee5ac94c95.webp",
       "credit": {
         "author": "Martin Möller",
@@ -17,11 +15,7 @@
     },
     {
       "answer": "fortepian",
-      "synonyms": [
-        "fortepiany",
-        "pianino",
-        "pianina"
-      ],
+      "synonyms": ["fortepiany", "pianino", "pianina"],
       "image": "zdjecia/instrumenty/26465e7e8097.webp",
       "credit": {
         "author": "Gryffindor",
@@ -43,9 +37,7 @@
     },
     {
       "answer": "kontrabas",
-      "synonyms": [
-        "kontrabasy"
-      ],
+      "synonyms": ["kontrabasy"],
       "image": "zdjecia/instrumenty/dbe0a80a3052.webp",
       "credit": {
         "author": "User:AndrewKepert",
@@ -56,9 +48,7 @@
     },
     {
       "answer": "harfa",
-      "synonyms": [
-        "harfy"
-      ],
+      "synonyms": ["harfy"],
       "image": "zdjecia/instrumenty/7fafb0d3eae5.webp",
       "credit": {
         "author": "Fred Ernst",
@@ -91,9 +81,7 @@
     },
     {
       "answer": "mandolina",
-      "synonyms": [
-        "mandoliny"
-      ],
+      "synonyms": ["mandoliny"],
       "image": "zdjecia/instrumenty/22f0ac8939e5.webp",
       "credit": {
         "author": "No machine-readable author provided. Arent assumed (based on copyright claims).",
@@ -104,9 +92,7 @@
     },
     {
       "answer": "lutnia",
-      "synonyms": [
-        "lutnie"
-      ],
+      "synonyms": ["lutnie"],
       "image": "zdjecia/instrumenty/07448cffcfe2.webp",
       "credit": {
         "author": "Daderot",
@@ -117,9 +103,7 @@
     },
     {
       "answer": "bałałajka",
-      "synonyms": [
-        "bałałajki"
-      ],
+      "synonyms": ["bałałajki"],
       "image": "zdjecia/instrumenty/e005b22db74c.webp",
       "credit": {
         "author": "Arent",
@@ -130,10 +114,7 @@
     },
     {
       "answer": "flet",
-      "synonyms": [
-        "flety",
-        "flet poprzeczny"
-      ],
+      "synonyms": ["flety", "flet poprzeczny"],
       "image": "zdjecia/instrumenty/f46dc4cdf3fb.webp",
       "credit": {
         "author": "Petar Milošević",
@@ -144,9 +125,7 @@
     },
     {
       "answer": "klarnet",
-      "synonyms": [
-        "klarnety"
-      ],
+      "synonyms": ["klarnety"],
       "image": "zdjecia/instrumenty/44655afcd569.webp",
       "credit": {
         "author": "Yamaha Corporation; collage User:Gisbert K",
@@ -157,9 +136,7 @@
     },
     {
       "answer": "obój",
-      "synonyms": [
-        "oboje"
-      ],
+      "synonyms": ["oboje"],
       "image": "zdjecia/instrumenty/f8e42ac18e72.webp",
       "credit": {
         "author": "Gebrüder Mönnig, Markneukirchen",
@@ -170,9 +147,7 @@
     },
     {
       "answer": "fagot",
-      "synonyms": [
-        "fagoty"
-      ],
+      "synonyms": ["fagoty"],
       "image": "zdjecia/instrumenty/2c59efc32d03.webp",
       "credit": {
         "author": "mark.drummer",
@@ -183,9 +158,7 @@
     },
     {
       "answer": "saksofon",
-      "synonyms": [
-        "saksofony"
-      ],
+      "synonyms": ["saksofony"],
       "image": "zdjecia/instrumenty/69a2f68d08c6.webp",
       "credit": {
         "author": "Sally V",
@@ -196,9 +169,7 @@
     },
     {
       "answer": "trąbka",
-      "synonyms": [
-        "trąbki"
-      ],
+      "synonyms": ["trąbki"],
       "image": "zdjecia/instrumenty/16ddaa2a23d4.webp",
       "credit": {
         "author": "Yamaha Corporation",
@@ -209,9 +180,7 @@
     },
     {
       "answer": "puzon",
-      "synonyms": [
-        "puzony"
-      ],
+      "synonyms": ["puzony"],
       "image": "zdjecia/instrumenty/a38b6b8a017a.webp",
       "credit": {
         "author": "Yamaha Corporation",
@@ -222,10 +191,7 @@
     },
     {
       "answer": "waltornia",
-      "synonyms": [
-        "waltornie",
-        "róg"
-      ],
+      "synonyms": ["waltornie", "róg"],
       "image": "zdjecia/instrumenty/1af93a760950.webp",
       "credit": {
         "author": "Berndt Meyer",
@@ -236,10 +202,7 @@
     },
     {
       "answer": "akordeon",
-      "synonyms": [
-        "akordeony",
-        "harmonia"
-      ],
+      "synonyms": ["akordeony", "harmonia"],
       "image": "zdjecia/instrumenty/513516238188.webp",
       "credit": {
         "author": "Zygmusc",
@@ -250,11 +213,7 @@
     },
     {
       "answer": "harmonijka ustna",
-      "synonyms": [
-        "harmonijka",
-        "organki",
-        "harmonijki"
-      ],
+      "synonyms": ["harmonijka", "organki", "harmonijki"],
       "image": "zdjecia/instrumenty/dab6b0bf8f27.webp",
       "credit": {
         "author": "George Leung",
@@ -265,9 +224,7 @@
     },
     {
       "answer": "organy",
-      "synonyms": [
-        "organy kościelne"
-      ],
+      "synonyms": ["organy kościelne"],
       "image": "zdjecia/instrumenty/95ba54b10269.webp",
       "credit": {
         "author": "Manuel Greim",
@@ -278,9 +235,7 @@
     },
     {
       "answer": "perkusja",
-      "synonyms": [
-        "perkusje"
-      ],
+      "synonyms": ["perkusje"],
       "image": "zdjecia/instrumenty/0eaa6a4e23a2.webp",
       "credit": {
         "author": "Stephan Czuratis ( Jazz-face )",
@@ -291,10 +246,7 @@
     },
     {
       "answer": "bęben",
-      "synonyms": [
-        "bębny",
-        "bębenek"
-      ],
+      "synonyms": ["bębny", "bębenek"],
       "image": "zdjecia/instrumenty/07df33362fac.webp",
       "credit": {
         "author": "EBENEZER ESDRAS",
@@ -305,9 +257,7 @@
     },
     {
       "answer": "werbel",
-      "synonyms": [
-        "werble"
-      ],
+      "synonyms": ["werble"],
       "image": "zdjecia/instrumenty/1b178726ab0f.webp",
       "credit": {
         "author": "http://muzyczny.pl",
@@ -318,9 +268,7 @@
     },
     {
       "answer": "kongi",
-      "synonyms": [
-        "konga"
-      ],
+      "synonyms": ["konga"],
       "image": "zdjecia/instrumenty/8e498f7dcf5e.webp",
       "credit": {
         "author": "Stephan Czuratis ( Jazz-face at de.wikipedia",
@@ -331,9 +279,7 @@
     },
     {
       "answer": "bongosy",
-      "synonyms": [
-        "bongo"
-      ],
+      "synonyms": ["bongo"],
       "image": "zdjecia/instrumenty/31e4d571bec4.webp",
       "credit": {
         "author": "Take A Look In The Mirror",
@@ -344,9 +290,7 @@
     },
     {
       "answer": "djembe",
-      "synonyms": [
-        "dżembe"
-      ],
+      "synonyms": ["dżembe"],
       "image": "zdjecia/instrumenty/2f8a72cc8b64.webp",
       "credit": {
         "author": "Jacopo Prisco",
@@ -357,10 +301,7 @@
     },
     {
       "answer": "tamburyn",
-      "synonyms": [
-        "tamburyny",
-        "tamburyno"
-      ],
+      "synonyms": ["tamburyny", "tamburyno"],
       "image": "zdjecia/instrumenty/ca8074abb068.webp",
       "credit": {
         "author": "Alno",
@@ -371,9 +312,7 @@
     },
     {
       "answer": "trójkąt",
-      "synonyms": [
-        "trójkąty"
-      ],
+      "synonyms": ["trójkąty"],
       "image": "zdjecia/instrumenty/bfa127bbf327.webp",
       "credit": {
         "author": "Anonymous Unknown author",
@@ -384,10 +323,7 @@
     },
     {
       "answer": "talerze",
-      "synonyms": [
-        "talerz",
-        "czynele"
-      ],
+      "synonyms": ["talerz", "czynele"],
       "image": "zdjecia/instrumenty/833a2b5b662a.webp",
       "credit": {
         "author": "Stephan Czuratis ( Jazz-face )",
@@ -398,9 +334,7 @@
     },
     {
       "answer": "kastaniety",
-      "synonyms": [
-        "kastaniet"
-      ],
+      "synonyms": ["kastaniet"],
       "image": "zdjecia/instrumenty/82d98c0098e8.webp",
       "credit": {
         "author": "Alexdevil at Italian Wikipedia",
@@ -411,9 +345,7 @@
     },
     {
       "answer": "ksylofon",
-      "synonyms": [
-        "ksylofony"
-      ],
+      "synonyms": ["ksylofony"],
       "image": "zdjecia/instrumenty/1a7fbd72646f.webp",
       "credit": {
         "author": "Roumpf",
@@ -424,11 +356,7 @@
     },
     {
       "answer": "dzwon",
-      "synonyms": [
-        "dzwony",
-        "dzwonek",
-        "dzwonki"
-      ],
+      "synonyms": ["dzwony", "dzwonek", "dzwonki"],
       "image": "zdjecia/instrumenty/9917d8e17b62.webp",
       "credit": {
         "author": "Vpe",
@@ -439,9 +367,7 @@
     },
     {
       "answer": "gong",
-      "synonyms": [
-        "gongi"
-      ],
+      "synonyms": ["gongi"],
       "image": "zdjecia/instrumenty/8a3f669fe6ec.webp",
       "credit": {
         "author": "Eric Bajart",
@@ -452,10 +378,7 @@
     },
     {
       "answer": "dudy",
-      "synonyms": [
-        "kobza",
-        "gajdy"
-      ],
+      "synonyms": ["kobza", "gajdy"],
       "image": "zdjecia/instrumenty/ed7bf74d650d.webp",
       "credit": {
         "author": "Hendrick Ter Brugghen",
@@ -466,9 +389,7 @@
     },
     {
       "answer": "fletnia pana",
-      "synonyms": [
-        "fletnia"
-      ],
+      "synonyms": ["fletnia"],
       "image": "zdjecia/instrumenty/17e18fc83a3b.webp",
       "credit": {
         "author": "Phyrexian",
@@ -479,9 +400,7 @@
     },
     {
       "answer": "okaryna",
-      "synonyms": [
-        "okaryny"
-      ],
+      "synonyms": ["okaryny"],
       "image": "zdjecia/instrumenty/a99abf1a3e89.webp",
       "credit": {
         "author": "Matěj Baťha",
@@ -492,9 +411,7 @@
     },
     {
       "answer": "drumla",
-      "synonyms": [
-        "drumle"
-      ],
+      "synonyms": ["drumle"],
       "image": "zdjecia/instrumenty/74bc40fd5709.webp",
       "credit": {
         "author": "autor nieznany",
@@ -505,10 +422,7 @@
     },
     {
       "answer": "syntezator",
-      "synonyms": [
-        "syntezatory",
-        "keyboard"
-      ],
+      "synonyms": ["syntezatory", "keyboard"],
       "image": "zdjecia/instrumenty/a88d12cccacb.webp",
       "credit": {
         "author": "glacial23",
@@ -519,9 +433,7 @@
     },
     {
       "answer": "klawesyn",
-      "synonyms": [
-        "klawesyny"
-      ],
+      "synonyms": ["klawesyny"],
       "image": "zdjecia/instrumenty/a77b14ae1a43.webp",
       "credit": {
         "author": "Gérard Janot",
@@ -532,9 +444,7 @@
     },
     {
       "answer": "sitar",
-      "synonyms": [
-        "sitary"
-      ],
+      "synonyms": ["sitary"],
       "image": "zdjecia/instrumenty/23c9ba0f92f4.webp",
       "credit": {
         "author": "Sathyadeep",
@@ -545,9 +455,7 @@
     },
     {
       "answer": "kotły",
-      "synonyms": [
-        "kocioł"
-      ],
+      "synonyms": ["kocioł"],
       "image": "zdjecia/instrumenty/9582dcf19059.webp",
       "credit": {
         "author": "Jorge Royan",
@@ -558,9 +466,7 @@
     },
     {
       "answer": "lira korbowa",
-      "synonyms": [
-        "lira"
-      ],
+      "synonyms": ["lira"],
       "image": "zdjecia/instrumenty/4312c07c9590.webp",
       "credit": {
         "author": "Didier Descouens",
@@ -582,9 +488,7 @@
     },
     {
       "answer": "melodyka",
-      "synonyms": [
-        "melodyki"
-      ],
+      "synonyms": ["melodyki"],
       "image": "zdjecia/instrumenty/131694e82534.webp",
       "credit": {
         "author": "autor nieznany",
@@ -595,9 +499,7 @@
     },
     {
       "answer": "gwizdek",
-      "synonyms": [
-        "gwizdki"
-      ],
+      "synonyms": ["gwizdki"],
       "image": "zdjecia/instrumenty/c7fb50b2dfec.webp",
       "credit": {
         "author": "Zephyris at English Wikipedia",
@@ -630,9 +532,7 @@
     },
     {
       "answer": "kalimba",
-      "synonyms": [
-        "kalimby"
-      ],
+      "synonyms": ["kalimby"],
       "image": "zdjecia/instrumenty/1687e46eb603.webp",
       "credit": {
         "author": "autor nieznany",

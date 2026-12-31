@@ -4,11 +4,7 @@
   "items": [
     {
       "answer": "pies",
-      "synonyms": [
-        "piesek",
-        "psy",
-        "pieski"
-      ],
+      "synonyms": ["piesek", "psy", "pieski"],
       "image": "zdjecia/zwierzeta/cf0eda38b3e8.webp",
       "credit": {
         "author": "Crkuberan",
@@ -19,11 +15,7 @@
     },
     {
       "answer": "kot",
-      "synonyms": [
-        "kotek",
-        "koty",
-        "kotki"
-      ],
+      "synonyms": ["kotek", "koty", "kotki"],
       "image": "zdjecia/zwierzeta/8d932aca7cc6.webp",
       "credit": {
         "author": "Karin Langner-Bahmann , upload von Martin Bahmann",
@@ -34,11 +26,7 @@
     },
     {
       "answer": "koń",
-      "synonyms": [
-        "konik",
-        "konie",
-        "koniki"
-      ],
+      "synonyms": ["konik", "konie", "koniki"],
       "image": "zdjecia/zwierzeta/d743c68065c5.webp",
       "credit": {
         "author": "No machine-readable author provided. Pbicalho assumed (based on copyright claims).",
@@ -49,9 +37,7 @@
     },
     {
       "answer": "krowa",
-      "synonyms": [
-        "krowy"
-      ],
+      "synonyms": ["krowy"],
       "image": "zdjecia/zwierzeta/72d201637c20.webp",
       "credit": {
         "author": "Keith Weller/USDA",
@@ -62,13 +48,7 @@
     },
     {
       "answer": "świnia",
-      "synonyms": [
-        "świnka",
-        "prosiak",
-        "świnie",
-        "świnki",
-        "prosiaki"
-      ],
+      "synonyms": ["świnka", "prosiak", "świnie", "świnki", "prosiaki"],
       "image": "zdjecia/zwierzeta/14fac0a2f7e0.webp",
       "credit": {
         "author": "Steven Lek",
@@ -79,13 +59,7 @@
     },
     {
       "answer": "owca",
-      "synonyms": [
-        "owieczka",
-        "baran",
-        "owce",
-        "owieczki",
-        "barany"
-      ],
+      "synonyms": ["owieczka", "baran", "owce", "owieczki", "barany"],
       "image": "zdjecia/zwierzeta/41dea39f5ea3.webp",
       "credit": {
         "author": "Keith Weller",
@@ -96,11 +70,7 @@
     },
     {
       "answer": "koza",
-      "synonyms": [
-        "kózka",
-        "kozy",
-        "kózki"
-      ],
+      "synonyms": ["kózka", "kozy", "kózki"],
       "image": "zdjecia/zwierzeta/6b1175a51735.webp",
       "credit": {
         "author": "Kuebi = Armin Kübelbeck",
@@ -111,13 +81,7 @@
     },
     {
       "answer": "kura",
-      "synonyms": [
-        "kogut",
-        "kurczak",
-        "kury",
-        "koguty",
-        "kurczaki"
-      ],
+      "synonyms": ["kogut", "kurczak", "kury", "koguty", "kurczaki"],
       "image": "zdjecia/zwierzeta/3dbe2f6865b5.webp",
       "credit": {
         "author": "Svklimkin",
@@ -128,9 +92,7 @@
     },
     {
       "answer": "kaczka",
-      "synonyms": [
-        "kaczki"
-      ],
+      "synonyms": ["kaczki"],
       "image": "zdjecia/zwierzeta/09adb31a2f42.webp",
       "credit": {
         "author": "Calibas (edit by Aqwis )",
@@ -141,11 +103,7 @@
     },
     {
       "answer": "gęś",
-      "synonyms": [
-        "gąska",
-        "gęsi",
-        "gąski"
-      ],
+      "synonyms": ["gąska", "gęsi", "gąski"],
       "image": "zdjecia/zwierzeta/839079cc9e05.webp",
       "credit": {
         "author": "Dietmar Rabich",
@@ -156,9 +114,7 @@
     },
     {
       "answer": "indyk",
-      "synonyms": [
-        "indyki"
-      ],
+      "synonyms": ["indyki"],
       "image": "zdjecia/zwierzeta/699b9df7f247.webp",
       "credit": {
         "author": "Frank Schulenburg",
@@ -169,11 +125,7 @@
     },
     {
       "answer": "królik",
-      "synonyms": [
-        "króliczek",
-        "króliki",
-        "króliczki"
-      ],
+      "synonyms": ["króliczek", "króliki", "króliczki"],
       "image": "zdjecia/zwierzeta/3173f74e951a.webp",
       "credit": {
         "author": "JJ Harrison",
@@ -184,11 +136,7 @@
     },
     {
       "answer": "osioł",
-      "synonyms": [
-        "osiołek",
-        "osły",
-        "osiołki"
-      ],
+      "synonyms": ["osiołek", "osły", "osiołki"],
       "image": "zdjecia/zwierzeta/b6a2187b456d.webp",
       "credit": {
         "author": "Amada44",
@@ -199,9 +147,7 @@
     },
     {
       "answer": "lew",
-      "synonyms": [
-        "lwy"
-      ],
+      "synonyms": ["lwy"],
       "image": "zdjecia/zwierzeta/f60ad596a6f4.webp",
       "credit": {
         "author": "Ankit Gita from Mumbai, Maharashtra, India, India",
@@ -212,9 +158,7 @@
     },
     {
       "answer": "tygrys",
-      "synonyms": [
-        "tygrysy"
-      ],
+      "synonyms": ["tygrysy"],
       "image": "zdjecia/zwierzeta/32c98fe227d5.webp",
       "credit": {
         "author": "Charles J. Sharp",
@@ -225,9 +169,7 @@
     },
     {
       "answer": "słoń",
-      "synonyms": [
-        "słonie"
-      ],
+      "synonyms": ["słonie"],
       "image": "zdjecia/zwierzeta/59d030141231.webp",
       "credit": {
         "author": "The author is nickandmel2006 on flickr",
@@ -238,9 +180,7 @@
     },
     {
       "answer": "żyrafa",
-      "synonyms": [
-        "żyrafy"
-      ],
+      "synonyms": ["żyrafy"],
       "image": "zdjecia/zwierzeta/fdad9c70127f.webp",
       "credit": {
         "author": "John Walker",
@@ -251,9 +191,7 @@
     },
     {
       "answer": "zebra",
-      "synonyms": [
-        "zebry"
-      ],
+      "synonyms": ["zebry"],
       "image": "zdjecia/zwierzeta/bb8373d80ac9.webp",
       "credit": {
         "author": "Flickr user Rui Ornelas",
@@ -264,9 +202,7 @@
     },
     {
       "answer": "nosorożec",
-      "synonyms": [
-        "nosorożce"
-      ],
+      "synonyms": ["nosorożce"],
       "image": "zdjecia/zwierzeta/98164edfa8e1.webp",
       "credit": {
         "author": "Komencanto , modified by ArtMechanic",
@@ -277,10 +213,7 @@
     },
     {
       "answer": "hipopotam",
-      "synonyms": [
-        "hipcio",
-        "hipopotamy"
-      ],
+      "synonyms": ["hipcio", "hipopotamy"],
       "image": "zdjecia/zwierzeta/8ffc0042e7cc.webp",
       "credit": {
         "author": "Muhammad Mahdi Karim",
@@ -291,11 +224,7 @@
     },
     {
       "answer": "krokodyl",
-      "synonyms": [
-        "aligator",
-        "krokodyle",
-        "aligatory"
-      ],
+      "synonyms": ["aligator", "krokodyle", "aligatory"],
       "image": "zdjecia/zwierzeta/313658b1246e.webp",
       "credit": {
         "author": "Marco Schmidt",
@@ -306,9 +235,7 @@
     },
     {
       "answer": "żółw",
-      "synonyms": [
-        "żółwie"
-      ],
+      "synonyms": ["żółwie"],
       "image": "zdjecia/zwierzeta/93f6a02fe4fc.webp",
       "credit": {
         "author": "Brocken Inaglory",
@@ -319,11 +246,7 @@
     },
     {
       "answer": "wąż",
-      "synonyms": [
-        "żmija",
-        "węże",
-        "żmije"
-      ],
+      "synonyms": ["żmija", "węże", "żmije"],
       "image": "zdjecia/zwierzeta/94edfc1e730c.webp",
       "credit": {
         "author": "Rushenb",
@@ -334,11 +257,7 @@
     },
     {
       "answer": "żaba",
-      "synonyms": [
-        "żabka",
-        "żaby",
-        "żabki"
-      ],
+      "synonyms": ["żabka", "żaby", "żabki"],
       "image": "zdjecia/zwierzeta/9003a738efbd.webp",
       "credit": {
         "author": "Richard Bartz , Munich aka Makro Freak Image:MFB.jpg",
@@ -349,11 +268,7 @@
     },
     {
       "answer": "lis",
-      "synonyms": [
-        "lisek",
-        "lisy",
-        "liski"
-      ],
+      "synonyms": ["lisek", "lisy", "liski"],
       "image": "zdjecia/zwierzeta/36fd7ee18592.webp",
       "credit": {
         "author": "Joanne Redwood",
@@ -364,9 +279,7 @@
     },
     {
       "answer": "wilk",
-      "synonyms": [
-        "wilki"
-      ],
+      "synonyms": ["wilki"],
       "image": "zdjecia/zwierzeta/aeb992185dde.webp",
       "credit": {
         "author": "User:Mas3cf",
@@ -377,11 +290,7 @@
     },
     {
       "answer": "niedźwiedź",
-      "synonyms": [
-        "miś",
-        "niedźwiedzie",
-        "misie"
-      ],
+      "synonyms": ["miś", "niedźwiedzie", "misie"],
       "image": "zdjecia/zwierzeta/f05fd3190133.webp",
       "credit": {
         "author": "Robert F. Tobler",
@@ -392,9 +301,7 @@
     },
     {
       "answer": "wiewiórka",
-      "synonyms": [
-        "wiewiórki"
-      ],
+      "synonyms": ["wiewiórki"],
       "image": "zdjecia/zwierzeta/f8115f5f3f30.webp",
       "credit": {
         "author": "Mareckr Marek Rykiel",
@@ -405,11 +312,7 @@
     },
     {
       "answer": "jeż",
-      "synonyms": [
-        "jeżyk",
-        "jeże",
-        "jeżyki"
-      ],
+      "synonyms": ["jeżyk", "jeże", "jeżyki"],
       "image": "zdjecia/zwierzeta/a1698e393e5a.webp",
       "credit": {
         "author": "Michael Gäbler",
@@ -420,10 +323,7 @@
     },
     {
       "answer": "zając",
-      "synonyms": [
-        "zajączek",
-        "zające"
-      ],
+      "synonyms": ["zajączek", "zające"],
       "image": "zdjecia/zwierzeta/8ef041b18c5e.webp",
       "credit": {
         "author": "caroline legg",
@@ -434,11 +334,7 @@
     },
     {
       "answer": "sarna",
-      "synonyms": [
-        "sarenka",
-        "sarny",
-        "sarenki"
-      ],
+      "synonyms": ["sarenka", "sarny", "sarenki"],
       "image": "zdjecia/zwierzeta/3ace0001d3e3.webp",
       "credit": {
         "author": "Sylvouille at French Wikipedia",
@@ -449,9 +345,7 @@
     },
     {
       "answer": "jeleń",
-      "synonyms": [
-        "jelenie"
-      ],
+      "synonyms": ["jelenie"],
       "image": "zdjecia/zwierzeta/b6892d746ae9.webp",
       "credit": {
         "author": "Giles Laurent",
@@ -462,9 +356,7 @@
     },
     {
       "answer": "łoś",
-      "synonyms": [
-        "łosie"
-      ],
+      "synonyms": ["łosie"],
       "image": "zdjecia/zwierzeta/8a86e8c9af2f.webp",
       "credit": {
         "author": "Paxson Woelber",
@@ -475,9 +367,7 @@
     },
     {
       "answer": "dzik",
-      "synonyms": [
-        "dziki"
-      ],
+      "synonyms": ["dziki"],
       "image": "zdjecia/zwierzeta/646ada52d5e7.webp",
       "credit": {
         "author": "Valentin Panzirsch",
@@ -488,9 +378,7 @@
     },
     {
       "answer": "bóbr",
-      "synonyms": [
-        "bobry"
-      ],
+      "synonyms": ["bobry"],
       "image": "zdjecia/zwierzeta/a09e5fdff2a9.webp",
       "credit": {
         "author": "Dion Art",
@@ -501,9 +389,7 @@
     },
     {
       "answer": "borsuk",
-      "synonyms": [
-        "borsuki"
-      ],
+      "synonyms": ["borsuki"],
       "image": "zdjecia/zwierzeta/b15ca915193f.webp",
       "credit": {
         "author": "Charles J. Sharp",
@@ -514,9 +400,7 @@
     },
     {
       "answer": "nietoperz",
-      "synonyms": [
-        "nietoperze"
-      ],
+      "synonyms": ["nietoperze"],
       "image": "zdjecia/zwierzeta/a1f9d1f7f24b.webp",
       "credit": {
         "author": "U.S. Fish and Wildlife Service Headquarters",
@@ -527,11 +411,7 @@
     },
     {
       "answer": "mysz",
-      "synonyms": [
-        "myszka",
-        "myszy",
-        "myszki"
-      ],
+      "synonyms": ["myszka", "myszy", "myszki"],
       "image": "zdjecia/zwierzeta/b0619e2373ee.webp",
       "credit": {
         "author": "George Shuklin ( talk )",
@@ -542,9 +422,7 @@
     },
     {
       "answer": "szczur",
-      "synonyms": [
-        "szczury"
-      ],
+      "synonyms": ["szczury"],
       "image": "zdjecia/zwierzeta/f84699914554.webp",
       "credit": {
         "author": "Michael Palmer",
@@ -555,9 +433,7 @@
     },
     {
       "answer": "chomik",
-      "synonyms": [
-        "chomiki"
-      ],
+      "synonyms": ["chomiki"],
       "image": "zdjecia/zwierzeta/af0428428ac3.webp",
       "credit": {
         "author": "Tortinoo",
@@ -568,11 +444,7 @@
     },
     {
       "answer": "szympans",
-      "synonyms": [
-        "małpa",
-        "szympansy",
-        "małpy"
-      ],
+      "synonyms": ["małpa", "szympansy", "małpy"],
       "image": "zdjecia/zwierzeta/a77123110471.webp",
       "credit": {
         "author": "Hans Hillewaert",
@@ -583,9 +455,7 @@
     },
     {
       "answer": "goryl",
-      "synonyms": [
-        "goryle"
-      ],
+      "synonyms": ["goryle"],
       "image": "zdjecia/zwierzeta/9c85f7541ae7.webp",
       "credit": {
         "author": "Thurundir",
@@ -596,9 +466,7 @@
     },
     {
       "answer": "koala",
-      "synonyms": [
-        "koale"
-      ],
+      "synonyms": ["koale"],
       "image": "zdjecia/zwierzeta/1fba28bd6c3e.webp",
       "credit": {
         "author": "Diliff",
@@ -609,10 +477,7 @@
     },
     {
       "answer": "panda",
-      "synonyms": [
-        "panda wielka",
-        "pandy"
-      ],
+      "synonyms": ["panda wielka", "pandy"],
       "image": "zdjecia/zwierzeta/128a3ea21e7b.webp",
       "credit": {
         "author": "江戸村のとくぞう",
@@ -623,9 +488,7 @@
     },
     {
       "answer": "wielbłąd",
-      "synonyms": [
-        "wielbłądy"
-      ],
+      "synonyms": ["wielbłądy"],
       "image": "zdjecia/zwierzeta/77469fb76828.webp",
       "credit": {
         "author": "Bjørn Christian Tørrissen",
@@ -636,9 +499,7 @@
     },
     {
       "answer": "lama",
-      "synonyms": [
-        "lamy"
-      ],
+      "synonyms": ["lamy"],
       "image": "zdjecia/zwierzeta/d7e77f924d13.webp",
       "credit": {
         "author": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
@@ -649,9 +510,7 @@
     },
     {
       "answer": "delfin",
-      "synonyms": [
-        "delfiny"
-      ],
+      "synonyms": ["delfiny"],
       "image": "zdjecia/zwierzeta/7aeb72d81c85.webp",
       "credit": {
         "author": "NASA",
@@ -662,9 +521,7 @@
     },
     {
       "answer": "foka",
-      "synonyms": [
-        "foki"
-      ],
+      "synonyms": ["foki"],
       "image": "zdjecia/zwierzeta/aa63a825a574.webp",
       "credit": {
         "author": "Mateusz Włodarczyk",
@@ -675,9 +532,7 @@
     },
     {
       "answer": "pingwin",
-      "synonyms": [
-        "pingwiny"
-      ],
+      "synonyms": ["pingwiny"],
       "image": "zdjecia/zwierzeta/a9a03eac1e1b.webp",
       "credit": {
         "author": "Dbush",
@@ -688,11 +543,7 @@
     },
     {
       "answer": "sowa",
-      "synonyms": [
-        "puchacz",
-        "sowy",
-        "puchacze"
-      ],
+      "synonyms": ["puchacz", "sowy", "puchacze"],
       "image": "zdjecia/zwierzeta/8f025b7d11fa.webp",
       "credit": {
         "author": "Kamil. Corrections: Piotr_J",
@@ -703,11 +554,7 @@
     },
     {
       "answer": "orzeł",
-      "synonyms": [
-        "bielik",
-        "orły",
-        "bieliki"
-      ],
+      "synonyms": ["bielik", "orły", "bieliki"],
       "image": "zdjecia/zwierzeta/5e233cac83c4.webp",
       "credit": {
         "author": "Bengt Nyman from Vaxholm, Sweden",
@@ -718,9 +565,7 @@
     },
     {
       "answer": "bocian",
-      "synonyms": [
-        "bociany"
-      ],
+      "synonyms": ["bociany"],
       "image": "zdjecia/zwierzeta/8c08836f465f.webp",
       "credit": {
         "author": "Charles J. Sharp",
@@ -731,9 +576,7 @@
     },
     {
       "answer": "łabędź",
-      "synonyms": [
-        "łabędzie"
-      ],
+      "synonyms": ["łabędzie"],
       "image": "zdjecia/zwierzeta/284c884eba9b.webp",
       "credit": {
         "author": "Geni",
@@ -744,9 +587,7 @@
     },
     {
       "answer": "paw",
-      "synonyms": [
-        "pawie"
-      ],
+      "synonyms": ["pawie"],
       "image": "zdjecia/zwierzeta/900f0326bf24.webp",
       "credit": {
         "author": "BlessPL",
@@ -757,11 +598,7 @@
     },
     {
       "answer": "papuga",
-      "synonyms": [
-        "ara",
-        "papugi",
-        "ary"
-      ],
+      "synonyms": ["ara", "papugi", "ary"],
       "image": "zdjecia/zwierzeta/8e2fda227b4b.webp",
       "credit": {
         "author": "Dr. Thomas Liptak",
@@ -772,9 +609,7 @@
     },
     {
       "answer": "flaming",
-      "synonyms": [
-        "flamingi"
-      ],
+      "synonyms": ["flamingi"],
       "image": "zdjecia/zwierzeta/5c8ab76bde93.webp",
       "credit": {
         "author": "Yathin S Krishnappa",
@@ -785,9 +620,7 @@
     },
     {
       "answer": "struś",
-      "synonyms": [
-        "strusie"
-      ],
+      "synonyms": ["strusie"],
       "image": "zdjecia/zwierzeta/45aca3444d64.webp",
       "credit": {
         "author": "Knowledge and philosophy",
@@ -798,11 +631,7 @@
     },
     {
       "answer": "motyl",
-      "synonyms": [
-        "motylek",
-        "motyle",
-        "motylki"
-      ],
+      "synonyms": ["motylek", "motyle", "motylki"],
       "image": "zdjecia/zwierzeta/9c79fb769dc5.webp",
       "credit": {
         "author": "Korall",
@@ -813,11 +642,7 @@
     },
     {
       "answer": "pszczoła",
-      "synonyms": [
-        "pszczółka",
-        "pszczoły",
-        "pszczółki"
-      ],
+      "synonyms": ["pszczółka", "pszczoły", "pszczółki"],
       "image": "zdjecia/zwierzeta/5cff33cf4d46.webp",
       "credit": {
         "author": "Richard Bartz, Munich Makro Freak & Beemaster Hubert Seibring, Munich which gave me advice and a protection suite ;) My dog caught 6 bee-stings on the nose, i caught 4.",
@@ -828,9 +653,7 @@
     },
     {
       "answer": "biedronka",
-      "synonyms": [
-        "biedronki"
-      ],
+      "synonyms": ["biedronki"],
       "image": "zdjecia/zwierzeta/14f7c3c10d1e.webp",
       "credit": {
         "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
@@ -841,9 +664,7 @@
     },
     {
       "answer": "ślimak",
-      "synonyms": [
-        "ślimaki"
-      ],
+      "synonyms": ["ślimaki"],
       "image": "zdjecia/zwierzeta/8ef9259e6fbf.webp",
       "credit": {
         "author": "Waugsberg",
@@ -854,9 +675,7 @@
     },
     {
       "answer": "pająk",
-      "synonyms": [
-        "pająki"
-      ],
+      "synonyms": ["pająki"],
       "image": "zdjecia/zwierzeta/c057e3d697e3.webp",
       "credit": {
         "author": "Didier Descouens",
@@ -867,9 +686,7 @@
     },
     {
       "answer": "ośmiornica",
-      "synonyms": [
-        "ośmiornice"
-      ],
+      "synonyms": ["ośmiornice"],
       "image": "zdjecia/zwierzeta/16a5106a5530.webp",
       "credit": {
         "author": "albert kok",
@@ -880,9 +697,7 @@
     },
     {
       "answer": "rekin",
-      "synonyms": [
-        "rekiny"
-      ],
+      "synonyms": ["rekiny"],
       "image": "zdjecia/zwierzeta/a00c5e8f7447.webp",
       "credit": {
         "author": "Elias Levy",

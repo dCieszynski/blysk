@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "jabłko",
-      "synonyms": [
-        "jabłka"
-      ],
+      "synonyms": ["jabłka"],
       "image": "zdjecia/owoce-warzywa/3a877fea795b.webp",
       "credit": {
         "author": "Abhijit Tembhekar from Mumbai, India",
@@ -17,9 +15,7 @@
     },
     {
       "answer": "banan",
-      "synonyms": [
-        "banany"
-      ],
+      "synonyms": ["banany"],
       "image": "zdjecia/owoce-warzywa/4ae487942ef4.webp",
       "credit": {
         "author": "Krzysztof Golik",
@@ -30,9 +26,7 @@
     },
     {
       "answer": "truskawka",
-      "synonyms": [
-        "truskawki"
-      ],
+      "synonyms": ["truskawki"],
       "image": "zdjecia/owoce-warzywa/df03dd15799c.webp",
       "credit": {
         "author": "Rick888chen",
@@ -43,9 +37,7 @@
     },
     {
       "answer": "winogrona",
-      "synonyms": [
-        "winogrono"
-      ],
+      "synonyms": ["winogrono"],
       "image": "zdjecia/owoce-warzywa/1d3c3d716ef0.webp",
       "credit": {
         "author": "Frank Schulenburg",
@@ -56,9 +48,7 @@
     },
     {
       "answer": "arbuz",
-      "synonyms": [
-        "arbuzy"
-      ],
+      "synonyms": ["arbuzy"],
       "image": "zdjecia/owoce-warzywa/be81639079cf.webp",
       "credit": {
         "author": "Len Worthington",
@@ -69,9 +59,7 @@
     },
     {
       "answer": "ananas",
-      "synonyms": [
-        "ananasy"
-      ],
+      "synonyms": ["ananasy"],
       "image": "zdjecia/owoce-warzywa/4c4a3fb4788e.webp",
       "credit": {
         "author": "MANOJTV at English Wikipedia",
@@ -82,11 +70,7 @@
     },
     {
       "answer": "wiśnie",
-      "synonyms": [
-        "wiśnia",
-        "czereśnie",
-        "czereśnia"
-      ],
+      "synonyms": ["wiśnia", "czereśnie", "czereśnia"],
       "image": "zdjecia/owoce-warzywa/7abcc97e670c.webp",
       "credit": {
         "author": "Peggy Greb, USDA ARS",
@@ -97,9 +81,7 @@
     },
     {
       "answer": "brzoskwinia",
-      "synonyms": [
-        "brzoskwinie"
-      ],
+      "synonyms": ["brzoskwinie"],
       "image": "zdjecia/owoce-warzywa/950a6d8da060.webp",
       "credit": {
         "author": "autor nieznany",
@@ -110,9 +92,7 @@
     },
     {
       "answer": "cytryna",
-      "synonyms": [
-        "cytryny"
-      ],
+      "synonyms": ["cytryny"],
       "image": "zdjecia/owoce-warzywa/edfc5bcccd11.webp",
       "credit": {
         "author": "Elena Chochkova",
@@ -123,11 +103,7 @@
     },
     {
       "answer": "pomarańcza",
-      "synonyms": [
-        "pomarańcze",
-        "mandarynka",
-        "mandarynki"
-      ],
+      "synonyms": ["pomarańcze", "mandarynka", "mandarynki"],
       "image": "zdjecia/owoce-warzywa/49a768133d87.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -149,9 +125,7 @@
     },
     {
       "answer": "gruszka",
-      "synonyms": [
-        "gruszki"
-      ],
+      "synonyms": ["gruszki"],
       "image": "zdjecia/owoce-warzywa/3b4d64d7a56b.webp",
       "credit": {
         "author": "autor nieznany",
@@ -162,9 +136,7 @@
     },
     {
       "answer": "śliwka",
-      "synonyms": [
-        "śliwki"
-      ],
+      "synonyms": ["śliwki"],
       "image": "zdjecia/owoce-warzywa/9dedd7df6e0b.webp",
       "credit": {
         "author": "Stanislas PERRIN",
@@ -175,9 +147,7 @@
     },
     {
       "answer": "malina",
-      "synonyms": [
-        "maliny"
-      ],
+      "synonyms": ["maliny"],
       "image": "zdjecia/owoce-warzywa/ebbdf9093db9.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -188,11 +158,7 @@
     },
     {
       "answer": "borówka",
-      "synonyms": [
-        "borówki",
-        "jagody",
-        "jagoda"
-      ],
+      "synonyms": ["borówki", "jagody", "jagoda"],
       "image": "zdjecia/owoce-warzywa/26c09757186d.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -214,9 +180,7 @@
     },
     {
       "answer": "granat",
-      "synonyms": [
-        "granaty"
-      ],
+      "synonyms": ["granaty"],
       "image": "zdjecia/owoce-warzywa/d86b07e8f900.webp",
       "credit": {
         "author": "Augustus Binu : flickr",
@@ -227,10 +191,7 @@
     },
     {
       "answer": "kokos",
-      "synonyms": [
-        "kokosowy",
-        "kokosy"
-      ],
+      "synonyms": ["kokosowy", "kokosy"],
       "image": "zdjecia/owoce-warzywa/35e43d1d244e.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -252,9 +213,7 @@
     },
     {
       "answer": "pomidor",
-      "synonyms": [
-        "pomidory"
-      ],
+      "synonyms": ["pomidory"],
       "image": "zdjecia/owoce-warzywa/fb0ce174b191.webp",
       "credit": {
         "author": "User:Luigi Chiesa",
@@ -265,12 +224,7 @@
     },
     {
       "answer": "ziemniak",
-      "synonyms": [
-        "ziemniaki",
-        "kartofel",
-        "kartofle",
-        "pyra"
-      ],
+      "synonyms": ["ziemniaki", "kartofel", "kartofle", "pyra"],
       "image": "zdjecia/owoce-warzywa/dcb80a09ae31.webp",
       "credit": {
         "author": "Scott Bauer, USDA ARS",
@@ -281,11 +235,7 @@
     },
     {
       "answer": "bakłażan",
-      "synonyms": [
-        "oberżyna",
-        "bakłażany",
-        "oberżyny"
-      ],
+      "synonyms": ["oberżyna", "bakłażany", "oberżyny"],
       "image": "zdjecia/owoce-warzywa/785b6583e7b3.webp",
       "credit": {
         "author": "Joydeep",
@@ -296,9 +246,7 @@
     },
     {
       "answer": "ogórek",
-      "synonyms": [
-        "ogórki"
-      ],
+      "synonyms": ["ogórki"],
       "image": "zdjecia/owoce-warzywa/ed99de9d4736.webp",
       "credit": {
         "author": "Bff",
@@ -309,10 +257,7 @@
     },
     {
       "answer": "kukurydza",
-      "synonyms": [
-        "kukurydze",
-        "kolba"
-      ],
+      "synonyms": ["kukurydze", "kolba"],
       "image": "zdjecia/owoce-warzywa/1df03b8d55a2.webp",
       "credit": {
         "author": "4028mdk09",
@@ -323,9 +268,7 @@
     },
     {
       "answer": "kalafior",
-      "synonyms": [
-        "kalafiory"
-      ],
+      "synonyms": ["kalafiory"],
       "image": "zdjecia/owoce-warzywa/4ad231dad760.webp",
       "credit": {
         "author": "Coyau",
@@ -336,9 +279,7 @@
     },
     {
       "answer": "kapusta",
-      "synonyms": [
-        "kapusty"
-      ],
+      "synonyms": ["kapusty"],
       "image": "zdjecia/owoce-warzywa/63c95c2cfbab.webp",
       "credit": {
         "author": "Frank Vincentz",
@@ -349,9 +290,7 @@
     },
     {
       "answer": "papryka",
-      "synonyms": [
-        "papryki"
-      ],
+      "synonyms": ["papryki"],
       "image": "zdjecia/owoce-warzywa/5b82262c0235.webp",
       "credit": {
         "author": "Nikodem Nijaki",
@@ -362,9 +301,7 @@
     },
     {
       "answer": "cebula",
-      "synonyms": [
-        "cebule"
-      ],
+      "synonyms": ["cebule"],
       "image": "zdjecia/owoce-warzywa/5ad9a10a926b.webp",
       "credit": {
         "author": "Stephen Ausmus, USDA ARS",
@@ -375,9 +312,7 @@
     },
     {
       "answer": "czosnek",
-      "synonyms": [
-        "czosnki"
-      ],
+      "synonyms": ["czosnki"],
       "image": "zdjecia/owoce-warzywa/17ebbbffaef2.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -388,9 +323,7 @@
     },
     {
       "answer": "dynia",
-      "synonyms": [
-        "dynie"
-      ],
+      "synonyms": ["dynie"],
       "image": "zdjecia/owoce-warzywa/e0efc8032f08.webp",
       "credit": {
         "author": "Juliancolton",
@@ -401,9 +334,7 @@
     },
     {
       "answer": "burak",
-      "synonyms": [
-        "buraki"
-      ],
+      "synonyms": ["buraki"],
       "image": "zdjecia/owoce-warzywa/793eecf3b55f.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -414,9 +345,7 @@
     },
     {
       "answer": "rzodkiewka",
-      "synonyms": [
-        "rzodkiewki"
-      ],
+      "synonyms": ["rzodkiewki"],
       "image": "zdjecia/owoce-warzywa/5bdbe276a560.webp",
       "credit": {
         "author": "GT1976",
@@ -427,9 +356,7 @@
     },
     {
       "answer": "sałata",
-      "synonyms": [
-        "sałaty"
-      ],
+      "synonyms": ["sałaty"],
       "image": "zdjecia/owoce-warzywa/278aff8ddf01.webp",
       "credit": {
         "author": "Rasbak 13:13, 20 May 2007 (UTC)",
@@ -440,9 +367,7 @@
     },
     {
       "answer": "groszek",
-      "synonyms": [
-        "groch"
-      ],
+      "synonyms": ["groch"],
       "image": "zdjecia/owoce-warzywa/83c011a6885b.webp",
       "credit": {
         "author": "Rasbak",
@@ -453,11 +378,7 @@
     },
     {
       "answer": "pieczarka",
-      "synonyms": [
-        "pieczarki",
-        "grzyb",
-        "grzyby"
-      ],
+      "synonyms": ["pieczarki", "grzyb", "grzyby"],
       "image": "zdjecia/owoce-warzywa/68d8342b6e49.webp",
       "credit": {
         "author": "Мыць Денис",
@@ -468,9 +389,7 @@
     },
     {
       "answer": "limonka",
-      "synonyms": [
-        "limonki"
-      ],
+      "synonyms": ["limonki"],
       "image": "zdjecia/owoce-warzywa/b2650e6ac572.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -481,9 +400,7 @@
     },
     {
       "answer": "grejpfrut",
-      "synonyms": [
-        "grejpfruty"
-      ],
+      "synonyms": ["grejpfruty"],
       "image": "zdjecia/owoce-warzywa/b8dcef42fd39.webp",
       "credit": {
         "author": "א (Aleph)",
@@ -494,9 +411,7 @@
     },
     {
       "answer": "morela",
-      "synonyms": [
-        "morele"
-      ],
+      "synonyms": ["morele"],
       "image": "zdjecia/owoce-warzywa/a0a29aeb61bf.webp",
       "credit": {
         "author": "Fir0002",
@@ -507,9 +422,7 @@
     },
     {
       "answer": "figa",
-      "synonyms": [
-        "figi"
-      ],
+      "synonyms": ["figi"],
       "image": "zdjecia/owoce-warzywa/0d5daf06742b.webp",
       "credit": {
         "author": "AxelRohdeElias ; Caricated on commons by: Galloramenu",
@@ -520,9 +433,7 @@
     },
     {
       "answer": "daktyle",
-      "synonyms": [
-        "daktyl"
-      ],
+      "synonyms": ["daktyl"],
       "image": "zdjecia/owoce-warzywa/abfedcad61ec.webp",
       "credit": {
         "author": "Nepenthes",
@@ -533,9 +444,7 @@
     },
     {
       "answer": "jeżyny",
-      "synonyms": [
-        "jeżyna"
-      ],
+      "synonyms": ["jeżyna"],
       "image": "zdjecia/owoce-warzywa/a0d1f7ff1907.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -546,9 +455,7 @@
     },
     {
       "answer": "porzeczki",
-      "synonyms": [
-        "porzeczka"
-      ],
+      "synonyms": ["porzeczka"],
       "image": "zdjecia/owoce-warzywa/59b565a625d1.webp",
       "credit": {
         "author": "Jerzy Opioła",
@@ -559,9 +466,7 @@
     },
     {
       "answer": "agrest",
-      "synonyms": [
-        "agresty"
-      ],
+      "synonyms": ["agresty"],
       "image": "zdjecia/owoce-warzywa/aae7d1399628.webp",
       "credit": {
         "author": "neurovelho",
@@ -572,9 +477,7 @@
     },
     {
       "answer": "żurawina",
-      "synonyms": [
-        "żurawiny"
-      ],
+      "synonyms": ["żurawiny"],
       "image": "zdjecia/owoce-warzywa/0d3fbec12286.webp",
       "credit": {
         "author": "Cjboffoli",
@@ -585,9 +488,7 @@
     },
     {
       "answer": "papaja",
-      "synonyms": [
-        "papaje"
-      ],
+      "synonyms": ["papaje"],
       "image": "zdjecia/owoce-warzywa/a14aa4d2d018.webp",
       "credit": {
         "author": "David Monniaux",
@@ -609,9 +510,7 @@
     },
     {
       "answer": "marakuja",
-      "synonyms": [
-        "marakuje"
-      ],
+      "synonyms": ["marakuje"],
       "image": "zdjecia/owoce-warzywa/b1d46241d16e.webp",
       "credit": {
         "author": "Ivar Leidus",
@@ -622,9 +521,7 @@
     },
     {
       "answer": "melon",
-      "synonyms": [
-        "melony"
-      ],
+      "synonyms": ["melony"],
       "image": "zdjecia/owoce-warzywa/f8881cca7f02.webp",
       "credit": {
         "author": "Atomicbre at English Wikipedia",
@@ -635,9 +532,7 @@
     },
     {
       "answer": "por",
-      "synonyms": [
-        "pory"
-      ],
+      "synonyms": ["pory"],
       "image": "zdjecia/owoce-warzywa/04eef490a2f6.webp",
       "credit": {
         "author": "Amada44",
@@ -648,9 +543,7 @@
     },
     {
       "answer": "seler",
-      "synonyms": [
-        "selery"
-      ],
+      "synonyms": ["selery"],
       "image": "zdjecia/owoce-warzywa/7d264e766f14.webp",
       "credit": {
         "author": "Lombroso",
@@ -661,10 +554,7 @@
     },
     {
       "answer": "pietruszka",
-      "synonyms": [
-        "pietruszki",
-        "natka"
-      ],
+      "synonyms": ["pietruszki", "natka"],
       "image": "zdjecia/owoce-warzywa/f93a36d7af9a.webp",
       "credit": {
         "author": "Yelkrokoyade",
@@ -686,9 +576,7 @@
     },
     {
       "answer": "szparagi",
-      "synonyms": [
-        "szparag"
-      ],
+      "synonyms": ["szparag"],
       "image": "zdjecia/owoce-warzywa/b6af3a0057b7.webp",
       "credit": {
         "author": "AnRo0002",
@@ -699,9 +587,7 @@
     },
     {
       "answer": "cukinia",
-      "synonyms": [
-        "cukinie"
-      ],
+      "synonyms": ["cukinie"],
       "image": "zdjecia/owoce-warzywa/32e2ae69736b.webp",
       "credit": {
         "author": "Silar",
@@ -712,11 +598,7 @@
     },
     {
       "answer": "fasolka szparagowa",
-      "synonyms": [
-        "fasola",
-        "fasolka",
-        "fasolki"
-      ],
+      "synonyms": ["fasola", "fasolka", "fasolki"],
       "image": "zdjecia/owoce-warzywa/f44bd3a60246.webp",
       "credit": {
         "author": "autor nieznany",
@@ -727,9 +609,7 @@
     },
     {
       "answer": "karczoch",
-      "synonyms": [
-        "karczochy"
-      ],
+      "synonyms": ["karczochy"],
       "image": "zdjecia/owoce-warzywa/77d1e1486838.webp",
       "credit": {
         "author": "Nastoshka",
@@ -751,9 +631,7 @@
     },
     {
       "answer": "rabarbar",
-      "synonyms": [
-        "rabarbary"
-      ],
+      "synonyms": ["rabarbary"],
       "image": "zdjecia/owoce-warzywa/98262d57660b.webp",
       "credit": {
         "author": "Dieter Weber ( User:Uellue )",
@@ -764,10 +642,7 @@
     },
     {
       "answer": "batat",
-      "synonyms": [
-        "bataty",
-        "słodki ziemniak"
-      ],
+      "synonyms": ["bataty", "słodki ziemniak"],
       "image": "zdjecia/owoce-warzywa/c2fef141b574.webp",
       "credit": {
         "author": "Llez",
@@ -778,9 +653,7 @@
     },
     {
       "answer": "oliwki",
-      "synonyms": [
-        "oliwka"
-      ],
+      "synonyms": ["oliwka"],
       "image": "zdjecia/owoce-warzywa/2b642e57c502.webp",
       "credit": {
         "author": "INRA DIST from France",
@@ -791,9 +664,7 @@
     },
     {
       "answer": "koper",
-      "synonyms": [
-        "koperek"
-      ],
+      "synonyms": ["koperek"],
       "image": "zdjecia/owoce-warzywa/d69aeb85ab3f.webp",
       "credit": {
         "author": "Tepeyac",
@@ -804,9 +675,7 @@
     },
     {
       "answer": "brukselka",
-      "synonyms": [
-        "brukselki"
-      ],
+      "synonyms": ["brukselki"],
       "image": "zdjecia/owoce-warzywa/6153d8df655d.webp",
       "credit": {
         "author": "Eric Hunt",
@@ -817,9 +686,7 @@
     },
     {
       "answer": "kalarepa",
-      "synonyms": [
-        "kalarepy"
-      ],
+      "synonyms": ["kalarepy"],
       "image": "zdjecia/owoce-warzywa/841f520eb6ef.webp",
       "credit": {
         "author": "Szyx ( ArséniureDeGallium )",
@@ -830,11 +697,7 @@
     },
     {
       "answer": "papryczka chili",
-      "synonyms": [
-        "chili",
-        "papryczki chili",
-        "ostra papryka"
-      ],
+      "synonyms": ["chili", "papryczki chili", "ostra papryka"],
       "image": "zdjecia/owoce-warzywa/d229c74ab91d.webp",
       "credit": {
         "author": "Lotus Head from Johannesburg, Gauteng, South Africa",

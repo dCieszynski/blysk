@@ -1,9 +1,14 @@
 {
   "id": "instrumenty",
   "name": "Instrumenty",
+  "shortName": "Muzyka",
   "items": [
     { "answer": "gitara", "synonyms": ["gitary"], "wikipedia": "Guitar" },
-    { "answer": "fortepian", "synonyms": ["fortepiany", "pianino", "pianina"], "wikipedia": "Piano" },
+    {
+      "answer": "fortepian",
+      "synonyms": ["fortepiany", "pianino", "pianina"],
+      "wikipedia": "Piano"
+    },
     { "answer": "skrzypce", "synonyms": [], "wikipedia": "Violin" },
     { "answer": "wiolonczela", "synonyms": ["wiolonczele"], "wikipedia": "Cello" },
     { "answer": "kontrabas", "synonyms": ["kontrabasy"], "wikipedia": "Double bass" },
@@ -13,7 +18,11 @@
     { "answer": "mandolina", "synonyms": ["mandoliny"], "wikipedia": "Mandolin" },
     { "answer": "lutnia", "synonyms": ["lutnie"], "wikipedia": "Lute" },
     { "answer": "bałałajka", "synonyms": ["bałałajki"], "wikipedia": "Balalaika" },
-    { "answer": "flet", "synonyms": ["flety", "flet poprzeczny"], "wikipedia": "Western concert flute" },
+    {
+      "answer": "flet",
+      "synonyms": ["flety", "flet poprzeczny"],
+      "wikipedia": "Western concert flute"
+    },
     { "answer": "klarnet", "synonyms": ["klarnety"], "wikipedia": "Clarinet" },
     { "answer": "obój", "synonyms": ["oboje"], "wikipedia": "Oboe" },
     { "answer": "fagot", "synonyms": ["fagoty"], "wikipedia": "Bassoon" },
@@ -23,7 +32,11 @@
     { "answer": "tuba", "synonyms": ["tuby"], "wikipedia": "Tuba" },
     { "answer": "waltornia", "synonyms": ["waltornie", "róg"], "wikipedia": "French horn" },
     { "answer": "akordeon", "synonyms": ["akordeony", "harmonia"], "wikipedia": "Accordion" },
-    { "answer": "harmonijka ustna", "synonyms": ["harmonijka", "organki", "harmonijki"], "wikipedia": "Harmonica" },
+    {
+      "answer": "harmonijka ustna",
+      "synonyms": ["harmonijka", "organki", "harmonijki"],
+      "wikipedia": "Harmonica"
+    },
     { "answer": "organy", "synonyms": ["organy kościelne"], "wikipedia": "Pipe organ" },
     { "answer": "perkusja", "synonyms": ["perkusje"], "wikipedia": "Drum kit" },
     { "answer": "bęben", "synonyms": ["bębny", "bębenek"], "wikipedia": "Drum" },

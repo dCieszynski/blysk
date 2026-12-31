@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "wieża eiffla",
-      "synonyms": [
-        "eiffla"
-      ],
+      "synonyms": ["eiffla"],
       "image": "zdjecia/zabytki/4b16b0325d5e.webp",
       "credit": {
         "author": "Benh LIEU SONG",
@@ -28,9 +26,7 @@
     },
     {
       "answer": "katedra notre-dame",
-      "synonyms": [
-        "notre dame"
-      ],
+      "synonyms": ["notre dame"],
       "image": "zdjecia/zabytki/ba68f2db4ba2.webp",
       "credit": {
         "author": "P e z i",
@@ -41,9 +37,7 @@
     },
     {
       "answer": "wersal",
-      "synonyms": [
-        "pałac w wersalu"
-      ],
+      "synonyms": ["pałac w wersalu"],
       "image": "zdjecia/zabytki/9b9bc5bfe895.webp",
       "credit": {
         "author": "ToucanWings",
@@ -76,10 +70,7 @@
     },
     {
       "answer": "krzywa wieża w pizie",
-      "synonyms": [
-        "krzywa wieża",
-        "wieża w pizie"
-      ],
+      "synonyms": ["krzywa wieża", "wieża w pizie"],
       "image": "zdjecia/zabytki/6c5933972e91.webp",
       "credit": {
         "author": "Chabe01",
@@ -90,9 +81,7 @@
     },
     {
       "answer": "fontanna di trevi",
-      "synonyms": [
-        "di trevi"
-      ],
+      "synonyms": ["di trevi"],
       "image": "zdjecia/zabytki/71d295d71ad3.webp",
       "credit": {
         "author": "NikonZ7II",
@@ -114,9 +103,7 @@
     },
     {
       "answer": "bazylika świętego piotra",
-      "synonyms": [
-        "watykan"
-      ],
+      "synonyms": ["watykan"],
       "image": "zdjecia/zabytki/96ec2564771f.webp",
       "credit": {
         "author": "Jebulon",
@@ -160,9 +147,7 @@
     },
     {
       "answer": "zamek windsor",
-      "synonyms": [
-        "windsor"
-      ],
+      "synonyms": ["windsor"],
       "image": "zdjecia/zabytki/e70526d068a6.webp",
       "credit": {
         "author": "Mike McBey",
@@ -173,9 +158,7 @@
     },
     {
       "answer": "pałac buckingham",
-      "synonyms": [
-        "buckingham"
-      ],
+      "synonyms": ["buckingham"],
       "image": "zdjecia/zabytki/02ef9873fd1d.webp",
       "credit": {
         "author": "Diliff",
@@ -197,9 +180,7 @@
     },
     {
       "answer": "zamek neuschwanstein",
-      "synonyms": [
-        "neuschwanstein"
-      ],
+      "synonyms": ["neuschwanstein"],
       "image": "zdjecia/zabytki/4cd99790d565.webp",
       "credit": {
         "author": "Wilfredo Rodríguez (Wilfredor)",
@@ -243,9 +224,7 @@
     },
     {
       "answer": "akropol",
-      "synonyms": [
-        "partenon"
-      ],
+      "synonyms": ["partenon"],
       "image": "zdjecia/zabytki/e74c2b0a4f3f.webp",
       "credit": {
         "author": "Steve Swayne",
@@ -267,9 +246,7 @@
     },
     {
       "answer": "most golden gate",
-      "synonyms": [
-        "golden gate"
-      ],
+      "synonyms": ["golden gate"],
       "image": "zdjecia/zabytki/3540a0dc001f.webp",
       "credit": {
         "author": "Rich Niewiroski Jr.",
@@ -280,9 +257,7 @@
     },
     {
       "answer": "góra rushmore",
-      "synonyms": [
-        "mount rushmore"
-      ],
+      "synonyms": ["mount rushmore"],
       "image": "zdjecia/zabytki/46c25cd6a742.webp",
       "credit": {
         "author": "Thomas Wolf , www.foto-tw.de",
@@ -326,9 +301,7 @@
     },
     {
       "answer": "chichén itzá",
-      "synonyms": [
-        "chichen itza"
-      ],
+      "synonyms": ["chichen itza"],
       "image": "zdjecia/zabytki/47173dd9027d.webp",
       "credit": {
         "author": "Daniel Schwen",
@@ -339,10 +312,7 @@
     },
     {
       "answer": "posągi z wyspy wielkanocnej",
-      "synonyms": [
-        "moai",
-        "wyspa wielkanocna"
-      ],
+      "synonyms": ["moai", "wyspa wielkanocna"],
       "image": "zdjecia/zabytki/c8148bdaf4fd.webp",
       "credit": {
         "author": "Rivi",
@@ -353,11 +323,7 @@
     },
     {
       "answer": "piramidy w gizie",
-      "synonyms": [
-        "piramidy",
-        "piramida cheopsa",
-        "piramida"
-      ],
+      "synonyms": ["piramidy", "piramida cheopsa", "piramida"],
       "image": "zdjecia/zabytki/4d539d687283.webp",
       "credit": {
         "author": "Douwe C. van der Zee",
@@ -390,9 +356,7 @@
     },
     {
       "answer": "tadż mahal",
-      "synonyms": [
-        "taj mahal"
-      ],
+      "synonyms": ["taj mahal"],
       "image": "zdjecia/zabytki/264c2401b4c9.webp",
       "credit": {
         "author": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
@@ -403,10 +367,7 @@
     },
     {
       "answer": "wielki mur chiński",
-      "synonyms": [
-        "mur chiński",
-        "chiński mur"
-      ],
+      "synonyms": ["mur chiński", "chiński mur"],
       "image": "zdjecia/zabytki/945837d6ab09.webp",
       "credit": {
         "author": "Severin.stalder",
@@ -428,9 +389,7 @@
     },
     {
       "answer": "terakotowa armia",
-      "synonyms": [
-        "armia terakotowa"
-      ],
+      "synonyms": ["armia terakotowa"],
       "image": "zdjecia/zabytki/197c927751e2.webp",
       "credit": {
         "author": "xiquinhosilva",
@@ -463,10 +422,7 @@
     },
     {
       "answer": "sobór wasyla błogosławionego",
-      "synonyms": [
-        "cerkiew wasyla błogosławionego",
-        "bazyl"
-      ],
+      "synonyms": ["cerkiew wasyla błogosławionego", "bazyl"],
       "image": "zdjecia/zabytki/e81240770c0e.webp",
       "credit": {
         "author": "A.Savin",
@@ -488,9 +444,7 @@
     },
     {
       "answer": "opera w sydney",
-      "synonyms": [
-        "opera"
-      ],
+      "synonyms": ["opera"],
       "image": "zdjecia/zabytki/a7f0e6d5336b.webp",
       "credit": {
         "author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
@@ -501,9 +455,7 @@
     },
     {
       "answer": "wawel",
-      "synonyms": [
-        "zamek na wawelu"
-      ],
+      "synonyms": ["zamek na wawelu"],
       "image": "zdjecia/zabytki/5d82a9f937da.webp",
       "credit": {
         "author": "Monika Towiańska",
@@ -536,10 +488,7 @@
     },
     {
       "answer": "zamek w malborku",
-      "synonyms": [
-        "malbork",
-        "zamek krzyżacki"
-      ],
+      "synonyms": ["malbork", "zamek krzyżacki"],
       "image": "zdjecia/zabytki/f056d8002de5.webp",
       "credit": {
         "author": "DerHexer ; derivate work: Carschten",
@@ -550,9 +499,7 @@
     },
     {
       "answer": "zamek królewski w warszawie",
-      "synonyms": [
-        "zamek królewski"
-      ],
+      "synonyms": ["zamek królewski"],
       "image": "zdjecia/zabytki/6df65c6b6c51.webp",
       "credit": {
         "author": "Alina Zienowicz Ala z",
@@ -563,9 +510,7 @@
     },
     {
       "answer": "pałac kultury i nauki",
-      "synonyms": [
-        "pałac kultury"
-      ],
+      "synonyms": ["pałac kultury"],
       "image": "zdjecia/zabytki/bda6365eaaaf.webp",
       "credit": {
         "author": "Nnb",
@@ -576,9 +521,7 @@
     },
     {
       "answer": "pałac w wilanowie",
-      "synonyms": [
-        "wilanów"
-      ],
+      "synonyms": ["wilanów"],
       "image": "zdjecia/zabytki/cd8fa63307df.webp",
       "credit": {
         "author": "Chris Olszewski",

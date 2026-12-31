@@ -1,16 +1,25 @@
 {
   "id": "przyroda",
   "name": "Przyroda i pogoda",
+  "shortName": "Przyroda",
   "items": [
     { "answer": "tęcza", "synonyms": ["tęcze"], "wikipedia": "Rainbow" },
-    { "answer": "błyskawica", "synonyms": ["błyskawice", "piorun", "pioruny", "burza"], "wikipedia": "Lightning" },
+    {
+      "answer": "błyskawica",
+      "synonyms": ["błyskawice", "piorun", "pioruny", "burza"],
+      "wikipedia": "Lightning"
+    },
     { "answer": "tornado", "synonyms": ["trąba powietrzna"], "wikipedia": "Tornado" },
     { "answer": "huragan", "synonyms": ["huragany", "cyklon"], "wikipedia": "Tropical cyclone" },
     { "answer": "chmura", "synonyms": ["chmury"], "wikipedia": "Cloud" },
     { "answer": "mgła", "synonyms": ["mgły"], "wikipedia": "Fog" },
     { "answer": "deszcz", "synonyms": [], "wikipedia": "Rain" },
     { "answer": "śnieg", "synonyms": [], "wikipedia": "Snow" },
-    { "answer": "płatek śniegu", "synonyms": ["śnieżynka", "płatki śniegu"], "wikipedia": "Snowflake" },
+    {
+      "answer": "płatek śniegu",
+      "synonyms": ["śnieżynka", "płatki śniegu"],
+      "wikipedia": "Snowflake"
+    },
     { "answer": "grad", "synonyms": ["gradobicie"], "wikipedia": "Hail" },
     { "answer": "szron", "synonyms": ["szadź"], "wikipedia": "Frost" },
     { "answer": "sopel", "synonyms": ["sople", "sopel lodu"], "wikipedia": "Icicle" },
@@ -26,7 +35,11 @@
     { "answer": "gejzer", "synonyms": ["gejzery"], "wikipedia": "Geyser" },
     { "answer": "góry", "synonyms": ["góra", "szczyt"], "wikipedia": "Mountain" },
     { "answer": "jaskinia", "synonyms": ["jaskinie", "grota"], "wikipedia": "Cave" },
-    { "answer": "stalaktyt", "synonyms": ["stalaktyty", "stalagmity", "stalagmit"], "wikipedia": "Stalactite" },
+    {
+      "answer": "stalaktyt",
+      "synonyms": ["stalaktyty", "stalagmity", "stalagmit"],
+      "wikipedia": "Stalactite"
+    },
     { "answer": "kanion", "synonyms": ["kaniony", "wąwóz"], "wikipedia": "Canyon" },
     { "answer": "klif", "synonyms": ["klify"], "wikipedia": "Cliff" },
     { "answer": "wodospad", "synonyms": ["wodospady"], "wikipedia": "Waterfall" },
@@ -36,14 +49,22 @@
     { "answer": "fala", "synonyms": ["fale"], "wikipedia": "Wind wave" },
     { "answer": "plaża", "synonyms": ["plaże"], "wikipedia": "Beach" },
     { "answer": "wyspa", "synonyms": ["wyspy"], "wikipedia": "Island" },
-    { "answer": "rafa koralowa", "synonyms": ["rafa", "koralowiec", "rafy koralowe"], "wikipedia": "Coral reef" },
+    {
+      "answer": "rafa koralowa",
+      "synonyms": ["rafa", "koralowiec", "rafy koralowe"],
+      "wikipedia": "Coral reef"
+    },
     { "answer": "góra lodowa", "synonyms": ["góry lodowe"], "wikipedia": "Iceberg" },
     { "answer": "lodowiec", "synonyms": ["lodowce"], "wikipedia": "Glacier" },
     { "answer": "pustynia", "synonyms": ["pustynie"], "wikipedia": "Desert" },
     { "answer": "wydma", "synonyms": ["wydmy"], "wikipedia": "Dune" },
     { "answer": "oaza", "synonyms": ["oazy"], "wikipedia": "Oasis" },
     { "answer": "las", "synonyms": ["lasy"], "wikipedia": "Forest" },
-    { "answer": "dżungla", "synonyms": ["las tropikalny", "dżungle"], "wikipedia": "Tropical rainforest" },
+    {
+      "answer": "dżungla",
+      "synonyms": ["las tropikalny", "dżungle"],
+      "wikipedia": "Tropical rainforest"
+    },
     { "answer": "bagno", "synonyms": ["bagna", "mokradła"], "wikipedia": "Swamp" },
     { "answer": "łąka", "synonyms": ["łąki"], "wikipedia": "Meadow" },
     { "answer": "sawanna", "synonyms": ["sawanny"], "wikipedia": "Savanna" },
@@ -56,7 +77,11 @@
     { "answer": "bursztyn", "synonyms": ["bursztyny"], "wikipedia": "Amber" },
     { "answer": "kryształ", "synonyms": ["kryształy", "kwarc"], "wikipedia": "Quartz" },
     { "answer": "diament", "synonyms": ["diamenty", "brylant"], "wikipedia": "Diamond" },
-    { "answer": "skamieniałość", "synonyms": ["skamieniałości", "amonit"], "wikipedia": "Ammonoidea" },
+    {
+      "answer": "skamieniałość",
+      "synonyms": ["skamieniałości", "amonit"],
+      "wikipedia": "Ammonoidea"
+    },
     { "answer": "pajęczyna", "synonyms": ["pajęczyny"], "wikipedia": "Spider web" },
     { "answer": "gniazdo", "synonyms": ["gniazda"], "wikipedia": "Bird nest" },
     { "answer": "mrowisko", "synonyms": ["mrowiska", "kopiec"], "wikipedia": "Ant colony" }

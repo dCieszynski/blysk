@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "lodówka",
-      "synonyms": [
-        "lodówki"
-      ],
+      "synonyms": ["lodówki"],
       "image": "zdjecia/kuchnia/411f6867a742.webp",
       "credit": {
         "author": "LGEPR",
@@ -17,9 +15,7 @@
     },
     {
       "answer": "zmywarka",
-      "synonyms": [
-        "zmywarki"
-      ],
+      "synonyms": ["zmywarki"],
       "image": "zdjecia/kuchnia/be5203d0ce14.webp",
       "credit": {
         "author": "The original uploader was Tim Simms at German Wikipedia .",
@@ -30,10 +26,7 @@
     },
     {
       "answer": "piekarnik",
-      "synonyms": [
-        "piekarniki",
-        "piec"
-      ],
+      "synonyms": ["piekarniki", "piec"],
       "image": "zdjecia/kuchnia/5df88cb6f0f2.webp",
       "credit": {
         "author": "Diego Delso",
@@ -44,11 +37,7 @@
     },
     {
       "answer": "kuchenka mikrofalowa",
-      "synonyms": [
-        "mikrofalówka",
-        "mikrofala",
-        "mikrofalówki"
-      ],
+      "synonyms": ["mikrofalówka", "mikrofala", "mikrofalówki"],
       "image": "zdjecia/kuchnia/bbf0a3f79a73.webp",
       "credit": {
         "author": "Mrbeastmodeallday",
@@ -59,11 +48,7 @@
     },
     {
       "answer": "kuchenka gazowa",
-      "synonyms": [
-        "kuchenka",
-        "kuchenki",
-        "płyta gazowa"
-      ],
+      "synonyms": ["kuchenka", "kuchenki", "płyta gazowa"],
       "image": "zdjecia/kuchnia/e54adc11da4d.webp",
       "credit": {
         "author": "Ivan Radic",
@@ -74,9 +59,7 @@
     },
     {
       "answer": "czajnik",
-      "synonyms": [
-        "czajniki"
-      ],
+      "synonyms": ["czajniki"],
       "image": "zdjecia/kuchnia/4d37ee3caa56.webp",
       "credit": {
         "author": "Julo",
@@ -87,11 +70,7 @@
     },
     {
       "answer": "czajniczek",
-      "synonyms": [
-        "czajniczki",
-        "imbryk",
-        "dzbanek do herbaty"
-      ],
+      "synonyms": ["czajniczki", "imbryk", "dzbanek do herbaty"],
       "image": "zdjecia/kuchnia/e4b5c132b4eb.webp",
       "credit": {
         "author": "CARLOS TEIXIDOR CADENAS",
@@ -102,10 +81,7 @@
     },
     {
       "answer": "ekspres do kawy",
-      "synonyms": [
-        "ekspres",
-        "ekspresy"
-      ],
+      "synonyms": ["ekspres", "ekspresy"],
       "image": "zdjecia/kuchnia/2977d22e6934.webp",
       "credit": {
         "author": "Galletta",
@@ -116,9 +92,7 @@
     },
     {
       "answer": "kawiarka",
-      "synonyms": [
-        "kawiarki"
-      ],
+      "synonyms": ["kawiarki"],
       "image": "zdjecia/kuchnia/9b9b1f5beb17.webp",
       "credit": {
         "author": "Coyau",
@@ -129,10 +103,7 @@
     },
     {
       "answer": "toster",
-      "synonyms": [
-        "tostery",
-        "opiekacz"
-      ],
+      "synonyms": ["tostery", "opiekacz"],
       "image": "zdjecia/kuchnia/2ca5cbd6d0ae.webp",
       "credit": {
         "author": "MichalPL",
@@ -143,9 +114,7 @@
     },
     {
       "answer": "gofrownica",
-      "synonyms": [
-        "gofrownice"
-      ],
+      "synonyms": ["gofrownice"],
       "image": "zdjecia/kuchnia/33ff008c66d0.webp",
       "credit": {
         "author": "Benoît Prieur",
@@ -156,9 +125,7 @@
     },
     {
       "answer": "blender",
-      "synonyms": [
-        "blendery"
-      ],
+      "synonyms": ["blendery"],
       "image": "zdjecia/kuchnia/ff1109e6766d.webp",
       "credit": {
         "author": "Raimond Spekking",
@@ -169,9 +136,7 @@
     },
     {
       "answer": "mikser",
-      "synonyms": [
-        "miksery"
-      ],
+      "synonyms": ["miksery"],
       "image": "zdjecia/kuchnia/4dbbd442ca0b.webp",
       "credit": {
         "author": "Donovan Govan.",
@@ -182,9 +147,7 @@
     },
     {
       "answer": "patelnia",
-      "synonyms": [
-        "patelnie"
-      ],
+      "synonyms": ["patelnie"],
       "image": "zdjecia/kuchnia/304ef6ff5fbc.webp",
       "credit": {
         "author": "Michiel1972 at Dutch Wikipedia",
@@ -195,9 +158,7 @@
     },
     {
       "answer": "wok",
-      "synonyms": [
-        "woki"
-      ],
+      "synonyms": ["woki"],
       "image": "zdjecia/kuchnia/622b88d409c6.webp",
       "credit": {
         "author": "The Pocket from Nanjin , China",
@@ -208,9 +169,7 @@
     },
     {
       "answer": "garnek",
-      "synonyms": [
-        "garnki"
-      ],
+      "synonyms": ["garnki"],
       "image": "zdjecia/kuchnia/2d812c9bcd93.webp",
       "credit": {
         "author": "Photograph: Frank C. Müller , Baden-Baden",
@@ -221,9 +180,7 @@
     },
     {
       "answer": "szybkowar",
-      "synonyms": [
-        "szybkowary"
-      ],
+      "synonyms": ["szybkowary"],
       "image": "zdjecia/kuchnia/0711810014b0.webp",
       "credit": {
         "author": "Rama",
@@ -234,9 +191,7 @@
     },
     {
       "answer": "talerz",
-      "synonyms": [
-        "talerze"
-      ],
+      "synonyms": ["talerze"],
       "image": "zdjecia/kuchnia/b5002e131c94.webp",
       "credit": {
         "author": "Egan Snow",
@@ -247,9 +202,7 @@
     },
     {
       "answer": "miska",
-      "synonyms": [
-        "miski"
-      ],
+      "synonyms": ["miski"],
       "image": "zdjecia/kuchnia/8d656d619e64.webp",
       "credit": {
         "author": "Bertramz",
@@ -260,9 +213,7 @@
     },
     {
       "answer": "filiżanka",
-      "synonyms": [
-        "filiżanki"
-      ],
+      "synonyms": ["filiżanki"],
       "image": "zdjecia/kuchnia/137771cd6766.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -273,9 +224,7 @@
     },
     {
       "answer": "kubek",
-      "synonyms": [
-        "kubki"
-      ],
+      "synonyms": ["kubki"],
       "image": "zdjecia/kuchnia/d59aefb43048.webp",
       "credit": {
         "author": "Tamás Mészöly",
@@ -286,10 +235,7 @@
     },
     {
       "answer": "kieliszek",
-      "synonyms": [
-        "kieliszki",
-        "kieliszek do wina"
-      ],
+      "synonyms": ["kieliszki", "kieliszek do wina"],
       "image": "zdjecia/kuchnia/8ac0322312bb.webp",
       "credit": {
         "author": "Davide Restivo from Lenzburg, Aarau, Switzerland",
@@ -300,9 +246,7 @@
     },
     {
       "answer": "kufel",
-      "synonyms": [
-        "kufle"
-      ],
+      "synonyms": ["kufle"],
       "image": "zdjecia/kuchnia/164a9a0042b3.webp",
       "credit": {
         "author": "Jaypee",
@@ -313,10 +257,7 @@
     },
     {
       "answer": "dzbanek",
-      "synonyms": [
-        "dzbanki",
-        "dzban"
-      ],
+      "synonyms": ["dzbanki", "dzban"],
       "image": "zdjecia/kuchnia/e07d5eae9123.webp",
       "credit": {
         "author": "r Goldi64",
@@ -327,9 +268,7 @@
     },
     {
       "answer": "butelka",
-      "synonyms": [
-        "butelki"
-      ],
+      "synonyms": ["butelki"],
       "image": "zdjecia/kuchnia/7f713fd42973.webp",
       "credit": {
         "author": "Aurélien Mole",
@@ -340,9 +279,7 @@
     },
     {
       "answer": "słoik",
-      "synonyms": [
-        "słoiki"
-      ],
+      "synonyms": ["słoiki"],
       "image": "zdjecia/kuchnia/38bb923b0d94.webp",
       "credit": {
         "author": "Dwight Burdette",
@@ -353,9 +290,7 @@
     },
     {
       "answer": "termos",
-      "synonyms": [
-        "termosy"
-      ],
+      "synonyms": ["termosy"],
       "image": "zdjecia/kuchnia/d3f48cadf1eb.webp",
       "credit": {
         "author": "Denae Bedard",
@@ -366,9 +301,7 @@
     },
     {
       "answer": "widelec",
-      "synonyms": [
-        "widelce"
-      ],
+      "synonyms": ["widelce"],
       "image": "zdjecia/kuchnia/fafd8ed173b0.webp",
       "credit": {
         "author": "Andrés Nieto Porras from Palma de Mallorca, España",
@@ -379,10 +312,7 @@
     },
     {
       "answer": "łyżka",
-      "synonyms": [
-        "łyżki",
-        "łyżeczka"
-      ],
+      "synonyms": ["łyżki", "łyżeczka"],
       "image": "zdjecia/kuchnia/c934e63d3eb7.webp",
       "credit": {
         "author": "Akwugo",
@@ -393,10 +323,7 @@
     },
     {
       "answer": "chochla",
-      "synonyms": [
-        "chochle",
-        "nabierka"
-      ],
+      "synonyms": ["chochle", "nabierka"],
       "image": "zdjecia/kuchnia/f779a4601cb1.webp",
       "credit": {
         "author": "self",
@@ -407,10 +334,7 @@
     },
     {
       "answer": "nóż kuchenny",
-      "synonyms": [
-        "nóż",
-        "noże"
-      ],
+      "synonyms": ["nóż", "noże"],
       "image": "zdjecia/kuchnia/f184993da8dd.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -421,9 +345,7 @@
     },
     {
       "answer": "tasak",
-      "synonyms": [
-        "tasaki"
-      ],
+      "synonyms": ["tasaki"],
       "image": "zdjecia/kuchnia/671ebd201ec8.webp",
       "credit": {
         "author": "Coyau",
@@ -434,9 +356,7 @@
     },
     {
       "answer": "pałeczki",
-      "synonyms": [
-        "pałeczka"
-      ],
+      "synonyms": ["pałeczka"],
       "image": "zdjecia/kuchnia/737cec7b9a01.webp",
       "credit": {
         "author": "Magohurion",
@@ -447,9 +367,7 @@
     },
     {
       "answer": "łopatka",
-      "synonyms": [
-        "łopatki"
-      ],
+      "synonyms": ["łopatki"],
       "image": "zdjecia/kuchnia/8abcb1d1288e.webp",
       "credit": {
         "author": "Cjp24",
@@ -460,10 +378,7 @@
     },
     {
       "answer": "trzepaczka",
-      "synonyms": [
-        "trzepaczki",
-        "rózga"
-      ],
+      "synonyms": ["trzepaczki", "rózga"],
       "image": "zdjecia/kuchnia/b7d9e93d3ff0.webp",
       "credit": {
         "author": "Darekm135",
@@ -474,10 +389,7 @@
     },
     {
       "answer": "wałek do ciasta",
-      "synonyms": [
-        "wałek",
-        "wałki"
-      ],
+      "synonyms": ["wałek", "wałki"],
       "image": "zdjecia/kuchnia/bbfb043a8dfc.webp",
       "credit": {
         "author": "NorskPower",
@@ -488,9 +400,7 @@
     },
     {
       "answer": "tarka",
-      "synonyms": [
-        "tarki"
-      ],
+      "synonyms": ["tarki"],
       "image": "zdjecia/kuchnia/78441151057b.webp",
       "credit": {
         "author": "Superbass",
@@ -501,9 +411,7 @@
     },
     {
       "answer": "obieraczka",
-      "synonyms": [
-        "obieraczki"
-      ],
+      "synonyms": ["obieraczki"],
       "image": "zdjecia/kuchnia/6c94200c1d31.webp",
       "credit": {
         "author": "Pengo",
@@ -514,10 +422,7 @@
     },
     {
       "answer": "deska do krojenia",
-      "synonyms": [
-        "deski do krojenia",
-        "deska"
-      ],
+      "synonyms": ["deski do krojenia", "deska"],
       "image": "zdjecia/kuchnia/2ccdfe10b769.webp",
       "credit": {
         "author": "Bedinek",
@@ -528,10 +433,7 @@
     },
     {
       "answer": "durszlak",
-      "synonyms": [
-        "durszlaki",
-        "cedzak"
-      ],
+      "synonyms": ["durszlaki", "cedzak"],
       "image": "zdjecia/kuchnia/ececf7b254cb.webp",
       "credit": {
         "author": "Hustvedt",
@@ -542,10 +444,7 @@
     },
     {
       "answer": "sitko",
-      "synonyms": [
-        "sitka",
-        "sito"
-      ],
+      "synonyms": ["sitka", "sito"],
       "image": "zdjecia/kuchnia/848009380a18.webp",
       "credit": {
         "author": "User:BMK",
@@ -556,9 +455,7 @@
     },
     {
       "answer": "korkociąg",
-      "synonyms": [
-        "korkociągi"
-      ],
+      "synonyms": ["korkociągi"],
       "image": "zdjecia/kuchnia/bc4d42dc4414.webp",
       "credit": {
         "author": "David Monniaux",
@@ -569,10 +466,7 @@
     },
     {
       "answer": "otwieracz do konserw",
-      "synonyms": [
-        "otwieracz",
-        "otwieracze"
-      ],
+      "synonyms": ["otwieracz", "otwieracze"],
       "image": "zdjecia/kuchnia/d47231bb25b6.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -583,9 +477,7 @@
     },
     {
       "answer": "dziadek do orzechów",
-      "synonyms": [
-        "dziadki do orzechów"
-      ],
+      "synonyms": ["dziadki do orzechów"],
       "image": "zdjecia/kuchnia/1b2321cbacc6.webp",
       "credit": {
         "author": "Coyau",
@@ -596,10 +488,7 @@
     },
     {
       "answer": "praska do czosnku",
-      "synonyms": [
-        "praska",
-        "wyciskarka do czosnku"
-      ],
+      "synonyms": ["praska", "wyciskarka do czosnku"],
       "image": "zdjecia/kuchnia/2334796e5a9c.webp",
       "credit": {
         "author": "Coyau",
@@ -610,9 +499,7 @@
     },
     {
       "answer": "moździerz",
-      "synonyms": [
-        "moździerze"
-      ],
+      "synonyms": ["moździerze"],
       "image": "zdjecia/kuchnia/e78afca6b79f.webp",
       "credit": {
         "author": "Dvortygirl",
@@ -623,10 +510,7 @@
     },
     {
       "answer": "waga kuchenna",
-      "synonyms": [
-        "waga",
-        "wagi"
-      ],
+      "synonyms": ["waga", "wagi"],
       "image": "zdjecia/kuchnia/188cc2378389.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -637,9 +521,7 @@
     },
     {
       "answer": "solniczka",
-      "synonyms": [
-        "solniczki"
-      ],
+      "synonyms": ["solniczki"],
       "image": "zdjecia/kuchnia/12fbf012c7e0.webp",
       "credit": {
         "author": "Paul Goyette",
@@ -650,9 +532,7 @@
     },
     {
       "answer": "taca",
-      "synonyms": [
-        "tace"
-      ],
+      "synonyms": ["tace"],
       "image": "zdjecia/kuchnia/9c3344d9242a.webp",
       "credit": {
         "author": "autor nieznany",
@@ -663,10 +543,7 @@
     },
     {
       "answer": "folia aluminiowa",
-      "synonyms": [
-        "folia",
-        "sreberko"
-      ],
+      "synonyms": ["folia", "sreberko"],
       "image": "zdjecia/kuchnia/c8c96f2e8634.webp",
       "credit": {
         "author": "MdeVicente",
@@ -677,9 +554,7 @@
     },
     {
       "answer": "serwetka",
-      "synonyms": [
-        "serwetki"
-      ],
+      "synonyms": ["serwetki"],
       "image": "zdjecia/kuchnia/e66d74bbdb6a.webp",
       "credit": {
         "author": "Pecalux at Luxembourgish Wikipedia",
@@ -690,9 +565,7 @@
     },
     {
       "answer": "gąbka",
-      "synonyms": [
-        "gąbki"
-      ],
+      "synonyms": ["gąbki"],
       "image": "zdjecia/kuchnia/6985252fe692.webp",
       "credit": {
         "author": "Jiří Sedláček",
@@ -703,11 +576,7 @@
     },
     {
       "answer": "kosz na śmieci",
-      "synonyms": [
-        "kosz",
-        "śmietnik",
-        "kosze"
-      ],
+      "synonyms": ["kosz", "śmietnik", "kosze"],
       "image": "zdjecia/kuchnia/ce6da7c9d208.webp",
       "credit": {
         "author": "Mattes",
@@ -718,9 +587,7 @@
     },
     {
       "answer": "grill",
-      "synonyms": [
-        "grille"
-      ],
+      "synonyms": ["grille"],
       "image": "zdjecia/kuchnia/a418a2067cee.webp",
       "credit": {
         "author": "Owen Kelly, aka Lightfusegetaway at en.wikipedia",

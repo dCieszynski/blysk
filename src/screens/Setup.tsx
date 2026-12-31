@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
+import { MIN_CATEGORIES } from '../board/draft';
 import {
   loadCategory,
   loadCategoryList,
   type Category,
+  withCopies,
   type CategoryInfo,
 } from '../data/categories';
 import { isSpeechSupported } from '../hooks/useSpeech';
@@ -13,10 +15,13 @@ import styles from './Setup.module.css';
 
 interface Props {
   onStart: (category: Category) => void;
+  onBoard: (categories: CategoryInfo[]) => void;
+  /** Podane, gdy istnieje zapisana plansza. */
+  onResumeBoard?: () => void;
   onCredits: () => void;
 }
 
-export function Setup({ onStart, onCredits }: Props) {
+export function Setup({ onStart, onBoard, onResumeBoard, onCredits }: Props) {
   const [categories, setCategories] = useState<CategoryInfo[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -53,6 +58,9 @@ export function Setup({ onStart, onCredits }: Props) {
     }
   };
 
+  const trial = categories.length > 0 && categories.length < MIN_CATEGORIES;
+  const boardCategories = trial ? withCopies(categories, MIN_CATEGORIES) : categories;
+
   const retry = () => {
     setFailed(false);
     setAttempt((n) => n + 1);
@@ -66,9 +74,31 @@ export function Setup({ onStart, onCredits }: Props) {
         Nazwij to, co widzisz. Dobra odpowiedź zatrzymuje twój zegar i uruchamia zegar rywala.
         Zaczyna wyzywający.
       </p>
+      {onResumeBoard && (
+        <button type="button" className={ui.primary} onClick={onResumeBoard}>
+          Wróć do zapisanej planszy
+        </button>
+      )}
+      {categories.length > 0 && (
+        <>
+          <button
+            type="button"
+            className={ui.secondary}
+            onClick={() => onBoard(boardCategories)}
+          >
+            {onResumeBoard ? 'Nowa plansza' : 'Plansza dla 2–5 graczy'}
+          </button>
+          {trial && (
+            <p className={styles.note}>
+              Plansza próbna: kategorii jest {categories.length} z {MIN_CATEGORIES}, więc się
+              powtarzają.
+            </p>
+          )}
+        </>
+      )}
       {categories.length > 0 && (
         <fieldset className={styles.categories}>
-          <legend>Kategoria</legend>
+          <legend>Szybki pojedynek: wybierz kategorię</legend>
           {categories.map(({ id, name, count }) => (
             <label key={id} className={styles.category}>
               <input
@@ -96,7 +126,7 @@ export function Setup({ onStart, onCredits }: Props) {
       ) : (
         <button
           type="button"
-          className={ui.primary}
+          className={`${ui.primary} ${styles.start}`}
           disabled={!selected || loading}
           onClick={() => void start()}
         >

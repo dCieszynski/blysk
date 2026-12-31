@@ -26,7 +26,8 @@ for (const part of chunks(
   const numbers = new Map(query.pages.map((page) => [page.title, page.pageprops?.wikibase_item]));
   for (const item of part) {
     item.wikidata = numbers.get(target.get(item.wikipedia) ?? item.wikipedia);
-    if (!item.wikidata) console.log(`Nie znam artykułu "${item.wikipedia}", pomijam: ${item.answer}`);
+    if (!item.wikidata)
+      console.log(`Nie znam artykułu "${item.wikipedia}", pomijam: ${item.answer}`);
   }
 }
 list.items = list.items.filter(({ wikidata }) => wikidata);
@@ -77,8 +78,9 @@ for (const [wiki, byTitle] of titles) {
 const plain = (html = '') =>
   html
     .replace(/<[^>]*>/g, ' ')
-    .replace(/&(amp|lt|gt|quot|#0?39|nbsp);/g, (_, name) =>
-      ({ amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ' })[name] ?? "'",
+    .replace(
+      /&(amp|lt|gt|quot|#0?39|nbsp);/g,
+      (_, name) => ({ amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ' })[name] ?? "'",
     )
     .replace(/\s+/g, ' ')
     .trim();

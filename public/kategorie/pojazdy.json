@@ -4,11 +4,7 @@
   "items": [
     {
       "answer": "samochód",
-      "synonyms": [
-        "samochody",
-        "auto",
-        "auta"
-      ],
+      "synonyms": ["samochody", "auto", "auta"],
       "image": "zdjecia/pojazdy/fcd794914e0b.webp",
       "credit": {
         "author": "Daniel Lu ( User:dllu )",
@@ -19,11 +15,7 @@
     },
     {
       "answer": "autobus",
-      "synonyms": [
-        "autobusy",
-        "autokar",
-        "autokary"
-      ],
+      "synonyms": ["autobusy", "autokar", "autokary"],
       "image": "zdjecia/pojazdy/45877eb32e16.webp",
       "credit": {
         "author": "Ilya Plekhanov",
@@ -34,9 +26,7 @@
     },
     {
       "answer": "tramwaj",
-      "synonyms": [
-        "tramwaje"
-      ],
+      "synonyms": ["tramwaje"],
       "image": "zdjecia/pojazdy/5f20092af73d.webp",
       "credit": {
         "author": "Sillerkiil",
@@ -47,9 +37,7 @@
     },
     {
       "answer": "pociąg",
-      "synonyms": [
-        "pociągi"
-      ],
+      "synonyms": ["pociągi"],
       "image": "zdjecia/pojazdy/0253741760f8.webp",
       "credit": {
         "author": "Creatività & Broad Casting FS Italiane",
@@ -60,11 +48,7 @@
     },
     {
       "answer": "lokomotywa",
-      "synonyms": [
-        "lokomotywy",
-        "parowóz",
-        "parowozy"
-      ],
+      "synonyms": ["lokomotywy", "parowóz", "parowozy"],
       "image": "zdjecia/pojazdy/9cbc60f60609.webp",
       "credit": {
         "author": "Original uploader and author was PetrS. at cs.wikipedia",
@@ -75,11 +59,7 @@
     },
     {
       "answer": "ciężarówka",
-      "synonyms": [
-        "ciężarówki",
-        "tir",
-        "tiry"
-      ],
+      "synonyms": ["ciężarówki", "tir", "tiry"],
       "image": "zdjecia/pojazdy/dda371f4d2b2.webp",
       "credit": {
         "author": "Marco 56",
@@ -90,11 +70,7 @@
     },
     {
       "answer": "traktor",
-      "synonyms": [
-        "traktory",
-        "ciągnik",
-        "ciągniki"
-      ],
+      "synonyms": ["traktory", "ciągnik", "ciągniki"],
       "image": "zdjecia/pojazdy/bc93a4fc5e15.webp",
       "credit": {
         "author": "Fruitman cz",
@@ -105,9 +81,7 @@
     },
     {
       "answer": "kombajn",
-      "synonyms": [
-        "kombajny"
-      ],
+      "synonyms": ["kombajny"],
       "image": "zdjecia/pojazdy/693d79d014a1.webp",
       "credit": {
         "author": "FrankBothe",
@@ -118,9 +92,7 @@
     },
     {
       "answer": "koparka",
-      "synonyms": [
-        "koparki"
-      ],
+      "synonyms": ["koparki"],
       "image": "zdjecia/pojazdy/01c423d24bf0.webp",
       "credit": {
         "author": "Daniel Christensen ( talk ) (Transferred by User",
@@ -131,11 +103,7 @@
     },
     {
       "answer": "spychacz",
-      "synonyms": [
-        "spychacze",
-        "buldożer",
-        "spycharka"
-      ],
+      "synonyms": ["spychacze", "buldożer", "spycharka"],
       "image": "zdjecia/pojazdy/bba790b4dd32.webp",
       "credit": {
         "author": "Anna Frodesiak",
@@ -146,10 +114,7 @@
     },
     {
       "answer": "dźwig",
-      "synonyms": [
-        "dźwigi",
-        "żuraw"
-      ],
+      "synonyms": ["dźwigi", "żuraw"],
       "image": "zdjecia/pojazdy/2e2adb6b5375.webp",
       "credit": {
         "author": "User:Hilarmont",
@@ -160,9 +125,7 @@
     },
     {
       "answer": "walec",
-      "synonyms": [
-        "walce"
-      ],
+      "synonyms": ["walce"],
       "image": "zdjecia/pojazdy/42c81a3cf613.webp",
       "credit": {
         "author": "RickP",
@@ -173,9 +136,7 @@
     },
     {
       "answer": "betoniarka",
-      "synonyms": [
-        "betoniarki"
-      ],
+      "synonyms": ["betoniarki"],
       "image": "zdjecia/pojazdy/e758f03d3796.webp",
       "credit": {
         "author": "autor nieznany",
@@ -186,9 +147,7 @@
     },
     {
       "answer": "wózek widłowy",
-      "synonyms": [
-        "wózki widłowe"
-      ],
+      "synonyms": ["wózki widłowe"],
       "image": "zdjecia/pojazdy/065f4c61ab33.webp",
       "credit": {
         "author": "Grendelkhan",
@@ -199,9 +158,7 @@
     },
     {
       "answer": "śmieciarka",
-      "synonyms": [
-        "śmieciarki"
-      ],
+      "synonyms": ["śmieciarki"],
       "image": "zdjecia/pojazdy/46d3680c7cf2.webp",
       "credit": {
         "author": "autor nieznany",
@@ -212,12 +169,7 @@
     },
     {
       "answer": "karetka",
-      "synonyms": [
-        "karetki",
-        "ambulans",
-        "ambulanse",
-        "pogotowie"
-      ],
+      "synonyms": ["karetki", "ambulans", "ambulanse", "pogotowie"],
       "image": "zdjecia/pojazdy/9089c224ace3.webp",
       "credit": {
         "author": "High Contrast",
@@ -228,10 +180,7 @@
     },
     {
       "answer": "wóz strażacki",
-      "synonyms": [
-        "wozy strażackie",
-        "straż pożarna"
-      ],
+      "synonyms": ["wozy strażackie", "straż pożarna"],
       "image": "zdjecia/pojazdy/3096c74d3fc2.webp",
       "credit": {
         "author": "National Interagency Fire Center",
@@ -242,11 +191,7 @@
     },
     {
       "answer": "radiowóz",
-      "synonyms": [
-        "radiowozy",
-        "wóz policyjny",
-        "policja"
-      ],
+      "synonyms": ["radiowozy", "wóz policyjny", "policja"],
       "image": "zdjecia/pojazdy/717f7f0da0f9.webp",
       "credit": {
         "author": "Karrmann",
@@ -257,10 +202,7 @@
     },
     {
       "answer": "taksówka",
-      "synonyms": [
-        "taksówki",
-        "taxi"
-      ],
+      "synonyms": ["taksówki", "taxi"],
       "image": "zdjecia/pojazdy/f09f74b7b079.webp",
       "credit": {
         "author": "ℍenry Salomé",
@@ -271,11 +213,7 @@
     },
     {
       "answer": "motocykl",
-      "synonyms": [
-        "motocykle",
-        "motor",
-        "motory"
-      ],
+      "synonyms": ["motocykle", "motor", "motory"],
       "image": "zdjecia/pojazdy/8677e621c2ad.webp",
       "credit": {
         "author": "pyntofmyld",
@@ -286,9 +224,7 @@
     },
     {
       "answer": "skuter",
-      "synonyms": [
-        "skutery"
-      ],
+      "synonyms": ["skutery"],
       "image": "zdjecia/pojazdy/accf31ac6797.webp",
       "credit": {
         "author": "Spurzem - Lothar Spurzem",
@@ -299,9 +235,7 @@
     },
     {
       "answer": "hulajnoga",
-      "synonyms": [
-        "hulajnogi"
-      ],
+      "synonyms": ["hulajnogi"],
       "image": "zdjecia/pojazdy/170b9a60ad84.webp",
       "credit": {
         "author": "Benoît Prieur",
@@ -312,9 +246,7 @@
     },
     {
       "answer": "rower",
-      "synonyms": [
-        "rowery"
-      ],
+      "synonyms": ["rowery"],
       "image": "zdjecia/pojazdy/a5b7dff0268e.webp",
       "credit": {
         "author": "W. Bulach",
@@ -325,9 +257,7 @@
     },
     {
       "answer": "tandem",
-      "synonyms": [
-        "tandemy"
-      ],
+      "synonyms": ["tandemy"],
       "image": "zdjecia/pojazdy/9f51b363a928.webp",
       "credit": {
         "author": "FrogsLegs71",
@@ -338,9 +268,7 @@
     },
     {
       "answer": "quad",
-      "synonyms": [
-        "quady"
-      ],
+      "synonyms": ["quady"],
       "image": "zdjecia/pojazdy/72eb63e76af1.webp",
       "credit": {
         "author": "Airwolfhound from Hertfordshire, UK",
@@ -351,9 +279,7 @@
     },
     {
       "answer": "gokart",
-      "synonyms": [
-        "gokarty"
-      ],
+      "synonyms": ["gokarty"],
       "image": "zdjecia/pojazdy/94d0c450dfe3.webp",
       "credit": {
         "author": "Oscar3kings",
@@ -364,9 +290,7 @@
     },
     {
       "answer": "czołg",
-      "synonyms": [
-        "czołgi"
-      ],
+      "synonyms": ["czołgi"],
       "image": "zdjecia/pojazdy/182aa22359f2.webp",
       "credit": {
         "author": "https://commons.wikimedia.org/wiki/User:Antonov14~commonswiki",
@@ -377,9 +301,7 @@
     },
     {
       "answer": "samolot",
-      "synonyms": [
-        "samoloty"
-      ],
+      "synonyms": ["samoloty"],
       "image": "zdjecia/pojazdy/b5a10807034a.webp",
       "credit": {
         "author": "Julian Herzog ( Website )",
@@ -390,11 +312,7 @@
     },
     {
       "answer": "helikopter",
-      "synonyms": [
-        "helikoptery",
-        "śmigłowiec",
-        "śmigłowce"
-      ],
+      "synonyms": ["helikoptery", "śmigłowiec", "śmigłowce"],
       "image": "zdjecia/pojazdy/1446cdfdcae8.webp",
       "credit": {
         "author": "Julian Herzog ( Website )",
@@ -405,9 +323,7 @@
     },
     {
       "answer": "balon",
-      "synonyms": [
-        "balony"
-      ],
+      "synonyms": ["balony"],
       "image": "zdjecia/pojazdy/88a0272b4028.webp",
       "credit": {
         "author": "Bryan Kennedy",
@@ -418,9 +334,7 @@
     },
     {
       "answer": "sterowiec",
-      "synonyms": [
-        "sterowce"
-      ],
+      "synonyms": ["sterowce"],
       "image": "zdjecia/pojazdy/375211cc7ea6.webp",
       "credit": {
         "author": "AngMoKio",
@@ -431,9 +345,7 @@
     },
     {
       "answer": "szybowiec",
-      "synonyms": [
-        "szybowce"
-      ],
+      "synonyms": ["szybowce"],
       "image": "zdjecia/pojazdy/e6fa9f6d4ff4.webp",
       "credit": {
         "author": "AlfvanBeem",
@@ -444,9 +356,7 @@
     },
     {
       "answer": "lotnia",
-      "synonyms": [
-        "lotnie"
-      ],
+      "synonyms": ["lotnie"],
       "image": "zdjecia/pojazdy/961444a4b5ce.webp",
       "credit": {
         "author": "Audrey from USA",
@@ -457,9 +367,7 @@
     },
     {
       "answer": "paralotnia",
-      "synonyms": [
-        "paralotnie"
-      ],
+      "synonyms": ["paralotnie"],
       "image": "zdjecia/pojazdy/fb8e72af0342.webp",
       "credit": {
         "author": "Commonists",
@@ -470,9 +378,7 @@
     },
     {
       "answer": "rakieta",
-      "synonyms": [
-        "rakiety"
-      ],
+      "synonyms": ["rakiety"],
       "image": "zdjecia/pojazdy/2436943bdc53.webp",
       "credit": {
         "author": "Bill Ingalls",
@@ -483,10 +389,7 @@
     },
     {
       "answer": "wahadłowiec",
-      "synonyms": [
-        "wahadłowce",
-        "prom kosmiczny"
-      ],
+      "synonyms": ["wahadłowce", "prom kosmiczny"],
       "image": "zdjecia/pojazdy/5e08fa82aa69.webp",
       "credit": {
         "author": "NASA; edited by jjron (tilt corrected)",
@@ -497,9 +400,7 @@
     },
     {
       "answer": "dron",
-      "synonyms": [
-        "drony"
-      ],
+      "synonyms": ["drony"],
       "image": "zdjecia/pojazdy/47c6a914d2a5.webp",
       "credit": {
         "author": "Josh Sorenson",
@@ -510,10 +411,7 @@
     },
     {
       "answer": "statek",
-      "synonyms": [
-        "statki",
-        "wycieczkowiec"
-      ],
+      "synonyms": ["statki", "wycieczkowiec"],
       "image": "zdjecia/pojazdy/60cd85de3ba3.webp",
       "credit": {
         "author": "Darthvadrouw",
@@ -524,12 +422,7 @@
     },
     {
       "answer": "żaglówka",
-      "synonyms": [
-        "żaglówki",
-        "jacht",
-        "jachty",
-        "żaglowiec"
-      ],
+      "synonyms": ["żaglówki", "jacht", "jachty", "żaglowiec"],
       "image": "zdjecia/pojazdy/eb54d1066db9.webp",
       "credit": {
         "author": "Reto Meier. Buran at de.wikipedia",
@@ -540,9 +433,7 @@
     },
     {
       "answer": "kajak",
-      "synonyms": [
-        "kajaki"
-      ],
+      "synonyms": ["kajaki"],
       "image": "zdjecia/pojazdy/8099f5cb3a9c.webp",
       "credit": {
         "author": "Ville Miettinen",
@@ -553,9 +444,7 @@
     },
     {
       "answer": "motorówka",
-      "synonyms": [
-        "motorówki"
-      ],
+      "synonyms": ["motorówki"],
       "image": "zdjecia/pojazdy/b9a84f3bdc5e.webp",
       "credit": {
         "author": "Don Ramey Logan",
@@ -566,9 +455,7 @@
     },
     {
       "answer": "ponton",
-      "synonyms": [
-        "pontony"
-      ],
+      "synonyms": ["pontony"],
       "image": "zdjecia/pojazdy/c2f8fbbf26e7.webp",
       "credit": {
         "author": "Jebulon",
@@ -579,10 +466,7 @@
     },
     {
       "answer": "okręt podwodny",
-      "synonyms": [
-        "okręty podwodne",
-        "łódź podwodna"
-      ],
+      "synonyms": ["okręty podwodne", "łódź podwodna"],
       "image": "zdjecia/pojazdy/811862e55890.webp",
       "credit": {
         "author": "U.S. Navy photo by General Dynamics Electric Boat",
@@ -593,9 +477,7 @@
     },
     {
       "answer": "gondola",
-      "synonyms": [
-        "gondole"
-      ],
+      "synonyms": ["gondole"],
       "image": "zdjecia/pojazdy/29983871dc5b.webp",
       "credit": {
         "author": "Tony Hisgett from Birmingham, UK",
@@ -606,9 +488,7 @@
     },
     {
       "answer": "katamaran",
-      "synonyms": [
-        "katamarany"
-      ],
+      "synonyms": ["katamarany"],
       "image": "zdjecia/pojazdy/89004d125c98.webp",
       "credit": {
         "author": "Fletcher6",
@@ -619,9 +499,7 @@
     },
     {
       "answer": "sanie",
-      "synonyms": [
-        "sanki"
-      ],
+      "synonyms": ["sanki"],
       "image": "zdjecia/pojazdy/2318e8692eb5.webp",
       "credit": {
         "author": "Denali National Park and Preserve",
@@ -632,11 +510,7 @@
     },
     {
       "answer": "bryczka",
-      "synonyms": [
-        "bryczki",
-        "powóz",
-        "dorożka"
-      ],
+      "synonyms": ["bryczki", "powóz", "dorożka"],
       "image": "zdjecia/pojazdy/f8f7e313aa55.webp",
       "credit": {
         "author": "W. Bulach",
@@ -647,9 +521,7 @@
     },
     {
       "answer": "deskorolka",
-      "synonyms": [
-        "deskorolki"
-      ],
+      "synonyms": ["deskorolki"],
       "image": "zdjecia/pojazdy/367a60567a14.webp",
       "credit": {
         "author": "autor nieznany",
@@ -660,9 +532,7 @@
     },
     {
       "answer": "kamper",
-      "synonyms": [
-        "kampery"
-      ],
+      "synonyms": ["kampery"],
       "image": "zdjecia/pojazdy/1fd19779fd14.webp",
       "credit": {
         "author": "High Contrast",
@@ -673,9 +543,7 @@
     },
     {
       "answer": "limuzyna",
-      "synonyms": [
-        "limuzyny"
-      ],
+      "synonyms": ["limuzyny"],
       "image": "zdjecia/pojazdy/c958dba2913b.webp",
       "credit": {
         "author": "IFCAR",
@@ -686,10 +554,7 @@
     },
     {
       "answer": "kolejka linowa",
-      "synonyms": [
-        "kolejka",
-        "wyciąg"
-      ],
+      "synonyms": ["kolejka", "wyciąg"],
       "image": "zdjecia/pojazdy/6b16c9eaf544.webp",
       "credit": {
         "author": "Chensiyuan at English Wikipedia",
@@ -700,9 +565,7 @@
     },
     {
       "answer": "wózek inwalidzki",
-      "synonyms": [
-        "wózki inwalidzkie"
-      ],
+      "synonyms": ["wózki inwalidzkie"],
       "image": "zdjecia/pojazdy/0c408e67f761.webp",
       "credit": {
         "author": "de:User:Bestrossi",
@@ -713,9 +576,7 @@
     },
     {
       "answer": "segway",
-      "synonyms": [
-        "segwaye"
-      ],
+      "synonyms": ["segwaye"],
       "image": "zdjecia/pojazdy/121dc87169e7.webp",
       "credit": {
         "author": "ŠJů ( cs:ŠJů )",
@@ -726,9 +587,7 @@
     },
     {
       "answer": "riksza",
-      "synonyms": [
-        "riksze"
-      ],
+      "synonyms": ["riksze"],
       "image": "zdjecia/pojazdy/4e7d2dbc87c0.webp",
       "credit": {
         "author": "Liftarn",

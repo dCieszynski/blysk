@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { preload } from '../data/categories';
-import { createGame, currentItem, reduce, type Item } from '../game/engine';
+import { createGame, currentItem, other, reduce, type Item, type Player } from '../game/engine';
 import { freshWords } from '../game/freshWords';
 import { matches, toKey } from '../game/matcher';
 import { useGameClock } from '../hooks/useGameClock';
@@ -10,6 +10,7 @@ import { DuelView } from './DuelView';
 import { MicPrompt } from './MicPrompt';
 import { Paused } from './Paused';
 import { Result } from './Result';
+import { ROLE } from './labels';
 
 const NOTHING: Heard = { utterance: '', texts: [] };
 const acceptedFor = (item: Item) => [item.answer, ...item.synonyms];
@@ -24,11 +25,15 @@ interface Props {
   deck: readonly Item[];
   /** W co drugim rewanżu zegary zamieniają się stronami. */
   flipped: boolean;
-  onRematch: () => void;
+  /** Podpisy zegarów. Bez nich zegary pokazują role. */
+  names?: Record<Player, string>;
+  /** Podane, gdy wynik pokazuje rodzic, np. plansza. Wtedy pojedynek nie ma rewanżu. */
+  onFinish?: (winner: Player, lastAnswer: string) => void;
+  onRematch?: () => void;
   onExit: () => void;
 }
 
-export function Duel({ deck, flipped, onRematch, onExit }: Props) {
+export function Duel({ deck, flipped, names = ROLE, onFinish, onRematch, onExit }: Props) {
   const [game, dispatch] = useReducer(reduce, deck, createGame);
   const [lastCorrect, setLastCorrect] = useState<string | null>(null);
   const [micWanted, setMicWanted] = useState(true);
@@ -92,6 +97,11 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
     return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
 
+  const finished = game.phase === 'finished';
+  useEffect(() => {
+    if (finished) onFinish?.(other(game.active), item.answer);
+  }, [finished, onFinish, game.active, item]);
+
   const tapAccept = () => {
     if (performance.now() - lastTap.current >= TAP_GAP_MS) accept();
   };
@@ -101,7 +111,8 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
     dispatch({ type: 'PASS' });
   };
 
-  if (game.phase === 'finished') {
+  if (finished) {
+    if (onFinish) return null;
     return <Result game={game} onRematch={onRematch} onExit={onExit} />;
   }
   if (game.phase === 'paused') {
@@ -114,6 +125,7 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
     <DuelView
       game={game}
       flipped={flipped}
+      names={names}
       lastCorrect={lastCorrect}
       mic={mic}
       heard={heard.index === game.index ? heard.text : ''}

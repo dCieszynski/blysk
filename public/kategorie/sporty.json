@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "piłka nożna",
-      "synonyms": [
-        "futbol"
-      ],
+      "synonyms": ["futbol"],
       "image": "zdjecia/sporty/916fe65d6a5c.webp",
       "credit": {
         "author": "Rick Dikeman",
@@ -17,9 +15,7 @@
     },
     {
       "answer": "koszykówka",
-      "synonyms": [
-        "kosz"
-      ],
+      "synonyms": ["kosz"],
       "image": "zdjecia/sporty/de394f072513.webp",
       "credit": {
         "author": "kris krüg from Vancouver, Canada",
@@ -30,9 +26,7 @@
     },
     {
       "answer": "siatkówka",
-      "synonyms": [
-        "siatka"
-      ],
+      "synonyms": ["siatka"],
       "image": "zdjecia/sporty/37f6d15c59ff.webp",
       "credit": {
         "author": "Jeffrey Ng from Hong Kong",
@@ -43,9 +37,7 @@
     },
     {
       "answer": "piłka ręczna",
-      "synonyms": [
-        "szczypiorniak"
-      ],
+      "synonyms": ["szczypiorniak"],
       "image": "zdjecia/sporty/67d54550bcc7.webp",
       "credit": {
         "author": "Steindy ( talk ) 00:45, 31 January 2010 (UTC)",
@@ -56,9 +48,7 @@
     },
     {
       "answer": "tenis",
-      "synonyms": [
-        "tenis ziemny"
-      ],
+      "synonyms": ["tenis ziemny"],
       "image": "zdjecia/sporty/68a615250a96.webp",
       "credit": {
         "author": "Carlos Delgado",
@@ -69,9 +59,7 @@
     },
     {
       "answer": "ping-pong",
-      "synonyms": [
-        "tenis stołowy"
-      ],
+      "synonyms": ["tenis stołowy"],
       "image": "zdjecia/sporty/00e02b21258b.webp",
       "credit": {
         "author": "Pierre-Yves Beaudouin",
@@ -82,9 +70,7 @@
     },
     {
       "answer": "boks",
-      "synonyms": [
-        "pięściarstwo"
-      ],
+      "synonyms": ["pięściarstwo"],
       "image": "zdjecia/sporty/928ac843f704.webp",
       "credit": {
         "author": "Wayne Short",
@@ -95,9 +81,7 @@
     },
     {
       "answer": "judo",
-      "synonyms": [
-        "dżudo"
-      ],
+      "synonyms": ["dżudo"],
       "image": "zdjecia/sporty/a2adc33a59f9.webp",
       "credit": {
         "author": "Korea.net / Korean Culture and Information Service (Korean Olympic Committee)",
@@ -163,9 +147,7 @@
     },
     {
       "answer": "skoki do wody",
-      "synonyms": [
-        "skok do wody"
-      ],
+      "synonyms": ["skok do wody"],
       "image": "zdjecia/sporty/5de822c97b78.webp",
       "credit": {
         "author": "Craig Maccubbin",
@@ -187,9 +169,7 @@
     },
     {
       "answer": "piłka wodna",
-      "synonyms": [
-        "waterpolo"
-      ],
+      "synonyms": ["waterpolo"],
       "image": "zdjecia/sporty/31b364cb9c9a.webp",
       "credit": {
         "author": "Marie-Lan Nguyen",
@@ -200,9 +180,7 @@
     },
     {
       "answer": "surfing",
-      "synonyms": [
-        "surfowanie"
-      ],
+      "synonyms": ["surfowanie"],
       "image": "zdjecia/sporty/32dc4763c6e4.webp",
       "credit": {
         "author": "Mike Baird",
@@ -235,9 +213,7 @@
     },
     {
       "answer": "wioślarstwo",
-      "synonyms": [
-        "wiosła"
-      ],
+      "synonyms": ["wiosła"],
       "image": "zdjecia/sporty/ec7de0accc34.webp",
       "credit": {
         "author": "autor nieznany",
@@ -248,9 +224,7 @@
     },
     {
       "answer": "narciarstwo",
-      "synonyms": [
-        "narty"
-      ],
+      "synonyms": ["narty"],
       "image": "zdjecia/sporty/866c6818e0d1.webp",
       "credit": {
         "author": "Florian Lindner",
@@ -261,9 +235,7 @@
     },
     {
       "answer": "snowboard",
-      "synonyms": [
-        "snowboarding"
-      ],
+      "synonyms": ["snowboarding"],
       "image": "zdjecia/sporty/2ad0f50909ee.webp",
       "credit": {
         "author": "Acarpentier",
@@ -274,11 +246,7 @@
     },
     {
       "answer": "łyżwiarstwo",
-      "synonyms": [
-        "łyżwy",
-        "łyżwiarstwo figurowe",
-        "jazda figurowa"
-      ],
+      "synonyms": ["łyżwy", "łyżwiarstwo figurowe", "jazda figurowa"],
       "image": "zdjecia/sporty/7ff0ef855797.webp",
       "credit": {
         "author": "Sandro Halank , Wikimedia Commons",
@@ -289,9 +257,7 @@
     },
     {
       "answer": "hokej",
-      "synonyms": [
-        "hokej na lodzie"
-      ],
+      "synonyms": ["hokej na lodzie"],
       "image": "zdjecia/sporty/3286039fcebf.webp",
       "credit": {
         "author": "Elliot",
@@ -313,10 +279,7 @@
     },
     {
       "answer": "saneczkarstwo",
-      "synonyms": [
-        "sanki",
-        "saneczki"
-      ],
+      "synonyms": ["sanki", "saneczki"],
       "image": "zdjecia/sporty/ee3bfb64afb8.webp",
       "credit": {
         "author": "Jon Wick",
@@ -327,9 +290,7 @@
     },
     {
       "answer": "bobsleje",
-      "synonyms": [
-        "bobslej"
-      ],
+      "synonyms": ["bobslej"],
       "image": "zdjecia/sporty/28b427f374af.webp",
       "credit": {
         "author": "U.S. Navy photo by Journalist 1st Class Preston Keres.",
@@ -340,9 +301,7 @@
     },
     {
       "answer": "biathlon",
-      "synonyms": [
-        "biatlon"
-      ],
+      "synonyms": ["biatlon"],
       "image": "zdjecia/sporty/63bc06ffcf84.webp",
       "credit": {
         "author": "Peter Porai-Koshits",
@@ -353,10 +312,7 @@
     },
     {
       "answer": "kolarstwo",
-      "synonyms": [
-        "rowery",
-        "jazda na rowerze"
-      ],
+      "synonyms": ["rowery", "jazda na rowerze"],
       "image": "zdjecia/sporty/14c341df58d1.webp",
       "credit": {
         "author": "TJBlackwell",
@@ -367,11 +323,7 @@
     },
     {
       "answer": "bieganie",
-      "synonyms": [
-        "bieg",
-        "biegi",
-        "maraton"
-      ],
+      "synonyms": ["bieg", "biegi", "maraton"],
       "image": "zdjecia/sporty/e33e8043546d.webp",
       "credit": {
         "author": "JULIAN MASON from London, UK",
@@ -382,9 +334,7 @@
     },
     {
       "answer": "bieg przez płotki",
-      "synonyms": [
-        "płotki"
-      ],
+      "synonyms": ["płotki"],
       "image": "zdjecia/sporty/c54a2560f2ce.webp",
       "credit": {
         "author": "Isiwal",
@@ -395,9 +345,7 @@
     },
     {
       "answer": "skok wzwyż",
-      "synonyms": [
-        "skoki wzwyż"
-      ],
+      "synonyms": ["skoki wzwyż"],
       "image": "zdjecia/sporty/a58af11c229e.webp",
       "credit": {
         "author": "filip bossuyt from Kortrijk, Belgium",
@@ -408,9 +356,7 @@
     },
     {
       "answer": "skok w dal",
-      "synonyms": [
-        "skoki w dal"
-      ],
+      "synonyms": ["skoki w dal"],
       "image": "zdjecia/sporty/0e6477815973.webp",
       "credit": {
         "author": "Clément Bucco-Lechat",
@@ -421,10 +367,7 @@
     },
     {
       "answer": "skok o tyczce",
-      "synonyms": [
-        "tyczka",
-        "skoki o tyczce"
-      ],
+      "synonyms": ["tyczka", "skoki o tyczce"],
       "image": "zdjecia/sporty/0f14d42f99da.webp",
       "credit": {
         "author": "Marie-Lan Nguyen",
@@ -435,9 +378,7 @@
     },
     {
       "answer": "rzut oszczepem",
-      "synonyms": [
-        "oszczep"
-      ],
+      "synonyms": ["oszczep"],
       "image": "zdjecia/sporty/2b453380cf4d.webp",
       "credit": {
         "author": "TRJavelin",
@@ -448,9 +389,7 @@
     },
     {
       "answer": "rzut dyskiem",
-      "synonyms": [
-        "dysk"
-      ],
+      "synonyms": ["dysk"],
       "image": "zdjecia/sporty/d46e8e9c4994.webp",
       "credit": {
         "author": "Robert_Harting_von_der_Sportfördergruppe_Potsdam_der_Bundeswehr.jpg : Bundeswehr-Fotos derivative work: César",
@@ -461,10 +400,7 @@
     },
     {
       "answer": "pchnięcie kulą",
-      "synonyms": [
-        "kula",
-        "rzut kulą"
-      ],
+      "synonyms": ["kula", "rzut kulą"],
       "image": "zdjecia/sporty/ad6180e3fb9e.webp",
       "credit": {
         "author": "Charlyneros",
@@ -475,9 +411,7 @@
     },
     {
       "answer": "rzut młotem",
-      "synonyms": [
-        "młot"
-      ],
+      "synonyms": ["młot"],
       "image": "zdjecia/sporty/ccf3b38fe863.webp",
       "credit": {
         "author": "Daltoro",
@@ -488,9 +422,7 @@
     },
     {
       "answer": "podnoszenie ciężarów",
-      "synonyms": [
-        "ciężary"
-      ],
+      "synonyms": ["ciężary"],
       "image": "zdjecia/sporty/dee3c45033ac.webp",
       "credit": {
         "author": "autor nieznany",
@@ -501,9 +433,7 @@
     },
     {
       "answer": "gimnastyka",
-      "synonyms": [
-        "gimnastyka sportowa"
-      ],
+      "synonyms": ["gimnastyka sportowa"],
       "image": "zdjecia/sporty/135ea2124451.webp",
       "credit": {
         "author": "Martin Rulsch , Wikimedia Commons",
@@ -514,9 +444,7 @@
     },
     {
       "answer": "łucznictwo",
-      "synonyms": [
-        "łuk"
-      ],
+      "synonyms": ["łuk"],
       "image": "zdjecia/sporty/00f939fb3057.webp",
       "credit": {
         "author": "Eddi Laumanns aka RX-Guru",
@@ -527,9 +455,7 @@
     },
     {
       "answer": "strzelectwo",
-      "synonyms": [
-        "strzelanie"
-      ],
+      "synonyms": ["strzelanie"],
       "image": "zdjecia/sporty/2693466c72a1.webp",
       "credit": {
         "author": "Korea.net / Korean Culture and Information Service (Korean Olympic Committee)",
@@ -540,9 +466,7 @@
     },
     {
       "answer": "jeździectwo",
-      "synonyms": [
-        "jazda konna"
-      ],
+      "synonyms": ["jazda konna"],
       "image": "zdjecia/sporty/b321e22f1dda.webp",
       "credit": {
         "author": "Tim Hipps",
@@ -564,9 +488,7 @@
     },
     {
       "answer": "baseball",
-      "synonyms": [
-        "bejsbol"
-      ],
+      "synonyms": ["bejsbol"],
       "image": "zdjecia/sporty/fdfa96b849f7.webp",
       "credit": {
         "author": "Keith Allison on Flickr",
@@ -610,9 +532,7 @@
     },
     {
       "answer": "badminton",
-      "synonyms": [
-        "kometka"
-      ],
+      "synonyms": ["kometka"],
       "image": "zdjecia/sporty/94cb74d9ce96.webp",
       "credit": {
         "author": "Wilson Dias/ABr",
@@ -634,9 +554,7 @@
     },
     {
       "answer": "bilard",
-      "synonyms": [
-        "snooker"
-      ],
+      "synonyms": ["snooker"],
       "image": "zdjecia/sporty/39ec4557a4be.webp",
       "credit": {
         "author": "Anthony O'Neil",
@@ -647,9 +565,7 @@
     },
     {
       "answer": "kręgle",
-      "synonyms": [
-        "bowling"
-      ],
+      "synonyms": ["bowling"],
       "image": "zdjecia/sporty/c63de916e677.webp",
       "credit": {
         "author": "Created & uploaded by Xiaphias at en.wikipedia .",
@@ -660,11 +576,7 @@
     },
     {
       "answer": "dart",
-      "synonyms": [
-        "darts",
-        "rzutki",
-        "lotki"
-      ],
+      "synonyms": ["darts", "rzutki", "lotki"],
       "image": "zdjecia/sporty/f0ce8cb84432.webp",
       "credit": {
         "author": "PeterPan23",
@@ -675,9 +587,7 @@
     },
     {
       "answer": "wspinaczka",
-      "synonyms": [
-        "wspinanie"
-      ],
+      "synonyms": ["wspinanie"],
       "image": "zdjecia/sporty/1cd6e5a596a5.webp",
       "credit": {
         "author": "Chris",
@@ -688,10 +598,7 @@
     },
     {
       "answer": "spadochroniarstwo",
-      "synonyms": [
-        "spadochron",
-        "skok ze spadochronem"
-      ],
+      "synonyms": ["spadochron", "skok ze spadochronem"],
       "image": "zdjecia/sporty/d1e4482c84b5.webp",
       "credit": {
         "author": "User Alers on sv.wikipedia",
@@ -702,11 +609,7 @@
     },
     {
       "answer": "wyścigi samochodowe",
-      "synonyms": [
-        "wyścigi",
-        "rajdy",
-        "formuła 1"
-      ],
+      "synonyms": ["wyścigi", "rajdy", "formuła 1"],
       "image": "zdjecia/sporty/72a254bd7f84.webp",
       "credit": {
         "author": "Zach Catanzareti Photo",
@@ -717,9 +620,7 @@
     },
     {
       "answer": "żużel",
-      "synonyms": [
-        "speedway"
-      ],
+      "synonyms": ["speedway"],
       "image": "zdjecia/sporty/4c9dbc1d6574.webp",
       "credit": {
         "author": "Wisniowy",

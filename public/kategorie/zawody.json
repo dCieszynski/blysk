@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "strażak",
-      "synonyms": [
-        "strażacy"
-      ],
+      "synonyms": ["strażacy"],
       "image": "zdjecia/zawody/e2bbe1105d89.webp",
       "credit": {
         "author": "U.S. Navy photo by Mass Communication Seaman Barry Riley",
@@ -17,10 +15,7 @@
     },
     {
       "answer": "policjant",
-      "synonyms": [
-        "policjanci",
-        "policjantka"
-      ],
+      "synonyms": ["policjanci", "policjantka"],
       "image": "zdjecia/zawody/7382a1acdcbb.webp",
       "credit": {
         "author": "Ollie Harding from London, UK",
@@ -31,11 +26,7 @@
     },
     {
       "answer": "lekarz",
-      "synonyms": [
-        "lekarze",
-        "lekarka",
-        "doktor"
-      ],
+      "synonyms": ["lekarze", "lekarka", "doktor"],
       "image": "zdjecia/zawody/9bd3fa3e1646.webp",
       "credit": {
         "author": "Wesley Carter, U.S. Air Force",
@@ -46,10 +37,7 @@
     },
     {
       "answer": "pielęgniarka",
-      "synonyms": [
-        "pielęgniarki",
-        "pielęgniarz"
-      ],
+      "synonyms": ["pielęgniarki", "pielęgniarz"],
       "image": "zdjecia/zawody/179b0e6b2a01.webp",
       "credit": {
         "author": "Linda Bartlett (Photographer)",
@@ -60,11 +48,7 @@
     },
     {
       "answer": "dentysta",
-      "synonyms": [
-        "dentyści",
-        "dentystka",
-        "stomatolog"
-      ],
+      "synonyms": ["dentyści", "dentystka", "stomatolog"],
       "image": "zdjecia/zawody/158736b8651f.webp",
       "credit": {
         "author": "U.S. Navy Photo by Tom Watanabe",
@@ -75,9 +59,7 @@
     },
     {
       "answer": "chirurg",
-      "synonyms": [
-        "chirurdzy"
-      ],
+      "synonyms": ["chirurdzy"],
       "image": "zdjecia/zawody/f17b6824489d.webp",
       "credit": {
         "author": "Unknown author Unknown author",
@@ -88,9 +70,7 @@
     },
     {
       "answer": "weterynarz",
-      "synonyms": [
-        "weterynarze"
-      ],
+      "synonyms": ["weterynarze"],
       "image": "zdjecia/zawody/be1cd9dd2a50.webp",
       "credit": {
         "author": "Otwarte Klatki",
@@ -101,10 +81,7 @@
     },
     {
       "answer": "nauczyciel",
-      "synonyms": [
-        "nauczyciele",
-        "nauczycielka"
-      ],
+      "synonyms": ["nauczyciele", "nauczycielka"],
       "image": "zdjecia/zawody/cb869062468e.webp",
       "credit": {
         "author": "Tungsten",
@@ -115,11 +92,7 @@
     },
     {
       "answer": "kucharz",
-      "synonyms": [
-        "kucharze",
-        "kucharka",
-        "szef kuchni"
-      ],
+      "synonyms": ["kucharze", "kucharka", "szef kuchni"],
       "image": "zdjecia/zawody/465530a9d42c.webp",
       "credit": {
         "author": "MercyAsiima",
@@ -130,10 +103,7 @@
     },
     {
       "answer": "kelner",
-      "synonyms": [
-        "kelnerzy",
-        "kelnerka"
-      ],
+      "synonyms": ["kelnerzy", "kelnerka"],
       "image": "zdjecia/zawody/7edfa062798b.webp",
       "credit": {
         "author": "Aristidek5maya",
@@ -144,10 +114,7 @@
     },
     {
       "answer": "barman",
-      "synonyms": [
-        "barmani",
-        "barmanka"
-      ],
+      "synonyms": ["barmani", "barmanka"],
       "image": "zdjecia/zawody/fb7f0961e98d.webp",
       "credit": {
         "author": "Achim Schleuning",
@@ -158,9 +125,7 @@
     },
     {
       "answer": "barista",
-      "synonyms": [
-        "baristka"
-      ],
+      "synonyms": ["baristka"],
       "image": "zdjecia/zawody/cedfeb254216.webp",
       "credit": {
         "author": "James Hoffmann",
@@ -171,9 +136,7 @@
     },
     {
       "answer": "piekarz",
-      "synonyms": [
-        "piekarze"
-      ],
+      "synonyms": ["piekarze"],
       "image": "zdjecia/zawody/2e1fb4890bfa.webp",
       "credit": {
         "author": "Petty Officer 3rd Class Paul J. Perkins, U.S. Navy",
@@ -184,9 +147,7 @@
     },
     {
       "answer": "rzeźnik",
-      "synonyms": [
-        "rzeźnicy"
-      ],
+      "synonyms": ["rzeźnicy"],
       "image": "zdjecia/zawody/7322e331f4d2.webp",
       "credit": {
         "author": "Fridolin Freudenfett",
@@ -197,10 +158,7 @@
     },
     {
       "answer": "fryzjer",
-      "synonyms": [
-        "fryzjerzy",
-        "fryzjerka"
-      ],
+      "synonyms": ["fryzjerzy", "fryzjerka"],
       "image": "zdjecia/zawody/9f8f9675d048.webp",
       "credit": {
         "author": "Sérgio Savarese",
@@ -211,10 +169,7 @@
     },
     {
       "answer": "krawiec",
-      "synonyms": [
-        "krawcy",
-        "krawcowa"
-      ],
+      "synonyms": ["krawcy", "krawcowa"],
       "image": "zdjecia/zawody/61c282d07300.webp",
       "credit": {
         "author": "photo taken by flickr user Kent Wang",
@@ -225,9 +180,7 @@
     },
     {
       "answer": "szewc",
-      "synonyms": [
-        "szewcy"
-      ],
+      "synonyms": ["szewcy"],
       "image": "zdjecia/zawody/96111278a18d.webp",
       "credit": {
         "author": "Jorge Royan",
@@ -238,9 +191,7 @@
     },
     {
       "answer": "kowal",
-      "synonyms": [
-        "kowale"
-      ],
+      "synonyms": ["kowale"],
       "image": "zdjecia/zawody/5f1cf5a0bfed.webp",
       "credit": {
         "author": "Moose Jaw Times Herald",
@@ -251,9 +202,7 @@
     },
     {
       "answer": "stolarz",
-      "synonyms": [
-        "stolarze"
-      ],
+      "synonyms": ["stolarze"],
       "image": "zdjecia/zawody/84c91dd92326.webp",
       "credit": {
         "author": "Jorge Royan",
@@ -264,9 +213,7 @@
     },
     {
       "answer": "hydraulik",
-      "synonyms": [
-        "hydraulicy"
-      ],
+      "synonyms": ["hydraulicy"],
       "image": "zdjecia/zawody/c8b9500749e6.webp",
       "credit": {
         "author": "photo taken by flickr user rick",
@@ -277,9 +224,7 @@
     },
     {
       "answer": "elektryk",
-      "synonyms": [
-        "elektrycy"
-      ],
+      "synonyms": ["elektrycy"],
       "image": "zdjecia/zawody/730c97d03607.webp",
       "credit": {
         "author": "autor nieznany",
@@ -290,9 +235,7 @@
     },
     {
       "answer": "murarz",
-      "synonyms": [
-        "murarze"
-      ],
+      "synonyms": ["murarze"],
       "image": "zdjecia/zawody/63ee1d63bdde.webp",
       "credit": {
         "author": "Nicoleon",
@@ -303,10 +246,7 @@
     },
     {
       "answer": "budowlaniec",
-      "synonyms": [
-        "budowlańcy",
-        "robotnik"
-      ],
+      "synonyms": ["budowlańcy", "robotnik"],
       "image": "zdjecia/zawody/7e6397905140.webp",
       "credit": {
         "author": "Oregon Department of Transportation",
@@ -317,10 +257,7 @@
     },
     {
       "answer": "malarz pokojowy",
-      "synonyms": [
-        "malarz",
-        "malarze"
-      ],
+      "synonyms": ["malarz", "malarze"],
       "image": "zdjecia/zawody/2a0fd9540322.webp",
       "credit": {
         "author": "Adrian Pingstone ( Arpingstone )",
@@ -331,9 +268,7 @@
     },
     {
       "answer": "spawacz",
-      "synonyms": [
-        "spawacze"
-      ],
+      "synonyms": ["spawacze"],
       "image": "zdjecia/zawody/449ca40b21e3.webp",
       "credit": {
         "author": "Mostafa ali 96",
@@ -344,9 +279,7 @@
     },
     {
       "answer": "mechanik",
-      "synonyms": [
-        "mechanicy"
-      ],
+      "synonyms": ["mechanicy"],
       "image": "zdjecia/zawody/0bc0cb88cb28.webp",
       "credit": {
         "author": "Obsuser",
@@ -357,9 +290,7 @@
     },
     {
       "answer": "górnik",
-      "synonyms": [
-        "górnicy"
-      ],
+      "synonyms": ["górnicy"],
       "image": "zdjecia/zawody/9d6ec6b726a1.webp",
       "credit": {
         "author": "Fabio Walser",
@@ -370,10 +301,7 @@
     },
     {
       "answer": "rolnik",
-      "synonyms": [
-        "rolnicy",
-        "gospodarz"
-      ],
+      "synonyms": ["rolnicy", "gospodarz"],
       "image": "zdjecia/zawody/2c2a031d4647.webp",
       "credit": {
         "author": "Hinrich",
@@ -384,10 +312,7 @@
     },
     {
       "answer": "ogrodnik",
-      "synonyms": [
-        "ogrodnicy",
-        "ogrodniczka"
-      ],
+      "synonyms": ["ogrodnicy", "ogrodniczka"],
       "image": "zdjecia/zawody/a7616c314af3.webp",
       "credit": {
         "author": "Mariegriffiths at English Wikipedia",
@@ -398,9 +323,7 @@
     },
     {
       "answer": "rybak",
-      "synonyms": [
-        "rybacy"
-      ],
+      "synonyms": ["rybacy"],
       "image": "zdjecia/zawody/5d182148d8fd.webp",
       "credit": {
         "author": "svajcr",
@@ -411,9 +334,7 @@
     },
     {
       "answer": "leśnik",
-      "synonyms": [
-        "leśnicy"
-      ],
+      "synonyms": ["leśnicy"],
       "image": "zdjecia/zawody/d16d53fca834.webp",
       "credit": {
         "author": "U.S. Army Corps of Engineers Norfolk District",
@@ -424,9 +345,7 @@
     },
     {
       "answer": "pszczelarz",
-      "synonyms": [
-        "pszczelarze"
-      ],
+      "synonyms": ["pszczelarze"],
       "image": "zdjecia/zawody/c4b7ce9dc4e3.webp",
       "credit": {
         "author": "Michael Gäbler",
@@ -437,10 +356,7 @@
     },
     {
       "answer": "pilot",
-      "synonyms": [
-        "piloci",
-        "pilotka"
-      ],
+      "synonyms": ["piloci", "pilotka"],
       "image": "zdjecia/zawody/19a538a98e60.webp",
       "credit": {
         "author": "Master Sgt. Lance Cheung, U.S. Air Force",
@@ -451,10 +367,7 @@
     },
     {
       "answer": "stewardesa",
-      "synonyms": [
-        "stewardesy",
-        "steward"
-      ],
+      "synonyms": ["stewardesy", "steward"],
       "image": "zdjecia/zawody/0496027af372.webp",
       "credit": {
         "author": "Austrian Airlines",
@@ -465,10 +378,7 @@
     },
     {
       "answer": "kierowca autobusu",
-      "synonyms": [
-        "kierowca",
-        "kierowcy"
-      ],
+      "synonyms": ["kierowca", "kierowcy"],
       "image": "zdjecia/zawody/5968a2ce528f.webp",
       "credit": {
         "author": "NPS Photo / Emily Mesner",
@@ -479,9 +389,7 @@
     },
     {
       "answer": "maszynista",
-      "synonyms": [
-        "maszyniści"
-      ],
+      "synonyms": ["maszyniści"],
       "image": "zdjecia/zawody/8190507b9840.webp",
       "credit": {
         "author": "Raaberbahn AG",
@@ -492,9 +400,7 @@
     },
     {
       "answer": "marynarz",
-      "synonyms": [
-        "marynarze"
-      ],
+      "synonyms": ["marynarze"],
       "image": "zdjecia/zawody/016ac8ba6ddb.webp",
       "credit": {
         "author": "U.S. Navy photo by Photographer's Mate 1st Class Michael Moriatis",
@@ -505,11 +411,7 @@
     },
     {
       "answer": "astronauta",
-      "synonyms": [
-        "astronauci",
-        "kosmonauta",
-        "kosmonauci"
-      ],
+      "synonyms": ["astronauci", "kosmonauta", "kosmonauci"],
       "image": "zdjecia/zawody/a4201c06beb1.webp",
       "credit": {
         "author": "NASA",
@@ -520,9 +422,7 @@
     },
     {
       "answer": "żołnierz",
-      "synonyms": [
-        "żołnierze"
-      ],
+      "synonyms": ["żołnierze"],
       "image": "zdjecia/zawody/5299f82e47f4.webp",
       "credit": {
         "author": "Argentina.gob.ar (Government of Argentina)",
@@ -533,10 +433,7 @@
     },
     {
       "answer": "sędzia",
-      "synonyms": [
-        "sędziowie",
-        "sędzina"
-      ],
+      "synonyms": ["sędziowie", "sędzina"],
       "image": "zdjecia/zawody/9e81befe4022.webp",
       "credit": {
         "author": "photo taken by flickr user maveric2003",
@@ -547,10 +444,7 @@
     },
     {
       "answer": "fotograf",
-      "synonyms": [
-        "fotografowie",
-        "fotografka"
-      ],
+      "synonyms": ["fotografowie", "fotografka"],
       "image": "zdjecia/zawody/a9769bd0a92a.webp",
       "credit": {
         "author": "Stromcarlson",
@@ -561,11 +455,7 @@
     },
     {
       "answer": "dziennikarz",
-      "synonyms": [
-        "dziennikarze",
-        "dziennikarka",
-        "reporter"
-      ],
+      "synonyms": ["dziennikarze", "dziennikarka", "reporter"],
       "image": "zdjecia/zawody/bd12611333e3.webp",
       "credit": {
         "author": "Jonut",
@@ -576,10 +466,7 @@
     },
     {
       "answer": "naukowiec",
-      "synonyms": [
-        "naukowcy",
-        "chemik"
-      ],
+      "synonyms": ["naukowcy", "chemik"],
       "image": "zdjecia/zawody/a754fb7ec1e2.webp",
       "credit": {
         "author": "Rhoda Baer (Photographer)",
@@ -590,9 +477,7 @@
     },
     {
       "answer": "archeolog",
-      "synonyms": [
-        "archeolodzy"
-      ],
+      "synonyms": ["archeolodzy"],
       "image": "zdjecia/zawody/22d70be528a6.webp",
       "credit": {
         "author": "Santabiblia",
@@ -603,10 +488,7 @@
     },
     {
       "answer": "listonosz",
-      "synonyms": [
-        "listonosze",
-        "listonoszka"
-      ],
+      "synonyms": ["listonosze", "listonoszka"],
       "image": "zdjecia/zawody/2379adacbf6f.webp",
       "credit": {
         "author": "Benno Rothenberg",
@@ -617,9 +499,7 @@
     },
     {
       "answer": "kominiarz",
-      "synonyms": [
-        "kominiarze"
-      ],
+      "synonyms": ["kominiarze"],
       "image": "zdjecia/zawody/5e9a4c35b892.webp",
       "credit": {
         "author": "Pilekjaer",
@@ -630,9 +510,7 @@
     },
     {
       "answer": "garncarz",
-      "synonyms": [
-        "garncarze"
-      ],
+      "synonyms": ["garncarze"],
       "image": "zdjecia/zawody/77b2bf640c59.webp",
       "credit": {
         "author": "Oriel",
@@ -643,10 +521,7 @@
     },
     {
       "answer": "ratownik",
-      "synonyms": [
-        "ratownicy",
-        "ratownik wodny"
-      ],
+      "synonyms": ["ratownicy", "ratownik wodny"],
       "image": "zdjecia/zawody/12e17f5c979d.webp",
       "credit": {
         "author": "Maria Moreno from Figueres, Girona",
@@ -657,10 +532,7 @@
     },
     {
       "answer": "klaun",
-      "synonyms": [
-        "klauni",
-        "clown"
-      ],
+      "synonyms": ["klauni", "clown"],
       "image": "zdjecia/zawody/af01143b2fba.webp",
       "credit": {
         "author": "WMC2207",

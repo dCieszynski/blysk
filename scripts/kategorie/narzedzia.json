@@ -3,7 +3,11 @@
   "name": "Narzędzia",
   "items": [
     { "answer": "młotek", "synonyms": ["młotki", "młot"], "wikipedia": "Hammer" },
-    { "answer": "śrubokręt", "synonyms": ["śrubokręty", "wkrętak", "wkrętaki"], "wikipedia": "Screwdriver" },
+    {
+      "answer": "śrubokręt",
+      "synonyms": ["śrubokręty", "wkrętak", "wkrętaki"],
+      "wikipedia": "Screwdriver"
+    },
     { "answer": "piła", "synonyms": ["piły", "piłka do drewna"], "wikipedia": "Saw" },
     { "answer": "kombinerki", "synonyms": ["szczypce", "obcęgi"], "wikipedia": "Pliers" },
     { "answer": "klucz", "synonyms": ["klucze", "klucz płaski"], "wikipedia": "Wrench" },
@@ -18,7 +22,11 @@
     { "answer": "taczka", "synonyms": ["taczki"], "wikipedia": "Wheelbarrow" },
     { "answer": "drabina", "synonyms": ["drabiny"], "wikipedia": "Ladder" },
     { "answer": "poziomica", "synonyms": ["poziomice"], "wikipedia": "Spirit level" },
-    { "answer": "miarka", "synonyms": ["miarki", "miara", "metrówka"], "wikipedia": "Tape measure" },
+    {
+      "answer": "miarka",
+      "synonyms": ["miarki", "miara", "metrówka"],
+      "wikipedia": "Tape measure"
+    },
     { "answer": "suwmiarka", "synonyms": ["suwmiarki"], "wikipedia": "Calipers" },
     { "answer": "linijka", "synonyms": ["linijki"], "wikipedia": "Ruler" },
     { "answer": "nożyczki", "synonyms": ["nożyce"], "wikipedia": "Scissors" },
@@ -41,7 +49,11 @@
     { "answer": "sekator", "synonyms": ["sekatory"], "wikipedia": "Pruning shears" },
     { "answer": "konewka", "synonyms": ["konewki"], "wikipedia": "Watering can" },
     { "answer": "kilof", "synonyms": ["kilofy"], "wikipedia": "Pickaxe" },
-    { "answer": "lupa", "synonyms": ["lupy", "szkło powiększające"], "wikipedia": "Magnifying glass" },
+    {
+      "answer": "lupa",
+      "synonyms": ["lupy", "szkło powiększające"],
+      "wikipedia": "Magnifying glass"
+    },
     { "answer": "latarka", "synonyms": ["latarki"], "wikipedia": "Flashlight" },
     { "answer": "kompas", "synonyms": ["kompasy"], "wikipedia": "Compass" },
     { "answer": "kłódka", "synonyms": ["kłódki"], "wikipedia": "Padlock" },
@@ -49,7 +61,11 @@
     { "answer": "lina", "synonyms": ["liny", "sznur"], "wikipedia": "Rope" },
     { "answer": "igła", "synonyms": ["igły"], "wikipedia": "Sewing needle" },
     { "answer": "naparstek", "synonyms": ["naparstki"], "wikipedia": "Thimble" },
-    { "answer": "maszyna do szycia", "synonyms": ["maszyny do szycia"], "wikipedia": "Sewing machine" },
+    {
+      "answer": "maszyna do szycia",
+      "synonyms": ["maszyny do szycia"],
+      "wikipedia": "Sewing machine"
+    },
     { "answer": "kowadło", "synonyms": ["kowadła"], "wikipedia": "Anvil" },
     { "answer": "scyzoryk", "synonyms": ["scyzoryki"], "wikipedia": "Swiss Army knife" },
     { "answer": "wiadro", "synonyms": ["wiadra"], "wikipedia": "Bucket" },

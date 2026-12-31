@@ -5,21 +5,79 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wybór zdjęć</title>
     <style>
-      body { margin: 0; background: #0b1530; color: #f4f1e6; font: 17px/1.45 system-ui, sans-serif; }
-      header { position: sticky; top: 0; z-index: 1; padding: 14px 24px; background: #16244a; }
-      h1 { margin: 0; font-size: 22px; }
-      #status { color: #b4c0de; }
-      main { max-width: 1200px; margin: auto; padding: 8px 24px 60px; }
-      section { padding: 18px 0; border-bottom: 1px solid #22356a; }
-      h2 { margin: 0 0 10px; font-size: 20px; }
-      h2 small { color: #b4c0de; font-weight: 400; }
-      .photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
-      button { padding: 0; border: 4px solid transparent; border-radius: 12px; background: #22356a; color: inherit; font: inherit; cursor: pointer; overflow: hidden; }
-      button[aria-pressed='true'] { border-color: #e9b949; }
-      button:focus-visible { outline: 3px solid #f4f1e6; }
-      img { display: block; width: 100%; height: 170px; object-fit: contain; }
-      .skip { min-height: 170px; }
-      .done h2::after { content: ' ✓'; color: #e9b949; }
+      body {
+        margin: 0;
+        background: #0b1530;
+        color: #f4f1e6;
+        font:
+          17px/1.45 system-ui,
+          sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        padding: 14px 24px;
+        background: #16244a;
+      }
+      h1 {
+        margin: 0;
+        font-size: 22px;
+      }
+      #status {
+        color: #b4c0de;
+      }
+      main {
+        max-width: 1200px;
+        margin: auto;
+        padding: 8px 24px 60px;
+      }
+      section {
+        padding: 18px 0;
+        border-bottom: 1px solid #22356a;
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 20px;
+      }
+      h2 small {
+        color: #b4c0de;
+        font-weight: 400;
+      }
+      .photos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 12px;
+      }
+      button {
+        padding: 0;
+        border: 4px solid transparent;
+        border-radius: 12px;
+        background: #22356a;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+        overflow: hidden;
+      }
+      button[aria-pressed='true'] {
+        border-color: #e9b949;
+      }
+      button:focus-visible {
+        outline: 3px solid #f4f1e6;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: 170px;
+        object-fit: contain;
+      }
+      .skip {
+        min-height: 170px;
+      }
+      .done h2::after {
+        content: ' ✓';
+        color: #e9b949;
+      }
     </style>
   </head>
   <body>

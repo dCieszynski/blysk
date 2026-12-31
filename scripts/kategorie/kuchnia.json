@@ -1,15 +1,32 @@
 {
   "id": "kuchnia",
   "name": "W kuchni",
+  "shortName": "Kuchnia",
   "items": [
     { "answer": "lodówka", "synonyms": ["lodówki"], "wikipedia": "Refrigerator" },
     { "answer": "zmywarka", "synonyms": ["zmywarki"], "wikipedia": "Dishwasher" },
     { "answer": "piekarnik", "synonyms": ["piekarniki", "piec"], "wikipedia": "Oven" },
-    { "answer": "kuchenka mikrofalowa", "synonyms": ["mikrofalówka", "mikrofala", "mikrofalówki"], "wikipedia": "Microwave oven" },
-    { "answer": "kuchenka gazowa", "synonyms": ["kuchenka", "kuchenki", "płyta gazowa"], "wikipedia": "Gas stove" },
+    {
+      "answer": "kuchenka mikrofalowa",
+      "synonyms": ["mikrofalówka", "mikrofala", "mikrofalówki"],
+      "wikipedia": "Microwave oven"
+    },
+    {
+      "answer": "kuchenka gazowa",
+      "synonyms": ["kuchenka", "kuchenki", "płyta gazowa"],
+      "wikipedia": "Gas stove"
+    },
     { "answer": "czajnik", "synonyms": ["czajniki"], "wikipedia": "Kettle" },
-    { "answer": "czajniczek", "synonyms": ["czajniczki", "imbryk", "dzbanek do herbaty"], "wikipedia": "Teapot" },
-    { "answer": "ekspres do kawy", "synonyms": ["ekspres", "ekspresy"], "wikipedia": "Espresso machine" },
+    {
+      "answer": "czajniczek",
+      "synonyms": ["czajniczki", "imbryk", "dzbanek do herbaty"],
+      "wikipedia": "Teapot"
+    },
+    {
+      "answer": "ekspres do kawy",
+      "synonyms": ["ekspres", "ekspresy"],
+      "wikipedia": "Espresso machine"
+    },
     { "answer": "kawiarka", "synonyms": ["kawiarki"], "wikipedia": "Moka pot" },
     { "answer": "toster", "synonyms": ["tostery", "opiekacz"], "wikipedia": "Toaster" },
     { "answer": "gofrownica", "synonyms": ["gofrownice"], "wikipedia": "Waffle iron" },
@@ -24,7 +41,11 @@
     { "answer": "filiżanka", "synonyms": ["filiżanki"], "wikipedia": "Teacup" },
     { "answer": "kubek", "synonyms": ["kubki"], "wikipedia": "Mug" },
     { "answer": "szklanka", "synonyms": ["szklanki"], "wikipedia": "Highball glass" },
-    { "answer": "kieliszek", "synonyms": ["kieliszki", "kieliszek do wina"], "wikipedia": "Wine glass" },
+    {
+      "answer": "kieliszek",
+      "synonyms": ["kieliszki", "kieliszek do wina"],
+      "wikipedia": "Wine glass"
+    },
     { "answer": "kufel", "synonyms": ["kufle"], "wikipedia": "Beer stein" },
     { "answer": "dzbanek", "synonyms": ["dzbanki", "dzban"], "wikipedia": "Pitcher (container)" },
     { "answer": "butelka", "synonyms": ["butelki"], "wikipedia": "Bottle" },
@@ -41,21 +62,45 @@
     { "answer": "wałek do ciasta", "synonyms": ["wałek", "wałki"], "wikipedia": "Rolling pin" },
     { "answer": "tarka", "synonyms": ["tarki"], "wikipedia": "Grater" },
     { "answer": "obieraczka", "synonyms": ["obieraczki"], "wikipedia": "Peeler" },
-    { "answer": "deska do krojenia", "synonyms": ["deski do krojenia", "deska"], "wikipedia": "Cutting board" },
+    {
+      "answer": "deska do krojenia",
+      "synonyms": ["deski do krojenia", "deska"],
+      "wikipedia": "Cutting board"
+    },
     { "answer": "durszlak", "synonyms": ["durszlaki", "cedzak"], "wikipedia": "Colander" },
     { "answer": "sitko", "synonyms": ["sitka", "sito"], "wikipedia": "Sieve" },
     { "answer": "korkociąg", "synonyms": ["korkociągi"], "wikipedia": "Corkscrew" },
-    { "answer": "otwieracz do konserw", "synonyms": ["otwieracz", "otwieracze"], "wikipedia": "Can opener" },
-    { "answer": "dziadek do orzechów", "synonyms": ["dziadki do orzechów"], "wikipedia": "Nutcracker" },
-    { "answer": "praska do czosnku", "synonyms": ["praska", "wyciskarka do czosnku"], "wikipedia": "Garlic press" },
+    {
+      "answer": "otwieracz do konserw",
+      "synonyms": ["otwieracz", "otwieracze"],
+      "wikipedia": "Can opener"
+    },
+    {
+      "answer": "dziadek do orzechów",
+      "synonyms": ["dziadki do orzechów"],
+      "wikipedia": "Nutcracker"
+    },
+    {
+      "answer": "praska do czosnku",
+      "synonyms": ["praska", "wyciskarka do czosnku"],
+      "wikipedia": "Garlic press"
+    },
     { "answer": "moździerz", "synonyms": ["moździerze"], "wikipedia": "Mortar and pestle" },
     { "answer": "waga kuchenna", "synonyms": ["waga", "wagi"], "wikipedia": "Weighing scale" },
     { "answer": "solniczka", "synonyms": ["solniczki"], "wikipedia": "Salt and pepper shakers" },
     { "answer": "taca", "synonyms": ["tace"], "wikipedia": "Tray" },
-    { "answer": "folia aluminiowa", "synonyms": ["folia", "sreberko"], "wikipedia": "Aluminium foil" },
+    {
+      "answer": "folia aluminiowa",
+      "synonyms": ["folia", "sreberko"],
+      "wikipedia": "Aluminium foil"
+    },
     { "answer": "serwetka", "synonyms": ["serwetki"], "wikipedia": "Napkin" },
     { "answer": "gąbka", "synonyms": ["gąbki"], "wikipedia": "Sponge (tool)" },
-    { "answer": "kosz na śmieci", "synonyms": ["kosz", "śmietnik", "kosze"], "wikipedia": "Waste container" },
+    {
+      "answer": "kosz na śmieci",
+      "synonyms": ["kosz", "śmietnik", "kosze"],
+      "wikipedia": "Waste container"
+    },
     { "answer": "grill", "synonyms": ["grille"], "wikipedia": "Barbecue grill" }
   ]
 }

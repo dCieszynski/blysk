@@ -33,6 +33,11 @@ Wymagany Node.js 22.18 lub nowszy. Każdy krok uruchamia się osobno dla jednej 
 
 Nowa kategoria to nowy plik w `scripts/kategorie`. Numer `wikidata` to identyfikator z https://www.wikidata.org.
 
+## Plansza
+
+Tryb dla 2–5 graczy wymaga 28 kategorii. Dopóki jest ich mniej, gra powiela kategorie.
+Długie nazwy kategorii potrzebują w `scripts/kategorie` pola `shortName` do 10 znaków, żeby zmieściły się na kafelku.
+
 ## Publikacja
 
 1. Utwórz repozytorium na GitHubie i wyślij do niego gałąź `main` razem z `package-lock.json`.

@@ -4,7 +4,11 @@
   "items": [
     { "answer": "chleb", "synonyms": ["bochenek", "chleby", "bochenki"], "wikidata": "Q7802" },
     { "answer": "bułka", "synonyms": ["bułki", "kajzerka"], "wikidata": "Q23004" },
-    { "answer": "rogalik", "synonyms": ["croissant", "rogal", "rogaliki", "croissanty", "rogale"], "wikidata": "Q207832" },
+    {
+      "answer": "rogalik",
+      "synonyms": ["croissant", "rogal", "rogaliki", "croissanty", "rogale"],
+      "wikidata": "Q207832"
+    },
     { "answer": "bagietka", "synonyms": ["bagietki"], "wikidata": "Q208172" },
     { "answer": "precel", "synonyms": ["precle"], "wikidata": "Q160525" },
     { "answer": "ser", "synonyms": ["żółty ser", "sery", "żółte sery"], "wikidata": "Q10943" },
@@ -29,7 +33,11 @@
     { "answer": "miód", "synonyms": [], "wikidata": "Q10987" },
     { "answer": "sernik", "synonyms": ["serniki"], "wikidata": "Q215348" },
     { "answer": "gofry", "synonyms": ["gofr"], "wikidata": "Q375" },
-    { "answer": "orzechy włoskie", "synonyms": ["orzech włoski", "orzechy", "orzech", "orzechów włoskich"], "wikidata": "Q208021" },
+    {
+      "answer": "orzechy włoskie",
+      "synonyms": ["orzech włoski", "orzechy", "orzech", "orzechów włoskich"],
+      "wikidata": "Q208021"
+    },
     { "answer": "ryż", "synonyms": [], "wikipedia": "Rice" },
     { "answer": "mleko", "synonyms": [], "wikipedia": "Milk" },
     { "answer": "kawa", "synonyms": ["kawy"], "wikipedia": "Coffee" },
@@ -40,10 +48,18 @@
     { "answer": "zupa", "synonyms": ["zupy"], "wikipedia": "Soup" },
     { "answer": "lizak", "synonyms": ["lizaki"], "wikipedia": "Lollipop" },
     { "answer": "żelki", "synonyms": ["żelek", "misie żelki"], "wikipedia": "Gummy bear" },
-    { "answer": "ciastka", "synonyms": ["ciastko", "ciasteczka", "ciasteczko"], "wikipedia": "Cookie" },
+    {
+      "answer": "ciastka",
+      "synonyms": ["ciastko", "ciasteczka", "ciasteczko"],
+      "wikipedia": "Cookie"
+    },
     { "answer": "chipsy", "synonyms": ["czipsy", "chips"], "wikipedia": "Potato chip" },
     { "answer": "tort", "synonyms": ["torty"], "wikipedia": "Birthday cake" },
-    { "answer": "muffin", "synonyms": ["muffiny", "muffinka", "muffinki", "babeczka", "babeczki"], "wikipedia": "Muffin" },
+    {
+      "answer": "muffin",
+      "synonyms": ["muffiny", "muffinka", "muffinki", "babeczka", "babeczki"],
+      "wikipedia": "Muffin"
+    },
     { "answer": "szarlotka", "synonyms": ["szarlotki", "jabłecznik"], "wikipedia": "Apple pie" },
     { "answer": "tiramisu", "synonyms": [], "wikipedia": "Tiramisu" },
     { "answer": "lasagne", "synonyms": ["lazania"], "wikipedia": "Lasagna" },
@@ -54,7 +70,11 @@
     { "answer": "ketchup", "synonyms": ["keczup"], "wikipedia": "Ketchup" },
     { "answer": "musztarda", "synonyms": [], "wikipedia": "Mustard (condiment)" },
     { "answer": "majonez", "synonyms": [], "wikipedia": "Mayonnaise" },
-    { "answer": "orzeszki ziemne", "synonyms": ["orzeszki", "fistaszki", "orzeszek ziemny"], "wikipedia": "Peanut" },
+    {
+      "answer": "orzeszki ziemne",
+      "synonyms": ["orzeszki", "fistaszki", "orzeszek ziemny"],
+      "wikipedia": "Peanut"
+    },
     { "answer": "migdały", "synonyms": ["migdał"], "wikipedia": "Almond" },
     { "answer": "barszcz", "synonyms": [], "wikipedia": "Borscht" },
     { "answer": "gołąbki", "synonyms": ["gołąbek"], "wikipedia": "Cabbage roll" },

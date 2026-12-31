@@ -4,9 +4,7 @@
   "items": [
     {
       "answer": "koszula",
-      "synonyms": [
-        "koszule"
-      ],
+      "synonyms": ["koszule"],
       "image": "zdjecia/ubrania/5b339c4797ab.webp",
       "credit": {
         "author": "Manhattan",
@@ -17,11 +15,7 @@
     },
     {
       "answer": "koszulka",
-      "synonyms": [
-        "koszulki",
-        "podkoszulek",
-        "t-shirt"
-      ],
+      "synonyms": ["koszulki", "podkoszulek", "t-shirt"],
       "image": "zdjecia/ubrania/be023d214861.webp",
       "credit": {
         "author": "B&C / Mart van Ginkel Textielbedrukking",
@@ -32,9 +26,7 @@
     },
     {
       "answer": "sweter",
-      "synonyms": [
-        "swetry"
-      ],
+      "synonyms": ["swetry"],
       "image": "zdjecia/ubrania/f85d9850121f.webp",
       "credit": {
         "author": "Nils R. Barth",
@@ -45,9 +37,7 @@
     },
     {
       "answer": "bluza",
-      "synonyms": [
-        "bluzy"
-      ],
+      "synonyms": ["bluzy"],
       "image": "zdjecia/ubrania/1cab9169c508.webp",
       "credit": {
         "author": "Mart van Ginkel Textielbedrukking",
@@ -58,9 +48,7 @@
     },
     {
       "answer": "kurtka",
-      "synonyms": [
-        "kurtki"
-      ],
+      "synonyms": ["kurtki"],
       "image": "zdjecia/ubrania/27806e7118b8.webp",
       "credit": {
         "author": "Stone Island",
@@ -71,9 +59,7 @@
     },
     {
       "answer": "płaszcz",
-      "synonyms": [
-        "płaszcze"
-      ],
+      "synonyms": ["płaszcze"],
       "image": "zdjecia/ubrania/5e2181a4f261.webp",
       "credit": {
         "author": "Unknown author Unknown author",
@@ -84,9 +70,7 @@
     },
     {
       "answer": "kamizelka",
-      "synonyms": [
-        "kamizelki"
-      ],
+      "synonyms": ["kamizelki"],
       "image": "zdjecia/ubrania/5b58e6a0a206.webp",
       "credit": {
         "author": "autor nieznany",
@@ -97,9 +81,7 @@
     },
     {
       "answer": "garnitur",
-      "synonyms": [
-        "garnitury"
-      ],
+      "synonyms": ["garnitury"],
       "image": "zdjecia/ubrania/0020ff7ca725.webp",
       "credit": {
         "author": "Aaron Shikler",
@@ -110,9 +92,7 @@
     },
     {
       "answer": "smoking",
-      "synonyms": [
-        "smokingi"
-      ],
+      "synonyms": ["smokingi"],
       "image": "zdjecia/ubrania/41ba0057c7da.webp",
       "credit": {
         "author": "KoeppiK",
@@ -134,9 +114,7 @@
     },
     {
       "answer": "dżinsy",
-      "synonyms": [
-        "jeansy"
-      ],
+      "synonyms": ["jeansy"],
       "image": "zdjecia/ubrania/d1a37c5058d3.webp",
       "credit": {
         "author": "Michael Carian",
@@ -147,10 +125,7 @@
     },
     {
       "answer": "szorty",
-      "synonyms": [
-        "krótkie spodenki",
-        "spodenki"
-      ],
+      "synonyms": ["krótkie spodenki", "spodenki"],
       "image": "zdjecia/ubrania/4af0fb716626.webp",
       "credit": {
         "author": "Javierlayus",
@@ -161,10 +136,7 @@
     },
     {
       "answer": "spódnica",
-      "synonyms": [
-        "spódnice",
-        "spódniczka"
-      ],
+      "synonyms": ["spódnice", "spódniczka"],
       "image": "zdjecia/ubrania/6d8ff3969c91.webp",
       "credit": {
         "author": "Beryl_snw",
@@ -175,10 +147,7 @@
     },
     {
       "answer": "sukienka",
-      "synonyms": [
-        "sukienki",
-        "suknia"
-      ],
+      "synonyms": ["sukienki", "suknia"],
       "image": "zdjecia/ubrania/5a2e996087e3.webp",
       "credit": {
         "author": "Museum Rotterdam",
@@ -189,9 +158,7 @@
     },
     {
       "answer": "suknia ślubna",
-      "synonyms": [
-        "suknie ślubne"
-      ],
+      "synonyms": ["suknie ślubne"],
       "image": "zdjecia/ubrania/47f44beb48a7.webp",
       "credit": {
         "author": "David Ball",
@@ -202,9 +169,7 @@
     },
     {
       "answer": "piżama",
-      "synonyms": [
-        "piżamy"
-      ],
+      "synonyms": ["piżamy"],
       "image": "zdjecia/ubrania/ffa55eb67aab.webp",
       "credit": {
         "author": "Rydale Clothing",
@@ -215,9 +180,7 @@
     },
     {
       "answer": "szlafrok",
-      "synonyms": [
-        "szlafroki"
-      ],
+      "synonyms": ["szlafroki"],
       "image": "zdjecia/ubrania/d8708d3498b7.webp",
       "credit": {
         "author": "lastminute.com",
@@ -228,10 +191,7 @@
     },
     {
       "answer": "fartuch",
-      "synonyms": [
-        "fartuchy",
-        "fartuszek"
-      ],
+      "synonyms": ["fartuchy", "fartuszek"],
       "image": "zdjecia/ubrania/ef1780886a28.webp",
       "credit": {
         "author": "Museum Rotterdam",
@@ -242,9 +202,7 @@
     },
     {
       "answer": "kimono",
-      "synonyms": [
-        "kimona"
-      ],
+      "synonyms": ["kimona"],
       "image": "zdjecia/ubrania/8f75b52de998.webp",
       "credit": {
         "author": "Takaaki Kawai",
@@ -255,9 +213,7 @@
     },
     {
       "answer": "kilt",
-      "synonyms": [
-        "kilty"
-      ],
+      "synonyms": ["kilty"],
       "image": "zdjecia/ubrania/cef343741137.webp",
       "credit": {
         "author": "Draceane",
@@ -290,10 +246,7 @@
     },
     {
       "answer": "płaszcz przeciwdeszczowy",
-      "synonyms": [
-        "peleryna",
-        "pelerynka"
-      ],
+      "synonyms": ["peleryna", "pelerynka"],
       "image": "zdjecia/ubrania/7542f2b217e9.webp",
       "credit": {
         "author": "Donni Schoenemond",
@@ -304,10 +257,7 @@
     },
     {
       "answer": "skarpetki",
-      "synonyms": [
-        "skarpety",
-        "skarpetka"
-      ],
+      "synonyms": ["skarpety", "skarpetka"],
       "image": "zdjecia/ubrania/3210ba695f67.webp",
       "credit": {
         "author": "Scott Bauer",
@@ -329,10 +279,7 @@
     },
     {
       "answer": "rękawiczki",
-      "synonyms": [
-        "rękawiczka",
-        "rękawice"
-      ],
+      "synonyms": ["rękawiczka", "rękawice"],
       "image": "zdjecia/ubrania/0425545ceafb.webp",
       "credit": {
         "author": "Toxophilus",
@@ -343,10 +290,7 @@
     },
     {
       "answer": "szalik",
-      "synonyms": [
-        "szaliki",
-        "szal"
-      ],
+      "synonyms": ["szaliki", "szal"],
       "image": "zdjecia/ubrania/2ba0191d2dc0.webp",
       "credit": {
         "author": "Cassiopeia sweet",
@@ -357,11 +301,7 @@
     },
     {
       "answer": "czapka z daszkiem",
-      "synonyms": [
-        "bejsbolówka",
-        "czapka",
-        "czapki"
-      ],
+      "synonyms": ["bejsbolówka", "czapka", "czapki"],
       "image": "zdjecia/ubrania/20ef9b0f08f2.webp",
       "credit": {
         "author": "Greg Keene",
@@ -372,9 +312,7 @@
     },
     {
       "answer": "beret",
-      "synonyms": [
-        "berety"
-      ],
+      "synonyms": ["berety"],
       "image": "zdjecia/ubrania/b7d342ad0aba.webp",
       "credit": {
         "author": "Fa. Vero, vh van Veen",
@@ -385,9 +323,7 @@
     },
     {
       "answer": "kapelusz",
-      "synonyms": [
-        "kapelusze"
-      ],
+      "synonyms": ["kapelusze"],
       "image": "zdjecia/ubrania/be6abdbb1645.webp",
       "credit": {
         "author": "Photograph: Frank C. Müller , Baden-Baden; Bearbeiter: Rainer Zenz",
@@ -398,9 +334,7 @@
     },
     {
       "answer": "cylinder",
-      "synonyms": [
-        "cylindry"
-      ],
+      "synonyms": ["cylindry"],
       "image": "zdjecia/ubrania/77bb09b88fb1.webp",
       "credit": {
         "author": "Nikodem Nijaki",
@@ -411,9 +345,7 @@
     },
     {
       "answer": "sombrero",
-      "synonyms": [
-        "sombrera"
-      ],
+      "synonyms": ["sombrera"],
       "image": "zdjecia/ubrania/307ade3ffdd0.webp",
       "credit": {
         "author": "AlejandroLinaresGarcia",
@@ -424,9 +356,7 @@
     },
     {
       "answer": "turban",
-      "synonyms": [
-        "turbany"
-      ],
+      "synonyms": ["turbany"],
       "image": "zdjecia/ubrania/737223fba088.webp",
       "credit": {
         "author": "Suyash.dwivedi",
@@ -437,9 +367,7 @@
     },
     {
       "answer": "krawat",
-      "synonyms": [
-        "krawaty"
-      ],
+      "synonyms": ["krawaty"],
       "image": "zdjecia/ubrania/85f92622b79c.webp",
       "credit": {
         "author": "not researched",
@@ -450,9 +378,7 @@
     },
     {
       "answer": "muszka",
-      "synonyms": [
-        "muszki"
-      ],
+      "synonyms": ["muszki"],
       "image": "zdjecia/ubrania/0df371acdd49.webp",
       "credit": {
         "author": "Slav4onok",
@@ -463,10 +389,7 @@
     },
     {
       "answer": "pasek",
-      "synonyms": [
-        "paski",
-        "pas"
-      ],
+      "synonyms": ["paski", "pas"],
       "image": "zdjecia/ubrania/16817de8b333.webp",
       "credit": {
         "author": "Evan-Amos",
@@ -488,12 +411,7 @@
     },
     {
       "answer": "buty sportowe",
-      "synonyms": [
-        "adidasy",
-        "trampki",
-        "buty",
-        "tenisówki"
-      ],
+      "synonyms": ["adidasy", "trampki", "buty", "tenisówki"],
       "image": "zdjecia/ubrania/82967a83c022.webp",
       "credit": {
         "author": "Brooke Fishwick",
@@ -504,10 +422,7 @@
     },
     {
       "answer": "szpilki",
-      "synonyms": [
-        "obcasy",
-        "buty na obcasie"
-      ],
+      "synonyms": ["obcasy", "buty na obcasie"],
       "image": "zdjecia/ubrania/9019916dd3ff.webp",
       "credit": {
         "author": "N509FZ",
@@ -518,9 +433,7 @@
     },
     {
       "answer": "sandały",
-      "synonyms": [
-        "sandał"
-      ],
+      "synonyms": ["sandał"],
       "image": "zdjecia/ubrania/fdbfee39ef3f.webp",
       "credit": {
         "author": "Geoffreyrabbit",
@@ -531,10 +444,7 @@
     },
     {
       "answer": "klapki",
-      "synonyms": [
-        "japonki",
-        "klapek"
-      ],
+      "synonyms": ["japonki", "klapek"],
       "image": "zdjecia/ubrania/4087b701fdc7.webp",
       "credit": {
         "author": "FLACHCED69",
@@ -545,10 +455,7 @@
     },
     {
       "answer": "kalosze",
-      "synonyms": [
-        "gumowce",
-        "gumiaki"
-      ],
+      "synonyms": ["gumowce", "gumiaki"],
       "image": "zdjecia/ubrania/858b6569af77.webp",
       "credit": {
         "author": "Abc10",
@@ -559,10 +466,7 @@
     },
     {
       "answer": "kozaki",
-      "synonyms": [
-        "botki",
-        "kozak"
-      ],
+      "synonyms": ["botki", "kozak"],
       "image": "zdjecia/ubrania/4238295cbc41.webp",
       "credit": {
         "author": "Ealdgyth",
@@ -573,10 +477,7 @@
     },
     {
       "answer": "kapcie",
-      "synonyms": [
-        "pantofle",
-        "kapeć"
-      ],
+      "synonyms": ["pantofle", "kapeć"],
       "image": "zdjecia/ubrania/3925b0e977c0.webp",
       "credit": {
         "author": "Jacek Halicki",
@@ -587,9 +488,7 @@
     },
     {
       "answer": "drewniaki",
-      "synonyms": [
-        "chodaki"
-      ],
+      "synonyms": ["chodaki"],
       "image": "zdjecia/ubrania/4a98606bbda0.webp",
       "credit": {
         "author": "autor nieznany",
@@ -611,9 +510,7 @@
     },
     {
       "answer": "okulary przeciwsłoneczne",
-      "synonyms": [
-        "przeciwsłoneczne"
-      ],
+      "synonyms": ["przeciwsłoneczne"],
       "image": "zdjecia/ubrania/4e716bfaa118.webp",
       "credit": {
         "author": "Rich Niewiroski Jr.",
@@ -624,9 +521,7 @@
     },
     {
       "answer": "zegarek",
-      "synonyms": [
-        "zegarki"
-      ],
+      "synonyms": ["zegarki"],
       "image": "zdjecia/ubrania/0e1be6c99957.webp",
       "credit": {
         "author": "No machine-readable author provided. Roger McLassus 1951 assumed (based on copyright claims).",
@@ -637,11 +532,7 @@
     },
     {
       "answer": "pierścionek",
-      "synonyms": [
-        "pierścionki",
-        "pierścień",
-        "obrączka"
-      ],
+      "synonyms": ["pierścionki", "pierścień", "obrączka"],
       "image": "zdjecia/ubrania/acc60afae225.webp",
       "credit": {
         "author": "ネックレス (A necklace)",
@@ -652,10 +543,7 @@
     },
     {
       "answer": "naszyjnik",
-      "synonyms": [
-        "naszyjniki",
-        "wisiorek"
-      ],
+      "synonyms": ["naszyjniki", "wisiorek"],
       "image": "zdjecia/ubrania/5de7b3bf1a59.webp",
       "credit": {
         "author": "Mercury Jane",
@@ -666,9 +554,7 @@
     },
     {
       "answer": "kolczyki",
-      "synonyms": [
-        "kolczyk"
-      ],
+      "synonyms": ["kolczyk"],
       "image": "zdjecia/ubrania/18c01c9eeab8.webp",
       "credit": {
         "author": "Anonymous ( Tashkent ) Unknown author",
@@ -679,10 +565,7 @@
     },
     {
       "answer": "bransoletka",
-      "synonyms": [
-        "bransoletki",
-        "bransoleta"
-      ],
+      "synonyms": ["bransoletki", "bransoleta"],
       "image": "zdjecia/ubrania/4d4cbb9398ce.webp",
       "credit": {
         "author": "Marie-Lan Nguyen",
@@ -693,9 +576,7 @@
     },
     {
       "answer": "korona",
-      "synonyms": [
-        "korony"
-      ],
+      "synonyms": ["korony"],
       "image": "zdjecia/ubrania/d1fa0d74a69b.webp",
       "credit": {
         "author": "autor nieznany",
@@ -706,10 +587,7 @@
     },
     {
       "answer": "torebka",
-      "synonyms": [
-        "torebki",
-        "torba"
-      ],
+      "synonyms": ["torebki", "torba"],
       "image": "zdjecia/ubrania/edf4f343e894.webp",
       "credit": {
         "author": "ALHASSAN MOHAMED NURIDEEN",
@@ -720,9 +598,7 @@
     },
     {
       "answer": "plecak",
-      "synonyms": [
-        "plecaki"
-      ],
+      "synonyms": ["plecaki"],
       "image": "zdjecia/ubrania/23b9839543f9.webp",
       "credit": {
         "author": "WrS.tm.pl",
@@ -733,11 +609,7 @@
     },
     {
       "answer": "parasol",
-      "synonyms": [
-        "parasole",
-        "parasolka",
-        "parasolki"
-      ],
+      "synonyms": ["parasole", "parasolka", "parasolki"],
       "image": "zdjecia/ubrania/8f2ac87ca299.webp",
       "credit": {
         "author": "കാക്കര",
@@ -748,9 +620,7 @@
     },
     {
       "answer": "portfel",
-      "synonyms": [
-        "portfele"
-      ],
+      "synonyms": ["portfele"],
       "image": "zdjecia/ubrania/195b31e4a398.webp",
       "credit": {
         "author": "The original uploader was TheArmadillo at English Wikipedia .. Uploaded to Commons by Körnerbrötchen .",

@@ -47,6 +47,15 @@
   color: var(--muted);
 }
 
+.start {
+  position: sticky;
+  bottom: 16px;
+}
+
+.start:disabled {
+  position: static;
+}
+
 p.error {
   color: var(--error);
 }

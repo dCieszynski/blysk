@@ -5,7 +5,7 @@ import { ROLE, toSeconds } from './labels';
 
 interface Props {
   game: GameState;
-  onRematch: () => void;
+  onRematch?: () => void;
   onExit: () => void;
 }
 
@@ -19,10 +19,14 @@ export function Result({ game, onRematch, onExit }: Props) {
         Zostało {toSeconds(game.remainingMs[winner])} s. Ostatni obrazek: {currentItem(game).answer}
         .
       </p>
-      <button type="button" className={ui.primary} onClick={onRematch}>
-        Rewanż
-      </button>
-      <p>Zamiana ról: zaczyna dotychczasowy wyzwany.</p>
+      {onRematch && (
+        <>
+          <button type="button" className={ui.primary} onClick={onRematch}>
+            Rewanż
+          </button>
+          <p>Zamiana ról: zaczyna dotychczasowy wyzwany.</p>
+        </>
+      )}
       <button type="button" className={ui.secondary} onClick={onExit}>
         Zmień kategorię
       </button>
