@@ -30,6 +30,8 @@ const getRecognition = (): RecognitionClass | undefined => {
   return scope['SpeechRecognition'] ?? scope['webkitSpeechRecognition'];
 };
 
+export const isSpeechSupported = (): boolean => getRecognition() !== undefined;
+
 const FATAL = new Set([
   'not-allowed',
   'service-not-allowed',

@@ -5,6 +5,7 @@ import {
   type Category,
   type CategoryInfo,
 } from '../data/categories';
+import { isSpeechSupported } from '../hooks/useSpeech';
 import { Spark } from '../shared/Spark';
 import ui from '../shared/ui.module.css';
 import styles from './Setup.module.css';
@@ -96,7 +97,9 @@ export function Setup({ onStart }: { onStart: (category: Category) => void }) {
         </button>
       )}
       <p className={styles.note}>
-        Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.
+        {isSpeechSupported()
+          ? 'Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.'
+          : 'Ta przeglądarka nie rozpoznaje mowy. Aby grać głosem, otwórz stronę w Chrome. Tutaj zagrasz przyciskiem Zalicz.'}
       </p>
     </main>
   );
