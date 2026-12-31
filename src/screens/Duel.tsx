@@ -1,9 +1,16 @@
-import { useEffect, useReducer, useRef, useState } from 'react';
+import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { createGame, currentItem, reduce, type Item } from '../game/engine';
+import { freshWords } from '../game/freshWords';
+import { matches, toKey } from '../game/matcher';
 import { useGameClock } from '../hooks/useGameClock';
+import { useSpeech, type Heard } from '../hooks/useSpeech';
 import { DuelView } from './DuelView';
+import { MicPrompt } from './MicPrompt';
 import { Paused } from './Paused';
 import { Result } from './Result';
+
+const NOTHING: Heard = { utterance: '', texts: [] };
+const acceptedFor = (item: Item) => [item.answer, ...item.synonyms];
 
 /** Podwójne dotknięcie nie może zaliczyć także zdjęcia rywala. */
 const TAP_GAP_MS = 400;
@@ -19,15 +26,52 @@ interface Props {
 export function Duel({ deck, flipped, onRematch, onExit }: Props) {
   const [game, dispatch] = useReducer(reduce, deck, createGame);
   const [lastCorrect, setLastCorrect] = useState<string | null>(null);
+  const [micWanted, setMicWanted] = useState(true);
+  const [heard, setHeard] = useState({ index: 0, text: '' });
   const lastTap = useRef(Number.NEGATIVE_INFINITY);
+  const latestHeard = useRef(NOTHING);
+  const heardBefore = useRef(NOTHING);
   const item = currentItem(game);
+  const running = game.phase === 'answering' || game.phase === 'penalty';
 
-  useGameClock(game.phase === 'answering' || game.phase === 'penalty', dispatch);
+  const otherKeys = useMemo(
+    () =>
+      new Set(
+        deck
+          .filter((i) => i !== item)
+          .flatMap(acceptedFor)
+          .map(toKey),
+      ),
+    [deck, item],
+  );
 
-  // Mikrofon dojdzie w kolejnym kroku i wtedy to on będzie uruchamiał zegar.
+  useGameClock(running, dispatch);
+
+  const accept = () => {
+    lastTap.current = performance.now();
+    setLastCorrect(item.answer);
+    dispatch({ type: 'ACCEPT', index: game.index });
+  };
+
+  const mic = useSpeech(micWanted && (running || game.phase === 'waitingForMic'), (now) => {
+    latestHeard.current = now;
+    if (game.phase !== 'answering') return;
+    const before = heardBefore.current.utterance === now.utterance ? heardBefore.current.texts : [];
+    const texts = now.texts.map((text) => freshWords(text, before));
+    setHeard({ index: game.index, text: before.length > 0 ? texts[0]! : now.texts[0]!.trim() });
+    if (texts.some((text) => matches(text, acceptedFor(item), otherKeys))) accept();
+  });
+
+  // Od nowego zdjęcia liczą się tylko nowe słowa.
   useEffect(() => {
-    if (game.phase === 'waitingForMic') dispatch({ type: 'START' });
-  }, [game.phase]);
+    heardBefore.current = latestHeard.current;
+  }, [game.index]);
+
+  // Zegar rusza, gdy mikrofon działa albo wiadomo, że nie zadziała.
+  const micDecided = !micWanted || (mic !== 'off' && mic !== 'starting');
+  useEffect(() => {
+    if (game.phase === 'waitingForMic' && micDecided) dispatch({ type: 'START' });
+  }, [game.phase, micDecided]);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -37,12 +81,8 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
     return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
 
-  const accept = () => {
-    const now = performance.now();
-    if (now - lastTap.current < TAP_GAP_MS) return;
-    lastTap.current = now;
-    setLastCorrect(item.answer);
-    dispatch({ type: 'ACCEPT', index: game.index });
+  const tapAccept = () => {
+    if (performance.now() - lastTap.current >= TAP_GAP_MS) accept();
   };
 
   const pass = () => {
@@ -56,12 +96,17 @@ export function Duel({ deck, flipped, onRematch, onExit }: Props) {
   if (game.phase === 'paused') {
     return <Paused onResume={() => dispatch({ type: 'RESUME' })} onExit={onExit} />;
   }
+  if (game.phase === 'waitingForMic') {
+    return <MicPrompt onSkip={() => setMicWanted(false)} />;
+  }
   return (
     <DuelView
       game={game}
       flipped={flipped}
       lastCorrect={lastCorrect}
-      onAccept={accept}
+      mic={mic}
+      heard={heard.index === game.index ? heard.text : ''}
+      onAccept={tapAccept}
       onPass={pass}
       onPause={() => dispatch({ type: 'PAUSE' })}
     />

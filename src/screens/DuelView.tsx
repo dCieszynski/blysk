@@ -1,19 +1,23 @@
 import { currentItem, type GameState, type Player } from '../game/engine';
+import type { MicStatus } from '../hooks/useSpeech';
 import ui from '../shared/ui.module.css';
 import styles from './Duel.module.css';
 import { Picture } from './Picture';
-import { ROLE, toSeconds } from './labels';
+import { MIC_MESSAGE, ROLE, toSeconds } from './labels';
 
 interface Props {
   game: GameState;
   flipped: boolean;
   lastCorrect: string | null;
+  mic: MicStatus;
+  heard: string;
   onAccept: () => void;
   onPass: () => void;
   onPause: () => void;
 }
 
-export function DuelView({ game, flipped, lastCorrect, onAccept, onPass, onPause }: Props) {
+export function DuelView(props: Props) {
+  const { game, flipped, lastCorrect, mic, heard, onAccept, onPass, onPause } = props;
   const item = currentItem(game);
   const penalty = game.phase === 'penalty';
   const order: Player[] = flipped ? [1, 0] : [0, 1];
@@ -39,9 +43,15 @@ export function DuelView({ game, flipped, lastCorrect, onAccept, onPass, onPause
         </button>
       </div>
       <Picture image={item.image} />
-      <p className={penalty ? styles.answer : styles.hint} aria-live="polite">
-        {penalty ? item.answer : 'Powiedz, co widzisz'}
-      </p>
+      {penalty ? (
+        <p className={styles.answer} role="status">
+          {item.answer}
+        </p>
+      ) : (
+        <p className={mic === 'listening' ? styles.hint : styles.warning}>
+          {mic === 'listening' && heard ? `Słyszę: ${heard}` : MIC_MESSAGE[mic]}
+        </p>
+      )}
       <div className={styles.actions}>
         <button type="button" className={ui.secondary} disabled={penalty} onClick={onPass}>
           Pas (3 s)

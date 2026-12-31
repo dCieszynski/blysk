@@ -10,7 +10,7 @@ const POLISH: Record<string, string> = {
   ż: 'z',
 };
 
-const words = (text: string): string[] =>
+export const words = (text: string): string[] =>
   text
     .toLowerCase()
     .replace(/[ąćęłńóśźż]/g, (c) => POLISH[c] ?? c)

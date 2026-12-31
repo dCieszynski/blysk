@@ -95,6 +95,9 @@ export function Setup({ onStart }: { onStart: (category: Category) => void }) {
           Zacznij pojedynek
         </button>
       )}
+      <p className={styles.note}>
+        Mowę rozpoznaje przeglądarka i może ją przetwarzać poza telefonem. Gra niczego nie nagrywa.
+      </p>
     </main>
   );
 }

@@ -88,12 +88,18 @@
 }
 
 .hint,
+.warning,
 .answer {
   display: grid;
   min-height: 44px;
   margin: 0;
   place-items: center;
   color: var(--muted);
+  text-align: center;
+}
+
+.warning {
+  color: var(--error);
 }
 
 .answer {
